@@ -155,6 +155,20 @@ html[lang="fr"] .hero h1{font-weight:400}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero .lead{color:var(--on-green-soft);font-size:1.08rem;max-width:56ch}
 .hero .cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+/* install-app card on the home page (hero); hidden in the installed app and on PC browsers that can't install */
+.happ{display:flex;align-items:center;gap:.85rem;flex-wrap:wrap;margin-top:1.4rem;max-width:30rem;padding:.7rem .8rem;border-radius:16px;background:color-mix(in srgb,var(--green-deep) 55%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold) 45%,transparent),0 10px 28px -14px rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.happ[hidden]{display:none}
+.happ-ic{width:52px;height:52px;border-radius:13px;flex:none;background:#fff;box-shadow:0 0 0 2px var(--gold),0 4px 10px rgba(0,0,0,.3)}
+.happ-tx{flex:1 1 11rem;min-width:0;line-height:1.35}
+.happ-tx b{display:block;color:var(--on-green);font-size:.98rem}
+.happ-tx>span{display:block;color:var(--on-green-soft);font-size:.82rem;margin-top:.15rem}
+.happ-btn{display:inline-flex;align-items:center;gap:.4rem;flex:none;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.92rem;padding:.6rem 1.15rem;border-radius:999px;background:var(--gold);color:#1B1406;box-shadow:0 6px 16px -8px rgba(0,0,0,.6);transition:transform .15s,filter .15s}
+.happ-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.happ-hint{flex-basis:100%;margin:.1rem 0 0;font-size:.8rem;color:var(--on-green-soft)}
+.happ .happ-pc{display:none}
+.happ.is-pc .happ-ph{display:none}.happ.is-pc .happ-pc{display:inline}
+@media (max-width:400px){.happ{gap:.6rem;padding:.6rem}.happ-ic{width:44px;height:44px;border-radius:11px}.happ-tx b{font-size:.9rem}.happ-btn{padding:.55rem .9rem}.happ-tx{flex-basis:7rem}.happ-tx>span{font-size:.76rem}}
+@media (max-width:350px){.happ-tx b{font-size:.84rem}.happ-btn{padding:.5rem .75rem;font-size:.86rem}}
 .doc{background:var(--card);color:var(--ink);border-radius:6px;padding:1.6rem 1.6rem 1.3rem;position:relative;box-shadow:0 24px 50px -20px rgb(0 0 0 / .55);transform:rotate(-1.2deg)}
 html[lang="fr"] .doc{transform:rotate(1.2deg)}
 .doc::before{content:"";position:absolute;inset:7px;border:1px solid var(--gold-soft);border-radius:3px;pointer-events:none}
@@ -1218,6 +1232,12 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
           <a class="btn btn-gold" href="#services" data-tab="tabContact" data-slug="contact"><span class="ar">تواصل مع المكتب</span><span class="fr">Contacter le bureau</span></a>
           <a class="btn btn-ghost" data-link="channel" href="https://whatsapp.com/channel/0029Vb9TmzhLNSa5LWgemf2R" target="_blank" rel="noopener"><span class="ar">قناة الواتساب</span><span class="fr">Chaîne WhatsApp</span></a>
           <a class="btn btn-ghost" href="#statements"><span class="ar">آخر البلاغات</span><span class="fr">Derniers communiqués</span></a>
+        </div>
+        <div class="happ" id="happ" hidden>
+          <img class="happ-ic" src="icon-192.png" width="52" height="52" alt="" loading="lazy" decoding="async">
+          <div class="happ-tx"><b><span class="ar happ-ph">تطبيق الجامعة على هاتفك</span><span class="ar happ-pc">تطبيق الجامعة على حاسوبك</span><span class="fr">Le site comme une application</span></b><span><span class="ar">مجاني، بلا متجر، يفتح بنقرة واحدة.</span><span class="fr">Gratuit, sans store, à un clic.</span></span></div>
+          <button type="button" class="happ-btn" id="happBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ar">ثبّت</span><span class="fr">Installer</span></button>
+          <p class="happ-hint" id="happHint" hidden></p>
         </div>
       </div>
       <article class="doc" aria-label="آخر بلاغ">
@@ -3128,6 +3148,17 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     if(isIos){if(ios)ios.style.display='block'}else if(help)help.style.display='block';
   });
   if(isIos&&ios)ios.style.display='block';
+  /* home page card (user 2026-12-12): phones always (with a how-to hint when the browser has no install prompt); PC only when the browser can really install */
+  var hc=document.getElementById('happ'),hb=document.getElementById('happBtn'),hh=document.getElementById('happHint');
+  if(hc&&hb){var phone=/android|iphone|ipad|ipod|mobi/i.test(navigator.userAgent)||isIos;if(phone)hc.hidden=false;else hc.classList.add('is-pc');
+    window.addEventListener('beforeinstallprompt',function(){hc.hidden=false;if(hh)hh.hidden=true});
+    window.addEventListener('appinstalled',function(){hc.hidden=true});
+    hb.addEventListener('click',function(){
+      if(dp){dp.prompt();dp.userChoice.finally(function(){dp=null});return}
+      if(!hh)return;var fr=document.documentElement.lang==='fr';
+      hh.textContent=isIos?(fr?'iPhone : touchez Partager puis « Sur l\'écran d\'accueil ».':'على آيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».'):(fr?'Ouvrez le menu du navigateur (⋮) puis « Installer l\'application ».':'افتح قائمة المتصفح (⋮) ثم اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».');
+      hh.hidden=false});
+  }
 })();
 
   /* ===== مقالات / Articles =====
