@@ -37,7 +37,9 @@ rel = f'<div class="rel">{e(spec["relation"])}</div>' if spec.get('relation') el
 
 def branch(color, flip=False, w=170, h=120):
   """a curved stem with paired leaves (laurel / olive)"""
-  out = [f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" style="{"transform:scaleX(-1)" if flip else ""}">']
+  # leaves stick out past the stem ends: pad the viewBox so nothing is clipped (fix 2026-12-12, user saw cut-off leaves)
+  P = 16
+  out = [f'<svg viewBox="{-P} {-P} {w+2*P} {h+2*P}" width="{w+2*P}" height="{h+2*P}" style="overflow:visible;{"transform:scaleX(-1)" if flip else ""}">']
   out.append(f'<path d="M8 {h-10} Q{w*0.45} {h-14} {w-10} 14" fill="none" stroke="{color}" stroke-width="3" stroke-linecap="round"/>')
   for i in range(1, 8):
     t = i / 8
