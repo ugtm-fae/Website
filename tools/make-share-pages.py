@@ -83,7 +83,7 @@ for p in posts:
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(SITE + img)}">
 <meta http-equiv="refresh" content="0;url={e(target)}">
-<script>location.replace({json.dumps(target)})</script>
+<script>location.replace({json.dumps(target)}.replace("#","&t="+Date.now()+"#"))</script>
 </head><body style="font-family:sans-serif;text-align:center;padding:3rem"><a href="{e(target)}">{e(p['title'])}</a></body></html>
 '''
     open(os.path.join(ROOT, 's', p['id'] + '.html'), 'w', encoding='utf-8').write(page)
