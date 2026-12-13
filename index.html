@@ -2129,7 +2129,8 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
   am.addEventListener('click',function(){shown+=6;renderArc()});
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',renderArc)});
   renderArc();
-  if(/^#doc-/.test(location.hash)){var tgt=document.getElementById(location.hash.slice(1));if(!tgt){shown=99;renderArc();tgt=document.getElementById(location.hash.slice(1))}if(tgt){tgt.scrollIntoView({block:'center'});/* a shared link (#doc-<id>, s/<id>.html) opens the bulletin itself, like #akh- and #article- */setTimeout(function(){var b=tgt.querySelector('[data-arcfile]');if(b)b.click()},400)}}
+  function docHash(){if(!/^#doc-/.test(location.hash))return;var tgt=document.getElementById(location.hash.slice(1));if(!tgt){shown=99;renderArc();tgt=document.getElementById(location.hash.slice(1))}if(tgt){tgt.scrollIntoView({block:'center'});/* a shared link (#doc-<id>, s/<id>.html) opens the bulletin itself, like #akh- and #article- */setTimeout(function(){var b=tgt.querySelector('[data-arcfile]');if(b)b.click()},400)}}
+  docHash();window.addEventListener('hashchange',docHash); /* also when the installed app is already open and the link only changes the hash */
 
 
   /* ===== Teacher guide: documents ===== */
