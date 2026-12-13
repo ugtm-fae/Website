@@ -7,7 +7,8 @@ Usage:
   python3 -I tools/infographic/slides.py spec.json /tmp/sl          (writes /tmp/sl/1.html ... N.html)
   node tools/infographic/slides.js /tmp/sl "docs/<العنوان> - المستجد" ["docs/<العنوان>.jpg" "docs/<العنوان> - كل الصور.pdf"]
        → docs/<العنوان> - المستجد 1.jpg ... N.jpg (+ PDF: the full infographic first, then the item pictures)
-spec.json = the html.py spec, plus optional "slide_label" (default «المستجد»; the ordinal agrees with it as masculine).
+spec.json = the html.py spec, plus optional "slide_label" (default «المستجد»; the ordinal agrees with it as masculine),
+and optional "slide_labels": one label per item, shown instead of "<slide_label> <ordinal>" (e.g. criteria then notes; k1213).
 """
 import base64, html, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +25,7 @@ ORD = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخام
        'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر', 'السابع عشر', 'الثامن عشر', 'التاسع عشر', 'العشرون']
 items = spec['items']
 lab = spec.get('slide_label', 'المستجد')
+labs = spec.get('slide_labels') or []
 title = ' '.join(spec['title'])
 for i, (t, x) in enumerate(items, 1):
     dots = ''.join(f'<i class="{"on" if j == i else ""}"></i>' for j in range(1, len(items) + 1))
@@ -68,7 +70,7 @@ h2{{font-family:'Noto Kufi Arabic';font-weight:800;font-size:{44 if len(t) < 26 
 <header class="hd"><div class="org"><div class="ring"><img src="{emb}" alt=""></div><div><div class="on1">الجامعة الحرة للتعليم</div><div class="on2">المكتب الإقليمي بتاونات</div></div></div>
 <div class="pills"><span class="pill k">{e(spec.get("kind", "بلاغ"))}</span><span class="pill">{e(spec["place_date"])}</span></div><div class="bt">{e(title)}</div></header>
 <main class="mid"><div class="num"><svg viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="2"/><rect x="8" y="8" width="24" height="24" rx="2" transform="rotate(45 20 20)"/></svg><b>{i}</b></div>
-<div class="lab">{e(lab)} {ORD[i - 1] if i <= len(ORD) else i}</div><h2>{e(t)}</h2><div class="card"><p>{e(x)}</p></div></main>
+<div class="lab">{e(labs[i - 1]) if i <= len(labs) else e(lab) + ' ' + (ORD[i - 1] if i <= len(ORD) else str(i))}</div><h2>{e(t)}</h2><div class="card"><p>{e(x)}</p></div></main>
 <div class="dots">{dots}</div>
 <footer class="ft"><div class="slo">معا من أجل مدرسة عمومية ذات جودة، ومن أجل كرامة نساء ورجال التعل<span style="font-feature-settings:'curs' 0">ي</span>م</div><div class="u">ugtm-fae-taounate.org</div></footer>
 <div class="tri"><i></i><i></i><i></i></div>
