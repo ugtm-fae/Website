@@ -11,6 +11,8 @@ spec (the author's real words only, never sample text on the site):
   author   name as the author signed
   role     optional, e.g. "أستاذ التعليم الابتدائي"
   label    optional, default "رأي"
+  cover_title  optional: the title with \n line breaks for the image; quote may use \n too
+  stats    optional [[number, label]] row of key figures above the quote (card only, last one highlighted)
 """
 import base64, json, sys, html, os
 spec = json.load(open(sys.argv[1], encoding='utf-8')); out = sys.argv[2]
@@ -22,7 +24,10 @@ star = ("url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' widt
 label = spec.get('label') or 'رأي'
 author = spec['author']; ini = author.strip()[0]
 role = f'<div class="ro">{e(spec["role"])}</div>' if spec.get('role') else ''
-q = e(spec['quote'])
+q = e(spec['quote']).replace('\n', '<br>')
+ti = e(spec.get('cover_title') or spec['title']).replace('\n', '<br>')
+st = ''.join(f'<div class="sx"><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in spec.get('stats', []))
+st = f'<div class="sr">{st}</div>' if st else ''
 band = f"background:{star},linear-gradient(160deg,{M},{M2});background-size:64px 64px,auto"
 W, H = (1200, 630) if wide else (1080, 1350)
 base = f'''*{{box-sizing:border-box}}html,body{{margin:0;overflow:hidden}}
@@ -44,13 +49,14 @@ if not wide:
 .qc{{position:relative;background:#fff;border-radius:28px;border:2px solid #EBC9D8;border-top:8px solid {M};padding:92px 56px 52px;width:100%;box-shadow:0 18px 40px -26px rgba(84,10,47,.45)}}
 .qm{{position:absolute;top:-62px;left:50%;transform:translateX(-50%);width:124px;height:124px;border-radius:50%;background:{M};border:6px solid {G};font-size:150px;display:grid;place-items:center;padding-top:62px;color:{G}}}
 .qt{{font-size:58px;font-weight:700;line-height:1.7;color:#3b2430}}
+.sr{{display:flex;gap:22px;width:100%;margin-bottom:64px}}.sr+.qc{{padding:84px 40px 40px}}.sr+.qc .qt{{font-size:47px;line-height:1.75}}.sr~.by{{margin-top:-20px}}.sx{{flex:1;background:#fff;border:2px solid #EBC9D8;border-radius:22px;padding:16px 10px 14px;box-shadow:0 14px 30px -24px rgba(84,10,47,.5)}}.sx b{{display:block;font-family:'El Messiri';font-weight:700;font-size:50px;color:{M};line-height:1.2}}.sx span{{display:block;font-family:'El Messiri';font-weight:600;font-size:25px;color:#9a6a12}}.sx:last-child{{background:{M};border-color:{G}}}.sx:last-child b{{color:#fff}}.sx:last-child span{{color:#F2C14E}}
 .ln{{display:none}}
 .by{{display:flex;align-items:center;gap:26px;justify-content:center;text-align:right}}
 .av{{width:96px;height:96px;font-size:50px}}.nm{{font-size:42px}}.ro{{font-size:26px}}
 .ft{{position:absolute;left:0;right:0;bottom:0;height:104px;{band};border-top:7px solid {G};display:grid;place-items:center;font-family:'El Messiri';font-weight:600;font-size:28px;color:#F2C14E}}'''
   page = f'''<div class="hd"><div class="ring"><img src="{emb}" alt=""></div><div><div class="o1">الجامعة الحرة للتعليم</div><div class="o2">المكتب الإقليمي بتاونات · منبر الأساتذة</div></div></div>
-<div class="in"><span class="k">{e(label)}</span><div class="ti">{e(spec["title"])}</div>
-<div class="qb"><div class="qc"><div class="qm">”</div><div class="qt">{q}</div></div>
+<div class="in"><span class="k">{e(label)}</span><div class="ti">{ti}</div>
+<div class="qb">{st}<div class="qc"><div class="qm">”</div><div class="qt">{q}</div></div>
 <div class="by"><div class="av">{e(ini)}</div><div><div class="nm">{e(author)}</div>{role}</div></div></div></div>
 <div class="ft">اقرأ المقال كاملا على موقع ugtm-fae-taounate.org</div>'''
 else:
@@ -65,7 +71,7 @@ else:
 .by{{display:flex;align-items:center;gap:20px;margin-top:22px;border-top:2px solid #EBC9D8;padding-top:20px}}
 .av{{width:64px;height:64px;font-size:34px;box-shadow:0 0 0 4px #fff,0 0 0 7px {G}}}.nm{{font-size:30px}}.ro{{font-size:20px}}'''
   page = f'''<div class="sd"><div class="ring"><img src="{emb}" alt=""></div><div class="o1">الجامعة الحرة للتعليم</div><div class="o2">المكتب الإقليمي بتاونات</div><span class="k">{e(label)}</span></div>
-<div class="in"><div class="ti">{e(spec["title"])}</div><div class="qm">”</div><div class="qt">{q}</div>
+<div class="in"><div class="ti">{ti}</div><div class="qm">”</div><div class="qt">{q}</div>
 <div class="by"><div class="av">{e(ini)}</div><div><div class="nm">{e(author)}</div>{role}</div></div></div>'''
 doc = f'''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>{e(spec["file"])}</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=block" rel="stylesheet">

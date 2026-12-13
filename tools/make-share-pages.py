@@ -47,7 +47,7 @@ for m in re.finditer(r'<article class="card[^"]*" data-c="[^"]*" id="act-([\w-]+
                       kind='نشاط', date='-'.join(dt.groups()) if dt else '', group='act'))
 for a in js_array('ARTICLES'):
     posts.append(dict(id='article-' + a['id'], hash='article-' + a['id'], title=a.get('title', ''),
-                      desc=a.get('excerpt', ''), img=a.get('og') or a.get('cover'), kind='مقال رأي' if a.get('cat') == 'opinion' else 'مقال',
+                      desc=a.get('excerpt', ''), img=a.get('og') or a.get('cover'), kind=a.get('label') or ('مقال رأي' if a.get('cat') == 'opinion' else 'مقال'),
                       date=a.get('date', ''), group='article', author=a.get('author', ''), role=a.get('role', ''),
                       pull=a.get('pull', '')))
 
@@ -94,7 +94,7 @@ CHANNEL = 'https://whatsapp.com/channel/0029Vb9TmzhLNSa5LWgemf2R'
 FB_PAGE = 'https://www.facebook.com/share/17mMh5FZfk/'
 SIGN = 'الجامعة الحرة للتعليم – المكتب الإقليمي بتاونات'
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
-EMOJI = {'مقال رأي': '🖋️', 'بلاغ': '📢', 'بيان': '📣', 'إخبار': '📰', 'مراسلة': '✉️', 'تقرير': '📋', 'موجز': '📝', 'نشاط': '📸', 'مقال': '✍️', 'خبر': '📰'}
+EMOJI = {'مقال رأي': '🖋️', 'بلاغ': '📢', 'بيان': '📣', 'إخبار': '📰', 'مراسلة': '✉️', 'تقرير': '📋', 'موجز': '📝', 'نشاط': '📸', 'مقال': '✍️', 'مقال تربوي': '📚', 'خبر': '📰'}
 TAGS = {'doc': '#بلاغات', 'act': '#أنشطة_المكتب', 'article': '#مقالات', 'news': '#أخبار_التعليم'}
 def ar_date(d):
     m = re.match(r'(\d{4})-(\d{2})-(\d{2})', d or '')
