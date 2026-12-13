@@ -638,7 +638,7 @@ html[dir="ltr"] .pager .pg-b svg{transform:scaleX(-1)}
 .ml-hi{margin:0 0 .4rem;font-size:.85rem;color:var(--ink-soft);text-align:center}.ml-to{direction:ltr;text-align:center;font-weight:700;color:var(--green);margin:0 0 .8rem;word-break:break-all}
 .ml-l{display:flex;flex-direction:column;gap:.5rem}.ml-l .btn{justify-content:center}
 #prtImg{display:none}
-@media print{html.prt body>*:not(#prtImg){display:none!important}html.prt #prtImg{display:block!important;width:100%;height:auto}html.prt,html.prt body{background:#fff!important;margin:0;padding:0}}
+@media print{html.prt body>*:not(#prtImg){display:none!important}html.prt #prtImg{display:block!important;width:auto;height:296mm;max-width:none;margin:0 auto;page-break-after:avoid;break-after:avoid}html.prt,html.prt body{background:#fff!important;margin:0;padding:0}}
 
 
 /* bulletin pictures carousel (openSlides), 2026-12-12 */
@@ -1640,14 +1640,14 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
       <div id="pGriev" role="tabpanel" aria-labelledby="tabGriev" class="svc" hidden>
         <div>
           <h3 class="p-h"><span class="ar">شكايتك تبقى سرية</span><span class="fr">Votre réclamation reste confidentielle</span></h3>
-          <p class="p-t"><span class="rq-conf">🔒 <span class="ar">سري</span><span class="fr">Confidentiel</span></span> <span class="ar">شكايتك تصل مباشرة إلى المكتب، ولا يُصنع لها أي ملف للطباعة أو التحميل. هذا النموذج منفصل عن نموذج التواصل، ولا يطّلع عليه إلا الكاتب الإقليمي والعضو المكلف بالملفات.</span><span class="fr">Ce formulaire est distinct du contact. Seuls le secrétaire provincial et le membre chargé des dossiers y ont accès.</span></p>
+          <p class="p-t"><span class="rq-conf">🔒 <span class="ar">سري</span><span class="fr">Confidentiel</span></span> <span class="ar">شكايتك تصل مباشرة إلى المكتب، ويمكنك أيضا معاينتها وتحميلها PDF أو طباعتها، وهي تحمل علامة «سري». هذا النموذج منفصل عن نموذج التواصل، ولا يطّلع عليه إلا الكاتب الإقليمي والعضو المكلف بالملفات.</span><span class="fr">Votre réclamation arrive directement au bureau ; vous pouvez aussi la prévisualiser, la télécharger en PDF ou l’imprimer, avec la mention « Confidentiel ». Ce formulaire est distinct du contact. Seuls le secrétaire provincial et le membre chargé des dossiers y ont accès.</span></p>
           <ol class="steps">
             <li><span class="ar">تصف وضعيتك وتختار نوع الشكاية.</span><span class="fr">Vous décrivez votre situation et choisissez la catégorie.</span></li>
             <li><span class="ar">يطّلع المكتب على شكايتك ويتصل بك لطلب الوثائق اللازمة.</span><span class="fr">Le bureau lit votre réclamation et vous recontacte pour les pièces utiles.</span></li>
             <li><span class="ar">يُرفع الملف إلى الإدارة ونُطلعك على كل مستجد إلى غاية الحل.</span><span class="fr">Le dossier est porté à l'administration ; vous êtes informé jusqu'à sa résolution.</span></li>
           </ol>
         </div>
-        <form class="f" id="grievForm" novalidate>
+        <form class="f" id="grievForm" novalidate data-rq="griev">
           <h3><span class="ar">تقديم شكاية</span><span class="fr">Déposer une réclamation</span></h3>
           <div class="fld full"><span class="lbl-s"><span class="ar">نوع الشكاية</span><span class="fr">Catégorie</span> *</span>
             <div class="seg">
@@ -1668,7 +1668,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
           </div>
           <label class="chk full"><input type="checkbox" name="rappel_discret" value="oui"> <span><span class="ar">أفضّل أن يتم الاتصال بي بشكل سري (رسالة أولاً).</span><span class="fr">Je préfère être contacté discrètement (message d'abord).</span></span></label>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-          <div class="full f-end"><span class="note">🔒 <span class="ar">لا تُنشر أي معلومة دون موافقتك.</span><span class="fr">Aucune information n'est publiée sans votre accord.</span></span><button class="btn btn-ink" type="submit"><span class="ar">إرسال الشكاية</span><span class="fr">Envoyer</span></button></div>
+          <div class="full f-end"><span class="note">🔒 <span class="ar">لا تُنشر أي معلومة دون موافقتك.</span><span class="fr">Aucune information n'est publiée sans votre accord.</span></span><button class="btn btn-line" type="button" data-rq-prev><span class="ar">معاينة الشكاية وتحميلها</span><span class="fr">Aperçu et téléchargement</span></button><button class="btn btn-ink" type="submit"><span class="ar">إرسال الشكاية</span><span class="fr">Envoyer</span></button></div>
           <div class="ok full" hidden></div>
         </form>
       </div>
@@ -1682,7 +1682,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
             <li><span class="ar"><b>حمّله PDF أو صورة</b>، أو اطبعه ووقّعه.</span><span class="fr"><b>Téléchargez-la en PDF ou en image</b>, ou imprimez-la et signez-la.</span></li>
             <li><span class="ar"><b>أو قدّمه للمديرية الإقليمية</b>: اختر «طلب إداري إلى المدير الإقليمي» فيُكتب الطلب عبر السلم الإداري مع نسخة للجامعة.</span><span class="fr"><b>Ou déposez-la à la direction provinciale</b> : choisissez « demande administrative au directeur provincial », rédigée par voie hiérarchique avec copie au syndicat.</span></li>
           </ol>
-          <p class="p-t rq-note"><span class="ar">للشكايات السرية استعمل تبويب «شكاية سرية»: تصل إلى المكتب وحده ولا يُصنع لها أي ملف.</span><span class="fr">Pour une réclamation confidentielle, utilisez l’onglet « Réclamation confidentielle » : elle va au bureau seul, sans aucun fichier.</span></p>
+          <p class="p-t rq-note"><span class="ar">للشكايات السرية استعمل تبويب «شكاية سرية»: تصل إلى المكتب وحده، ويمكنك تحميلها PDF بعلامة «سري».</span><span class="fr">Pour une réclamation confidentielle, utilisez l’onglet « Réclamation confidentielle » : elle va au bureau seul, et vous pouvez la télécharger en PDF avec la mention « Confidentiel ».</span></p>
         </div>
         <form class="f" id="reqForm" novalidate data-rq="req">
           <h3><span class="ar">نموذج طلب تدخل نقابي</span><span class="fr">Formulaire de demande d’intervention</span></h3>
@@ -2907,10 +2907,12 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
       if(k==='req'){o.to=g('destinataire')||'union';o.cin=g('cin');o.cadre=g('cadre');o.ppr=g('ppr');o.work=g('travail');o.nat=g('nature')||'الإدارية';o.obj=g('objet');o.det=g('details')}
       else if(k==='join'){o.cin=g('cin');o.ppr=g('ppr');o.cadre=ar(g('cadre'));o.work=[g('etablissement'),g('commune')].filter(Boolean).join('، ')}
       else if(k==='legal'){o.suj=ar(g('sujet'));o.mode=ar(g('mode'));var ds=g('date_souhaitee');if(ds){var q=ds.split('-');o.when=q[2]+'/'+q[1]+'/'+q[0]}o.num=g('numero_adherent');o.det=g('details')}
+      else if(k==='griev'){o.cat=ar(g('categorie'));o.work=g('etablissement');o.num=g('numero_adherent');o.det=g('description');o.disc=g('rappel_discret')?1:0}
       return {o:o,link:link(o)}}
     function letter(o){var dir=o.k==='req'&&o.to==='direction',t={union:!dir};
       t.from=[['من: الأستاذ(ة):',o.nom]];
-      if(o.k!=='legal'){t.from.push(['رقم البطاقة الوطنية للتعريف:',o.cin],['الإطار والدرجة:',o.cadre],['رقم التأجير:',o.ppr],['مقر العمل:',o.work?o.work+' - تاونات':''])}
+      if(o.k==='griev'){if(o.num)t.from.push(['رقم المنخرط:',o.num]);if(o.work)t.from.push(['مقر العمل:',o.work])}
+      else if(o.k!=='legal'){t.from.push(['رقم البطاقة الوطنية للتعريف:',o.cin],['الإطار والدرجة:',o.cadre],['رقم التأجير:',o.ppr],['مقر العمل:',o.work?o.work+' - تاونات':''])}
       else if(o.num)t.from.push(['رقم المنخرط:',o.num]);
       t.from.push(['رقم الهاتف:',o.tel]);
       t.to=dir?['إلى السيد المدير الإقليمي ل'+MIN+' بتاونات','تحت إشراف السيد(ة) مدير(ة) المؤسسة']:['إلى السيد الكاتب الإقليمي للجامعة الحرة للتعليم','بإقليم تاونات'];
@@ -2929,6 +2931,9 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
         'وبعد، يشرفني أن أتقدم إلى سيادتكم بطلب الانخراط في الجامعة الحرة للتعليم، المنضوية تحت لواء الاتحاد العام للشغالين بالمغرب، إيمانا مني بدورها في الدفاع عن حقوق نساء ورجال التعليم ومكتسباتهم.',
         'وألتزم بأداء واجب الانخراط السنوي، المحدد في 100 درهم، نقدا بمقر المكتب الإقليمي مقابل وصل.',
         'وفي انتظار قبول طلبي، تقبلوا فائق التقدير والاحترام.',E]}
+      else if(o.k==='griev'){var cs={'نزاع':'نزاع مع الإدارة','أخرى':'وضعيتي المهنية'}[o.cat]||o.cat;t.secret=1;t.title='شكاية';t.subj='شكاية بخصوص '+cs;t.body=[S,
+        'وبعد، يشرفني أن أرفع إلى سيادتكم هذه الشكاية بخصوص '+cs+'، راجيا منكم التفضل بدراستها والتدخل لدى المصالح المختصة قصد إنصافي.',
+        'وأحيطكم علما، السيد الكاتب الإقليمي، بتفاصيل وضعيتي: '+o.det].concat(o.disc?['وألتمس منكم أن يتم الاتصال بي بشكل سري، برسالة أولا.']:[]).concat(['وفي انتظار تدخلكم، تقبلوا فائق التقدير والاحترام.',E])}
       else{t.title='طلب استشارة قانونية';t.subj='طلب استشارة قانونية بخصوص: '+(o.suj||'');t.body=[S,
         'وبعد، يشرفني أن ألتمس من سيادتكم تخصيص موعد لاستشارة قانونية '+(/هاتف/.test(o.mode||'')?'عبر مكالمة هاتفية':'حضوريا بمقر المكتب الإقليمي')+(o.when?'، يوم '+o.when+' إن أمكن،':'')+' بخصوص: '+(o.suj||'')+'.'].concat(o.det?['وأحيطكم علما بأن وضعيتي كالتالي: '+o.det]:[]).concat(['وتقبلوا فائق التقدير والاحترام.',E])}
       t.file=t.title+' - '+(o.nom||'').replace(/[\\\/:*?"<>|]/g,'').trim();
@@ -2956,8 +2961,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
           wrap(c,p,W-2*M).forEach(function(x){tx(x,center?W/2:R,y,c.font,INK,center?'center':'right');y+=bl});y+=18*sc});
         var sx=M+260;y+=10*sc;tx('الإمضاء:',sx,y,'800 '+Math.round(32*sc)+'px '+K,B,'center');y+=56*sc;if(o.nom)tx(o.nom,sx,y,'700 '+Math.round(32*sc)+'px '+A,INK,'center');y+=40*sc;
         if(t.copy){y+=70*sc;tx(t.copy,R,y,'600 '+Math.round(26*sc)+'px '+K,'#5a4450');y+=20}
-        c.fillStyle='#E7D3DD';c.fillRect(M,H-120,W-2*M,2);
-        tx((o.ref?'رقم الطلب '+o.ref+'  ·  ':'')+'نموذج من موقع الجامعة الحرة للتعليم بتاونات  ·  ugtm-fae-taounate.org',W/2,H-78,'500 22px '+K,'#8a7480','center');
+        if(t.secret){c.save();c.translate(M+140,258);c.rotate(-0.07);c.strokeStyle='#B3261E';c.lineWidth=5;c.strokeRect(-100,-38,200,76);c.lineWidth=2;c.strokeRect(-90,-28,180,56);tx('سري',0,12,'800 44px '+K,'#B3261E','center');c.restore()}
         return y}
       var sc=1,y=paint(sc);while(y>H-150&&sc>.62){sc-=.06;y=paint(sc)}return {cv:cv,t:t}}
     function pdfBlob(jpg,w,h,title){var te=new TextEncoder(),parts=[],off=0,offs=[];
@@ -3002,11 +3006,13 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
       if(!cur)return;var d=b.dataset.rqDo;
       if(d==='pdf'){dl(cur.pdf,cur.t.file+'.pdf');if(window.faeEv)faeEv('طلب/PDF/'+cur.o.k)}
       else if(d==='jpg'){dl(cur.jpg,cur.t.file+'.jpg')}
-      else if(d==='print'){var pi=document.getElementById('prtImg');pi.onload=function(){root.classList.add('prt');setTimeout(function(){window.print();setTimeout(function(){root.classList.remove('prt')},400)},50)};pi.src=cur.url}
+      else if(d==='print'){var pi=document.getElementById('prtImg');pi.onload=function(){prtOn();setTimeout(function(){window.print();setTimeout(prtOff,400)},50)};pi.src=cur.url}
       else if(d==='mail'){mail(cur.t.subj,bodyText(cur.t,cur.o))}
       else if(d==='share'&&cur.file){navigator.share({files:[cur.file],title:cur.t.title}).catch(function(){})}
       else if(d==='send'&&cur.fm){var f=cur.fm;closeD(dlg);if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event('submit',{cancelable:true}));f.scrollIntoView({block:'end',behavior:'smooth'})}});
-    window.addEventListener('afterprint',function(){root.classList.remove('prt')});
+    function prtOn(){root.classList.add('prt');if(!document.getElementById('prtPage')){var st=document.createElement('style');st.id='prtPage';st.textContent='@page{size:A4;margin:0}';document.head.appendChild(st)}}
+    function prtOff(){root.classList.remove('prt');var st=document.getElementById('prtPage');if(st)st.remove()}
+    window.addEventListener('afterprint',prtOff);
     function route(){var h=location.hash;if(h.indexOf('#talab=')!==0)return;var o=dec(h.slice(7));if(o)open(o,null)}
     setTimeout(route,300);window.addEventListener('hashchange',route);
     function after(okEl,o){var b=document.createElement('button');b.type='button';b.className='btn btn-line btn-sm';b.style.marginTop='.5rem';b.textContent=Lg('حمّل نسختك من الطلب (PDF)','Télécharger votre demande (PDF)');b.addEventListener('click',function(){open(o,null)});okEl.appendChild(document.createElement('br'));okEl.appendChild(b)}
