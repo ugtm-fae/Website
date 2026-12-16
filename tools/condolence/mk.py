@@ -68,7 +68,7 @@ b{{color:#111111;font-weight:700}}
 <div class="sub">المكتب الإقليمي بتاونات · الاتحاد العام للشغالين بالمغرب</div>
 <div class="rule">تعزية</div>
 <div class="sp" style="max-height:40px"></div><div class="vs">{e(verse)}</div>
-<div class="ttl">إنا لله وإنا إليه راجعون</div>
+<div class="ttl">إنا لله و&zwnj;إنا إليه راجعون</div>
 <div class="name">{e(spec["name"])}</div>{rel}
 <div class="tx">{text}</div>
 <div class="pr">{e(prayer)}</div>
