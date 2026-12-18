@@ -141,8 +141,9 @@ def render(spec, out_jpg, out_pdf=None):
     f_body = F(N, px(19), 'Regular') if N else F('Amiri-Regular.ttf', px(20))
     f_intro = F(N, px(20), 'Medium') if N else F('Amiri-Regular.ttf', px(21))
     f_head = F(K, px(20), 'Bold')
-    f_num = F(K, px(34), 'Bold')
-    f_numl = F(K, px(13), 'Medium')
+    f_num = F(K, px(40), 'Black')
+    f_unit = F(K, px(19), 'Bold')
+    f_numl = F(K, px(14), 'Bold')
     f_sec = F(K, px(28), 'Bold')
     f_badge = F(K, px(17), 'Bold')
     f_slogan = F('ArefRuqaa-Bold.ttf', px(36))
@@ -151,7 +152,7 @@ def render(spec, out_jpg, out_pdf=None):
 
     header_h = px(236)
     stats = spec.get('stats') or []
-    st_w, st_h1, st_g = px(240), px(104), px(16)
+    st_w, st_h1, st_g = px(240), px(118), px(16)
     left_w = (2 * st_w + st_g + px(34)) if stats else 0
     intro_w = W - 2 * pad - left_w - px(26)
     intro_h = 0
@@ -239,15 +240,36 @@ def render(spec, out_jpg, out_pdf=None):
 
     y = header_h + px(36)
     if stats:
-        for k, (n, lab) in enumerate(stats):
+        for k, st in enumerate(stats):
+            n, unit, lab = (st[0], st[1], st[2]) if len(st) > 2 else (st[0], '', st[1])
             r_, c_ = divmod(k, 2)
             x1 = pad + (1 - c_) * (st_w + st_g)
             y1 = y + r_ * (st_h1 + st_g)
-            d.rounded_rectangle((x1, y1, x1 + st_w, y1 + st_h1), px(14), fill=BUR2)
-            d.text((x1 + st_w // 2, y1 + px(32)), n, font=f_num, fill=GOLD2, anchor='mm')
-            yy = y1 + px(60)
-            for l_ in wrap(d, lab, f_numl, st_w - px(24))[:2]:
-                rtext(d, x1 + st_w // 2, yy, l_, f_numl, (246, 224, 234), 'ma'); yy += px(20)
+            # tile: burgundy gradient, faint khatam lattice, thin gold border (house look of the 11 Dec bulletin)
+            tile = Image.new('RGB', (st_w, st_h1))
+            td = ImageDraw.Draw(tile)
+            for yy_ in range(st_h1):
+                t_ = yy_ / st_h1
+                td.line((0, yy_, st_w, yy_), fill=tuple(int((140, 22, 80)[q] * (1 - t_) + (92, 11, 52)[q] * t_) for q in range(3)))
+            lattice(tile, (0, 0, st_w, st_h1), (255, 190, 215, 22), px(44), px(13), max(1, px(1.5)))
+            m_ = Image.new('L', (st_w, st_h1), 0)
+            ImageDraw.Draw(m_).rounded_rectangle((0, 0, st_w - 1, st_h1 - 1), px(14), fill=255)
+            im.paste(tile, (x1, y1), m_)
+            d = ImageDraw.Draw(im)
+            d.rounded_rectangle((x1, y1, x1 + st_w, y1 + st_h1), px(14), outline=(201, 139, 52), width=max(1, px(2)))
+            lines = wrap(d, lab, f_numl, st_w - px(24))[:2]
+            ny = y1 + (px(36) if len(lines) > 1 else px(42))
+            nw = d.textbbox((0, 0), n, font=f_num)[2]
+            uw = width(d, unit, f_unit) if unit else 0
+            gap_ = px(10) if unit else 0
+            sx = x1 + (st_w - nw - gap_ - uw) // 2
+            # RTL: number on the right, unit on its left
+            d.text((sx + uw + gap_, ny), n, font=f_num, fill=GOLD2, anchor='lm')
+            if unit:
+                d.text((sx, ny + px(4)), unit, font=f_unit, fill=(255, 255, 255), anchor='lm', direction='rtl', language='ar')
+            yy = ny + px(28)
+            for l_ in lines:
+                rtext(d, x1 + st_w // 2, yy, l_, f_numl, (255, 255, 255), 'ma'); yy += px(22)
     if intro_h:
         bx = W - pad
         d.rectangle((bx - px(5), y + px(4), bx, y + intro_h - px(4)), fill=BUR)
