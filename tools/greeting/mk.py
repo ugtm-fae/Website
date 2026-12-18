@@ -1,12 +1,12 @@
 """Greeting cards for the تهاني section: congratulations (tahni), success / promotion
-(promo) and retirement (ret). Same family as the condolence card (tools/condolence),
+(promo), retirement (ret) and occasions / world days (occ, e.g. Arabic Language Day). Same family as the condolence card (tools/condolence),
 portrait 4:5 (1080x1350 CSS px, rendered at 2x by shot.js). Two looks:
   style "a" = framed paper (thin double frame, gold corner diamonds), colour per kind
   style "b" = burgundy band with the gold star pattern on top, ribbon title
 usage: python3 -I tools/greeting/mk.py spec.json /tmp/out.html
        node tools/greeting/shot.js /tmp/out.html "/tmp/<file>.jpg"
 spec (real text from the office only, never sample content on the site):
-  file, kind (tahni|promo|ret), style (a|b, default a),
+  file, kind (tahni|promo|ret|occ), style (a|b, default a), label (optional, replaces the kind's label),
   name        the person, shown large
   relation    optional line under the name (school, post...)
   text        list of paragraphs, **x** = highlight
@@ -27,6 +27,8 @@ K = {
                 wish='متمنين له مسارا مهنيا موفقا، ومزيدا من النجاح والتألق.'),
   'ret':   dict(label='تقاعد', big='تقاعد مريح وعمر مديد', main='#5A3E1B', acc='#B98A2E', soft='#F7F1E6',
                 wish='شاكرين له سنوات العطاء في خدمة المدرسة العمومية، ومتمنين له تقاعدا مريحا وموفور الصحة والعافية.'),
+  'occ':   dict(label='مناسبة', big='', main='#0E5446', acc='#C9962E', soft='#F4F1E6',
+                wish=''),
 }
 kind = spec.get('kind', 'tahni'); k = K[kind]; style = spec.get('style', 'a')
 main, acc = k['main'], k['acc']
@@ -51,6 +53,22 @@ def branch(color, flip=False, w=170, h=120):
                  f'transform="rotate({a + s*45:.0f} {x:.1f} {y:.1f}) translate({s*9} 0)"/>')
   out.append('</svg>'); return ''.join(out)
 
+def stars(rows=8):
+  """small 8-point stars (two squares) in the side margins, mirrored left/right at even heights, for occasions"""
+  s = []
+  for i in range(rows):
+    y = 170 + i * (1010 / (rows - 1)); z = 13 if i % 2 == 0 else 9
+    sq = f'<rect x="{-z}" y="{-z}" width="{2*z}" height="{2*z}" fill="none" stroke="{acc}" stroke-width="2"/>'
+    for x in (88, 992):
+      s.append(f'<g transform="translate({x} {y:.0f})" opacity=".5">{sq}<g transform="rotate(45)">{sq}</g></g>')
+  return f'<svg class="cf" viewBox="0 0 1080 1350">{"".join(s)}</svg>'
+
+def star8(size=46):
+  z = size / 2 - 4
+  sq = f'<rect x="{-z/1.42:.1f}" y="{-z/1.42:.1f}" width="{2*z/1.42:.1f}" height="{2*z/1.42:.1f}" fill="{acc}"/>'
+  return (f'<svg viewBox="{-size/2} {-size/2} {size} {size}" width="{size}" height="{size}">{sq}<g transform="rotate(45)">{sq}</g>'
+          f'<circle r="{z/3:.1f}" fill="{main}"/></svg>')
+
 def confetti(n=26, seed=7):
   r = random.Random(seed); s = []
   for _ in range(n):
@@ -65,6 +83,8 @@ def confetti(n=26, seed=7):
 
 if kind == 'tahni':
   orn_l = orn_r = ''; deco = confetti()
+elif kind == 'occ':
+  orn_l = orn_r = star8(); deco = confetti(30, 5)
 elif kind == 'promo':
   orn_l, orn_r, deco = branch(acc, False, 150, 110), branch(acc, True, 150, 110), ''
 else:
@@ -74,12 +94,13 @@ corner = (f'<svg viewBox="0 0 90 90"><path d="M2 88V2h86" fill="none" stroke="{m
           f'<rect x="26" y="26" width="16" height="16" transform="rotate(45 34 34)" fill="{acc}"/></svg>')
 star = ("url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 6l6 20h20l-16 12 6 20-16-12-16 12 6-20L6 26h20z' fill='none' stroke='%23E2A72B' stroke-opacity='.25' stroke-width='1.4'/%3E%3C/svg%3E\")")
 
-body = f'''<div class="rule">{e(k["label"])}</div>
+label = spec.get('label') or k['label']
+body = f'''<div class="rule">{e(label)}</div>
 <div class="sp" style="min-height:20px"></div>
 <div class="bigrow">{orn_r}<div class="big">{e(big)}</div>{orn_l}</div>
 <div class="name">{e(spec["name"])}</div>{rel}
 <div class="tx">{text}</div>
-<div class="pr">{e(wish)}</div>
+{f'<div class="pr">{e(wish)}</div>' if wish else ''}
 <div class="sg">{e(sign)}</div>
 <div class="pd">{e(spec.get("place_date",""))}</div>
 <div class="sp"></div>'''
