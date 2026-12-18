@@ -1,124 +1,178 @@
 """News picture n1218a (memo 121X26, transfers for health reasons), Pillow, 2400x1350 (2x).
-Fallback for tools/news-image/mk.py when Chromium is not available."""
-import math, sys
+Pillow copy of tools/news-image/mk.py's key-figures ("stats") layout, for when Chromium is not available.
+Same spec as tools/news-image/specs/n1218a.json, so mk.py + shot.js give the same picture where Chromium works.
+Fonts: Noto Kufi Arabic, El Messiri, Playfair Display (variable TTFs from github.com/google/fonts) in FD.
+Usage: python3 -I tools/news-image/custom/n1218a.py "<out>.jpg"
+"""
+import base64, io, json, math, os, sys
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'infographic'))
+from khatam import khatam_tile
+
 FD = '/home/claude/fonts/'
-SITE = '/home/claude/website/'
 S = 2
-W, H = 1200 * S, 675 * S
-BUR, BUR2, GOLD, GOLD2 = (122, 17, 69), (84, 10, 47), (226, 167, 43), (246, 207, 106)
-INK = (58, 18, 40)
+W, H = 1200, 675
+B, B2, B3 = (122, 17, 69), (84, 10, 47), (61, 6, 33)
+G, G2, INK = (226, 167, 43), (246, 207, 106), (58, 18, 40)
+sp = json.load(open(os.path.join(HERE, '..', 'specs', 'n1218a.json'), encoding='utf-8'))
 
 
 def font(name, size, weight):
-    f = ImageFont.truetype(FD + name, size * S)
+    f = ImageFont.truetype(FD + name, round(size * S))
     f.set_variation_by_name(weight)
     return f
 
 
-KUFI, MES = 'NotoKufiArabic[wght].ttf', 'ElMessiri[wght].ttf'
+KUFI, MES, PF = 'NotoKufiArabic[wght].ttf', 'ElMessiri[wght].ttf', 'PlayfairDisplay[wght].ttf'
+TILE = Image.open(io.BytesIO(base64.b64decode(khatam_tile().split(',', 1)[1]))).convert('RGBA')  # 72 CSS px
 
 
-def T(d, xy, s, f, fill, anchor='ra'):
-    d.text((xy[0] * S, xy[1] * S), s, font=f, fill=fill, anchor=anchor, direction='rtl', language='ar')
-
-
-def tw(d, s, f):
-    b = d.textbbox((0, 0), s, font=f, direction='rtl', language='ar')
+def tw(s, f, rtl=True):
+    kw = dict(direction='rtl', language='ar') if rtl else {}
+    b = ImageDraw.Draw(Image.new('L', (1, 1))).textbbox((0, 0), s, font=f, anchor='ls', **kw)
     return (b[2] - b[0]) / S
 
 
-def R(x1, y1, x2, y2):
-    return (x1 * S, y1 * S, x2 * S, y2 * S)
+def text(im, x, y, s, f, fill, anchor='mm', rtl=True):
+    kw = dict(direction='rtl', language='ar') if rtl else {}
+    ImageDraw.Draw(im).text((x * S, y * S), s, font=f, fill=fill, anchor=anchor, **kw)
 
 
-def star(cx, cy, r):
-    pts = []
-    for k in range(10):
-        rr = r if k % 2 == 0 else r * 0.42
-        a = math.radians(-90 + k * 36)
-        pts.append(((cx + rr * math.cos(a)) * S, (cy + rr * math.sin(a)) * S))
-    return pts
+def tiled(w, h, css):
+    """Pattern layer w x h (CSS px), tile `css` px, a tile centred on the box (CSS background-position:center)."""
+    t = TILE.resize((round(css * S),) * 2, Image.LANCZOS)
+    n = t.width; lay = Image.new('RGBA', (round(w * S), round(h * S)), (0, 0, 0, 0))
+    ox = (lay.width // 2 - n // 2) % n - n; oy = (lay.height // 2 - n // 2) % n - n
+    for y in range(oy, lay.height, n):
+        for x in range(ox, lay.width, n):
+            lay.alpha_composite(t, (x, y)) if x >= 0 and y >= 0 else lay.paste(t, (x, y), t)
+    return lay
 
 
-def base():
-    w, h = 1200, 675
-    small = Image.new('RGB', (w, h)); px = small.load()
-    for y in range(h):
-        for x in range(w):
-            t = (x / w) * .55 + (y / h) * .45
-            px[x, y] = (int(253 - 8 * t), int(243 - 22 * t), int(248 - 14 * t))
-    im = small.resize((W, H))
-    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    for gy in range(-1, h // 96 + 2):
-        for gx in range(-1, w // 96 + 2):
-            for (ox, oy) in ((24, 24), (72, 72)):
-                d.polygon(star(gx * 96 + ox, gy * 96 + oy, 15), outline=(122, 17, 69, 22), width=S)
-    im.paste(lay, (0, 0), lay)
-    hl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(hl)
-    for k, (amp, off, al) in enumerate(((26, 0, 34), (18, 1.7, 26))):
-        pts = [(x * S, (h - 96 - k * 10 + amp * math.sin(x / 150 + off)) * S) for x in range(0, w + 10, 10)]
-        hd.polygon(pts + [(W, H), (0, H)], fill=BUR + (al,))
-    im.paste(hl, (0, 0), hl)
-    return im
+def fade(lay, k):
+    a = lay.getchannel('A').point(lambda v: int(v * k)); lay.putalpha(a); return lay
 
 
-def main(out):
-    im = base(); d = ImageDraw.Draw(im)
-    # header
-    em = Image.open(SITE + 'tools/pink-statement/emblem.png').convert('RGBA')
-    em.thumbnail((74 * S, 74 * S), Image.LANCZOS)
-    d.ellipse(R(1200 - 128, 22, 1200 - 34, 116), fill=(255, 255, 255), outline=GOLD, width=3 * S)
-    im.paste(em, ((1200 - 81) * S - em.width // 2, 69 * S - em.height // 2), em)
-    T(d, (1200 - 146, 36), 'الجامعة الحرة للتعليم', font(MES, 30, 'Bold'), BUR)
-    T(d, (1200 - 146, 76), 'المكتب الإقليمي بتاونات', font(MES, 22, 'Medium'), INK)
-    f = font(KUFI, 24, 'Bold'); s = 'مذكرة وزارية'
-    w = tw(d, s, f) + 70
-    d.rounded_rectangle(R(34, 38, 34 + w, 94), 28 * S, fill=BUR)
-    d.rounded_rectangle(R(40, 44, 28 + w, 88), 22 * S, outline=GOLD, width=2 * S)
-    T(d, (34 + w - 34, 46), s, f, GOLD2)
-    d.ellipse(R(46, 60, 58, 72), fill=GOLD)
-    # headline
-    T(d, (600, 128), 'الانتقال لأسباب مرضية: آجال 2027', font(MES, 46, 'Bold'), BUR, anchor='ma')
-    # three date cards, right to left (timeline)
-    cards = [('20', 'يناير 2027', 'آخر أجل لإيداع الطلب', 'لدى المديرية الإقليمية'),
-             ('27', 'يناير 2027', 'إحالة الطلبات من المديرية', 'على الأكاديمية الجهوية'),
-             ('3', 'فبراير 2027', 'إرسال الأكاديمية لوائح', 'المعنيين إلى الوزارة')]
-    cw, ch, gap, top = 330, 214, 34, 214
-    xs = [600 + cw + gap, 600, 600 - cw - gap]
-    for i, ((num, mon, l1, l2), cx) in enumerate(zip(cards, xs)):
-        hi = i == 0
-        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rounded_rectangle(R(cx - cw / 2 + 4, top + 10, cx + cw / 2 + 4, top + ch + 10), 26 * S, fill=(84, 10, 47, 55))
-        sh = sh.filter(ImageFilter.GaussianBlur(10 * S)); im.paste(sh, (0, 0), sh)
-        d.rounded_rectangle(R(cx - cw / 2, top, cx + cw / 2, top + ch), 26 * S,
-                            fill=BUR if hi else (255, 255, 255), outline=GOLD if hi else BUR, width=4 * S)
-        c1, c2, c3 = (GOLD2, (255, 235, 244), (255, 255, 255)) if hi else (BUR, INK, BUR2)
-        d.text((cx * S, (top + 66) * S), num, font=font(MES, 78, 'Bold'), fill=c1, anchor='mm')
-        T(d, (cx, top + 112), mon, font(KUFI, 22, 'Bold'), c2, anchor='ma')
-        T(d, (cx, top + 150), l1, font(KUFI, 17, 'Medium'), c3, anchor='ma')
-        T(d, (cx, top + 176), l2, font(KUFI, 17, 'Medium'), c3, anchor='ma')
-        if i < 2:  # arrow to the next card (leftwards)
-            ax = cx - cw / 2 - gap / 2; ay = top + ch / 2
-            d.polygon([((ax - 10) * S, ay * S), ((ax + 8) * S, (ay - 13) * S), ((ax + 8) * S, (ay + 13) * S)], fill=GOLD)
-    # chips
-    items = ['مرض المعني أو زوجه أو ابنه أو أحد والديه', 'ملف صحي وتقرير اللجنة الطبية', 'الالتحاق مع الدخول المدرسي المقبل']
-    f = font(KUFI, 18, 'SemiBold')
-    ws = [tw(d, s, f) + 60 for s in items]; g = 14
-    x = 600 + (sum(ws) + g * (len(ws) - 1)) / 2; y = 470
-    for s, w in zip(items, ws):
-        d.rounded_rectangle(R(x - w, y, x, y + 46), 23 * S, fill=(255, 255, 255), outline=BUR, width=2 * S)
-        d.ellipse(R(x - 28, y + 17, x - 16, y + 29), fill=GOLD)
-        T(d, (x - 38, y + 8), s, f, BUR2)
-        x -= w + g
-    # footer
-    d.rectangle(R(0, 675 - 58, 1200, 675), fill=BUR2)
-    d.rectangle(R(0, 675 - 62, 1200, 675 - 58), fill=GOLD)
-    T(d, (1200 - 34, 675 - 44), 'مذكرة وزارية رقم 121X26 بتاريخ 17 دجنبر 2026', font(KUFI, 19, 'Medium'), (255, 236, 245))
-    d.text((34 * S, (675 - 41) * S), 'ugtm-fae-taounate.org', font=font(MES, 21, 'SemiBold'), fill=GOLD2, anchor='la')
-    im.save(out, quality=88, optimize=True, progressive=True)
+def grad(w, h, c1, c2, deg=160):
+    """CSS linear-gradient(deg, c1, c2) at device size."""
+    w, h = round(w * S), round(h * S)
+    a = math.radians(deg); dx, dy = math.sin(a), -math.cos(a)
+    yy, xx = np.mgrid[0:h, 0:w].astype(float)
+    p = (xx - w / 2) * dx + (yy - h / 2) * dy; L = abs(w * dx) + abs(h * dy)
+    t = np.clip(p / L + .5, 0, 1)[..., None]
+    arr = np.array(c1) * (1 - t) + np.array(c2) * t
+    return Image.fromarray(arr.astype('uint8'), 'RGB').convert('RGBA')
 
 
-if __name__ == '__main__':
-    main(sys.argv[1])
+def rmask(w, h, r):
+    m = Image.new('L', (round(w * S), round(h * S)), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, m.width - 1, m.height - 1), radius=r * S, fill=255)
+    return m
+
+
+def shadow(im, box, r, off, blur, col, spread=0):
+    x1, y1, x2, y2 = box
+    lay = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(lay).rounded_rectangle(((x1 - spread) * S, (y1 - spread + off) * S, (x2 + spread) * S, (y2 + spread + off) * S),
+                                          radius=(r + spread) * S, fill=col)
+    if blur: lay = lay.filter(ImageFilter.GaussianBlur(blur * S / 2))
+    im.alpha_composite(lay)
+
+
+# --- background: radial gradient + khatam lattice faded in at the edges
+yy, xx = np.mgrid[0:H * S, 0:W * S].astype(float) / S
+r = np.sqrt(((xx - W * .5) / (W * .70)) ** 2 + ((yy - H * .38) / (H * .90)) ** 2)
+stops = [(0, (255, 247, 251)), (.55, (250, 235, 242)), (1, (242, 214, 228))]
+bg = np.zeros((H * S, W * S, 3)) + np.array(stops[-1][1])
+for (p0, c0), (p1, c1) in reversed(list(zip(stops, stops[1:]))):
+    t = np.clip((r - p0) / (p1 - p0), 0, 1)[..., None]
+    bg = np.where((r < p1)[..., None], np.array(c0) * (1 - t) + np.array(c1) * t, bg)
+im = Image.fromarray(bg.astype('uint8'), 'RGB').convert('RGBA')
+pat = tiled(W, H, 84)
+r2 = np.sqrt(((xx - W * .5) / (W * .75)) ** 2 + ((yy - H * .40) / (H * .80)) ** 2)
+mk = np.clip((r2 - .35) / .65, 0, 1) * .5
+a = np.array(pat.getchannel('A')).astype(float) * mk
+pat.putalpha(Image.fromarray(a.astype('uint8'))); im.alpha_composite(pat)
+
+# --- header: emblem ring + name (right), badge (left)
+cx, cy = W - 34 - 41, 26 + 41
+shadow(im, (cx - 41, cy - 41, cx + 41, cy + 41), 41, 6, 16, (84, 10, 47, 56))
+d = ImageDraw.Draw(im)
+d.ellipse(((cx - 45) * S, (cy - 45) * S, (cx + 45) * S, (cy + 45) * S), fill=G)
+d.ellipse(((cx - 41) * S, (cy - 41) * S, (cx + 41) * S, (cy + 41) * S), fill='white')
+em = Image.open(os.path.join(ROOT, 'tools/pink-statement/emblem.png')).convert('RGBA')
+em = em.resize((58 * S, round(58 * S * em.height / em.width)), Image.LANCZOS)
+im.alpha_composite(em, (round(cx * S - em.width / 2), round(cy * S - em.height / 2)))
+xr = W - 34 - 82 - 14
+text(im, xr, cy - 15, 'الجامعة الحرة للتعليم', font(MES, 29, 'Bold'), B, 'rm')
+text(im, xr, cy + 20, 'المكتب الإقليمي بتاونات', font(MES, 19, 'SemiBold'), INK, 'rm')
+
+ft = font(KUFI, 21, 'ExtraBold'); tag = sp['tag']
+w = tw(tag, ft) + 48 + 2 * 19; h = 44; x1, y1 = 34, cy - h / 2
+shadow(im, (x1, y1, x1 + w, y1 + h), h / 2, 6, 14, (84, 10, 47, 64))
+pill = grad(w, h, B, B2); pill.putalpha(rmask(w, h, h / 2)); im.alpha_composite(pill, (round(x1 * S), round(y1 * S)))
+d = ImageDraw.Draw(im)
+d.rounded_rectangle((x1 * S, y1 * S, (x1 + w) * S, (y1 + h) * S), radius=h / 2 * S, outline=G, width=2 * S)
+text(im, x1 + w / 2, cy + 1, tag, ft, G2)
+for dx in (24 + 4.5, w - 24 - 4.5):
+    px, py = x1 + dx, cy
+    d.polygon([(px * S, (py - 6.4) * S), ((px + 6.4) * S, py * S), (px * S, (py + 6.4) * S), ((px - 6.4) * S, py * S)], fill=G2)
+
+# --- stat cards (RTL: first spec item on the right)
+cw, ch, gap, top = 340, 186, 26, 142
+n = len(sp['stats']); x0 = (W - (n * cw + (n - 1) * gap)) / 2
+for i, (big, unit, lab) in enumerate(sp['stats']):
+    x1 = x0 + (n - 1 - i) * (cw + gap); y1 = top; x2, y2 = x1 + cw, y1 + ch
+    shadow(im, (x1, y1, x2, y2), 24, 16, 30, (84, 10, 47, 82))
+    shadow(im, (x1, y1, x2, y2), 24, 0, 0, (226, 167, 43, 64), 6)
+    card = grad(cw, ch, B, B2); card.alpha_composite(fade(tiled(cw, ch, 64), .45))
+    card.putalpha(rmask(cw, ch, 24)); im.alpha_composite(card, (round(x1 * S), round(y1 * S)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((x1 * S, y1 * S, x2 * S - 1, y2 * S - 1), radius=24 * S, outline=G, width=3 * S)
+    mx = (x1 + x2) / 2
+    text(im, mx, y1 + 58, big, font(PF, 64, 'Bold'), G2, 'mm', rtl=False)
+    text(im, mx, y1 + 108, unit, font(KUFI, 19, 'Bold'), (255, 227, 239))
+    fl = font(KUFI, 18, 'ExtraBold'); lw = tw(lab, fl) + 32; lh = 32
+    d.rounded_rectangle(((mx - lw / 2) * S, (y1 + 132) * S, (mx + lw / 2) * S, (y1 + 132 + lh) * S), radius=lh / 2 * S, fill=G2)
+    text(im, mx, y1 + 132 + lh / 2 + 1, lab, fl, B2)
+
+# --- headline
+text(im, W / 2, 372 + 42 * 1.45 / 2, sp['title'][0], font(KUFI, 42, 'Black'), B)
+
+# --- chips (wrap into centred lines, RTL order)
+fc = font(KUFI, 18.5, 'Bold'); chips = [(c, tw(c, fc) + 40 + 20) for c in sp['chips']]
+lines, cur, cw_ = [], [], 0
+for c, w in chips:
+    if cur and cw_ + 14 + w > W - 60: lines.append(cur); cur, cw_ = [], 0
+    cur.append((c, w)); cw_ += (14 if cw_ else 0) + w
+lines.append(cur)
+y = 488
+for ln in lines:
+    tot = sum(w for _, w in ln) + 14 * (len(ln) - 1); xr = W / 2 + tot / 2
+    for c, w in ln:
+        x1, x2, hh = xr - w, xr, 42
+        shadow(im, (x1, y, x2, y + hh), hh / 2, 4, 10, (122, 17, 69, 20))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((x1 * S, y * S, x2 * S, (y + hh) * S), radius=hh / 2 * S, fill='white', outline=(222, 194, 208), width=2 * S)
+        dx, dy = x2 - 20 - 5, y + hh / 2
+        d.ellipse(((dx - 8) * S, (dy - 8) * S, (dx + 8) * S, (dy + 8) * S), fill=(249, 233, 202))
+        d.ellipse(((dx - 5) * S, (dy - 5) * S, (dx + 5) * S, (dy + 5) * S), fill=G)
+        text(im, x2 - 20 - 10 - 10, dy + 1, c, fc, B2, 'rm')
+        xr = x1 - 14
+    y += 42 + 14
+
+# --- footer band with the lattice, gold top line, url, tricolour stripe
+fh = 62; fy = H - fh
+band = grad(W, fh, B2, B3); band.alpha_composite(tiled(W, fh, 72)); im.alpha_composite(band, (0, fy * S))
+d = ImageDraw.Draw(im)
+d.rectangle((0, fy * S, W * S, (fy + 4) * S), fill=G)
+text(im, W - 34, fy + 4 + (fh - 4 - 6) / 2, sp['foot'], font(KUFI, 18, 'SemiBold'), (255, 234, 243), 'rm')
+text(im, 34, fy + 4 + (fh - 4 - 6) / 2, 'ugtm-fae-taounate.org', font(MES, 20, 'Bold'), G2, 'lm', rtl=False)
+for k, c in enumerate([(46, 125, 58), G, B]):  # left to right: green, gold, burgundy
+    d.rectangle((round(k * W / 3 * S), (H - 6) * S, round((k + 1) * W / 3 * S), H * S), fill=c)
+
+im.convert('RGB').save(sys.argv[1], quality=90, optimize=True)
