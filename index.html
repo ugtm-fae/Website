@@ -556,8 +556,8 @@ html[dir="ltr"] .pager .pg-b svg{transform:scaleX(-1)}
 .dc h3{font-size:.98rem}
 .dc p{font-size:.85rem;color:var(--ink-soft);line-height:1.6;flex:1}
 .dc .ft{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:.7rem;font-size:.78rem;color:var(--ink-soft)}
-.ulinks{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.ul-g{grid-column:1/-1;font-size:.95rem;margin:.6rem 0 -.2rem;color:var(--green);display:flex;align-items:center;gap:.5rem}
+.ulinks{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}.ulinks>*{flex:0 0 100%}.ulinks>.ulc{flex:0 0 calc((100% - 2rem)/3)}
+.ul-g{font-size:.95rem;margin:.6rem 0 -.2rem;color:var(--green);display:flex;align-items:center;gap:.5rem}
 .ul-g:first-child{margin-top:0}
 .ul-g::after{content:"";flex:1;height:1px;background:var(--line)}
 .ulc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;min-width:0;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .15s}
@@ -567,8 +567,8 @@ html[dir="ltr"] .pager .pg-b svg{transform:scaleX(-1)}
 .ulc .ul-u{display:flex;justify-content:space-between;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding-top:.6rem;font-size:.78rem;color:var(--ink-soft)}
 .ulc .ul-u bdi{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .ulc .ul-go{flex:none;font-weight:700;color:var(--green-zel)}
-@media (max-width:900px){.ulinks{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.ulinks{grid-template-columns:1fr;gap:.7rem}#ulCats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}#ulCats::-webkit-scrollbar{display:none}#ulCats .chip{flex:none}.guide .tabs{border-radius:22px}}
+@media (max-width:900px){.ulinks>.ulc{flex-basis:calc((100% - 1rem)/2)}}
+@media (max-width:560px){.ulinks{gap:.7rem}.ulinks>.ulc{flex-basis:100%}#ulCats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}#ulCats::-webkit-scrollbar{display:none}#ulCats .chip{flex:none}.guide .tabs{border-radius:22px}}
 .dl{display:inline-flex;align-items:center;gap:.35rem;background:var(--green);color:var(--on-green);border:0;border-radius:999px;padding:.4rem .9rem;font:600 .82rem var(--ff-body);cursor:pointer}
 .schools{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .sch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
