@@ -1,4 +1,4 @@
-"""One picture per item (phone 9:16, 1080x1920) drawn with Pillow: the no-browser twin of slides.py + slides.js.
+"""One picture per item (phone 9:16, 1620x2880 by default) drawn with Pillow: the no-browser twin of slides.py + slides.js.
 
 Same look as slides.py (burgundy header with emblem ring, kind/place pills, bulletin title, gold 8-point star with the
 number, «المستجد الأول...», item title, white card, progress dots, Ruqaa slogan footer, tricolour strip).
@@ -20,8 +20,8 @@ ORD = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخام
 BUR, BUR2, BUR3, BURL = (122, 17, 69), (84, 10, 47), (61, 6, 33), (142, 23, 82)
 GOLD, GOLD2, INK, LINE, CREAM = (226, 167, 43), (246, 207, 106), (45, 20, 33), (235, 205, 218), (251, 246, 241)
 LABC = (180, 122, 18)
-W, H = 1080, 1920
-S = 1.5
+S = float(os.environ.get('FAE_SLIDE_SCALE', '2.25'))  # 2.25 -> 1620x2880 (sharp on phones; 1.5 -> 1080x1920)
+W, H = int(720 * S), int(1280 * S)
 px = lambda v: int(round(v * S))
 K = 'NotoKufiArabic[wght].ttf'
 N = 'NotoNaskhArabic[wght].ttf'
@@ -48,7 +48,7 @@ def slide(spec, i):
     gd = ImageDraw.Draw(glow)
     for r in range(60, 0, -1):
         a = int(255 * (1 - r / 60) ** 1.3)
-        gd.ellipse((W / 2 - r * 16, H * .55 - r * 19, W / 2 + r * 16, H * .55 + r * 19), fill=a)
+        gd.ellipse((W / 2 - r * px(10.7), H * .55 - r * px(12.7), W / 2 + r * px(10.7), H * .55 + r * px(12.7)), fill=a)
     im.paste((255, 255, 255), (0, 0), glow)
     d = ImageDraw.Draw(im)
 
@@ -59,7 +59,7 @@ def slide(spec, i):
     bt_lines = wrap(d, title, f_bt, W - px(68))
     hh = px(30) + px(96) + px(18) + px(34) + px(10) + len(bt_lines) * px(30) + px(26)
     grad(d, (0, 0, W, hh), BURL, BUR2)
-    lattice(im, (0, 0, W, hh), (255, 190, 215, 30), px(64), px(17), 2)
+    lattice(im, (0, 0, W, hh), (255, 190, 215, 30), px(64), px(17), max(2, px(1.4)))
     d.rectangle((0, hh - px(6), W, hh), fill=GOLD)
     # emblem ring + org lines, centred as a group (ring on the right in RTL)
     R = px(43)
@@ -86,7 +86,7 @@ def slide(spec, i):
         if k:
             d.rounded_rectangle(box, radius=px(15), fill=GOLD)
         else:
-            d.rounded_rectangle(box, radius=px(15), fill=(78, 12, 44), outline=GOLD, width=2)
+            d.rounded_rectangle(box, radius=px(15), fill=(78, 12, 44), outline=GOLD, width=max(2, px(1.4)))
         d.text(((box[0] + box[2]) // 2, py + px(15)), p, font=f_pill, fill=BUR3 if k else GOLD2, anchor='mm', direction='rtl', language='ar')
         x -= w_ + gap
     by = py + px(34) + px(10)
@@ -99,7 +99,7 @@ def slide(spec, i):
     fh = px(16) + px(36) + px(26) + px(18)
     fy = H - tri - fh
     grad(d, (0, fy, W, H - tri), BUR2, BUR3)
-    lattice(im, (0, fy, W, H - tri), (255, 190, 215, 26), px(64), px(17), 2)
+    lattice(im, (0, fy, W, H - tri), (255, 190, 215, 26), px(64), px(17), max(2, px(1.4)))
     d.rectangle((0, fy, W, fy + px(6)), fill=GOLD)
     ctext(d, W // 2, fy + px(18), 'معا من أجل مدرسة عمومية ذات جودة، ومن أجل كرامة نساء ورجال التعليم', f_slo, GOLD2)
     d.text((W // 2, fy + px(16) + px(40)), 'ugtm-fae-taounate.org', font=f_u, fill=(255, 255, 255, 217), anchor='ma')
@@ -177,7 +177,7 @@ def slide(spec, i):
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((x0, y, x1, y + card_h), radius=px(22), fill=GOLD)
     d.rounded_rectangle((x0, y + px(5), x1, y + card_h), radius=px(22), fill=LINE)
-    d.rounded_rectangle((x0 + 3, y + px(5) + 2, x1 - 3, y + card_h - 3), radius=px(20), fill=(255, 255, 255))
+    d.rounded_rectangle((x0 + px(2), y + px(6), x1 - px(2), y + card_h - px(2)), radius=px(20), fill=(255, 255, 255))
     ty = y + px(5) + px(28) + (lh_p - f_p.size) // 2 - px(4)
     for l_ in p_lines:
         ctext(d, W // 2, ty, l_, f_p, INK); ty += lh_p
@@ -190,7 +190,7 @@ if __name__ == '__main__':
     pics = []
     for i in range(1, len(spec['items']) + 1):
         im = slide(spec, i)
-        im.save(f'{base} {i}.jpg', quality=90, optimize=True, progressive=True)
+        im.save(f'{base} {i}.jpg', quality=88, optimize=True, progressive=True)
         pics.append(im)
     if len(sys.argv) > 4:
         full = Image.open(sys.argv[3]).convert('RGB')
