@@ -1,5 +1,5 @@
 /* FAE Taounate: offline support. Bump VERSION after each site update. */
-const VERSION='fae-v142';
+const VERSION='fae-v143';
 const SHELL=['./','index.html','assets/emblem.png','assets/secretary-portrait.jpg','icon-192.png','favicon-48.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 /* navigation preload (2026-12-11): the page request starts at once, without waiting for this worker to wake up (Chrome on phones puts it to sleep; waking it delayed every refresh) */
@@ -8,6 +8,8 @@ self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.a
 function keep(req,res){const cp=res.clone();caches.open(VERSION).then(c=>c.put(req,cp)).catch(()=>{})}
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
   if(u.origin!==location.origin)return;
+  /* weather warning data: always straight from the network */
+  if(/\/weather\.json$/.test(u.pathname))return;
   /* videos and partial (Range) requests go straight to the network: iPhone needs real partial answers to play video */
   if(r.headers.has('range')||/\.(mp4|webm|mov|m4v)$/i.test(u.pathname))return;
   if(r.mode==='navigate'){

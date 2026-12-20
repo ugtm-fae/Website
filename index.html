@@ -838,6 +838,7 @@ main>section{scroll-margin-top:52px}
 @media (min-width:761px){.crest .lang button .lg-short{display:none}}
 /* ===== Round 7: alert, member card, tracking, legal, countdown, exam, poll, office, notes ===== */
 .alert{background:var(--gold);color:#1B1406;font-size:.86rem;font-weight:600}
+.alert.wx{background:#F08A00;color:#1B1406}.alert.wx.red{background:#B3261E;color:#fff}.alert.wx.red .al-dot{background:#fff}.alert.wx .al-k{background:rgba(0,0,0,.82)}
 .alert .wrap{display:flex;align-items:center;gap:.6rem;padding-block:.45rem}
 .al-dot{width:9px;height:9px;border-radius:50%;background:#B3261E;flex:none;animation:alp 1.4s ease-in-out infinite}
 @keyframes alp{50%{opacity:.25}}
@@ -1197,6 +1198,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
 
 
 <div class="alert" id="alert" hidden role="status"><div class="wrap"><span class="al-dot" aria-hidden="true"></span><span class="al-k"><span class="ar">عاجل</span><span class="fr">Urgent</span></span><a class="al-t" id="alertT" href="#statements"></a><button type="button" class="al-x" id="alertX" aria-label="إغلاق / Fermer">×</button></div></div>
+<div class="alert wx" id="wx" hidden role="status"><div class="wrap"><span class="al-dot" aria-hidden="true"></span><span class="al-k"><span class="ar">طقس</span><span class="fr">Météo</span></span><a class="al-t" id="wxT" href="https://www.marocmeteo.ma/ar/vigilance/generale" target="_blank" rel="noopener"></a><button type="button" class="al-x" id="wxX" aria-label="إغلاق / Fermer">×</button></div></div>
 <header class="crest" id="top">
   <div class="wrap">
     <a class="brand" href="#top">
@@ -2874,6 +2876,23 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
     document.getElementById('alertX').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem(key,'1')}catch(e){}});
   })();
 
+
+  /* ----- 1b. Weather warning for Taounate (weather.json, written every 2 hours by .github/workflows/weather.yml from the official DGM map).
+     Shown only for ORANGE or RED, and only if the data was checked today or yesterday. ----- */
+  (function(){var el=document.getElementById('wx'),t=document.getElementById('wxT'),w=null;if(!el||!window.fetch)return;
+    function draw(){if(!w)return;var red=w.level==='red',ph=L(w.ar,w.fr||w.ar);
+      t.textContent=L('يقظة '+(red?'حمراء':'برتقالية')+' بتاونات'+(ph?': '+ph:'')+'. احذروا في الطريق إلى المؤسسات.',
+        'Vigilance '+(red?'rouge':'orange')+' à Taounate'+(ph?' : '+ph.toLowerCase():'')+'. Prudence sur la route des écoles.');
+      t.href=(w.source||t.href).replace('/ar/',root.lang==='ar'?'/ar/':'/fr/')}
+    fetch('weather.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+      if(!j||(j.level!=='orange'&&j.level!=='red'))return;
+      var d=new Date(Date.now()+36e5-864e5).toISOString().slice(0,10);if(!j.checked||j.checked<d)return;
+      var key='fae-wx-'+j.level+j.ar;try{if(sessionStorage.getItem(key)==='1')return}catch(e){}
+      w=j;el.classList.toggle('red',j.level==='red');draw();el.hidden=false;
+      document.getElementById('wxX').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem(key,'1')}catch(e){}});
+    }).catch(function(){});
+    onLang(draw);
+  })();
 
   /* ----- 2. Digital member card + QR verification ----- */
   var SITE_URL='https://ugtm-fae-taounate.org/';   // عنوان الموقع، يُضبط بـ tools/set-domain.py (يُستعمل في رمز QR)
