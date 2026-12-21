@@ -329,11 +329,22 @@ form.f .full{grid-column:1/-1}
 .seg input:checked+label{background:var(--green);color:var(--on-green);border-color:var(--green)}
 .seg input:focus-visible+label{outline:3px solid var(--gold);outline-offset:2px}
 .tq-f select{appearance:auto}
-form.tq-f{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-@media(max-width:560px){form.tq-f{grid-template-columns:minmax(0,1fr)}}
+form.f.tq-f{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:340px){form.f.tq-f{grid-template-columns:minmax(0,1fr)}}
+form.f.tq-f{gap:.7rem}form.f.tq-f input[type=date]{min-width:0;width:100%;max-width:100%;box-sizing:border-box;padding-inline:.45rem;font-size:.9rem}form.tq-f .seg label{padding:.45rem .7rem;font-size:.86rem}
+.tq-sub{font-size:.82rem;color:var(--ink-soft);margin:.7rem 0 .35rem}
+.tq-chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.tq-chip{font-size:.78rem;padding:.2rem .5rem;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);white-space:nowrap}
+.tq-chip b{direction:ltr;unicode-bidi:isolate;font-weight:700}
+.tq-chip.past{opacity:.6}.tq-chip.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.tq-det{padding:.75rem 1.1rem}.tq-det>summary{cursor:pointer;display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--green);list-style:none}
+.tq-det>summary::-webkit-details-marker{display:none}
+.tq-det>summary b{margin-inline-start:auto;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.tq-det>summary::after{content:'▾';font-size:.8rem;color:var(--ink-soft);transition:transform .2s}.tq-det[open]>summary::after{transform:rotate(180deg)}
+.tq-det[open]>summary{margin-bottom:.6rem}
 .tq-out,.tq-card{min-width:0}
-.tq-out{display:grid;gap:.9rem}
-.tq-card{border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;background:var(--paper)}
+.tq-out{display:grid;gap:.6rem}
+.tq-card{border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;background:var(--paper)}
 .tq-card h4{font-size:1rem;margin:0 0 .6rem;color:var(--green)}
 .tq-big{font-size:1.25rem;font-weight:700;color:var(--green)}
 .tq-tl{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
@@ -1529,17 +1540,17 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
         <form class="f tq-f" id="tqForm" novalidate onsubmit="return false">
           <div class="fld full"><span class="lbl-s"><span class="ar">الإطار</span><span class="fr">Cadre</span></span>
             <div class="seg">
-              <input type="radio" name="tqg" id="tqg1" value="g13" checked><label for="tqg1"><span class="ar">أستاذ التعليم الابتدائي أو الثانوي الإعدادي، مختص، مساعد تربوي</span><span class="fr">Prof. du primaire ou du collège, spécialiste, assistant pédagogique</span></label>
-              <input type="radio" name="tqg" id="tqg2" value="gex"><label for="tqg2"><span class="ar">باقي الأطر (مثل أستاذ التعليم الثانوي التأهيلي)</span><span class="fr">Autres cadres (ex. prof. du qualifiant)</span></label>
+              <input type="radio" name="tqg" id="tqg1" value="g13" checked><label for="tqg1"><span class="ar">الابتدائي، الإعدادي، مختص، مساعد تربوي</span><span class="fr">Primaire, collège, spécialiste, assistant</span></label>
+              <input type="radio" name="tqg" id="tqg2" value="gex"><label for="tqg2"><span class="ar">باقي الأطر (مثل التأهيلي)</span><span class="fr">Autres cadres (ex. qualifiant)</span></label>
             </div>
           </div>
           <div class="fld"><label for="tqd"><span class="ar">الدرجة الحالية</span><span class="fr">Grade actuel</span></label>
             <select id="tqd"><option value="1">الدرجة الأولى · 1er grade</option><option value="2" selected>الدرجة الثانية · 2e grade</option><option value="3">الدرجة الثالثة · 3e grade</option><option value="4">الدرجة الرابعة · 4e grade</option><option value="5">الدرجة الخامسة · 5e grade</option><option value="x">الدرجة الممتازة · Grade hors classe</option></select></div>
           <div class="fld"><label for="tqe"><span class="ar">الرتبة الحالية</span><span class="fr">Échelon actuel</span></label>
             <select id="tqe"></select></div>
-          <div class="fld"><label for="tqde"><span class="ar">تاريخ الحصول على الرتبة الحالية</span><span class="fr">Date d’effet de l’échelon actuel</span></label><input type="date" id="tqde" required></div>
-          <div class="fld"><label for="tqdg"><span class="ar">تاريخ الحصول على الدرجة الحالية</span><span class="fr">Date d’effet du grade actuel</span></label><input type="date" id="tqdg"></div>
-          <div class="fld full"><span class="lbl-s"><span class="ar">نسق الترقي في الرتبة (حسب نتيجة تقييم الأداء)</span><span class="fr">Rythme d’avancement (selon l’évaluation)</span></span>
+          <div class="fld"><label for="tqde"><span class="ar">تاريخ الرتبة الحالية</span><span class="fr">Date de l’échelon</span></label><input type="date" id="tqde" required></div>
+          <div class="fld"><label for="tqdg"><span class="ar">تاريخ الدرجة الحالية</span><span class="fr">Date du grade</span></label><input type="date" id="tqdg"></div>
+          <div class="fld full"><span class="lbl-s"><span class="ar">نسق الترقي (حسب تقييم الأداء)</span><span class="fr">Rythme (selon l’évaluation)</span></span>
             <div class="seg">
               <input type="radio" name="tqr" id="tqr1" value="0" checked><label for="tqr1"><span class="ar">سريع</span><span class="fr">Rapide</span></label>
               <input type="radio" name="tqr" id="tqr2" value="1"><label for="tqr2"><span class="ar">متوسط</span><span class="fr">Moyen</span></label>
@@ -2954,11 +2965,13 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
           var nx=list[0];
           h+='<div class="tq-card"><h4>'+B('الرتبة الموالية','Prochain échelon')+'</h4><div class="tq-big">'+B('الرتبة '+nx[0]+' في '+fmt(nx[1]),'Échelon '+nx[0]+' le '+fmt(nx[1]))+'</div>'+
             '<p class="tq-p">'+B('بعد ','Après ')+yrs(nx[2])+B(' في الرتبة '+e+(g==='x'?' (الدرجة الممتازة: كل 3 سنوات).':(e>=10?' (من الرتبة 10 فما فوق: كل سنتين).':'.')),' à l’échelon '+e+(g==='x'?' (hors classe : tous les 3 ans).':(e>=10?' (à partir de l’échelon 10 : tous les 2 ans).':'.')))+'</p>'+
-            (nx[1]<=now?'<p class="tq-warn">'+B('هذا التاريخ مضى: إن لم تتوصل بقرار الترقية، تحقق من منصة «تبليغ» أو راسل المكتب.','Cette date est passée : sans arrêté reçu, vérifiez NotifRH ou écrivez au bureau.')+'</p>':'')+'</div>';
-          if(list.length>1){h+='<div class="tq-card"><h4>'+B('الرتب القادمة (بنفس النسق)','Échelons suivants (même rythme)')+'</h4><ul class="tq-tl">';
-            list.forEach(function(x){h+='<li'+(x[1]<=now?' class="past"':'')+'>'+B('الرتبة '+x[0],'Échelon '+x[0])+'<b>'+fmt(x[1])+'</b></li>'});h+='</ul></div>'}
-          if(g!=='x'&&e<10){h+='<div class="tq-card"><h4>'+B('الرتبة '+(e+1)+' حسب النسق','Échelon '+(e+1)+' selon le rythme')+'</h4><table class="tq-cmp"><tr><th>'+B('سريع','Rapide')+'</th><th>'+B('متوسط','Moyen')+'</th><th>'+B('بطيء','Lent')+'</th></tr><tr>';
-            for(var k=0;k<3;k++)h+='<td>'+fmt(addY(d,R[k][e-1]))+'</td>';h+='</tr></table></div>'}
+            (nx[1]<=now?'<p class="tq-warn">'+B('هذا التاريخ مضى: إن لم تتوصل بقرار الترقية، تحقق من منصة «تبليغ» أو راسل المكتب.','Cette date est passée : sans arrêté reçu, vérifiez NotifRH ou écrivez au bureau.')+'</p>':'');
+          /* compact (user 2026-12-21 «takes too much space»): next échelons as chips and the 3 rhythms as one line, in the same card */
+          if(list.length>1){h+='<div class="tq-sub">'+B('الرتب القادمة بنفس النسق (الرتبة · التاريخ)','Échelons suivants, même rythme (échelon · date)')+'</div><div class="tq-chips">';
+            list.slice(1).forEach(function(x){h+='<span class="tq-chip'+(x[1]<=now?' past':'')+'">'+x[0]+' · <b>'+fmt(x[1])+'</b></span>'});h+='</div>'}
+          if(g!=='x'&&e<10){var RN=[B('سريع','Rapide'),B('متوسط','Moyen'),B('بطيء','Lent')];h+='<div class="tq-sub">'+B('الرتبة '+(e+1)+' حسب النسق','Échelon '+(e+1)+' selon le rythme')+'</div><div class="tq-chips">';
+            for(var k=0;k<3;k++)h+='<span class="tq-chip'+(k===r?' on':'')+'">'+RN[k]+' · <b>'+fmt(addY(d,R[k][e-1]))+'</b></span>';h+='</div>'}
+          h+='</div>';
         }else{h+='<div class="tq-card">'+B('هذه آخر رتبة في درجتك.','C’est le dernier échelon de votre grade.')+'</div>'}
         if(g==='1'&&val('tqg')==='gex'){var at10=e>=10?d:null;if(!at10){var c=e,x=d;while(c<10){x=addY(x,R[r][c-1]);c++}at10=x}
           h+='<div class="tq-card"><h4>'+B('الرتبة الاستثنائية','Échelon exceptionnel')+'</h4><p class="tq-p">'+B('بالاختيار، بعد التقييد في جدول الترقي، بعد قضاء سنتين على الأقل في الرتبة 10 (في حدود 10% من المناصب المقيدة في الميزانية من الدرجة). أقرب تاريخ ممكن: <b>'+fmt(addY(at10,2))+'</b>.','Au choix, après inscription au tableau d’avancement, après au moins 2 ans à l’échelon 10 (dans la limite de 10 % des postes budgétaires du grade). Date la plus proche possible : <b>'+fmt(addY(at10,2))+'</b>.')+'</p></div>'}
@@ -2970,15 +2983,15 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
         if(g==='1'){if(!hi)return [7475,1000,950];if(val('tqg')==='g13'&&ee>=11)return [9475,1000,3600];return [9060,1000,3600]}
         return [ee>=3?12677:10758,1000,5500]})();
       var nf=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')};
-      h+='<div class="tq-card"><h4>'+B('تعويضاتك الشهرية الرسمية','Vos indemnités mensuelles officielles')+'</h4><ul class="tq-tl">'+
+      h+='<details class="tq-card tq-det"><summary>'+B('تعويضاتك الشهرية','Vos indemnités mensuelles')+'<b>'+nf(A[0]+A[1]+A[2])+' DH</b></summary><ul class="tq-tl">'+
         '<li>'+B('التعويض عن التعليم (أو عن التدرج الإداري)','Indemnité d’enseignement (ou de cursus administratif)')+'<b>'+nf(A[0])+' DH</b></li>'+
         '<li>'+B('التعويض عن الأعباء','Indemnité de charges')+'<b>'+nf(A[1])+' DH</b></li>'+
         (A[2]?'<li>'+B('التعويض عن التأطير','Indemnité d’encadrement')+'<b>'+nf(A[2])+' DH</b></li>':'')+
         '<li><strong>'+B('المجموع','Total')+'</strong><b>'+nf(A[0]+A[1]+A[2])+' DH</b></li></ul>'+
-        '<p class="tq-warn">'+B('مبالغ خام قبل الاقتطاعات، حسب جدول المادة 59 من المرسوم 2.24.140 (ابتداء من فاتح يناير 2025). لا تشمل الراتب الأساسي ولا تعويض الإقامة ولا التعويضات العائلية.','Montants bruts avant retenues, selon le tableau de l’article 59 du décret 2.24.140 (depuis le 1er janvier 2025). Hors traitement de base, indemnité de résidence et allocations familiales.')+'</p></div>';
+        '<p class="tq-warn">'+B('مبالغ خام قبل الاقتطاعات، حسب جدول المادة 59 من المرسوم 2.24.140 (ابتداء من فاتح يناير 2025). لا تشمل الراتب الأساسي ولا تعويض الإقامة ولا التعويضات العائلية.','Montants bruts avant retenues, selon le tableau de l’article 59 du décret 2.24.140 (depuis le 1er janvier 2025). Hors traitement de base, indemnité de résidence et allocations familiales.')+'</p></details>';
       /* grade promotion */
       if(g!=='x'){var gd=dg?new Date(dg+'T00:00:00'):null,ng=NEXTG[g];
-        h+='<div class="tq-card"><h4>'+B('الترقي إلى الدرجة '+(ng?GN[ng][0]:'الممتازة'),'Passage au '+(ng?GN[ng][1]:'grade hors classe'))+'</h4>';
+        h+='<details class="tq-card tq-det"><summary>'+B('الترقي إلى الدرجة '+(ng?GN[ng][0]:'الممتازة'),'Passage au '+(ng?GN[ng][1]:'grade hors classe'))+'</summary>';
         if(!gd)h+='<p class="tq-warn">'+B('أدخل تاريخ الحصول على درجتك الحالية لحساب هذه التواريخ.','Saisissez la date d’effet de votre grade actuel pour calculer ces dates.')+'</p>';
         else if(ng){var y6=gd.getFullYear()+6,d10=addY(gd,10);
           h+='<p class="tq-p">'+B('1. <b>امتحان الكفاءة المهنية</b> (في حدود 14% سنويا): يُفتح لمن له 6 سنوات في الدرجة إلى غاية 31 دجنبر من سنة الامتحان، أي ابتداء من <b>دورة '+y6+'</b>.','1. <b>Examen d’aptitude professionnelle</b> (14 % par an) : ouvert dès 6 ans dans le grade au 31 décembre de l’année de l’examen, soit à partir de la <b>session '+y6+'</b>.')+'</p>'+
@@ -2988,7 +3001,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
         else{var d5=addY(gd,5),d7=null;if(e!=='ex'){if(e>=7)d7=d;else{var c2=e,x2=d;while(c2<7){x2=addY(x2,R[r][c2-1]);c2++}d7=x2}}var dx=d7&&d7>d5?d7:d5;
           h+='<p class="tq-p">'+B('1. <b>بالاختيار</b> بعد التقييد في جدول الترقي (في حدود 36%): لمن هو في الرتبة 7 على الأقل وله 5 سنوات في الدرجة. أقرب تاريخ لاستيفاء الشرطين: <b>'+fmt(dx)+'</b>.','1. <b>Au choix</b>, après inscription au tableau d’avancement (36 %) : au moins à l’échelon 7 et 5 ans dans le grade. Les deux conditions sont remplies au plus tôt le <b>'+fmt(dx)+'</b>.')+'</p>'+
              '<p class="tq-p">'+B('2. <b>بالاختيار وبدون حصيص</b>: لمن لم تتم ترقيته بعد تقييده للمرة الرابعة في جدول الترقي.','2. <b>Au choix sans quota</b> : pour qui n’a pas été promu après sa 4e inscription au tableau d’avancement.')+'</p>'}
-        h+='</div>'}
+        h+='</details>'}
       out.innerHTML=h}
     $('tqd').addEventListener('change',function(){fillE();calc()});
     f.querySelectorAll('input[name="tqg"]').forEach(function(x){x.addEventListener('change',function(){fillE();calc()})});
