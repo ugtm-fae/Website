@@ -321,11 +321,15 @@ form.f .full{grid-column:1/-1}
 .fld input,.fld select,.fld textarea{width:100%;font:inherit;font-size:.95rem;padding:.7rem .85rem;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
 .fld textarea{min-height:110px;resize:vertical}
 .seg{display:flex;flex-wrap:wrap;gap:.5rem}
-.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg{position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none;inset-inline-start:0;top:0;width:1px;height:1px;margin:0}
 .seg label{border:1px solid var(--line);padding:.45rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;color:var(--ink-soft)}
 .seg input:checked+label{background:var(--green);color:var(--on-green);border-color:var(--green)}
 .seg input:focus-visible+label{outline:3px solid var(--gold);outline-offset:2px}
 .tq-f select{appearance:auto}
+form.tq-f{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:560px){form.tq-f{grid-template-columns:minmax(0,1fr)}}
+.tq-out,.tq-card{min-width:0}
 .tq-out{display:grid;gap:.9rem}
 .tq-card{border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;background:var(--paper)}
 .tq-card h4{font-size:1rem;margin:0 0 .6rem;color:var(--green)}
@@ -335,7 +339,8 @@ form.f .full{grid-column:1/-1}
 .tq-tl li:last-child{border-bottom:0}
 .tq-tl li.past{color:var(--ink-soft)}
 .tq-tl b{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
-.tq-cmp{width:100%;border-collapse:collapse;font-size:.88rem}
+.tq-cmp{width:100%;border-collapse:collapse;font-size:.88rem;table-layout:fixed}
+@media(max-width:400px){.tq-cmp{font-size:.74rem}.tq-cmp th,.tq-cmp td{padding:.35rem .15rem}}
 .tq-cmp th,.tq-cmp td{border:1px solid var(--line);padding:.4rem .5rem;text-align:center}
 .tq-cmp td{direction:ltr}
 .tq-p{margin:.3rem 0;font-size:.92rem;line-height:1.7}
@@ -2917,8 +2922,9 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
     function B(ar,fr){return '<span class="ar">'+ar+'</span><span class="fr">'+fr+'</span>'}
     function val(n){var r=f.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
     function maxE(){var g=$('tqd').value;return g==='x'?6:(g==='1'&&val('tqg')==='g13'?13:10)}
+    function fillG(){var o=$('tqd').options;for(var i=0;i<o.length;i++){var n=GN[o[i].value];o[i].textContent=L('الدرجة '+n[0],n[1].charAt(0).toUpperCase()+n[1].slice(1))}}
     function fillE(){var m=maxE(),cur=+eSel.value||1,h='';for(var i=1;i<=m;i++)h+='<option value="'+i+'">'+i+'</option>';
-      if($('tqd').value==='1'&&val('tqg')==='gex')h+='<option value="ex">'+'الاستثنائية · exceptionnel'+'</option>';
+      if($('tqd').value==='1'&&val('tqg')==='gex')h+='<option value="ex">'+L('الاستثنائية','exceptionnel')+'</option>';
       eSel.innerHTML=h;eSel.value=Math.min(cur,m)}
     function addY(d,y){var x=new Date(d.getTime()),mo=Math.round(y*12),day=x.getDate();x.setDate(1);x.setMonth(x.getMonth()+mo);
       var last=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();x.setDate(Math.min(day,last));return x}
@@ -2946,6 +2952,19 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
         if(g==='1'&&val('tqg')==='gex'){var at10=e>=10?d:null;if(!at10){var c=e,x=d;while(c<10){x=addY(x,R[r][c-1]);c++}at10=x}
           h+='<div class="tq-card"><h4>'+B('الرتبة الاستثنائية','Échelon exceptionnel')+'</h4><p class="tq-p">'+B('بالاختيار، بعد التقييد في جدول الترقي، بعد قضاء سنتين على الأقل في الرتبة 10 (في حدود 10% من المناصب المقيدة في الميزانية من الدرجة). أقرب تاريخ ممكن: <b>'+fmt(addY(at10,2))+'</b>.','Au choix, après inscription au tableau d’avancement, après au moins 2 ans à l’échelon 10 (dans la limite de 10 % des postes budgétaires du grade). Date la plus proche possible : <b>'+fmt(addY(at10,2))+'</b>.')+'</p></div>'}
       }
+      /* official monthly allowances, art. 59 (amounts from 1 January 2025) */
+      var A=(function(){var ee=e==='ex'?99:+e,hi=ee>=6;
+        if(g==='5')return [hi?4702:4605,305,0];if(g==='4')return [hi?5084:5052,305,0];if(g==='3')return [hi?5315:5276,305,0];
+        if(g==='2')return [hi?5928:5741,1000,hi?700:0];
+        if(g==='1'){if(!hi)return [7475,1000,950];if(val('tqg')==='g13'&&ee>=11)return [9475,1000,3600];return [9060,1000,3600]}
+        return [ee>=3?12677:10758,1000,5500]})();
+      var nf=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')};
+      h+='<div class="tq-card"><h4>'+B('تعويضاتك الشهرية الرسمية','Vos indemnités mensuelles officielles')+'</h4><ul class="tq-tl">'+
+        '<li>'+B('التعويض عن التعليم (أو عن التدرج الإداري)','Indemnité d’enseignement (ou de cursus administratif)')+'<b>'+nf(A[0])+' DH</b></li>'+
+        '<li>'+B('التعويض عن الأعباء','Indemnité de charges')+'<b>'+nf(A[1])+' DH</b></li>'+
+        (A[2]?'<li>'+B('التعويض عن التأطير','Indemnité d’encadrement')+'<b>'+nf(A[2])+' DH</b></li>':'')+
+        '<li><strong>'+B('المجموع','Total')+'</strong><b>'+nf(A[0]+A[1]+A[2])+' DH</b></li></ul>'+
+        '<p class="tq-warn">'+B('مبالغ خام قبل الاقتطاعات، حسب جدول المادة 59 من المرسوم 2.24.140 (ابتداء من فاتح يناير 2025). لا تشمل الراتب الأساسي ولا تعويض الإقامة ولا التعويضات العائلية.','Montants bruts avant retenues, selon le tableau de l’article 59 du décret 2.24.140 (depuis le 1er janvier 2025). Hors traitement de base, indemnité de résidence et allocations familiales.')+'</p></div>';
       /* grade promotion */
       if(g!=='x'){var gd=dg?new Date(dg+'T00:00:00'):null,ng=NEXTG[g];
         h+='<div class="tq-card"><h4>'+B('الترقي إلى الدرجة '+(ng?GN[ng][0]:'الممتازة'),'Passage au '+(ng?GN[ng][1]:'grade hors classe'))+'</h4>';
@@ -2963,7 +2982,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
     $('tqd').addEventListener('change',function(){fillE();calc()});
     f.querySelectorAll('input[name="tqg"]').forEach(function(x){x.addEventListener('change',function(){fillE();calc()})});
     f.addEventListener('input',calc);f.addEventListener('change',calc);
-    fillE();calc();
+    fillG();fillE();calc();onLang(function(){fillG();var v=eSel.value;fillE();eSel.value=v;calc()});
     function tqHash(){if(location.hash==='#tarqia'){var b=$('tabProm');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
     tqHash();window.addEventListener('hashchange',tqHash);
   })();
