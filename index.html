@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- Security: only these outside services may run code or receive data (Google Fonts, GoatCounter stats, Formspree forms, YouTube/Facebook video). Add a host here if a new service is wired in. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://formspree.io https://ugtmfae.goatcounter.com; frame-src 'self' https://www.youtube-nocookie.com https://www.facebook.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://cdn.onesignal.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://onesignal.com https://cdn.onesignal.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://formspree.io https://ugtmfae.goatcounter.com https://onesignal.com https://*.onesignal.com; frame-src 'self' https://www.youtube-nocookie.com https://www.facebook.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -166,6 +166,8 @@ html[lang="fr"] .hero h1{font-weight:400}
 .happ-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
 .happ-hint{flex-basis:100%;margin:.1rem 0 0;font-size:.8rem;color:var(--on-green-soft)}
 .happ .happ-pc{display:none}
+.hnt{margin-top:.7rem}.hnt-ic{display:grid;place-items:center;background:var(--gold);color:#540A2F}
+.hnt.on .happ-btn{background:transparent;color:var(--on-green);box-shadow:inset 0 0 0 1.5px var(--gold);cursor:default}
 .happ.is-pc .happ-ph{display:none}.happ.is-pc .happ-pc{display:inline}
 @media (max-width:400px){.happ{gap:.6rem;padding:.6rem}.happ-ic{width:44px;height:44px;border-radius:11px}.happ-tx b{font-size:.9rem}.happ-btn{padding:.55rem .9rem}.happ-tx{flex-basis:7rem}.happ-tx>span{font-size:.76rem}}
 @media (max-width:350px){.happ-tx b{font-size:.84rem}.happ-btn{padding:.5rem .75rem;font-size:.86rem}}
@@ -1273,6 +1275,12 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
           <button type="button" class="happ-btn" id="happBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ar">ثبّت</span><span class="fr">Installer</span></button>
           <p class="happ-hint" id="happHint" hidden></p>
         </div>
+        <div class="happ hnt" id="hnt" hidden>
+          <span class="happ-ic hnt-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+          <div class="happ-tx"><b><span class="ar happ-ph">إشعارات المكتب على هاتفك</span><span class="ar happ-pc">إشعارات المكتب على حاسوبك</span><span class="fr">Les alertes du bureau</span></b><span><span class="ar">يصلك كل بلاغ وخبر جديد فور نشره.</span><span class="fr">Chaque nouveau communiqué dès sa publication.</span></span></div>
+          <button type="button" class="happ-btn" data-push><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/></svg><span class="ar">فعّل</span><span class="fr">Activer</span></button>
+          <p class="happ-hint" data-push-hint hidden></p>
+        </div>
       </div>
       <article class="doc" aria-label="آخر بلاغ">
         <span class="tag"><span class="ar">آخر بلاغ</span><span class="fr">Dernier communiqué</span></span>
@@ -1944,6 +1952,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
     <button type="button" class="msheet-srch" data-search><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="ar">ابحث في الموقع…</span><span class="fr">Rechercher sur le site…</span></button>
     <div class="msheet-links" id="msheetLinks"></div>
     <button type="button" class="btn btn-ink inst" id="instBtn" style="width:100%;justify-content:center;margin-top:.8rem"><span class="ar">📲 ثبّت التطبيق على هاتفك</span><span class="fr">📲 Installer l'application</span></button><p class="inst" id="instIos" style="font-size:.82rem;margin:.6rem 0 0;color:var(--ink-soft)"><span class="ar">على آيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</span><span class="fr">iPhone : Partager puis « Sur l'écran d'accueil ».</span></p><p class="inst" id="instHelp" style="font-size:.82rem;margin:.6rem 0 0;color:var(--ink-soft)"><span class="ar">افتح قائمة المتصفح (⋮) ثم اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</span><span class="fr">Ouvrez le menu du navigateur (⋮) puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».</span></p>
+    <button type="button" class="btn btn-ink" id="pushSheetBtn" data-push hidden style="width:100%;justify-content:center;margin-top:.6rem"><span class="ar">🔔 فعّل إشعارات المكتب</span><span class="fr">🔔 Activer les alertes</span></button><p data-push-hint hidden style="font-size:.82rem;margin:.6rem 0 0;color:var(--ink-soft)"></p>
     <div class="msheet-soc">
       <a class="cbtn wa" data-link="channel" href="https://whatsapp.com/channel/0029Vb9TmzhLNSa5LWgemf2R" target="_blank" rel="noopener"><span><span class="ar">قناة واتساب</span><span class="fr">Chaîne WhatsApp</span></span></a>
       <a class="cbtn fb" data-link="facebook" href="https://www.facebook.com/share/17mMh5FZfk/" target="_blank" rel="noopener"><span>Facebook</span></a>
@@ -2016,6 +2025,8 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
   strip.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();strip.scrollBy({left:300,behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();strip.scrollBy({left:-300,behavior:'smooth'})}});
 
   /* Contact form → Formspree. Put the form ID (the part after formspree.io/f/) here. */
+  /* notifications (2026-12-21): OneSignal App ID (public, not a secret; the REST API key never goes here). Empty = the bell card and button stay hidden. */
+  window.FAE_PUSH_ID='';
   var FORMSPREE_ID='xjyrknan';  // تواصلwindow.FORMSPREE_ID=FORMSPREE_ID;
   var form=document.getElementById('form'), ok=document.getElementById('ok'), sendBtn=form.querySelector('button[type=submit]');
   function msg(ar,fr,bad){ok.textContent=root.lang==='ar'?ar:fr;ok.style.background=bad?'color-mix(in srgb,var(--red) 14%,transparent)':'';ok.style.color=bad?'var(--red)':'';ok.hidden=false}
@@ -3307,7 +3318,11 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 /* install as app (PWA): button in the phone "المزيد" sheet (wanted again, user 2026-12-09) */
 (function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;
-  var reg=null;window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').then(function(r){reg=r}).catch(function(){})});
+  /* notifications (2026-12-21): once this browser allowed them, OneSignal registers the same sw.js with ?appId=… itself; registering plain sw.js here too would swap the worker back and forth */
+  var reg=null;window.addEventListener('load',function(){
+    var pushOwned=window.FAE_PUSH_ID&&window.Notification&&Notification.permission==='granted';
+    (pushOwned?navigator.serviceWorker.ready:navigator.serviceWorker.getRegistration().then(function(r){
+      if(r&&r.active&&/appId=/.test(r.active.scriptURL))return r;return navigator.serviceWorker.register('sw.js')})).then(function(r){reg=r}).catch(function(){})});
   var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
   /* installed app: it can stay open for days, so check for a new site version when it comes back to the screen, and offer a one-tap refresh */
   if(standalone){var hadCtrl=!!navigator.serviceWorker.controller;
@@ -3337,6 +3352,45 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
       hh.textContent=isIos?(fr?'iPhone : touchez Partager puis « Sur l\'écran d\'accueil ».':'على آيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».'):(fr?'Ouvrez le menu du navigateur (⋮) puis « Installer l\'application ».':'افتح قائمة المتصفح (⋮) ثم اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».');
       hh.hidden=false});
   }
+})();
+
+  /* ===== 1d. Notifications on phones and computers (OneSignal web push, user 2026-12-21) =====
+     Our own Arabic/French buttons (#hnt card under the hero, button in the «المزيد» sheet), no OneSignal prompt.
+     The SDK loads only on a click, or after load for a browser that already allowed notifications.
+     sw.js imports OneSignal's worker code, and OneSignal registers it as sw.js?appId=… (scope /).
+     iPhone/iPad: web notifications work only inside the app added to the home screen (iOS 16.4+), so outside it the button explains how. */
+(function(){
+  var ID=window.FAE_PUSH_ID;if(!ID||!('Notification' in window)||!('serviceWorker' in navigator)||location.protocol!=='https:')return;
+  var ua=navigator.userAgent,isIos=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  var phone=/android|iphone|ipad|ipod|mobi/i.test(ua)||isIos,iosOut=isIos&&!standalone;
+  if(!('PushManager' in window)&&!iosOut)return;
+  if(Notification.permission==='denied')return;
+  var card=document.getElementById('hnt'),sbtn=document.getElementById('pushSheetBtn'),btns=document.querySelectorAll('[data-push]'),hints=document.querySelectorAll('[data-push-hint]');
+  if(card&&!phone)card.classList.add('is-pc');
+  var loading=null;
+  function sdk(){if(loading)return loading;loading=new Promise(function(res,rej){
+      window.OneSignalDeferred=window.OneSignalDeferred||[];
+      window.OneSignalDeferred.push(function(OS){OS.init({appId:ID,serviceWorkerPath:'sw.js',serviceWorkerParam:{scope:'/'}}).then(function(){res(OS)},rej)});
+      var s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;s.onerror=rej;document.head.appendChild(s)});
+    loading.catch(function(){loading=null});return loading}
+  function fr(){return document.documentElement.lang==='fr'}
+  function hint(ar,f){hints.forEach(function(h){h.textContent=fr()?f:ar;h.hidden=false})}
+  function show(v){if(card)card.hidden=!v;if(sbtn)sbtn.hidden=!v}
+  function done(){hints.forEach(function(h){h.hidden=true});if(sbtn)sbtn.hidden=true;
+    if(card){card.classList.add('on');var b=card.querySelector('[data-push]');if(b)b.innerHTML='<span class="ar">✓ مفعّلة</span><span class="fr">✓ Activées</span>';setTimeout(function(){card.hidden=true},5000)}}
+  if(Notification.permission==='granted')window.addEventListener('load',function(){setTimeout(function(){
+    sdk().then(function(OS){if(!OS.User.PushSubscription.optedIn)show(true)}).catch(function(){})},1500)});
+  else show(true);
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    if(card&&card.classList.contains('on'))return;
+    if(iosOut){hint('على آيفون: ثبّت التطبيق أولا (زر المشاركة ثم «إضافة إلى الشاشة الرئيسية»)، ثم افتحه من الشاشة الرئيسية واضغط «فعّل».','iPhone : installez d\'abord l\'application (Partager puis « Sur l\'écran d\'accueil »), ouvrez-la depuis l\'écran d\'accueil puis touchez « Activer ».');return}
+    b.disabled=true;
+    sdk().then(function(OS){return OS.Notifications.requestPermission().then(function(){
+      if(Notification.permission==='granted'){if(!OS.User.PushSubscription.optedIn)return OS.User.PushSubscription.optIn().then(done);done()}
+      else if(Notification.permission==='denied')hint('الإشعارات محجوبة في إعدادات المتصفح لهذا الموقع. يمكنك السماح بها من رمز القفل بجانب العنوان.','Les notifications sont bloquées pour ce site. Autorisez-les via le cadenas à côté de l\'adresse.')})})
+    .catch(function(){hint('تعذّر التفعيل الآن. حاول مرة أخرى بعد قليل.','Activation impossible pour l\'instant. Réessayez plus tard.')})
+    .then(function(){b.disabled=false})})});
 })();
 
   /* ===== مقالات / Articles =====

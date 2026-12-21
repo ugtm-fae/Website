@@ -1,5 +1,7 @@
 /* FAE Taounate: offline support. Bump VERSION after each site update. */
-const VERSION='fae-v145';
+const VERSION='fae-v146';
+/* phone/computer notifications (OneSignal web push, 2026-12-21): its worker code shares this file (scope /). try: a CDN failure must never stop the offline worker from installing */
+try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}
 const SHELL=['./','index.html','assets/emblem.png','assets/secretary-portrait.jpg','icon-192.png','favicon-48.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 /* navigation preload (2026-12-11): the page request starts at once, without waiting for this worker to wake up (Chrome on phones puts it to sleep; waking it delayed every refresh) */
