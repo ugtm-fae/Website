@@ -1,5 +1,5 @@
 /* FAE Taounate: offline support. Bump VERSION after each site update. */
-const VERSION='fae-v149';
+const VERSION='fae-v150';
 /* phone/computer notifications (OneSignal web push, 2026-12-21): its worker code shares this file (scope /). try: a CDN failure must never stop the offline worker from installing */
 try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}
 const SHELL=['./','index.html','assets/emblem.png','assets/secretary-portrait.jpg','icon-192.png','favicon-48.png'];
@@ -15,9 +15,9 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;c
   /* videos and partial (Range) requests go straight to the network: iPhone needs real partial answers to play video */
   if(r.headers.has('range')||/\.(mp4|webm|mov|m4v)$/i.test(u.pathname))return;
   if(r.mode==='navigate'){
-    /* only the home page is saved as the offline copy (not share-texts.html or s/ pages) */
-    const home=/\/(index\.html)?$/.test(u.pathname);
-    e.respondWith(Promise.resolve(e.preloadResponse).then(pre=>pre||fetch(r.url,{cache:'no-cache',credentials:'same-origin'})).then(res=>{if(res.ok&&home)keep('index.html',res);return res}).catch(()=>caches.match(home?'index.html':r.url,{ignoreSearch:true}).then(h=>h||caches.match('index.html'))));return}
+    /* the site's pages (home + one page per section, tools/build-pages.py, 2026-12-22) are saved as offline copies (not share-texts.html or s/ pages) */
+    const m=/\/((index|man-nahnu|anshita|balaghat|akhbar|dalil|sawt|khadamat|maqalat)\.html)?$/.exec(u.pathname),pg=m?(m[1]||'index.html'):null;
+    e.respondWith(Promise.resolve(e.preloadResponse).then(pre=>pre||fetch(r.url,{cache:'no-cache',credentials:'same-origin'})).then(res=>{if(res.ok&&pg)keep(pg,res);return res}).catch(()=>caches.match(pg||r.url,{ignoreSearch:true}).then(h=>h||caches.match('index.html'))));return}
   /* bulletins, their page images and news pictures (docs/, assets/news/) can be replaced under the same name (2026-12-11):
      ask the server first (a cheap check when unchanged), use the saved copy only offline */
   if(/\/docs\/|\/assets\/news\//.test(u.pathname)){

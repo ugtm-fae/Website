@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Switch the whole site to a new address in one go (run from the repo root):
     python3 tools/set-domain.py fae-taounate.org
-It replaces the current site URL everywhere (index.html, share pages, sitemap, robots,
+It replaces the current site URL everywhere (site.html and the pages built from it, share pages, sitemap, robots,
 security.txt, share texts, the share-page script), writes the CNAME file for GitHub Pages,
 then rebuilds the share pages. Commit and push afterwards."""
 import os, re, sys, subprocess
@@ -14,7 +14,7 @@ new = 'https://' + dom + '/'
 src = open(os.path.join(ROOT, 'tools/make-share-pages.py'), encoding='utf-8').read()
 old = re.search(r"SITE = '([^']+)'", src).group(1)
 if old == new: sys.exit('Already on ' + new)
-FILES = ['index.html', 'share-texts.html', 'share-texts.md', 'sitemap.xml', 'robots.txt', '404.html',
+FILES = ['site.html', 'share-texts.html', 'share-texts.md', 'sitemap.xml', 'robots.txt', '404.html',
          '.well-known/security.txt', 'manifest.webmanifest', 'tools/make-share-pages.py', 'README.md']
 FILES += ['s/' + f for f in os.listdir(os.path.join(ROOT, 's')) if f.endswith(('.html', '.json'))]
 n = 0
@@ -30,5 +30,6 @@ if dom.endswith('.github.io') or '.github.io/' in dom:   # plain GitHub Pages ad
 else:
     open(os.path.join(ROOT, 'CNAME'), 'w').write(dom + '\n')
     print(f'{old} -> {new} in {n} files; CNAME = {dom}')
+subprocess.run([sys.executable, os.path.join(ROOT, 'tools/build-pages.py')], check=True)   # index.html + section pages from site.html
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools/make-share-pages.py')], check=False)
 print('REMINDER: links must never break: keep the previous address redirecting to the new one.')

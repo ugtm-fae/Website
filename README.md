@@ -4,9 +4,9 @@
 **Handover / تسليم:** `HANDOVER-AR.md` (دليل المالكين والمحررين) · `CLAUDE.md` (القواعد التي يقرأها Claude تلقائيا).
 Static website (Arabic + French) for the provincial office of the Fédération Autonome de l'Enseignement (UGTM) in Taounate, hosted on GitHub Pages at https://ugtm-fae-taounate.org/ (repo owned by the union's GitHub organization `ugtm-fae`).
 
-- `index.html` – the whole site (Arabic RTL by default, French toggle, 4 style options).
+- `site.html` – the master file of the whole site (Arabic RTL by default, French toggle). Edit only this file, then run `python3 tools/build-pages.py`: it writes `index.html` (home) and one page per section (`man-nahnu.html`, `anshita.html`, `balaghat.html`, `akhbar.html`, `dalil.html`, `sawt.html`, `khadamat.html`, `maqalat.html`), plus the shared CSS/JS in `assets/site/`. Old links (`#doc-…`, `#akh-…`, `#rukhas`…) still work: a small router sends them to the right page.
 - `assets/` – logos and photos.
-- Contact form posts to Formspree: set `FORMSPREE_ID` in `index.html`.
+- Contact form posts to Formspree: set `FORMSPREE_ID` in `site.html`.
 - Custom domain: add a `CNAME` file containing the domain, then point DNS to GitHub Pages.
 
 Every commit to `main` goes live automatically within about a minute. Visitors don't get cut off; they see the new version on their next page load.
@@ -22,7 +22,7 @@ The search button (header, PC menu bar, and "المزيد" on phones; shortcut `
 `python3 tools/set-domain.py fae-taounate.org` is the one switch for the site address: it replaces it everywhere, writes `CNAME` and rebuilds the share pages. Then in GitHub: Settings → Pages → Custom domain, and tick "Enforce HTTPS".
 
 ## Security and uptime
-- `index.html` carries a Content-Security-Policy: only Google Fonts, GoatCounter, Formspree and YouTube/Facebook video may run code or receive data. Wiring a new outside service = add its host there.
+- `site.html` (and so every page) carries a Content-Security-Policy: only Google Fonts, GoatCounter, Formspree and YouTube/Facebook video may run code or receive data. Wiring a new outside service = add its host there.
 - pdf.js and the QR library are self-hosted in `assets/vendor/` (no outside CDN).
 - Forms carry a `_gotcha` honeypot (Formspree drops bot submissions).
 - No secrets live in this repo: the GoatCounter API token is only passed as `GC_TOKEN` when running the stats scripts.

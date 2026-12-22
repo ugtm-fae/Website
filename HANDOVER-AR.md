@@ -8,6 +8,7 @@
 ## 1. الموقع في سطرين
 - موقع ثابت مجاني على **GitHub Pages**، الكود كله في `github.com/ugtm-fae/website`.
 - كل تعديل يُدفع (push) إلى الفرع `main` يظهر على الموقع خلال دقيقة. لا خادم، لا اشتراك، لا قاعدة بيانات.
+- منذ 2026-12-22 لكل قسم صفحته (الرئيسية، من نحن، الأنشطة، البلاغات، أخبار التعليم، دليل الأستاذ، صوت المنخرطين، الخدمات، المقالات). الملف الذي يُعدَّل هو `site.html` وحده، ثم `python3 tools/build-pages.py` يبني الصفحات. الروابط القديمة تبقى تعمل.
 - العنوان: https://ugtm-fae-taounate.org/ (domain خاص منذ 2026-12-09). العنوان السابق ugtm-fae.github.io/UGTM-FAE/ يحوّل إليه عبر repo صغير عام `ugtm-fae/UGTM-FAE` (تحويل فقط، لا تحذفوه).
 
 ## 2. من يملك ماذا (Accounts)
@@ -20,7 +21,7 @@
 | **Namecheap** · domain `ugtm-fae-taounate.org` | عنوان الموقع وسجلات DNS (Advanced DNS) | حساب ببريد النقابة، المسجِّل: د. محمد كنوني؛ التجديد السنوي قبل 2027-12-09 (فعّلوا Auto-Renew) |
 | **Formspree** (خطة مجانية) | يستقبل النماذج ويرسلها بالبريد: تواصل، انخراط، مقالات، طلبات، شكاية سرية (نموذج خاص منفصل يصل إلى بريد الكاتب الإقليمي). الخطة المجانية لا ترسل ملفات مرفقة | حساب ببريد النقابة |
 | **GoatCounter** · https://ugtmfae.goatcounter.com | إحصائيات الزوار + نتائج الاستطلاع + عدد المشاهدات على كل منشور | حساب ببريد النقابة |
-| **OneSignal** (خطة مجانية) · https://onesignal.com | إشعارات الهاتف والحاسوب (web push): الزائر يضغط «فعّل» فيصله كل منشور جديد؛ الإرسال من لوحة OneSignal أو عن بعد بالـ workflow «Send push notification» في GitHub Actions (المفتاح في secret `ONESIGNAL_REST_KEY`). الـ App ID في `index.html` (`FAE_PUSH_ID`)، ومفتاح REST API سرّي خارج الـ repo | حساب ببريد النقابة (2026-12-21) |
+| **OneSignal** (خطة مجانية) · https://onesignal.com | إشعارات الهاتف والحاسوب (web push): الزائر يضغط «فعّل» فيصله كل منشور جديد؛ الإرسال من لوحة OneSignal أو عن بعد بالـ workflow «Send push notification» في GitHub Actions (المفتاح في secret `ONESIGNAL_REST_KEY`). الـ App ID في `site.html` (`FAE_PUSH_ID`)، ومفتاح REST API سرّي خارج الـ repo | حساب ببريد النقابة (2026-12-21) |
 | صفحة Facebook + قناة WhatsApp | التواصل الوحيد المعروض على الموقع | المكتب |
 | Claude | المساعد الذي يعدّل وينشر | حساب كل محرر (Claude Pro أو أعلى) |
 

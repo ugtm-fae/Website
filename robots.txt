@@ -3,5 +3,6 @@ Allow: /
 Disallow: /share-texts.html
 Disallow: /share-texts.md
 Disallow: /tools/
+Disallow: /site.html
 
 Sitemap: https://ugtm-fae-taounate.org/sitemap.xml

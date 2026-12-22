@@ -19,7 +19,7 @@ def tbl(o):
     rows = ''.join(f'<tr{" class=tot" if o.get("tot") and i == len(o["rows"]) - 1 else ""}>' + ''.join(f'<td>{cell(c)}</td>' for c in r) + '</tr>' for i, r in enumerate(o['rows']))
     return (f'<figure><figcaption>{rich(o.get("cap", ""))}</figcaption><table><thead><tr>' + ''.join(f'<th>{cell(h)}</th>' for h in o['head']) +
             f'</tr></thead><tbody>{rows}</tbody></table>' + (f'<div class="tn">{rich(o["note"])}</div>' if o.get('note') else '') + '</figure>')
-def blk(b):  # same block types as the site's article reader (index.html blk())
+def blk(b):  # same block types as the site's article reader (site.html blk())
     if isinstance(b, str): return f'<p>{rich(b)}</p>'
     if b.get('h'): return f'<h3>{rich(b["h"])}</h3>'
     if b.get('box'): return f'<div class="box">{rich(b["box"])}</div>'
