@@ -3028,7 +3028,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};
     function go(id,smooth){var b=document.getElementById(id);if(!b)return;b.click();var p=document.getElementById(b.getAttribute('aria-controls'));var f=p&&p.querySelector('form');(f||document.getElementById('services')).scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
-    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tab]');if(!a)return;e.preventDefault();go(a.dataset.tab,true);try{history.replaceState(null,'','#'+a.dataset.slug)}catch(_){}});
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tab]');if(!a)return;e.preventDefault();if(!document.getElementById(a.dataset.tab)){location.href='khadamat.html#'+a.dataset.slug;return}go(a.dataset.tab,true);try{history.replaceState(null,'','#'+a.dataset.slug)}catch(_){}});
     var h=location.hash.slice(1);if(SL[h])setTimeout(function(){go(SL[h],false)},60);
     window.addEventListener('hashchange',function(){var k=location.hash.slice(1);if(SL[k])go(SL[k],true)})})();
   document.querySelectorAll('a[href="#guide"]').forEach(function(a){if(/طعن|recours/i.test(a.textContent))a.addEventListener('click',function(){document.getElementById('tabDocs').click();dq.value='طعن';dq.dispatchEvent(new Event('input'))})});
