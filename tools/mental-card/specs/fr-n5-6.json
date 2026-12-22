@@ -1,0 +1,2633 @@
+{
+ "subject": "Français",
+ "lang": "fr",
+ "level": "5 et 6",
+ "lessons": [
+  {
+   "src": "NE_FR_N5-6_P2_SEM1_S1",
+   "stage": "2",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : à gauche, à droite, l’épicerie, la banque…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 8",
+      "# À la maison",
+      "- Écrivez, sur vos cahiers, quatre phrases avec les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= À gauche | À droite | L’épicerie | La banque | Derrière | La boulangerie | En face de | Devant | La poste | Loin de | Le quartier | À côté de"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une poste | un quartier",
+      "# Des phrases",
+      "- L’épicerie est en face de la boulangerie.",
+      "- La voiture est à gauche de la maison",
+      "- La voiture est à droite de la maison",
+      "- La voiture est devant la maison.",
+      "- La voiture est derrière la maison.",
+      "# Je décris la scène",
+      "? Où se trouve la banque ?",
+      "? Où se trouve la boulangerie ?",
+      "? Est-ce que l’épicerie est en face de la poste ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM1_S2",
+   "stage": "2",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler d’un déplacement futur",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler d’un déplacement futur",
+      "2. Point de langue",
+      "- Utiliser le verbe « aller » au futur simple",
+      "3. Lecture",
+      "- Texte : fluidité"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 11 : activité 1",
+      "- Page 10",
+      "# À la maison",
+      "- Relisez le texte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Est-ce que tu iras à l’épicerie demain ?",
+      "? Est-ce que tu iras à la pharmacie demain ?",
+      "? Est-ce que tu iras à la poste mardi prochain ?",
+      "? Est-ce que tu iras à la banque la semaine prochaine ?",
+      "? Est-ce que tu iras à l’école demain ?",
+      "? Est-ce que tu iras à la poste demain ?",
+      "? Est-ce que tu iras à la boulangerie demain ?",
+      "? Est-ce que tu iras à … demain ?",
+      "# Je réponds",
+      "> Oui, j’irai à l’épicerie demain.",
+      "> Oui, j’irai à la pharmacie demain.",
+      "> Non, je n’irai pas à la banque demain.",
+      "> Non, je n’irai pas à la poste demain.",
+      "> Oui …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Aller au futur simple",
+      "- Tu iras à l’école lundi.",
+      "- J’irai à Tanger la semaine prochaine.",
+      "- Ils iront à la plage pendant les vacances."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM1_S3",
+   "stage": "2",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Situer un lieu",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Situer un lieu",
+      "2. Point de langue",
+      "- Utiliser les indicateurs de lieu et leurs contraires",
+      "3. Lecture",
+      "- Texte : Compréhension 1"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 11 : activité 1",
+      "- Page 10 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Où se trouve l’épicerie du quartier ?",
+      "? Où se trouve la pharmacie du quartier ?",
+      "? Où se trouve La boulangerie du quartier ?",
+      "? Où se trouve la poste ?",
+      "? Où se trouve l’école ?",
+      "# Je réponds",
+      "> L’épicerie se trouve en face de la pharmacie.",
+      "> La pharmacie se trouve à droite de la poste.",
+      "> L’école est en face de la poste.",
+      "> La boucherie se trouve à côté du marché.",
+      "> L’école se trouve …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Les indicateurs de lieu",
+      "- La banque est à côté de la poste.",
+      "- La banque est loin de la poste.",
+      "- La maison est à gauche de l’école.",
+      "- La maison est à droite de l’école.",
+      "- Le marché est là-bas.",
+      "- Le marché est ici.",
+      "# Lecture",
+      "? Où se dirigent les voisins dès le matin ?",
+      "> Les voisins se dirigent vers l’épicerie.",
+      "? Quand le père va-t-il chez l’épicier ?",
+      "> Mon père va chez l’épicier le dimanche.",
+      "? Qui va chez l’épicier ?",
+      "> Tout le monde dans le quartier va chez l’épicier."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM1_S4",
+   "stage": "2",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : parler d’un déplacement futur et situer un lieu",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Jouer un dialogue reprenant l’acte de parole : Est-ce que tu iras demain à l’épicerie ? » « Où se trouve l’épicerie ?",
+      "2. Lecture",
+      "- Texte : Compréhension",
+      "3. Français pour les sciences",
+      "- Lire et comprendre un problème mathématique"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12 : activités 2 et 3",
+      "- Page 11",
+      "# À la maison",
+      "- Relisez le texte de la page 10."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Est-ce que tu iras à … demain ?",
+      "? Où se trouve … ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Que fait l’épicier quand les enfants arrivent ?",
+      "> Il les salue par leur prénom.",
+      "? Que fait le père le dimanche ?",
+      "> Il fait les courses pour toute la semaine.",
+      "? Que font les deux enfants après l’école ?",
+      "? Pourquoi dit-on que l’épicerie est « bien remplie » ?",
+      "? Et toi, que préfères-tu acheter dans l’épicerie de ton quartier ?",
+      "# Français pour les sciences",
+      "= Je complète | Deux plus trois égal à cinq | Huit moins cinq égal à deux",
+      "- Il lui reste deux billes."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM1_S5",
+   "stage": "2",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler d’un déplacement futur et situer un lieu",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler d’un déplacement futur et situer un lieu",
+      "2. Écriture",
+      "- Écrire un texte"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez un nouveau paragraphe."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des lieux où tu iras. Dis où ils se trouvent.",
+      "> Demain, j’irai à … [lieu].",
+      "> … [lieu] se trouve … [indication de lieu] … [lieu]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Écriture",
+      "? J’irai où ?",
+      "? J’irai quand au marché ?",
+      "? Pourquoi j’irai au marché demain ?",
+      "? Où se trouve le marché ?",
+      "? J’irai quand ?",
+      "- Cet après-midi, j’irai au parc pour jouer avec mes amis. Le parc est à côté de la maison. Demain, j’irai à l’école avec ma sœur. L’école est en face de la poste.",
+      "- Demain, j’irai à l’épicerie pour faire des courses. L’épicerie est à côté de chez moi."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM1_S6",
+   "stage": "2",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le secret de mon quartier »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire un paragraphe",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Le secret de mon quartier"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 5",
+      "# À la maison",
+      "- Lisez l’histoire « Le secret de mon quartier. »"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Comment l’épicière accueille les gens ?",
+      "? Qu’est-ce qu’on trouve à l’épicerie ?",
+      "? Comment s’appelle l’épicière ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu as quel âge ?",
+      "? Qu’est-ce que c’est ?",
+      "? Où se trouve la boulangerie ?",
+      "# Je lis, j’écris",
+      "- Cet après-midi, j’irai au parc pour jouer avec mes amis. Le parc se trouve en face de la poste."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Qu’est-ce que Yasmine veut préparer ?",
+      "> Yasmine veut préparer un gâteau d’anniversaire.",
+      "? Qu’est-ce qu’elle cherche dans la cuisine ?",
+      "> Elle cherche du chocolat.",
+      "? Où va Yasmine pour chercher du chocolat ?",
+      "> Yasmina va à l’épicerie.",
+      "? Qui Yasmine rencontre-t-elle dans la cour de l’immeuble ?",
+      "> Yasmine rencontre le voisin.",
+      "? Pourquoi Yasmine est-elle très étonnée ?",
+      "> L’épicerie est fermée.",
+      "? Quel est l’indice que Yasmine a trouvé ?",
+      "> Des mots sur un papier : épicerie rouge – souk."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM2_S1",
+   "stage": "2",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : la confiture, des œufs, la recette, du chocolat…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 13",
+      "# À la maison",
+      "- Écrivez, sur vos cahiers, quatre phrases avec les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= La confiture | Des œufs | La recette | Du chocolat | Un kilo | Un litre | Cent grammes | Un sachet de levure | Le lait | La farine | Le beurre | Le sucre"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= le sucre | la confiture",
+      "# Des phrases",
+      "- Pour préparer un gâteau, maman utilise un kilo de farine et du beurre",
+      "- Maman fait un gâteau avec des œufs, du sucre, du lait et du chocolat.",
+      "- Elle a acheté des œufs et du chocolat.",
+      "- Le cuisinier ajoute un kilo de farine.",
+      "# Je décris la scène",
+      "? Où se trouve le cuisinier ?",
+      "? Qu’est-ce qu’il est en train de préparer ?",
+      "? Quels sont les ingrédients de cette recette ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM2_S2",
+   "stage": "2",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler des ingrédients d’une recette",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler des ingrédients d’une recette",
+      "2. Point de langue",
+      "- Utiliser le verbe « vouloir » au conditionnel présent",
+      "3. Lecture",
+      "- Texte : Fluidité"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 16 : activité 1",
+      "- Page 15",
+      "# À la maison",
+      "- Relisez le texte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Que veux-tu acheter pour ta recette ?",
+      "? Que veux-tu acheter pour ton repas ?",
+      "? Que veux-tu acheter pour ton goûter ?",
+      "? Que veux-tu acheter pour le déjeuner ? Que veux-tu acheter pour le dessert ?",
+      "# Je réponds",
+      "> Je voudrais du lait et de la farine.",
+      "> Je voudrais des œufs et des tomates.",
+      "> Je voudrais du pain et de la confiture.",
+      "> Je voudrais des pommes et des fraises.",
+      "> Je voudrais …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= 3e | Groupe | Je voudrais | Tu voudrais | Il voudrait | Elle voudrait | Nous voudrions | Vous voudriez | Ils voudraient | Elles voudraient",
+      "- Je voudrais acheter des œufs.",
+      "- Nous voudrions faire un gâteau.",
+      "- Elles voudraient aller à l’épicerie.",
+      "# Lecture",
+      "- Texte : « Le goûter en classe »"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM2_S3",
+   "stage": "2",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Parler des ingrédients d’une recette",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler des ingrédients d’une recette",
+      "2. Point de langue",
+      "- Distinguer et utiliser correctement « de la, du, de l’et de »",
+      "3. Lecture",
+      "- Texte : fluidité"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activité 2",
+      "- Page 15 : activités 1 et 2",
+      "- Page 16"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Combien voudrais-tu de farine ?",
+      "? Combien voudrais-tu de lait ?",
+      "? Combien voudrais-tu d’œufs ?",
+      "? Combien voudrais-tu de sucre ?",
+      "# Je réponds",
+      "> Je voudrais un kilo de farine.",
+      "> Je voudrais un litre de lait.",
+      "> Je voudrais un pot de confiture.",
+      "> Je voudrais une boîte de sucre.",
+      "> Je voudrais un sachet de levure.",
+      "> Je voudrais …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Je voudrais de l’eau.",
+      "- Je voudrais un litre d’eau.",
+      "- Tu voudrais du beurre.",
+      "- Tu voudrais cent grammes de beurre.",
+      "- Salim voudrait du jus.",
+      "- Salim voudrait un verre de jus.",
+      "# Lecture",
+      "- Texte : « Le goûter en classe »",
+      "? Que voudrait acheter Mouna ?",
+      "> Mouna voudrait acheter du lait.",
+      "? Qu’est-ce que la classe va organiser aujourd’hui ?",
+      "> Notre classe organise un grand goûter collectif.",
+      "? Combien de pommes achèteront les enfants ?",
+      "> Les enfants achèteront un kilo de pommes.",
+      "? Quand les enfants vont-ils manger ?",
+      "> Les enfants vont manger avant la sortie."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM2_S4",
+   "stage": "2",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Le goûter en classe »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Jouer un dialogue reprenant l’acte de parole : « Que veux-tu acheter pour ta recette ? » Combien voudrais-tu de ___ ?",
+      "2. Lecture",
+      "- Texte : Fluidité et compréhension",
+      "3. Français pour les sciences",
+      "- Les maladies causées par la malnutrition"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activités 2 et 3",
+      "- Page 16",
+      "# À la maison",
+      "- Relisez le texte et répondez aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Et combien voudrais-tu de lait et de farine ?",
+      "? Est-ce que tu iras à … demain ?",
+      "? Où se trouve … ?",
+      "? Que veux-tu acheter pour … ?",
+      "? Combien voudrais-tu de … ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Le goûter en classe »",
+      "- Yasmine voudrait acheter des pommes et du raisin. Karim voudrait partager du fromage. Et moi, je voudrais offrir des jus.",
+      "- En classe, tout le monde participe au grand goûter : sur la table, il y a plein de bonnes choses à manger. On se régale tous !",
+      "? Que vont apporter les élèves avec eux ?",
+      "> Les élèves vont apporter de bons gâteaux.",
+      "? Où se trouve l’école ?",
+      "> L’école, se trouve juste en face de l’épicerie de Rachid.",
+      "? Qu’est-ce qu’il y a sur la table ?",
+      "> Sur la table, il y a plein de bonnes choses à manger.",
+      "# Français pour les sciences",
+      "- Graisses et de sucres.",
+      "- Sucre.",
+      "- Fer.",
+      "- Pour rester en bonne santé, il faut manger des aliments variés et équilibrés, boire suffisamment d’eau et pratiquer une activité physique chaque jour."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM2_S5",
+   "stage": "2",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de ses achats",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de ses achats",
+      "2. Écriture",
+      "- Écrire un texte"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez un autre paragraphe sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des lieux où tu iras. Dis où ils se trouvent et parle de tes achats.",
+      "> Je pose mon crayon ou mon matériel.",
+      "> Demain, j’irai à … [lieu].",
+      "> … [lieu] se trouve … [indication de lieu] … [lieu].",
+      "> Pour … [recette ou repas], je voudrais … [ingrédients et quantités]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Écriture",
+      "? Je veux préparer quoi ?",
+      "? J’irai où pour acheter les ingrédients ?",
+      "? Je veux/voudrais acheter quoi au marché ?",
+      "? Je (veux/voudrais) préparer quoi ?",
+      "? Je voudrais acheter quoi ?",
+      "- Pour préparer un gâteau d’anniversaire, je voudrais un kilo de farine, un litre de lait et cent grammes de chocolat.",
+      "- Je (veux/voudrais) faire un jus. J’irai au supermarché pour acheter les ingrédients. Je voudrais acheter du lait et des fruits."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM2_S6",
+   "stage": "2",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « À la recherche de la recette »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire un paragraphe",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : À la recherche de la recette"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 8",
+      "# À la maison",
+      "- Lisez l’histoire « À la recherche de la recette. »"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Que fait la maman ?",
+      "? Qu’est-ce qu’elle a acheté de l’épicerie ?",
+      "? Pourquoi la maman a fait des achats ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es à quelle école ?",
+      "? Tu habites où ?",
+      "? Comment s’appelle ta maîtresse ou ton maître ?",
+      "? Qu’est-ce que c’est ?",
+      "? Qu’est-ce que je peux acheter ici ?",
+      "? Que va acheter Karim à l’épicerie ?",
+      "? Pourquoi Karim a besoin de lait ?",
+      "# Je lis, j’écris",
+      "- Je pose mon crayon ou mon matériel.",
+      "- Pour préparer un repas pour la famille."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Pourquoi Yasmine veut-elle acheter des ingrédients ?",
+      "? Qu’est-ce que Yasmine veut acheter chez monsieur Abdallah ?",
+      "? Est-ce que Yasmine a trouvé ce qu’elle voulait chez monsieur Abdallah ?",
+      "? Pourquoi Yasmine n’a rien trouvé ?",
+      "? Chez qui Yasmine va-t-elle ensuite ?",
+      "> Elle va chez madame Wafa.",
+      "? Qui a acheté tout le sucre, tous les œufs et tout le chocolat ?",
+      "? À votre avis, que se passera-t-il au prochain épisode ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM3_S1",
+   "stage": "2",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : le voisin, connaître, grand, gentil…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 18",
+      "# À la maison",
+      "- Sur le livret : 5e : activité 1. 6e : activité 2, construisez des phrases avec le vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Le voisin | Connaître | Grand | Gentil | Rencontrer | Poli | Maigre | Sympa | Gros | Méchant | Depuis longtemps | Joli"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Des phrases",
+      "- Gros est le contraire de maigre.",
+      "- Gentil est le contraire de méchant.",
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? Comment est le chien du voisin ?",
+      "? Comment est Sami ?",
+      "? Comment est Kamal ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM3_S2",
+   "stage": "2",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler de mes voisins",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler de mes voisins",
+      "2. Point de langue",
+      "- Le pronom « qui »",
+      "3. Lecture",
+      "- Texte « Le gentil voisin » : Fluidité / Mots avec difficultés"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activité 2",
+      "- Page 20",
+      "# À la maison",
+      "- 5e : relisez les mots et les phrases ; 6e : relisez le texte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qui peut nous rappeler les 5 étapes pour utiliser le coin du matériel scolaire ?",
+      "? Qui est-ce ?",
+      "# Je réponds",
+      "> J’utilise le coin du matériel scolaire.",
+      "> Je repère le matériel dont j’ai besoin.",
+      "> Je me dirige calmement vers le coin du matériel.",
+      "> Je prends le matériel autorisé.",
+      "> Je l’utilise avec soin.",
+      "> Je le range à sa place, puis je retourne à mon travail.",
+      "> C’est … qui …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Le pronom qui",
+      "- C’est le voisin.",
+      "- Le voisin habite en face.",
+      "- C’est le voisin. Le voisin habite en face.",
+      "- C’est le voisin qui habite en face.",
+      "- C’est ma voisine.",
+      "- Ma voisine habite à Rabat.",
+      "# Lecture",
+      "- Texte : « Le gentil voisin »",
+      "= gentil | outil | fusil",
+      "- Le voisin s’appelle Karim.",
+      "- C’est un homme grand et souriant.",
+      "- Il salue les enfants qui vont à l’école.",
+      "- Mon voisin est gentil."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM3_S3",
+   "stage": "2",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Parler de mes voisins",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler de mes voisins",
+      "2. Point de langue",
+      "- L’accord des adjectifs qualificatifs",
+      "3. Lecture",
+      "- Texte : Compréhension"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 21 : activité 1",
+      "- Page 20 : activités 1 et 4",
+      "- Page 22"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Comment est ton voisin ?",
+      "? Comment est ta voisine ?",
+      "? Comment est ton frère ?",
+      "? Comment est ton amie ?",
+      "# Je réponds",
+      "> Mon voisin est très gentil.",
+      "> Ma voisine est polie.",
+      "> Mon ami est sympa.",
+      "> Ma sœur est jolie.",
+      "> … est …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- L’accord des adjectifs qualificatifs",
+      "- La maison est grande.",
+      "- Le chien est méchant.",
+      "- Les chats sont jolis.",
+      "# Lecture",
+      "- Texte : « Le gentil voisin »",
+      "? Comment est ta voisine Nada ?",
+      "> Nada est gentille.",
+      "? Comment est le voisin ?",
+      "> C’est un homme grand, souriant et toujours disponible.",
+      "? Pourquoi la maman était contente ?",
+      "> Parce que le voisin l’a aidée à porter les sacs lourds.",
+      "? Qu’est-ce qu’on trouve dans le jardin du voisin ?",
+      "> Des fleurs, des arbres fruitiers et même quelques légumes."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM3_S4",
+   "stage": "2",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Le gentil voisin »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Jouer un dialogue reprenant l’acte de parole : « Comment est ton voisin ? »",
+      "2. Lecture",
+      "- Texte : Fluidité et compréhension",
+      "3. Français pour les sciences",
+      "- Lire et comprendre un problème mathématique"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activités 2 et 3",
+      "# À la maison",
+      "- Relisez le texte « Le gentil voisin » : 5e, page 21 ; 6e, page 20."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "> Je revois l’exemple ou les étapes.",
+      "> J’essaie à nouveau.",
+      "> Je demande de l’aide à un camarade, à voix basse.",
+      "> Je lève ma carte de demande d’aide.",
+      "? Comment est ton voisin/ta voisine ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Le gentil voisin »",
+      "= toujours | aussi",
+      "? Comment est le voisin ?",
+      "> Le voisin est gentil, grand et souriant.",
+      "? Comment était la maman ?",
+      "> La maman était fatiguée.",
+      "? Que boivent les voisins avec Karim ?",
+      "> Les voisins boivent du thé.",
+      "# Français pour les sciences",
+      "= Quatre-vingts : 80 | Garçons | Filles",
+      "- Vingt moins seize est égal à quatre.",
+      "- Vingt-quatre moins dix-huit est égal à six.",
+      "- Le nombre de salades dépasse celui des carottes de six."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM3_S5",
+   "stage": "2",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler d’un voisin",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler d’un voisin",
+      "2. Écriture",
+      "- Écrire un texte"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites l’activité 3 (niveau 5 : page 22, niveau 6 : page 21) : écrivez un paragraphe sur vos voisins avec les mots de la boîte à outils."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des lieux où tu iras. Dis où ils se trouvent et parle de tes achats, de ton voisin ou ta voisine.",
+      "> Dictée",
+      "> Je lève mon crayon ou ma craie.",
+      "> Je suis attentif à la correction et à la prochaine tentative.",
+      "> Demain, j’irai à … [lieu].",
+      "> … [lieu] se trouve … [indication de lieu] … [lieu].",
+      "> Pour … [recette ou repas], je voudrais … [ingrédients et quantités].",
+      "> Mon voisin/ma voisine est … [description]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Écriture",
+      "? J’ai qui ?",
+      "? Comment il s’appelle ?",
+      "? Comment est le voisin Ali ?",
+      "? Qu’est-ce qu’il aime faire ?",
+      "? Il s’appelle comment ?",
+      "- J’ai un voisin qui s’appelle Jalil. Il habite à côté de la pharmacie. Il est très sympa et il aime aider les gens.",
+      "- J’ai un ami qui s’appelle Samir. Il est très sympa. Il aime jouer à cache-cache dans le parc de jeux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM3_S6",
+   "stage": "2",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le secret de mon quartier »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire un paragraphe",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Le secret de mon quartier"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 11",
+      "# À la maison",
+      "- Lisez l’histoire « Comment est le voisin ? »"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Comment s’appelle le voisin ?",
+      "? Que fait le voisin le matin ?",
+      "? C’est qui ?",
+      "? Il s’appelle comment ?",
+      "? Comment il est ?",
+      "? Qu’est-ce qu’il aime faire ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu as quel âge ?",
+      "? Comment est le garçon ?",
+      "? Que fait-il ?",
+      "# Je lis, j’écris",
+      "- Je lève mon crayon ou ma craie.",
+      "- Je suis attentif à la correction et à la prochaine tentative."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que cherche Yasmine ?",
+      "> Yasmine cherche monsieur Hassan.",
+      "? Que demande Yasmine au monsieur ?",
+      "? Elle demande : Comment est ton voisin ?",
+      "? Comment est ton voisin ?",
+      "? Que répond le monsieur ?",
+      "> Il est gentil et très généreux.",
+      "? Depuis combien de temps il connaît son voisin Hassan ?",
+      "> Depuis plus de vingt ans.",
+      "? Pourquoi Hassan a acheté tout le sucre, le chocolat et les œufs ?",
+      "> Parce qu’il prépare une surprise.",
+      "? Qu’aperçoit Yasmine à côté de l’épicerie ?",
+      "> Elle aperçoit un camion rouge."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM4_S1",
+   "stage": "2",
+   "week": "4",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : inviter, appeler, après une heure, remercier…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 23",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Inviter | Appeler | Après une heure | Remercier | Rencontrer | Heureux | Déménager | Se souvenir | Dans dix minutes | Répondre | Consoler | Aider"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Je décris la scène",
+      "? C’est la maison de qui ?",
+      "? Que fait la famille de Salma ?",
+      "? Pourquoi Nada est venue voir Salma ?",
+      "? Comment est Kamal ?",
+      "? Que fait Réda ?",
+      "? Que fait Adam ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM4_S2",
+   "stage": "2",
+   "week": "4",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler de mes voisins",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler de mes voisins",
+      "2. Point de langue",
+      "- Les marqueurs du futur",
+      "3. Lecture",
+      "- Mots avec difficultés : lire des mots avec le son « é »/ fluidité"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 1",
+      "- Page 25",
+      "- Page 26",
+      "# À la maison",
+      "- 5e : relisez les mots et les phrases. 6e : relisez le texte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Dans combien de temps tu vas voir ton voisin ?",
+      "? Dans combien de temps tu vas voir ta voisine ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Les marqueurs du futur",
+      "- Dans une heure",
+      "- Dans un jour",
+      "- Le bus part à 18h30. Il est 18h maintenant.",
+      "? Qui peut expliquer la phrase ?",
+      "- Il part dans une demi-heure.",
+      "- Les vacances commencent dans sept jours.",
+      "- Les vacances commencent dans une semaine.",
+      "# Lecture",
+      "- Texte : « Une visite chez mon voisin »",
+      "= é – er – ez | marché | nager"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM4_S3",
+   "stage": "2",
+   "week": "4",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Parler de mes voisins",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler de mes voisins",
+      "2. Point de langue",
+      "- Les pronoms COD",
+      "3. Lecture",
+      "- Texte : Compréhension"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 25 : activité 4",
+      "- Page 27 : activités 1, 2 et 3",
+      "- Page 26"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Pourquoi tu vas voir ton voisin ?",
+      "? Pourquoi tu vas voir ta voisine ?",
+      "? Pourquoi tu vas voir ton ami ?",
+      "? Pourquoi tu vas voir ta cousine ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Le la les l’",
+      "- Najib boit le jus.",
+      "- Najib le boit.",
+      "- Nadia range les affaires.",
+      "- Nadia les range.",
+      "# Lecture",
+      "- Texte : « Une visite chez mon voisin »",
+      "? Pourquoi Karima va-t-elle voir sa grand-mère ?",
+      "> Karima va voir sa grand-mère pour la remercier.",
+      "? Pourquoi Hamza va-t-il voir son voisin Aymene ?",
+      "> Parce qu’il est malade.",
+      "? Où Hamza achète-t-il les fruits ?",
+      "> Je vais donc acheter quelques fruits chez l’épicier du quartier.",
+      "? Comment est Hamza ?",
+      "> Hamza est content."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM4_S4",
+   "stage": "2",
+   "week": "4",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Pourquoi tu vas le/la voir ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Jouer un dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité et compréhension",
+      "3. Français pour les sciences",
+      "- Lire et comprendre un texte scientifique : Les propriétés de l’air"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activités 2 et 3",
+      "- Page 26",
+      "# À la maison",
+      "- Relisez le texte et répondez aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "> Je relis mon travail.",
+      "> Je prends la grille de correction de mon niveau.",
+      "> Je compare mes réponses à celles de la grille.",
+      "> Je corrige mes erreurs avec une autre couleur.",
+      "? Que veux-tu acheter pour ta recette ?",
+      "? Qui est-ce ?",
+      "? Pourquoi tu vas le/la voir ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= Après-midi ensuite",
+      "? Pourquoi Hamza a rendu visite à son ami Aymene ?",
+      "> Parce qu’il est fatigué.",
+      "? Comment Aymene remercie-t-il Hamza pour sa visite ?",
+      "> Il me remercie avec un grand sourire.",
+      "# Français pour les sciences",
+      "- Invisible.",
+      "- Compressible.",
+      "- Expansible.",
+      "- L’air est invisible, inodore, compressible et expansible."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM4_S5",
+   "stage": "2",
+   "week": "4",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler d’un voisin",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler d’un voisin",
+      "2. Écriture",
+      "- Écrire un texte"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez un autre paragraphe sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ton quartier, de tes achats et de ton voisin."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Écriture",
+      "? C’est qui ?",
+      "? Il est comment ?",
+      "? Dans combien de temps je vais le voir ?",
+      "? Pourquoi je vais le voir ?",
+      "- C’est mon voisin Sami qui habite à côté du parc.",
+      "- C’est mon voisin Sami qui habite à côté du parc. Il est triste. Sa famille va déménager."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM4_S6",
+   "stage": "2",
+   "week": "4",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le secret du quartier »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire un paragraphe",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Le secret du quartier"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez trois phrases que vous avez entendues dans l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Comment est Lina ?",
+      "? Pourquoi Karima va-t-elle voir sa voisine ?",
+      "? C’est qui ?",
+      "? Il est comment ?",
+      "? Dans combien de temps je vais le voir ?",
+      "? Pourquoi je vais le voir ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu as quel âge ?",
+      "? Comment est le garçon ?",
+      "? Que fait-il ?",
+      "? Dans combien de temps tu vas voir ton voisin ?",
+      "? Pourquoi tu vas le voir ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Quelle odeur sent Yasmine quand elle arrive devant l’épicerie ?",
+      "> Elle sent une forte odeur de chocolat.",
+      "? Que trouve-t-elle dans l’épicerie ?",
+      "> Il y a du sucre, des œufs et du chocolat.",
+      "? Que porte monsieur Hassan ?",
+      "> Il porte un tablier et un grand sourire.",
+      "? Quelle surprise cache monsieur Hassan ?",
+      "> Il veut battre le record du plus grand gâteau du Maroc.",
+      "? Avec qui monsieur Hassan va-t-il préparer ce gâteau géant ?",
+      "> Tous les voisins du quartier vont participer.",
+      "? Que fait Yasmine pour aider les voisins ?",
+      "> Elle casse des œufs et verse le chocolat fondu.",
+      "? Que font les voisins ?",
+      "> Ils décorent le gâteau avec des fruits et des noisettes.",
+      "? Pourquoi tout le monde applaudit ?",
+      "> Le quartier a battu le record du Maroc du plus grand gâteau."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM5_S1",
+   "stage": "2",
+   "week": "5",
+   "session": "1",
+   "lab": "Séance 1 · Révision de la période",
+   "title": "Révision du vocabulaire de la période",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Faire des phrases avec des mots de vocabulaire",
+      "- Travail sur livret",
+      "- Rappel des mots de vocabulaire",
+      "- Jeux de vocabulaire"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 28"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= La recette | Un litre | Un kilo | Cent grammes | Le beurre | La farine | Le chocolat | Le sucre | Un sachet de levure | Des œufs | Le lait | La confiture | Le voisin | Gentil | Grand | Rencontrer | Poli | Maigre | Sympa | Gros | Méchant | Depuis longtemps | Joli | Inviter | Appeler | Après une heure | Remercier | Heureux | Déménager | Se souvenir | Dans dix minutes | Répondre | Consoler | Aider | La poste | En face | La banque | L’épicerie | Loin | La boulangerie | La voisine | Dans une heure"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je fais des phrases",
+     "m": [
+      "- La poste est en face de la banque.",
+      "- L’épicerie est loin de la boulangerie.",
+      "- Je voudrais un litre de lait.",
+      "- Je voudrais du chocolat et des œufs.",
+      "- C’est mon voisin qui habite en face.",
+      "- Ma voisine est polie.",
+      "- Mon voisin est grand.",
+      "- Ma voisine va déménager."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM5_S2",
+   "stage": "2",
+   "week": "5",
+   "session": "2",
+   "lab": "Séance 2 · Révision de la période",
+   "title": "Questions en rafales et prise de parole",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Prise de parole",
+      "- Questions en rafale"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 29"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Questions en rafales",
+     "m": [
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton nom ?",
+      "? Quel est ton prénom ?",
+      "? Où se trouve l’épicerie du quartier ?",
+      "? Où se trouve la boulangerie du quartier ?",
+      "? De quoi tu as besoin pour ton gâteau ?",
+      "? Combien voudrais-tu de lait ?",
+      "? Combien voudrais-tu de farine ?",
+      "? Comment s’appelle ton voisin ?",
+      "? Comment est ton voisin qui habite en face ?",
+      "? Dans combien de temps tu vas le voir ?",
+      "? Dans combien de temps tu vas voir ton voisin ?",
+      "? Pourquoi tu vas voir ton voisin ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ton quartier, de tes achats et de ton voisin."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM5_S3",
+   "stage": "2",
+   "week": "5",
+   "session": "3",
+   "lab": "Séance 3 · Révision de la période",
+   "title": "Révision de la lecture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Lecture et compréhension de texte",
+      "- Lecture de mots",
+      "- Lecture et compréhension de phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Relisez et faites l’activité 5."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je lis",
+     "m": [
+      "= quartier | épicier | cahier | panier | maison | chose | organiser | raisin | gentil | outil | fusil | marché | nager | nez",
+      "- Ma maison est en face du parc de jeux.",
+      "- La pharmacie est loin de la poste.",
+      "- Je veux acheter du beurre et du lait.",
+      "- Elle voudrait un kilo de farine et un litre de lait."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je comprends",
+     "m": [
+      "? Où se trouve la poste ?",
+      "> La poste est en face de l’école.",
+      "? Comment est ta voisine qui habite en face ?",
+      "> Ma voisine, qui habite en face, est gentille.",
+      "? Combien Samira voudrait-elle de sucre ?",
+      "> Samira voudrait un kilo de sucre.",
+      "? Salim est dans quelle école ?",
+      "> Il est à l’école Dakhla."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM5_S4",
+   "stage": "2",
+   "week": "5",
+   "session": "4",
+   "lab": "Séance 4 · Révision de la période",
+   "title": "Points de langue et écriture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Écrire un texte",
+      "- Points de langue"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "J’écris",
+     "m": [
+      "? C’est qui ?",
+      "? Il est comment ?",
+      "? Dans combien de temps je vais le voir ?",
+      "? Pourquoi je vais le voir ?"
+     ],
+     "c": "#2E7D3A"
+    },
+    {
+     "h": "Points de langue",
+     "m": [
+      "- Demain tu iras à l’école.",
+      "- La semaine prochaine, nous irons à la plage.",
+      "- Nous voudrions un kilo de farine.",
+      "- Ils voudraient un litre de lait.",
+      "- La maison est jolie.",
+      "- Les chiens de Jalal sont méchants.",
+      "- J’ai rendez-vous avec mon ami à 19h. Il est 18h.",
+      "- Le rendez-vous est dans une heure.",
+      "- Je joue un match demain.",
+      "- Le match est dans un jour.",
+      "- Le parc est derrière le café.",
+      "- Amine voudrait un litre d’eau.",
+      "- C’est mon ami qui joue avec moi dans le parc.",
+      "- Karima les invite."
+     ],
+     "c": "#B7791F"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM6_S4",
+   "stage": "2",
+   "week": "6",
+   "session": "4",
+   "lab": "Séance 4 · Le trésor du quartier",
+   "title": "Le trésor du quartier : l’épicerie, le commissariat et le parc",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Défi 1 : l’épicerie",
+      "- Compléter la liste de courses",
+      "2. Défi 2 : le commissariat",
+      "- Trouver les contraires de lieu",
+      "3. Défi 3 : le parc",
+      "- Compléter les mots croisés du parc"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "La règle du jeu",
+     "m": [
+      "- Un trésor est enfermé dans un coffre. Il faut un code secret de 6 lettres.",
+      "- Chaque défi réussi donne une lettre du code.",
+      "# En groupe",
+      "- Je parle doucement.",
+      "- J’écoute mes camarades et j’attends mon tour.",
+      "- J’utilise mon livret pour m’aider."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Défi 1 : l’épicerie",
+     "m": [
+      "- L’épicier a perdu sa liste de courses.",
+      "- J’écris le nom de chaque produit.",
+      "# Les quantités",
+      "= un litre de | un paquet de | une douzaine d’ | une tablette de | un pot de",
+      "# Défi 3 : le parc",
+      "- J’écris les lieux du quartier dans la grille, en majuscules et sans accents."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Défi 2 : le commissariat",
+     "m": [
+      "- Le policier dit tout à l’envers. Je cherche les contraires.",
+      "= à gauche de | à droite de | sous | sur | dedans | dehors | devant | derrière | près de | loin de",
+      "# La lettre mystère",
+      "? Quelle consonne se trouve dans les contraires de « loin de », « sur » et « dedans » ?",
+      "# À la fin de la séance",
+      "- Le groupe a 3 lettres du code sur 6."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM6_S5",
+   "stage": "2",
+   "week": "6",
+   "session": "5",
+   "lab": "Séance 5 · Le trésor du quartier",
+   "title": "Le trésor du quartier : la boulangerie, la poste et la pharmacie",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Défi 4 : la boulangerie",
+      "- Écrire les bonnes mesures de la recette",
+      "2. Défi 5 : la poste",
+      "- Corriger les 6 erreurs de la lettre",
+      "3. Défi 6 : la pharmacie",
+      "- Remettre dans l’ordre les lettres des lieux"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "La règle du jeu",
+     "m": [
+      "- Un trésor est enfermé dans un coffre. Il faut un code secret de 6 lettres.",
+      "- Chaque défi réussi donne une lettre du code.",
+      "# En groupe",
+      "- Je parle doucement.",
+      "- J’écoute mes camarades et j’attends mon tour.",
+      "- J’utilise mon livret pour m’aider."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Défi 4 : la boulangerie",
+     "m": [
+      "- Le boulanger a perdu les quantités de sa recette.",
+      "- J’écris la bonne mesure pour chaque ingrédient.",
+      "= la farine | le sucre | les œufs | le chocolat | le lait",
+      "# Défi 5 : la poste",
+      "- Je corrige les 6 erreurs soulignées de la lettre.",
+      "- La première lettre de la 3e correction est la lettre mystère."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Défi 6 : la pharmacie",
+     "m": [
+      "- Le pharmacien a mélangé ses étiquettes.",
+      "- Je remets les lettres dans l’ordre pour trouver les lieux du quartier.",
+      "= T E S P O | Q U E B A N | R A M P H I C E A | G E R I B O N A L U E",
+      "# À la fin de la séance",
+      "- Le groupe a les 6 lettres du code."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P2_SEM6_S6",
+   "stage": "2",
+   "week": "6",
+   "session": "6",
+   "lab": "Séance 6 · Le trésor du quartier",
+   "title": "Le code secret et le portrait d’un voisin",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Correction des défis",
+      "- Corriger les défis 1 à 6",
+      "2. Production de l’écrit",
+      "- Décrire un voisin du quartier (jeu du portrait)",
+      "3. Chanson",
+      "- Écouter et chanter la chanson"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Les lettres du code",
+     "m": [
+      "= Épicerie : O | Commissariat : S | Parc : N | Boulangerie : I | Poste : V | Pharmacie : I",
+      "# Le code secret",
+      "= VOISIN",
+      "- Le vrai trésor du quartier, c’est notre voisin !"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je corrige",
+     "m": [
+      "# Les contraires",
+      "= près de | derrière | sous | dehors",
+      "# La lettre du facteur",
+      "- qui habitent → qui habite",
+      "- allée a → allée à",
+      "- Je foudrais → Je voudrais",
+      "- plus la → plus là",
+      "- un grosse chat → un gros chat",
+      "- Il étaient → Il était",
+      "# Les étiquettes",
+      "= poste | banque | pharmacie | boulangerie"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Le jeu du portrait",
+     "m": [
+      "1. Je choisis un voisin en secret.",
+      "2. Je prépare sa description avec mon groupe.",
+      "3. Je le présente sans dire son numéro.",
+      "# Pour décrire",
+      "> C’est un garçon, une fille, une dame …",
+      "> Il / Elle est grand(e), petit(e), jeune, âgé(e) …",
+      "> Il / Elle porte un tee-shirt, une robe …",
+      "> Il / Elle aime …",
+      "? Qui est-ce ?",
+      "> C’est le numéro … !",
+      "# La chanson",
+      "- « Bonjour mon voisin »"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM1_S1",
+   "stage": "3",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : utile, la concentration, bon, mauvais…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 34",
+      "# À la maison",
+      "- Écrivez les mots appris aujourd’hui : Niveau 5 : activité 1 du livret.",
+      "- Niveau 6 : activité 2 du livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Utile | La concentration | Bon | Mauvais | Violent | Trop | En ligne | Fatiguer | Amusant | Développer | Les jeux vidéo | Oublier"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Des phrases",
+      "- Mauvais est le contraire de bon.",
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? Que fait Karim ?",
+      "? Comment sont les jeux vidéo de Karim ?",
+      "? Que dit Salma à Karim ?",
+      "? Pourquoi il ne faut pas jouer trop aux jeux vidéo ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM1_S2",
+   "stage": "3",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Exprimer son opinion et expliquer un choix",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Exprimer son opinion et expliquer un choix",
+      "2. Point de langue",
+      "- Le verbe aimer au présent",
+      "3. Lecture",
+      "- Mots avec difficultés : lire des mots avec « ent »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Relisez le texte de la page 36.",
+      "- Faire l’activité 1 de la page 38."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Est-ce que tu aimes les jeux vidéo ?",
+      "? Est-ce que tu aimes regarder la télévision ?",
+      "? Est-ce que tu aimes faire du sport ?",
+      "? Est-ce que tu aimes jouer au parc avec tes amis ?",
+      "# Je réponds",
+      "> Non, je n’aime pas les jeux vidéo.",
+      "> Oui, j’aime regarder la télévision.",
+      "> Non, je n’aime pas regarder des films.",
+      "> Oui, j’aime faire du sport."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= J’aime | Tu aimes | Il aime | Elle aime | Nous aimons | Vous aimez | Ils aiment | Elles aiment",
+      "? Tu aimes les jeux vidéo ?",
+      "- Nous aimons regarder la télévision.",
+      "- Ils aiment écouter de la musique.",
+      "# Lecture",
+      "= Ent | Ils mangent Ils chantent | Elles jouent Elles dansent | Aime | Aimons | Aimes | Aimez",
+      "- Les enfants aiment les jeux vidéo.",
+      "- Sami n’aime pas regarder la télévision.",
+      "- Ils préfèrent lire des histoires.",
+      "- Les écrans fatiguent les yeux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM1_S3",
+   "stage": "3",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Exprimer son opinion et expliquer un choix",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Exprimer son opinion et expliquer un choix",
+      "2. Point de langue",
+      "- La cause avec « parce que »",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 2",
+      "- Page 36 : activités 2 et 4",
+      "- Page 37 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Pourquoi tu n’aimes pas les jeux vidéo ?",
+      "? Pourquoi tu aimes regarder la télévision ?",
+      "? Pourquoi tu aimes faire du sport ?",
+      "? Pourquoi tu aimes jouer au parc avec tes amis ?",
+      "? Est-ce que tu aimes regarder la télévision ?",
+      "? Pourquoi tu n’aimes pas … ?",
+      "# Je réponds",
+      "> Je n’aime pas les jeux vidéo parce que c’est violent.",
+      "> J’aime regarder la télévision parce que c’est amusant.",
+      "> Je n’aime pas les jeux vidéo parce que c’est mauvais pour la santé.",
+      "> J’aime faire du sport parce que c’est bon pour la santé.",
+      "> Je n’aime pas … parce que …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Anass aime jouer au football.",
+      "- Anass aime jouer au football parce que c’est passionnant.",
+      "- Nada n’aime pas les bonbons.",
+      "- Nada n’aime pas les bonbons parce que c’est mauvais pour la santé.",
+      "- Salim aime lire des livres.",
+      "- Salim aime lire des livres parce que c’est utile.",
+      "# Lecture",
+      "? Pourquoi Salim n’aime-t-il pas les jeux vidéo ?",
+      "? Qu’est-ce qu’Inès aime faire après l’école ?",
+      "> Inès aime jouer aux jeux vidéo après l’école.",
+      "? Pourquoi Sami n’aime-t-il pas les jeux vidéo ?",
+      "> Parce que ça fatigue les yeux et fait perdre du temps.",
+      "? Qu’est-ce qui est « important » selon Sami ?",
+      "> L’important, selon Sami, c’est de trouver un équilibre entre toutes nos activités."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM1_S4",
+   "stage": "3",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Les jeux vidéo »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Jouer un dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité et compréhension",
+      "3. Français pour les sciences"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 32 : activités 2 et 3",
+      "- Page 37"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Est-ce que tu aimes [activité] ?",
+      "? Pourquoi ?",
+      "? Et toi, est ce que tu aimes [activité] ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Les jeux vidéo »",
+      "= Beaucoup quand",
+      "- Inès sourit : « Peut-être, mais quand je joue, j’ai l’impression de vivre de grandes aventures. »",
+      "- Sami dit : « chaque personne a ses propres goûts ! »",
+      "? Pourquoi Inès aime beaucoup les jeux vidéo ?",
+      "> Parce que ça l’amuse et ça lui permet de réfléchir vite.",
+      "? Que pense Sami du temps passé devant les écrans ?",
+      "> Il pense que le temps passé devant les écrans fatigue les yeux.",
+      "? Que dit Sami ?",
+      "> Sami dit : « chaque personne a ses propres goûts ! »",
+      "# Français pour les sciences",
+      "= dix-huit | trois",
+      "- Vingt deux fois sept est égal à cent cinquante quatre.",
+      "- Le nombre total des jouets vendus est : cent cinquante quatre jouets."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM1_S5",
+   "stage": "3",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler des loisirs",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler des loisirs",
+      "2. Écriture",
+      "- Écrire un texte"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Les mots de la semaine",
+     "m": [
+      "= Utile | La concentration | Bon | Mauvais | Violent | Trop | En ligne | Fatiguer | Amusant | Développer | Les jeux vidéo | Oublier"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ce que tu aimes faire et de ce que tu n’aime pas faire et dis pourquoi.",
+      "> Je revois l’exemple ou les étapes.",
+      "> J’essaie à nouveau.",
+      "> Je demande de l’aide à un camarade à voix basse.",
+      "> Je lève ma carte de demande d’aide.",
+      "> Je cherche seul.",
+      "> Un camarade",
+      "> J’aime faire … [activité] parce que … [cause].",
+      "> Je n’aime pas faire … [activité] parce que … [cause]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Écriture",
+      "? Qu’est-ce que j’aime faire après l’école ?",
+      "? Pourquoi j’aime faire du sport ?",
+      "? Qu’est-ce que je n’aime pas faire ?",
+      "? Pourquoi je n’aime pas jouer aux jeux vidéo ?",
+      "- Après l’école, j’aime jouer avec mes amis dans le parc de jeux parce que c’est amusant. Je n’aime pas jouer aux jeux vidéo parce que c’est violent.",
+      "- J’aime lire des livres parce que c’est utile. Je n’aime pas jouer aux jeux vidéo parce que c’est mauvais pour la santé."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM1_S6",
+   "stage": "3",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Samir et le fantôme »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire un paragraphe",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Samir et le fantôme"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17",
+      "# À la maison",
+      "- Lisez l’histoire « Firasse le fantôme »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Où sont Yassine et ses camarades ?",
+      "? Pourquoi Yassine aime faire du sport ?",
+      "? Qu’est-ce que j’aime faire après l’école ?",
+      "? Qu’est-ce que je n’aime pas ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Qu’est-ce que tu aimes faire après l’école ?",
+      "? Qu’est-ce que tu n’aimes pas faire ?",
+      "? Est-ce que tu aimes les jeux vidéo ? Pourquoi ?",
+      "# Je lis, j’écris",
+      "- Yassine et ses camarades sont au parc."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Pourquoi Samir n’arrive-t-il pas à bien se concentrer ?",
+      "> Parce qu’il est fatigué, il a joué trop aux jeux vidéo.",
+      "? Qui apparaît devant Samir ?",
+      "> C’est un fantôme.",
+      "? Pourquoi le fantôme dit-il que Samir développe de mauvaises habitudes ?",
+      "> Parce qu’il joue trop aux jeux vidéo et oublie de se concentrer.",
+      "? Que dit le fantôme à propos des jeux vidéo ?",
+      "> Certains jeux vidéo sont bons et d’autres mauvais, mais l’important est de ne pas jouer trop.",
+      "? Que demande le fantôme à Samir de lui montrer ?",
+      "> Le fantôme demande à Samir de lui montrer son exercice."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM2_S1",
+   "stage": "3",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : drôle, court, calme, écran…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 39 : activités 1 et 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Drôle | Court | Calme | Écran | Préférer | La différence | Bruyant | Joyeux | Éducatif | Ennuyeux | Long | Adorer"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? Qu’aime faire Salim après l’école ?",
+      "? Comment est ce dessin animé ?",
+      "? Est-ce que ce dessin animé est calme ?",
+      "? Est-ce que ce dessin animé est court ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM2_S2",
+   "stage": "3",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Exprimer la préférence",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Exprimer la préférence",
+      "2. Point de langue",
+      "- Utiliser les adjectifs possessifs",
+      "3. Lecture",
+      "- Mots avec difficultés : lire des mots avec « h »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 42",
+      "# À la maison",
+      "- Relisez les mots et les phrases de la page 41.",
+      "- Faire l’activité 1 de la page 43."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Quel est ton dessin animé préféré ?",
+      "? Quel est ton sport préféré ?",
+      "? Quel est ton jeu préféré ?",
+      "? Quel est ton plat préféré ?",
+      "? Quel est ton … préféré ?",
+      "# Je réponds",
+      "> Mon dessin animé préféré est T’choupi.",
+      "> Mon sport préféré est le football.",
+      "> Mon jeu préféré est cache-cache.",
+      "> Mon plat préféré est le couscous.",
+      "> Mon … préféré est …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Les adjectifs possessifs",
+      "- Cette table est à mon ami et moi.",
+      "- C’est notre table.",
+      "- Ces cahiers sont à ton voisin et toi.",
+      "- Ce sont vos cahiers.",
+      "- Ce sont les crayons de Karima et son frère.",
+      "- Ce sont leurs crayons.",
+      "# Lecture",
+      "= h | Un homme Une histoire | Un hérisson Un héros",
+      "- Les histoires de Naruto sont captivantes.",
+      "- Sami dit que Shaun le mouton est drôle et original.",
+      "- Inès pense que son héros est le plus intéressant.",
+      "- À la fin, ils disent : « Chacune a son héros préféré. »",
+      "- Nora réfléchit et dit : « C’est vrai, chacun a ses raisons. Moi, je recherche surtout l’action et l’émotion. »"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM2_S3",
+   "stage": "3",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Comparer et exprimer une différence",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Comparer et exprimer une différence",
+      "2. Point de langue",
+      "- La comparaison",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 42 : activité 2",
+      "- Page 41 : activités 2 et 4",
+      "- Page 43"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Quelle est la différence entre T’choupi et petit ours brun ?",
+      "? Quelle est la différence entre le football et la boxe ?",
+      "? Quelle est la différence entre cache-cache et la marelle ?",
+      "? Quelle est la différence entre le couscous et le tagine ?",
+      "? Quelle est la différence entre … et … ?",
+      "# Je réponds",
+      "> T’choupi est plus drôle que petit ours brun.",
+      "> Le football est moins violent que la boxe.",
+      "> Cache-cache est plus amusant que la marelle.",
+      "> Le couscous est moins délicieux que le tagine.",
+      "> … est plus … que …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- La comparaison",
+      "- Plus que",
+      "- Moins que",
+      "- Aussi que",
+      "- Salma est petite. Rime est petite. (+) Salma est plus petite que Rime.",
+      "- Jamal est gentil. Mouloud est gentil. (=) Jamal est aussi gentil que Mouloud.",
+      "- Les fruits sont délicieux. Le chocolat est délicieux.",
+      "- Zou le zèbre est moins ennuyeux que Petit ours brun.",
+      "- Simo est aussi calme que Zou le zèbre.",
+      "# Lecture",
+      "? Quel est le dessin animé préféré de Sara ?",
+      "> Le dessin animé préféré de Sara est T’choupi.",
+      "? Quel est le dessin animé préféré de Nora ?",
+      "> C’est Naruto.",
+      "? Comment sont les épisodes de Shaun le mouton ?",
+      "> Les épisodes sont courts et ils font rire.",
+      "? Que recherche Nora ?",
+      "> Elle recherche l’action et l’émotion."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM2_S4",
+   "stage": "3",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Mon dessin animé préféré »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Jouer un dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité et compréhension",
+      "3. Français pour les sciences"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activités 2 et 3",
+      "- Page 42"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "> Je réfléchis à ce que je vais dire.",
+      "? Est-ce que tu aimes regarder des dessins animés ?",
+      "? Quel est ton dessin animé préféré ?",
+      "? Quelle est la différence entre [dessin animé] et [dessin animé] ?",
+      "? Quel est ton sport préféré ?",
+      "? Quelle est la différence entre [sport] et [sport] ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Mon dessin animé préféré »",
+      "= Parce que chacun",
+      "? Quel est le dessin animé préféré d’Inès ?",
+      "> Le dessin animé préféré d’Inès est Naruto.",
+      "? Comment sont les personnages de Shaun le mouton ?",
+      "> Les personnages sont plus intéressantes.",
+      "? Pourquoi les enfants n’aiment pas tous les mêmes dessins animés ?",
+      "> Parce que chacun a ses préférences."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM2_S5",
+   "stage": "3",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour exprimer ses préférences et comparer",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour exprimer ses préférences et comparer",
+      "2. Écriture",
+      "- Écrire un texte"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Les mots de la semaine",
+     "m": [
+      "= Drôle | Court | Calme | Écran | Préférer | La différence | Bruyant | Joyeux | Éducatif | Ennuyeux | Long | Adorer"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ce que tu aimes faire, de tes dessins animés préférés et de ton sport préféré.",
+      "> Qu’as-tu fait au signal ? Dis-le.",
+      "> J’arrête ce que je fais.",
+      "> Je pose mon crayon ou mon matériel.",
+      "> J’écoute les explications ou les consignes.",
+      "> J’aime faire … [activité] parce que … [cause].",
+      "> Mon dessin préféré est … [dessin animé].",
+      "> [dessin animé] est plus … que [dessin animé].",
+      "> Mon sport préféré est … [sport].",
+      "> [sport] est moins … que [sport]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Écriture",
+      "? Qu’est-ce que j’aime faire après l’école ?",
+      "? Quel est mon dessin animé préféré ?",
+      "? Quel est ton sport préféré ?",
+      "? Pourquoi le football est ton sport préféré ?",
+      "? Quel est ton dessin animé préféré ?",
+      "- Après l’école, j’aime regarder des dessins animés. Mon dessin animé préféré est Naruto. Naruto est plus drôle que Shaun le mouton. Mon sport préféré est la natation. Elle est moins violente que le karaté.",
+      "- Après l’école, j’aime regarder la télévision. Mon dessin animé préféré est T’choupi. Il est plus amusant que Petit ours brun. Mon sport préféré est la natation. Elle est moins violente que la boxe."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N5-6_P3_SEM2_S6",
+   "stage": "3",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Samir et le fantôme »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire un paragraphe",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Samir et le fantôme"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 19",
+      "# À la maison",
+      "- Lisez l’histoire « La nuit des écrans »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Au signal d’attention, que fais-tu ?",
+      "? Quel est le dessin animé préféré de Maya ?",
+      "? Quel est le dessin animé préféré de Yassine ?",
+      "? Qu’est-ce que j’aime faire après l’école ?",
+      "? Quel est mon sport préféré ?",
+      "? Pourquoi c’est mon sport préféré ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Qu’est-ce que tu aimes faire après l’école ?",
+      "? Qu’est-ce que tu n’aimes pas faire ?",
+      "? Est-ce que tu aimes les jeux vidéo ? Pourquoi ?",
+      "? Quel est ton dessin animé préféré ? Pourquoi ?",
+      "? Quel est ton sport préféré ? Pourquoi ?",
+      "# Je lis, j’écris",
+      "- J’arrête ce que je fais.",
+      "- Je pose mon crayon ou mon matériel.",
+      "- J’écoute les explications ou les consignes."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Est-ce que Samir a fait ses devoirs ?",
+      "> Non, Samir a oublié de faire ses devoirs.",
+      "? Quel est le dessin animé préféré de Samir ?",
+      "> Samir aime les dessins animés éducatifs et drôles.",
+      "? Qui a aidé Samir à faire ses devoirs ?",
+      "> C’est Firasse qui a aidé Samir à faire ses devoirs."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  }
+ ]
+}

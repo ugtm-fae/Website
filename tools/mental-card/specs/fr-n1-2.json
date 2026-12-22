@@ -1,0 +1,3048 @@
+{
+ "subject": "Français",
+ "lang": "fr",
+ "level": "1 et 2",
+ "lessons": [
+  {
+   "src": "NE_FR_N1-2_P2_SEM1_S1",
+   "stage": "2",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : bonjour, au revoir, moi, toi…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 10",
+      "- Page 8",
+      "# À la maison",
+      "- Réviser les mots de vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Bonjour | Au revoir | Moi | Toi | S’appeler | Le nom | Un avion | Un abricot | Une banane | Un chameau | Un autobus | Une moto"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une banane | un avion",
+      "# Des phrases",
+      "- Des moyens de transport",
+      "- Le garçon mange une banane.",
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? C’est quel fruit ?",
+      "? Quelle est la couleur de la moto ?",
+      "? C’est quel animal ?",
+      "? Que boit le chameau ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM1_S2",
+   "stage": "2",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Poser la question : « Comment tu t’appelles ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question : « Comment tu t’appelles ? »",
+      "- Lecture de la lettre : A – a",
+      "- Lecture du graphème o – au – eau",
+      "- Écriture de la lettre : A – a",
+      "- Écriture du graphème o – au – eau",
+      "# Niveau 2"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 13",
+      "- Page 10 : activité 1",
+      "- Page 12 : activité 1",
+      "# À la maison",
+      "- La 1re année : vous allez colorier la lettre a sur vos livrets.",
+      "- La 2e année : vous allez recopier les mots sur vos cahiers."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Comment tu t’appelles ?",
+      "# Lecture",
+      "= a | A"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Comment tu t’appelles ?",
+      "# Lecture",
+      "= a | A | o | au | Eau",
+      "# Écriture",
+      "= moto | jaune | chameau | eau | au"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM1_S3",
+   "stage": "2",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Répondre à la question : « comment tu t’appelles »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Répondre à la question : « comment tu t’appelles »",
+      "- Lecture de la lettre : A – a",
+      "- Lecture de syllabes et de mots",
+      "- Écriture de la lettre : A – a",
+      "- Écriture de mots",
+      "# Niveau 2"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12 : activités 1 et 2",
+      "- Page 13 : activité 3",
+      "- Page 10",
+      "# À la maison",
+      "- La 1re année : vous allez tracer la lettre a sur vos livrets.",
+      "- La 2e année : lisez ces mots et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Comment tu t’appelles ?",
+      "# Je réponds",
+      "> Je m’appelle …",
+      "# Lecture",
+      "= a | A | Lapin | Moto | Lama"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Comment tu t’appelles ?",
+      "# Je réponds",
+      "> Je m’appelle …",
+      "# Lecture",
+      "= a | A | M + o > mo > moto | Ch + au > chau > chaud | T + eau > teau > bateau | M + eau > meau > chameau",
+      "# Écriture",
+      "= moto | bateau | vélo"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM1_S4",
+   "stage": "2",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Comment tu t’appelles ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue reprenant les actes de parole : « comment tu t’appelles ? » « je m’appelle ____ »",
+      "- Le verbe mettre au présent",
+      "- Discrimination auditive du son « a »",
+      "- Lecture et compréhension de mots comprenant les graphèmes o-au-eau",
+      "- Écriture de la lettre a en majuscule",
+      "# Niveau 2"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 13",
+      "- Page 10",
+      "# À la maison",
+      "- La 1re année : écrivez la lettre a majuscule sur vos cahiers.",
+      "- La 2e année : Lisez ces mots et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "# Lecture",
+      "= a | A",
+      "- Une banane – Une moto – Un ananas – Un avion – Une olive – Un abricot – Une école",
+      "# Écriture",
+      "= A"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "# Point de langue",
+      "- Tu t’appelles Salima.",
+      "- Il y a un garçon. Il s’appelle Karim.",
+      "# Lecture",
+      "= a | A | Un cadeau | Un bateau | L’eau | Un chameau | Un autobus | Une moto | Une olive",
+      "# Écriture",
+      "= jaune"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM1_S5",
+   "stage": "2",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se présenter",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Prendre la parole pour se présenter",
+      "- Lecture de la lettre : A – a",
+      "- Lecture et comprendre des phrases",
+      "- Écriture de la lettre « a » en minuscule",
+      "- Écriture de phrases",
+      "# Niveau 2"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12",
+      "- Page 13",
+      "- Page 11",
+      "# À la maison",
+      "- La 1re année : recopiez la lettre sur votre cahier.",
+      "- La 2e année : lisez ces phrases et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je prends la parole",
+      "? Comment tu t’appelles ?",
+      "> Je m’appelle …",
+      "# Lecture",
+      "= a | A | Avion | Banane | Abricot",
+      "# Écriture",
+      "= a"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom et ton prénom.",
+      "> Je m’appelle …",
+      "> Mon prénom est …",
+      "> Mon nom est …",
+      "# Lecture",
+      "= a | A",
+      "- C’est le bateau de Salim.",
+      "- Mariam a un beau cadeau.",
+      "- Sara est dans l’autobus.",
+      "? Est-ce que Lina a un cadeau ?",
+      "? Est-ce que Lina a un chapeau ?",
+      "> Le numéro 2 : Lina a un chapeau.",
+      "# Écriture",
+      "- Je m’appelle Nada.",
+      "- Je m’appelle Salim.",
+      "- Mon prénom est Adam."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM1_S6",
+   "stage": "2",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le livre magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire et écrire des mots",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire « Le livre magique. »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du livre magique.",
+      "- Demandez à un membre de votre famille de vous lire l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Qu’est-ce que c’est ?",
+      "? Que mange le garçon ?",
+      "? C’est quoi ?",
+      "# Je lis, j’écris",
+      "- Sara est dans l’autobus.",
+      "- C’est un gâteau au chocolat."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que dit la maman à son fils ?",
+      "> Elle lui dit « Bonjour ! ».",
+      "> Bonjour !",
+      "? Qu’est-ce qu’il y a dans le cartable ?",
+      "> Un livre rouge.",
+      "? Qui dit « Comment ça va ? » : le garçon ou le livre rouge ?",
+      "> Le garçon dit : « Comment ça va ? ».",
+      "? Que répond le livre rouge ?",
+      "> Le livre rouge répond : « Ça va bien, merci »."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM2_S1",
+   "stage": "2",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : salut !, à bientôt !, habiter, la ville…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 14",
+      "- Page 13",
+      "# À la maison",
+      "- Révisez le vocabulaire sur le livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Salut ! | À bientôt ! | Habiter | La ville | Un immeuble | La campagne | Le village | Un lit | Un livre | Une boîte | Un moineau | Boire | Voir"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une boite | un livre | un village | une ville",
+      "# Des phrases",
+      "- Le livre est sur le lit.",
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? C’est quel animal ?",
+      "? Qu’est-ce qu’il y a dans le tiroir ?",
+      "? Qu’est-ce que la fille est en train de faire ?",
+      "? Qu’est-ce qu’il y a sur le mur ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM2_S2",
+   "stage": "2",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Poser la question : « Tu habites où ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question : « Tu habites où ? »",
+      "- Lire la lettre i – I",
+      "- Tracer des formes",
+      "# Niveau 2",
+      "- Lecture du graphème (oi)",
+      "- Écriture du graphème (oi)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activité 1",
+      "- Page 15 : activité 1",
+      "# À la maison",
+      "- La 1re année : vous allez colorier la lettre i sur vos livrets.",
+      "- La 2e année : vous allez recopier les mots sur vos cahiers."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= i | I"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Tu habites où ?",
+      "# Lecture",
+      "= oi",
+      "# Écriture",
+      "= voiture | étoile | moineau"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM2_S3",
+   "stage": "2",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Répondre à la question « Tu habites où ? » – « J’habite en ville. »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Répondre à la question « Tu habites où ? » – « J’habite en ville. »",
+      "- Lecture de la lettre i – I",
+      "- Traçage de la lettre i – I",
+      "# Niveau 2",
+      "- Lecture de syllabes et de mots (oi)",
+      "- Écriture de mots (oi)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 16 : activités 1 et 2",
+      "- Page 17 : activité 2",
+      "- Page 15",
+      "# À la maison",
+      "- La 1re année : vous allez tracer la lettre i sur vos livrets.",
+      "- La 2e année : lisez ces mots et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= i | I | Image | Immeuble | Abricot | Banane",
+      "# Écriture",
+      "= I"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Tu habites où ?",
+      "# Je réponds",
+      "> J’habite à la campagne.",
+      "> J’habite …",
+      "# Lecture",
+      "= s + oi > soi > soif | v + oi > voi > voiture | r + oi > roi > miroir | t + oi > toi > étoile",
+      "# Écriture",
+      "= étoile | boite",
+      "- J’habite en ville."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM2_S4",
+   "stage": "2",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Tu habites où ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue « Comment tu t’appelles ? » – « Tu habites où ? »",
+      "- Lecture de la lettre i – I (le son [i])",
+      "- Écriture de la lettre I majuscule",
+      "# Niveau 2",
+      "- Point de langue : en, à la, au",
+      "- Lecture et compréhension de mots (oi)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activité 4",
+      "- Page 15",
+      "# À la maison",
+      "- La 1re année : écrivez la lettre I majuscule sur vos cahiers.",
+      "- La 2e année : lisez ces mots et recopiez-les sur vos cahiers."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= i | I | I – i",
+      "# Écriture",
+      "= I"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "? Tu habites où ?",
+      "> Une voiture",
+      "> Un tiroir",
+      "> Une étoile",
+      "> Une poire",
+      "# Point de langue",
+      "- En à la au",
+      "- J’habite en ville.",
+      "- Vous habitez à la campagne.",
+      "- Elles habitent au village.",
+      "- Ma cousine habite à la campagne.",
+      "- Vous habitez en ville.",
+      "- Nous habitons au village.",
+      "# Lecture",
+      "= i | I | Une boite"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM2_S5",
+   "stage": "2",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se présenter et dire où j’habite",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Prendre la parole pour se présenter et dire où j’habite",
+      "- Lecture de la lettre i – I",
+      "- Écriture de la lettre i minuscule",
+      "# Niveau 2",
+      "- Lire et comprendre des phrases",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 16",
+      "- Page 17",
+      "# À la maison",
+      "- La 1re année : recopiez la lettre i sur votre cahier.",
+      "- La 2e année : lisez ces phrases et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= i | I | Abricot | Image",
+      "# Écriture",
+      "= i"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom et ton prénom et dis où tu habites.",
+      "> Je m’appelle …",
+      "> Mon prénom est …",
+      "> Mon nom est …",
+      "> J’habite …",
+      "# Lecture",
+      "- Sara est dans le couloir de l’école.",
+      "- La boite est dans le tiroir.",
+      "- Le moineau est sur le bureau.",
+      "? Est-ce que le chat est sur une boîte ?",
+      "? Est-ce que le chat est dans le tiroir ?",
+      "? Est-ce que le chat est sur le bureau ?",
+      "> Le numéro 2. « Le chat est sur le bureau »",
+      "# Écriture",
+      "- J’habite en ville.",
+      "- Tu habites en ville.",
+      "- Il habite à la campagne.",
+      "- Salma habite au village."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM2_S6",
+   "stage": "2",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le livre magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire (niveaux 1+2)",
+      "- Lire et écrire : les lettres i – I (niveau 1) / des mots avec « oi » (niveau 2)",
+      "- Questions en rafales (niveaux 1+2)",
+      "2. Lecture offerte",
+      "- Histoire : « Le livre magique » (niveaux 1+2)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du livre rouge."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que c’est ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Tu habites où ? En ville ou à la campagne ?",
+      "? C’est où ?",
+      "? Où habite Karim ?",
+      "? C’est quoi ?",
+      "# Je lis, j’écris",
+      "- La boite est dans le tiroir.",
+      "- Le moineau est sur la voiture.",
+      "- Le chameau boit de l’eau."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que fait le garçon ?",
+      "> Le garçon prépare son cartable.",
+      "? Le livre a posé une question au garçon. Laquelle ?",
+      "? Comment tu t’appelles ?",
+      "? Comment s’appelle le garçon ?",
+      "> La garçon s’appelle Amine.",
+      "> Le garçon s’appelle Amine.",
+      "? Comment s’appelle le livre ?",
+      "> Le livre s’appelle Bibo."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM3_S1",
+   "stage": "2",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : une fille, un garçon, 6 ans, une école…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 18",
+      "# À la maison",
+      "- Révisez le vocabulaire sur le livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Une fille | Un garçon | 6 ans | Une école | Une élève | La première année | La deuxième année | Une orange | Une olive | Un ordinateur | Un balcon | Du savon | Un mouton | Un pont"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une orange | un mouton | une école",
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? La fille a quel âge ?",
+      "? Qui est-ce ?",
+      "? Que fait-il ?",
+      "? Qu’est-ce qu’il dessine ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM3_S2",
+   "stage": "2",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Poser la question « Tu es en quelle classe ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question « Tu es en quelle classe ? »",
+      "- Lire la lettre o – O",
+      "- Tracer des formes",
+      "# Niveau 2",
+      "- Lecture des graphèmes on – om",
+      "- Écriture des graphèmes on – om"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 20 : activité 1",
+      "- Page 21",
+      "- Page 22 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Tu es en quelle classe ?",
+      "# Je réponds",
+      "> Je suis en …",
+      "# Lecture",
+      "= o | O"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Tu es en quelle classe ?",
+      "# Je réponds",
+      "> Je suis en troisième année.",
+      "> Je suis en quatrième année.",
+      "> Je suis en …",
+      "# Lecture",
+      "= Une olive | Un balcon | Du savon | Un mouton | Un pont | On om",
+      "# Écriture",
+      "= pont | savon"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM3_S3",
+   "stage": "2",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Répondre à la question « Tu es dans quelle école ? » – « Je suis à… »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Répondre à la question « Tu es dans quelle école ? » – « Je suis à… »",
+      "- Lecture de la lettre o – O",
+      "- Traçage de la lettre o – O",
+      "# Niveau 2",
+      "- Lecture de syllabes et de mots (on – om)",
+      "- Écriture de mots (on – om)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 20 : activités 1 et 2",
+      "- Page 21 : activité 3",
+      "- Page 22 : activité 2",
+      "# À la maison",
+      "- La 1re année : tracez et coloriez la lettre o.",
+      "- La 2e année : lisez ces mots et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Tu es dans quelle école ?",
+      "# Lecture",
+      "= o | O | Olive | Pomme | Orange | Moto"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Tu es dans quelle école ?",
+      "# Je réponds",
+      "> Je suis à l’école AL Massira.",
+      "> Je suis à l’école Hassan II.",
+      "> Je suis à …",
+      "# Lecture",
+      "= olive | on om | v + on > von > savon | t + on > ton > mouton | p + om > pom > pompon",
+      "# Écriture",
+      "= moto | savon | pompe | montre"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM3_S4",
+   "stage": "2",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Tu es dans quelle école ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue « Tu es en quelle classe ? » – « Tu es dans quelle école ? »",
+      "- Lecture de la lettre o – O (le son [o])",
+      "- Écriture de la lettre O majuscule",
+      "# Niveau 2",
+      "- Point de langue : le verbe être au présent",
+      "- Lecture et compréhension de mots (on – om)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 21",
+      "- Page 22 : activité 4",
+      "- Page 20",
+      "# À la maison",
+      "- La 1re année : écrivez la lettre O majuscule sur vos cahiers.",
+      "- La 2e année : lisez ces mots et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je joue le dialogue",
+      "? Tu es en quelle classe ?",
+      "> Je suis en …",
+      "? Tu es dans quelle école ?",
+      "# Lecture",
+      "= o | O"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "? Tu habites où ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "# Point de langue",
+      "- Le verbe être au présent",
+      "- Je suis à l’école Hassan II.",
+      "- Nous sommes en deuxième année.",
+      "# Lecture",
+      "= o | O | Un ongle | Un mouton | Un pont | Une montre | Un poisson | Du savon | Une pompe | Un balcon",
+      "# Écriture",
+      "= o"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM3_S5",
+   "stage": "2",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se présenter",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Prendre la parole pour se présenter",
+      "- Lecture de la lettre o – O",
+      "- Écriture de la lettre o minuscule",
+      "# Niveau 2",
+      "- Lire et comprendre des phrases",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 20",
+      "- Page 21",
+      "- Page 22",
+      "# À la maison",
+      "- La 1re année : recopiez la lettre o sur votre cahier.",
+      "- La 2e année : lisez ces phrases et recopiez-les sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je prends la parole",
+      "? Tu es en quelle classe ?",
+      "> Je suis en …",
+      "? Tu es dans quelle école ?",
+      "# Lecture",
+      "= o | O | O – o | Orange | Abricot | Ordinateur"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom et ton prénom, où tu habites, ta classe et ton école.",
+      "> Je m’appelle …",
+      "> J’habite …",
+      "> Je suis en … année à l’école …",
+      "# Point de langue",
+      "- Nous sommes en deuxième année.",
+      "# Lecture",
+      "- Le poisson est dans l’eau.",
+      "- Salim a une jolie montre.",
+      "- C’est la pompe de Nada.",
+      "? Est-ce que le poisson est dans le pont ?",
+      "? Est-ce que le poisson est dans le balcon ?",
+      "? Est-ce que le poisson est dans l’eau ?",
+      "> Le numéro 3. « Le poisson est dans l’eau »",
+      "# Écriture",
+      "- Vous êtes en deuxième année.",
+      "- Nous sommes à l’école Ibn Sina.",
+      "- Vous êtes à l’école Dakhla."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM3_S6",
+   "stage": "2",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le livre magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire (niveaux 1+2)",
+      "- Lire et écrire : la lettre o – O (niveau 1) / des mots avec « on – om » (niveau 2)",
+      "- Questions en rafales (niveaux 1+2)",
+      "2. Lecture offerte",
+      "- Histoire : « Le livre magique » (niveaux 1+2)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du livre rouge."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que c’est ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu habites où ? En ville ou à la campagne ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Nada est en quelle classe ?",
+      "? C’est quoi ?",
+      "# Je lis, j’écris",
+      "- L’image qui manque est : une fille.",
+      "- Le chameau boit de l’eau.",
+      "- Le poisson est dans l’eau.",
+      "- La pompe est dans le balcon."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Qu’attend Amine ?",
+      "> Amine attend le bus.",
+      "? Que demande Bibo à Amine ?",
+      "? Bibo demande : Tu as quel âge ?",
+      "? Que répond Amine à Bibo ?",
+      "> Amine répond : j’ai six ans.",
+      "? Quel âge a Bibo ?",
+      "> Bibo a six ans aussi."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM4_S1",
+   "stage": "2",
+   "week": "4",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : une classe, la 1re année, la 2e année, une usine…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22",
+      "- Page 23",
+      "# À la maison",
+      "- Révisez le vocabulaire sur le livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Une classe | La 1re année | La 2e année | Une usine | Un uniforme | Une jupe | La lune | Un jus | Le bus | Un pied | Le vélo | Le taxi | Un tambour | Un serpent | Un panda"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une jupe | un uniforme",
+      "# Je décris la scène",
+      "? Comment s’appelle la fille ?",
+      "? Nada est en quelle classe ?",
+      "? Que porte Nada ?",
+      "? Comment s’appelle le garçon ?",
+      "? Jalal est en quelle classe ?",
+      "? Qu’est-ce qu’il y a dans le pull de Jalal ?",
+      "? Où habite Karim ?",
+      "? Comment Karim va à l’école ?",
+      "? Où habite Salim ?",
+      "? Comment Salim va à l’école ?",
+      "? Où habite Fatima ?",
+      "? Comment Fatima va à l’école ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM4_S2",
+   "stage": "2",
+   "week": "4",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Poser la question « Comment tu vas à l’école ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question « Comment tu vas à l’école ? »",
+      "- Lire la lettre u – U",
+      "- Tracer des formes",
+      "# Niveau 2",
+      "- Lire les graphèmes an – en – am – em",
+      "- Écrire les graphèmes an – en – am – em"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 25 : activité 1",
+      "- Page 27 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= u | U",
+      "# Écriture",
+      "= U"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Comment tu vas à l’école ?",
+      "# Lecture",
+      "= an en | am em",
+      "# Écriture",
+      "= panda | serpent | tambour"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM4_S3",
+   "stage": "2",
+   "week": "4",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Répondre à la question « Comment tu vas à l’école ? » – « Je vais à l’école… »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Répondre à la question « Comment tu vas à l’école ? » – « Je vais à l’école… »",
+      "- Lire la lettre u – U",
+      "- Tracer la lettre u – U",
+      "# Niveau 2",
+      "- Lecture de syllabes et de mots",
+      "- Écriture de mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 24 : activités 1 et 2",
+      "- Page 25 : activités 2 et 3",
+      "- Page 27 : activité 2",
+      "# À la maison",
+      "- La 1re année trace et colorie la lettre u, la 2e année lit ces mots et les recopie."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= u | U | Usine | Lune | Jupe",
+      "# Écriture",
+      "= U"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Comment tu vas à l’école ?",
+      "# Lecture",
+      "= ami | an | en | am | em | m + an > man > maman | d + en > den > dentiste | t + am > tam > tambour | t + em > tem > tempête",
+      "# Écriture",
+      "= tambour | serpent",
+      "- Dent.",
+      "- Manteau."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM4_S4",
+   "stage": "2",
+   "week": "4",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Comment tu vas à l’école ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "- Lecture de la lettre u – U",
+      "- Lecture",
+      "- Écriture de la lettre U majuscule",
+      "# Niveau 2",
+      "- Le verbe « aller » au présent",
+      "- Point de langue",
+      "- Lecture et compréhension de mots (an – en – am – em)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 4",
+      "- Page 25",
+      "# À la maison",
+      "- La 1re année écrit la lettre U majuscule sur le cahier, la 2e année lit ces mots et les recopie."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= u | U",
+      "# Écriture",
+      "= u"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "? Tu habites où ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Comment tu vas à l’école ?",
+      "> Une dent",
+      "> Une jambe",
+      "# Point de langue",
+      "- Le verbe aller au présent",
+      "- Ils vont à la maison en bus.",
+      "# Lecture",
+      "= u | U | Un gant | Une tante | Un enfant | Le vent | Le jambon | Une tempête | Un exemple | Ensemble"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM4_S5",
+   "stage": "2",
+   "week": "4",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se présenter et dire comment je vais à l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Prendre la parole pour se présenter et dire comment je vais à l’école",
+      "- Lire la lettre u",
+      "- Lecture – N1 : lettre u",
+      "- Écrire la lettre u minuscule",
+      "- Écriture – N1 : lettre u",
+      "# Niveau 2",
+      "- Phrases",
+      "- Lire et comprendre des phrases",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 24",
+      "- Page 25",
+      "- Page 26",
+      "- Page 27",
+      "# À la maison",
+      "- La 1re année recopie la lettre u sur le cahier, la 2e année lit ces phrases et les recopie."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Lecture",
+      "= u | U | Usine | Jupe",
+      "# Écriture",
+      "= u"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom, où tu habites, ta classe, le nom de ton école et comment tu vas à l’école.",
+      "# Lecture",
+      "= u | U",
+      "- L’enfant a beaucoup de bonbons.",
+      "- Le panda dort sous la tente.",
+      "- Elle a mal à la jambe.",
+      "? Est-ce que le chat est sur la table ?",
+      "? Est-ce que le chat est sous la table ?",
+      "? Est-ce que le chat est derrière la table ?",
+      "> Le numéro 2. « Le chat est sous la table »",
+      "# Écriture",
+      "= en bus | à l’école"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM4_S6",
+   "stage": "2",
+   "week": "4",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Niveaux 1+2 : Histoire du livre magique (épisode 4) »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Niveaux 1+2 : Vocabulaire de la semaine 4 et questions en rafales",
+      "- Niveau 1 : Lire et écrire la lettre u – U",
+      "- Niveau 2 : Lire et écrire des mots « an – en – am – em »",
+      "2. Lecture offerte",
+      "- Niveaux 1+2 : Histoire du livre magique (épisode 4)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du livre magique.",
+      "- Demandez à un membre de votre famille de vous lire l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que c’est ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu habites où ? En ville ou à la campagne ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Comment tu vas à l’école ?",
+      "? Sami est dans quelle école ?",
+      "? Comment Kamal va à l’école ?",
+      "? Tu as quel âge ?",
+      "? C’est quoi ?",
+      "? Est-ce que c’est un pantalon ?",
+      "? Est-ce que c’est une pomme ?",
+      "# Je lis, j’écris",
+      "- Le vent siffle fort.",
+      "- Sami joue du tambour.",
+      "- Nous chantons de jolies chansons."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Où vont Amine et Bibo ce matin ?",
+      "> Amine et Bibo vont à l’école ce matin.",
+      "? Amine est en quelle classe ?",
+      "> Amine est en première année.",
+      "? Bibo demande à Amine : « Tu es dans quelle école ? » Que répond Amine ?",
+      "> Bibo demande à Amine : « Tu es dans quelle école ? »",
+      "? Que répond Amine ?",
+      "> Amine répond : « Je suis à l’école Al Massira. »",
+      "? Que chantent Amine et Bibo ?",
+      "> Amine et Bibo chantent :",
+      "> « On est dans la même école ! »"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM5_S1",
+   "stage": "2",
+   "week": "5",
+   "session": "1",
+   "lab": "Séance 1 · Révision de la période",
+   "title": "Révision du vocabulaire de la période",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Niveau 1 : Décrire la scène",
+      "- Niveau 2 : Faire des phrases avec des mots de vocabulaire",
+      "- Niveaux 1+2 : Activités de vocabulaire sur livret, à l’oral en binôme",
+      "- Niveaux 1+2 : Rappel des mots de vocabulaire de la période 2 et jeux de vocabulaire",
+      "- N1 : Décrire la scène / N2 : Faire des phrases",
+      "- Livret en binôme (1+2)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 26",
+      "- Page 28"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= Bonjour | Au revoir | Moi | Toi | Un avion | Un abricot | Une banane | S’appeler | Le nom | Un chameau | Un autobus | Une moto | Un immeuble | Un lit | Un livre | Habiter | La ville | La campagne | Le village | Une boîte | Un moineau | Boire | Voir | Une fille | Un garçon | 6 ans | Une orange | Une olive | Un ordinateur | Une école | Une élève | La première année | La deuxième année | Un balcon | Du savon | Un mouton | Un pont | Une classe | La 1re année | La 2e année | Une usine | Un uniforme | Une jupe | La lune | Un jus | Le bus | Un pied | Le vélo | Le taxi | Un tambour | Un serpent | Un panda | Ami | Une étoile | Jaune"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je fais des phrases",
+     "m": [
+      "- À bientôt !",
+      "- Mon ami va à l’école en bus.",
+      "- J’habite à la campagne.",
+      "- L’élève est en deuxième année.",
+      "- Je vois une étoile jaune."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM5_S2",
+   "stage": "2",
+   "week": "5",
+   "session": "2",
+   "lab": "Séance 2 · Révision de la période",
+   "title": "Questions en rafales et prise de parole",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Niveaux 1+2 : Prise de parole – se présenter (une seule situation pour les deux niveaux)",
+      "- Niveaux 1+2 : Questions en rafales, puis questions en binôme sur le livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27",
+      "- Page 29"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Questions en rafales",
+     "m": [
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton nom ?",
+      "? Quel est ton prénom ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Tu habites où ?",
+      "? Comment tu vas à l’école ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi en disant ton nom, ton âge, où tu habites, ta classe, le nom de ton école et comment tu vas à l’école."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM5_S3",
+   "stage": "2",
+   "week": "5",
+   "session": "3",
+   "lab": "Séance 3 · Révision de la période",
+   "title": "Révision de la lecture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Niveau 2 : Graphèmes, syllabes, mots, puis lecture et compréhension de phrases",
+      "- Niveau 1 : Travail sur le livret (page 28), en binôme",
+      "- Niveau 1 : Lecture des lettres a – i – o – u",
+      "- Niveau 2 : Travail en autonomie (tableau latéral ou photofiche)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 28 : activités 1 et 2",
+      "- Page 30 : activités 3 et 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je lis",
+     "m": [
+      "= lune | ami | fille | Orange | Ananas | école | Immeuble | classe | banane | abricot | Usine | sucre | U | a | o | i | om | an | oi | on | en | au | am | em | meau | len | con | tam | deau | son",
+      "- Un tambour est dans le salon.",
+      "- Lina porte un pantalon jaune.",
+      "- L’enfant boit de l’eau froide.",
+      "- Le petit moineau est sur le balcon.",
+      "- Le bateau est sous le pont.",
+      "- Sami prend un morceau de gâteau."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je comprends",
+     "m": [
+      "? Est-ce que le panda porte une montre ?",
+      "? Est-ce que le panda est dans une voiture ?",
+      "? Est-ce que le panda est sur un bateau ?",
+      "? Est-ce que Majd dessine un tambour ?",
+      "? Est-ce que Majd dessine une étoile ?",
+      "? Est-ce que Majd dessine un gâteau ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM5_S4",
+   "stage": "2",
+   "week": "5",
+   "session": "4",
+   "lab": "Séance 4 · Révision de la période",
+   "title": "Points de langue et écriture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Niveau 1 : Dictée de lettres sur le livret",
+      "- Niveau 2 : Phrases en désordre (seuls), puis le mot qui manque et la correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 29 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Points de langue",
+     "m": [
+      "- Il habite à la campagne.",
+      "- Lina va à l’école à vélo.",
+      "- Imane habite au village.",
+      "- Tu es en première année.",
+      "- Elle s’appelle Karima.",
+      "- Le mouton est dans le champ.",
+      "- Elle boit de l’eau.",
+      "- La fille a une jolie montre.",
+      "- Le panda porte un chapeau."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= Bonjour | Au revoir | Moi | Toi | Un avion | Un abricot | Une banane | S’appeler | Le nom | Un chameau | Un autobus | Une moto | Un immeuble | Un lit | Un livre | Habiter | La ville | La campagne | Le village | Une boîte | Un moineau | Boire | Voir | Une fille"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM6_S4",
+   "stage": "2",
+   "week": "6",
+   "session": "4",
+   "lab": "Séance 4 · Activité créative",
+   "title": "La lettre « a » / Les feuilles dorées de l’arbre magique",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Les amis de la lettre a, puis la carte d’identité et le défi de Bibo",
+      "- Présenter sa carte à son voisin",
+      "# Niveau 2",
+      "- Écrire au moins 3 mots avec le son du groupe et une phrase simple",
+      "- Expliquer le choix d’un mot"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Pendant ce temps",
+     "m": [
+      "# Niveau 2 seul",
+      "- Lire les mots du tableau et travailler seuls sur le cahier",
+      "# Niveau 1 seul",
+      "- Faire sa carte de la lettre a, puis dessiner le plus d’amis de la lettre a"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Ma carte",
+      "- J’écris la lettre a de plusieurs façons : grande, petite, en couleurs.",
+      "- Je dessine le plus d’amis possible de la lettre a.",
+      "- Je transforme la lettre a en une créature ou un objet.",
+      "# On entend a",
+      "= lapin | lama",
+      "# L’intrus",
+      "= moto",
+      "- Dans « moto », on n’entend pas a.",
+      "# Je présente ma carte",
+      "> « A comme lapin ! »",
+      "> « A comme avion ! »"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Les sons",
+      "- « o » : o – au – eau",
+      "- « oi » : oi",
+      "- « on » : on – om",
+      "- « an » : an – en – am – em",
+      "# Je travaille",
+      "1. J’écoute et je dis le son.",
+      "2. Je dis le mot : est-ce que j’entends le son ?",
+      "3. J’écris le mot et j’entoure le son.",
+      "4. J’écris une phrase avec une majuscule et un point.",
+      "# Pour présenter",
+      "> « Nous avons trouvé … mots : … »",
+      "> « Nous avons choisi … parce que … »"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM6_S5",
+   "stage": "2",
+   "week": "6",
+   "session": "5",
+   "lab": "Séance 5 · Activité créative",
+   "title": "La lettre « i » / Le nouvel élève de la classe",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Les amis de la lettre i, puis la carte d’identité et le défi de Bibo",
+      "- Présenter sa carte à son voisin",
+      "# Niveau 2",
+      "- Inventer un personnage et écrire au moins 3 phrases pour le présenter",
+      "- Jouer le personnage et répondre aux questions de la classe"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Pendant ce temps",
+     "m": [
+      "# Niveau 2 seul",
+      "- Répondre aux questions par une phrase pour se présenter",
+      "# Niveau 1 seul",
+      "- Faire sa carte de la lettre i, puis dessiner le plus d’amis de la lettre i"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Ma carte",
+      "- J’écris la lettre i de plusieurs façons : grande, petite, en couleurs.",
+      "- Je dessine le plus d’amis possible de la lettre i.",
+      "- Je transforme la lettre i en une créature ou un objet.",
+      "# On entend i",
+      "= image | lit",
+      "# L’intrus",
+      "= banane",
+      "- Dans « banane », on n’entend pas i.",
+      "# Je présente ma carte",
+      "> « I comme image ! »",
+      "> « I comme lit ! »"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "- Un nouvel élève arrive dans la classe de Majd et Nada. Il est timide et ne sait pas se présenter.",
+      "- Chaque groupe invente qui il est et écrit sa présentation.",
+      "# Je présente le personnage",
+      "> Bonjour, je m’appelle …",
+      "> J’habite …",
+      "> Je suis en … année.",
+      "> Je suis à l’école …",
+      "> Je vais à l’école …",
+      "# Comment ?",
+      "= en bus | en taxi | en moto | à pied | à vélo"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P2_SEM6_S6",
+   "stage": "2",
+   "week": "6",
+   "session": "6",
+   "lab": "Séance 6 · Activité créative",
+   "title": "La lettre « o » / Les chemins de l’arbre magique",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Les amis de la lettre o, puis la carte d’identité et le défi de Bibo",
+      "- Présenter sa carte à son voisin",
+      "# Niveau 2",
+      "- Inventer la suite de l’histoire et écrire des phrases avec le verbe aller",
+      "- Raconter la suite inventée et justifier ses choix"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Pendant ce temps",
+     "m": [
+      "# Niveau 2 seul",
+      "- Recopier les phrases et compléter avec vais, vas, va, allons",
+      "# Niveau 1 seul",
+      "- Faire sa carte de la lettre o, puis dessiner le plus d’amis de la lettre o"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Ma carte",
+      "- J’écris la lettre o de plusieurs façons : grande, petite, en couleurs.",
+      "- Je dessine le plus d’amis possible de la lettre o.",
+      "- Je transforme la lettre o en une créature ou un objet.",
+      "# On entend o",
+      "= olive | orange",
+      "# L’intrus",
+      "= lit",
+      "- Dans « lit », on n’entend pas o.",
+      "# Je présente ma carte",
+      "> « O comme orange ! »",
+      "> « O comme moto ! »"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Le verbe aller",
+      "= je vais | tu vas | il va | elle va | nous allons | vous allez | ils vont | elles vont",
+      "# En ou à ?",
+      "= en bus | en taxi | en moto | à pied | à vélo",
+      "# Ma phrase",
+      "- Qui + aller + à l’école + comment ?",
+      "> Sara va à l’école à pied.",
+      "1. Je choisis qui va à l’école.",
+      "2. J’écris le verbe aller avec la bonne personne.",
+      "3. J’ajoute comment (en ou à).",
+      "4. J’ajoute ce qu’il voit sur le chemin."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM1_S1",
+   "stage": "3",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : une table, une chaise, un tableau, une porte…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. N1 + N2 : Présentation du vocabulaire",
+      "2. N1 : Décrire la scène / N2 : Décrire la scène",
+      "3. N1 + N2 : Activités sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 34",
+      "# À la maison",
+      "- Révisez le vocabulaire sur le livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Une table | Une chaise | Un tableau | Une porte | Un élève | Une règle | La cour | Le couloir | La cantine | Une classe | Le blé | Une glace | Une plume | Une flûte"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une table | un couloir | un tableau",
+      "# Je décris la scène",
+      "? Qu’est-ce qu’il y a dans la classe ?",
+      "? C’est qui ?",
+      "? Qu’est-ce que c’est ?",
+      "? Où se trouvent Dina et Rami ?",
+      "? Que mange Dina ?",
+      "? Que fait Rami ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM1_S2",
+   "stage": "3",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Dialogue : « Qu’est-ce que c’est ? » / « Où sont les élèves ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question « Qu’est-ce que c’est ? »",
+      "- Lire la lettre e – E",
+      "- Tracer des formes",
+      "# Niveau 2",
+      "- Écrire des mots avec bl – cl – fl – gl – pl",
+      "- Poser la question « Où sont les élèves ? »",
+      "- Lire les graphèmes bl – cl – fl – gl – pl"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 37",
+      "- Page 36 : activité 1",
+      "- Page 38 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que c’est ?",
+      "# Lecture",
+      "= e | E"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Où sont les élèves ?",
+      "? Où est la maitresse ?",
+      "# Lecture",
+      "= Un tableau | Une classe | Une glace | Une plume | bl | cl | fl | gl | pl",
+      "# Écriture",
+      "= plume | glace | classe"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM1_S3",
+   "stage": "3",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Dialogue : « Qu’est-ce que c’est ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Répondre à la question « Qu’est-ce que c’est ? »",
+      "- Lire la lettre e – E",
+      "- Tracer la lettre e – E",
+      "# Niveau 2",
+      "- Écrire des mots avec bl – fl – pl",
+      "- Répondre aux questions « Où sont les élèves ? » « Où est la maîtresse ? »",
+      "- Lire des syllabes et des mots avec bl – cl – fl – gl – pl"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 36 : activités 1 et 2",
+      "- Page 37 : activité 3",
+      "- Page 38 : activité 2",
+      "# À la maison",
+      "- La 1re année trace et colorie la lettre e ; la 2e année lit les mots et les recopie sur le cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que c’est ?",
+      "# Je réponds",
+      "> C’est un tableau.",
+      "> C’est un bureau.",
+      "> C’est une chaise.",
+      "> C’est une table.",
+      "> C’est un …",
+      "# Lecture",
+      "= e | E | Cerise | École | Règle"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Où … ?",
+      "# Je réponds",
+      "> Les élèves sont dans la cour.",
+      "> La maitresse est dans le couloir.",
+      "> Les élèves sont dans la cantine.",
+      "> La maitresse est dans la classe.",
+      "# Lecture",
+      "= bl | cl | fl | gl | pl | pl + u > plu > plume | gl + i > gli > glisse | fl + è > flè > flèche | bl + eau > bleau > tableau",
+      "# Écriture",
+      "= flûte | plume",
+      "- Plante."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM1_S4",
+   "stage": "3",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Qu’est-ce que c’est ? » / Dialogue : « Où est la maitresse ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue « Comment ça va ? – Qu’est-ce que c’est ? »",
+      "- Distinguer les sons e / é",
+      "- Écrire la lettre E majuscule",
+      "# Niveau 2",
+      "- Dialogue « Tu es en quelle classe ? – Où sont les élèves ? »",
+      "- Utiliser « il » ou « elle »",
+      "- Lire et comprendre des mots avec bl – cl – fl – gl – pl"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 37",
+      "- Page 38 : activité 4",
+      "- Page 36 : activité 4",
+      "# À la maison",
+      "- La 2e année lit les mots et les recopie sur le cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Qu’est-ce que c’est ?",
+      "# Lecture",
+      "= E"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "? Tu es en quelle classe ?",
+      "? Où sont les élèves ?",
+      "? Où est la maitresse ?",
+      "# Point de langue",
+      "- Il ou elle",
+      "- Il est dans la classe.",
+      "- Elle est dans la maison.",
+      "# Lecture",
+      "= Une classe | Une glace | Une flèche | Blanc | Une plume | La flûte | Un tableau"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM1_S5",
+   "stage": "3",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prise de parole, niveaux 1 et 2",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Se présenter et nommer un objet de la classe",
+      "- Écrire la lettre e minuscule et é",
+      "- Lire e, é, è, ê",
+      "# Niveau 2",
+      "- Se présenter et dire où sont les élèves, la maîtresse",
+      "- Dictée et phrases en désordre",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 36",
+      "- Page 37",
+      "- Page 38",
+      "# À la maison",
+      "- La 1re année recopie la lettre e sur le cahier ; la 2e année lit les phrases et les recopie."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi, puis désigne un objet de la classe et présente-le.",
+      "> Salut !",
+      "> Je m’appelle …",
+      "> J’ai …",
+      "> Je suis dans l’école …",
+      "> C’est un …",
+      "# Lecture",
+      "= e | Cheval | École | Fête | Règle"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom, ta classe et ton école, puis indique où se trouvent les élèves et où se trouve la maîtresse ou le maître.",
+      "> Bonjour,",
+      "> Je m’appelle …",
+      "> Je suis en … à l’école …",
+      "> Les élèves sont …",
+      "# Lecture",
+      "- La plume flotte sur l’eau.",
+      "- Le sac de blé est très lourd.",
+      "? Est-ce que Salma a une glace ?",
+      "? Est-ce que Salma a une plume ?",
+      "? Est-ce que Salma a une flûte ?",
+      "# Écriture",
+      "- Le plafond de la classe est blanc.",
+      "- Sami est dans la cour.",
+      "- Elle est dans la cour.",
+      "- Il est dans la cour.",
+      "- Nous sommes dans le couloir."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM1_S6",
+   "stage": "3",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Nora et le robot »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire : jeux communs (N1 + N2)",
+      "- N1 : lettre e – E / N2 : mots et phrases (en alternance)",
+      "- Questions en rafales (N1 + N2)",
+      "2. Lecture offerte",
+      "- Histoire de Nora et le robot (N1 + N2)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- La 1re année fait un dessin sur l’histoire de Nora et le robot ; la 2e année recopie les mots : la cour, le couloir, la cantine, une classe."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que c’est ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Où sont les élèves ?",
+      "? Où est la maîtresse ?",
+      "# Je lis, j’écris",
+      "- Salma est dans la cour.",
+      "- L’enfant mange une glace.",
+      "- Il joue de la flûte.",
+      "- Nous sommes dans la cantine."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Comment s’appelle cette fille ?",
+      "> Elle s’appelle Nora.",
+      "? Que demande Nora au robot ?",
+      "? Nora demande au robot : qu’est-ce que c’est ?",
+      "? Elle demande : qu’est-ce que c’est ?",
+      "? Que répond le robot ?",
+      "> Le robot dit : « c’est une règle. ».",
+      "? Nora est-elle contente de la réponse du robot ?",
+      "> Non, elle n’est pas contente de la réponse du robot."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM2_S1",
+   "stage": "3",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : un cartable, un livre, un cahier, une gomme…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. N1 + N2 : Présentation du vocabulaire",
+      "2. N1 : Décrire la scène / N2 : Décrire la scène",
+      "3. N1 + N2 : Activités sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38",
+      "- Page 39",
+      "# À la maison",
+      "- Révisez le vocabulaire sur le livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Un cartable | Un livre | Un cahier | Une gomme | Une maman | Une moto | Dessiner | Lire | Écrire | Le drapeau | Gris | Des frites"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une gomme | le drapeau | un cartable",
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? Qu’est-ce que c’est ?",
+      "? Qu’est-ce qu’il y a dans son cartable ?",
+      "? Où sont les trois élèves ?",
+      "? Que fait Lina ?",
+      "? Que fait Amine ?",
+      "? Qu’est-ce que Sami aime dessiner ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM2_S2",
+   "stage": "3",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Dialogue : « Qu’est-ce qu’il y a dans ton cartable ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question « Qu’est-ce qu’il y a dans ton cartable ? »",
+      "- Lire la lettre m – M",
+      "- Tracer la lettre m – M",
+      "# Niveau 2",
+      "- Écrire des mots avec br – cr – fr – gr – pr – dr – tr",
+      "- Poser la question « Qu’est-ce que tu fais à l’école ? »",
+      "- Lire les graphèmes br – cr – fr – gr – pr – dr – tr"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 41 : activité 1",
+      "- Page 43 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce qu’il y a dans … ?",
+      "# Lecture",
+      "= m | M",
+      "# Écriture",
+      "= M"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu fais … ?",
+      "# Lecture",
+      "= br | cr | fr | gr | pr | dr | tr",
+      "# Écriture",
+      "= frites | drapeau"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM2_S3",
+   "stage": "3",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Dialogue : « Qu’est-ce qu’il y a dans ton cartable ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Répondre à la question « Qu’est-ce qu’il y a dans ton cartable ? »",
+      "- Lire la lettre m – M",
+      "- Tracer la lettre m – M",
+      "# Niveau 2",
+      "- Écrire des mots avec br – cr – fr – gr – pr – dr – tr",
+      "- Répondre à la question « Qu’est-ce que tu fais à l’école ? »",
+      "- Lire des syllabes et des mots avec br – cr – fr – gr – pr – dr – tr"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 40 : activités 1 et 2",
+      "- Page 41 : activités 2 et 3",
+      "- Page 43 : activité 2",
+      "# À la maison",
+      "- La 1re année trace et colorie la lettre m ; la 2e année lit les mots et les recopie sur le cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce qu’il y a dans … ?",
+      "# Je réponds",
+      "> Dans mon cartable, il y a un livre et une trousse.",
+      "> Dans ma trousse, il y a un stylo et une gomme.",
+      "> Dans … il y a … et …",
+      "# Lecture",
+      "= m | M | Maman | Moto | Cartable",
+      "# Écriture",
+      "= M"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu fais à … ?",
+      "# Je réponds",
+      "> À l’école, je dessine.",
+      "> À l’école, je lis des histoires.",
+      "> À …, je …",
+      "> Drôle",
+      "# Lecture",
+      "= br | cr | fr | gr | pr | dr | tr | tr + ou > trou > trousse | gr + i > gri > gris | fr + o > fro > fromage | dr + a > dra > drapeau",
+      "# Écriture",
+      "= drapeau | bras"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM2_S4",
+   "stage": "3",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue, niveaux 1 et 2",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue « Comment ça va ? – Qu’est-ce qu’il y a dans ton cartable ? »",
+      "- Écrire des syllabes avec la lettre m",
+      "- Lire des syllabes avec la lettre m",
+      "# Niveau 2",
+      "- Dialogue « Tu es dans quelle école ? – Qu’est-ce que tu fais à l’école ? »",
+      "- Les verbes du 1er groupe au présent",
+      "- Lire et comprendre des mots avec br – cr – fr – gr – pr – dr – tr"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 41 : activités 3 et 4",
+      "- Page 43 : activité 4",
+      "# À la maison",
+      "- La 2e année lit les mots et les recopie sur le cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Qu’est-ce qu’il y a dans ton cartable ?",
+      "? Qu’est-ce qu’il y a dans ta trousse ?",
+      "# Lecture",
+      "= m | M | M + a > ma | M + i > mi | M + o > mo | M + u > mu | M + e > me",
+      "# Écriture",
+      "= M"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce que tu fais à l’école ?",
+      "# Point de langue",
+      "- Les verbes du 1er groupe au présent",
+      "- Tu dessines un chat.",
+      "- Ils jouent dans le parc.",
+      "# Lecture",
+      "= Tricot | Prune | Un drapeau",
+      "# Écriture",
+      "= frites | drapeau"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM2_S5",
+   "stage": "3",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prise de parole, niveaux 1 et 2",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Se présenter et dire ce qu’il y a dans son cartable",
+      "- Écrire des mots avec la lettre m",
+      "- Lire des mots avec la lettre m",
+      "# Niveau 2",
+      "- Se présenter et dire ce qu’on fait à l’école",
+      "- Dictée et phrases en désordre",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 40",
+      "- Page 42",
+      "- Page 43",
+      "# À la maison",
+      "- La 1re année recopie les mots de l’activité 5, page 41 ; la 2e année lit les phrases et les recopie."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi, puis dis ce qu’il y a dans ton cartable et ta trousse.",
+      "> Je m’appelle … J’ai …",
+      "> Je suis en … année.",
+      "> Je suis à l’école …",
+      "> Dans mon cartable, il y a … et …",
+      "> Dans ma trousse, il y a … et …",
+      "# Lecture",
+      "= m | M | Mémé | Mima | Mamie | Mémo"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom, ta classe et ton école. Puis, parle de ce que tu fais à l’école.",
+      "> Bonjour,",
+      "> Je m’appelle …",
+      "> Je suis en …",
+      "> Je suis à l’école …",
+      "> À l’école, je …",
+      "# Lecture",
+      "- Il porte une cravate.",
+      "- Notre drapeau est très beau.",
+      "- Titrit va chez ses grands-parents.",
+      "? Est-ce que Salma dessine un drapeau ?",
+      "? Est-ce que Salma porte un tricot gris ?",
+      "? Est-ce que Salma dessine une orange ?",
+      "# Écriture",
+      "- Il dessine un tricot.",
+      "- Je dessine une prune.",
+      "- Elle dessine des fleurs.",
+      "- Tu regardes la télé."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM2_S6",
+   "stage": "3",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Nora la petite maîtresse et le robot »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire : jeux communs (N1 + N2)",
+      "- N1 : lettre m – M / N2 : br – cr – fr – gr – pr – dr – tr (en alternance)",
+      "- Questions en rafales (N1 + N2)",
+      "2. Lecture offerte",
+      "- Histoire de Nora la petite maîtresse et le robot (N1 + N2)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Les mots de la semaine",
+     "m": [
+      "= Un cartable | Un livre | Un cahier | Une gomme | Une maman | Une moto | Dessiner | Lire | Écrire | Le drapeau | Gris | Des frites"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que c’est ?",
+      "? Comment ça va ?",
+      "? Tu as quel âge ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce qu’il y a dans ton cartable ?",
+      "? Qu’est-ce que tu fais à l’école ?",
+      "# Je lis, j’écris",
+      "- Il y a des broderies sur le drap.",
+      "- Vous jouez dans la cour."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Qui va jouer avec Nora et le robot ?",
+      "> La maman va jouer avec Nora et le robot.",
+      "? Qu’est-ce qu’il y a dans ton cartable ?",
+      "? Qu’est-ce qu’il y a dans le cartable de la maman ?",
+      "> Il y a une trousse, une tomate pour la salade et un livre magique.",
+      "? Que dit Nora à sa maman ?",
+      "> Elle dit : « Maman, il n y a pas de tomates dans un cartable »"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM3_S1",
+   "stage": "3",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : un crayon, des ciseaux, une colle, un stylo…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. N1 + N2 : Présentation du vocabulaire",
+      "2. N1 : Décrire la scène / N2 : Décrire la scène",
+      "3. N1 + N2 : Activités sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 42",
+      "- Page 44"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Un crayon | Des ciseaux | Une colle | Un stylo | Un lapin | Un loup | La lecture | L’écriture | Le dessin | Le boulanger | Le nez | Un bonnet"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= un crayon | la lecture | une colle",
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? Est-ce que c’est un stylo ?",
+      "? Qu’est-ce qu’il y a sur la table ?",
+      "? Est-ce que c’est une gomme ?",
+      "? Que fait Akram ?",
+      "? Que fait Sara ?",
+      "? Est-ce que Kamal est en train de lire ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM3_S2",
+   "stage": "3",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Dialogue : « Est-ce que c’est ton crayon ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Poser la question « Est-ce que c’est ton crayon ? »",
+      "- Lire la lettre l – L",
+      "- Tracer la lettre l – L",
+      "# Niveau 2",
+      "- Écrire des mots avec er – et – ez – es",
+      "- Poser la question « Qu’est-ce que tu aimes faire à l’école ? »",
+      "- Lire les graphèmes er – et – ez – es"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 45",
+      "- Page 48 : activité 1",
+      "- Page 46 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Est-ce que c’est ton … ?",
+      "? Est-ce que c’est ta … ?",
+      "# Lecture",
+      "= l | L"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu aimes faire à … ?",
+      "# Lecture",
+      "= er | ez | es | bonnet",
+      "# Écriture",
+      "= Le dessin | Boulanger"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM3_S3",
+   "stage": "3",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Dialogue : « Est-ce que c’est ta règle ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Écrire la lettre l – L",
+      "- Répondre à la question « Est-ce que c’est ta règle ? »",
+      "- Lire la lettre l – L",
+      "# Niveau 2",
+      "- Écrire des mots avec er – et – ez – es",
+      "- Répondre à la question « Qu’est-ce que tu aimes faire à l’école ? »",
+      "- Lire des syllabes et des mots avec er – et – ez – es"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 45 : activité 3",
+      "- Page 44 : activités 1 et 2",
+      "- Page 48 : activité 2",
+      "- Page 46 : activité 2",
+      "# À la maison",
+      "- La 1re année trace et colorie la lettre l ; la 2e année lit les mots et les recopie sur le cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je demande",
+      "? Est-ce que c’est ta … ?",
+      "# Je réponds",
+      "> Oui, c’est ma règle.",
+      "> Non, ce n’est pas mon crayon.",
+      "> Oui, c’est ma …",
+      "# Lecture",
+      "= l | L | Livre | Trousse"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu aimes faire à … ?",
+      "# Je réponds",
+      "> À l’école, j’aime le dessin.",
+      "> À la maison, j’aime la lecture.",
+      "> À …, j’aime …",
+      "# Lecture",
+      "= er | ez | es | g + er > ger > boulanger | d + ez > dez > regardez | n + et > net > bonnet | l + es > les",
+      "# Écriture",
+      "= boulanger | lacets"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM3_S4",
+   "stage": "3",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue, niveaux 1 et 2",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Dialogue « Comment tu t’appelles ? – Est-ce que c’est ton crayon ? »",
+      "- Écrire des syllabes avec la lettre l",
+      "- Lire des syllabes avec la lettre l",
+      "# Niveau 2",
+      "- Dialogue « Tu es dans quelle école ? – Qu’est-ce que tu aimes faire à l’école ? »",
+      "- Les articles définis et indéfinis",
+      "- Lire et comprendre des mots avec er – et – ez – es"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 44 : activité 3",
+      "- Page 45",
+      "- Page 48 : activité 4",
+      "- Page 46 : activité 4",
+      "# À la maison",
+      "- La 2e année lit les mots et les recopie sur le cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Est-ce que c’est ta … ?",
+      "? Est-ce que c’est ton … ?",
+      "# Lecture",
+      "= l | L | L + a > la | L + i > li | L + o > lo | L + u > lu | L + e > le"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je joue le dialogue",
+      "? Comment tu t’appelles ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "# Point de langue",
+      "- Les articles définis et les articles indéfinis",
+      "- Les dessins animés.",
+      "# Lecture",
+      "= dîner | bonnet | partez | Un nez",
+      "- Une classe.",
+      "# Écriture",
+      "= lacet | boulanger"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM3_S5",
+   "stage": "3",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prise de parole, niveaux 1 et 2",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "# Niveau 1",
+      "- Se présenter et parler de ses affaires",
+      "- Écrire des mots avec la lettre l",
+      "- Lire des mots avec la lettre l",
+      "# Niveau 2",
+      "- Se présenter et dire ce qu’on aime faire à l’école",
+      "- Dictée et phrases en désordre",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 44",
+      "- Page 47",
+      "- Page 48",
+      "# À la maison",
+      "- La 1re année recopie les mots de l’activité 5, page 45 ; la 2e année lit les phrases et les recopie."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Niveau 1",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi, puis parle de tes affaires.",
+      "> Je m’appelle … J’ai …",
+      "> Je suis en … année à l’école …",
+      "> Dans mon cartable, il y a … et …",
+      "> C’est ma … C’est mon …",
+      "> J’ai … et …",
+      "# Lecture",
+      "= l | L | Lama | Lola | Lulu | Lima | Léla"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Niveau 2",
+     "m": [
+      "# Je prends la parole",
+      "- Présente-toi en disant ton nom, ta classe et ton école. Puis, parle de ce que tu aimes faire à l’école.",
+      "> Bonjour,",
+      "> Je m’appelle …",
+      "> Je suis en …",
+      "> Je suis à l’école …",
+      "> À l’école, j’aime …",
+      "# Lecture",
+      "= chez",
+      "- Elle mange du poulet au dîner.",
+      "- Le bébé a un tout petit nez.",
+      "- Vous dessinez un chat avec un bonnet violet.",
+      "? Quand est-ce que tu prends le dîner ?",
+      "? Est-ce que Samira aime son chaton ?",
+      "? Est-ce que Samira aime son tricot violet ?",
+      "# Écriture",
+      "- Samira aime le dessin.",
+      "- Salim aime la lecture.",
+      "- Vous aimez l’écriture."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N1-2_P3_SEM3_S6",
+   "stage": "3",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Nora la petite maîtresse et le robot »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire : jeux communs (N1 + N2)",
+      "- N1 : lettre l – L / N2 : er – et – ez – es (en alternance)",
+      "- Questions en rafales (N1 + N2)",
+      "2. Lecture offerte",
+      "- Histoire de Nora la petite maîtresse et le robot (N1 + N2)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Les mots de la semaine",
+     "m": [
+      "= Un crayon | Des ciseaux | Une colle | Un stylo | Un lapin | Un loup | La lecture | L’écriture | Le dessin | Le boulanger | Le nez | Un bonnet"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que c’est ?",
+      "? Comment ça va ?",
+      "? Tu as quel âge ?",
+      "? Tu es dans quelle école ?",
+      "? Est-ce que c’est ta règle ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "# Je lis, j’écris",
+      "- Sami lance le ballon dans le filet.",
+      "- Samira aime le dessin."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que met Nora sur la table ?",
+      "> Elle met un crayon, un stylo, des feutres, des ciseaux et une règle.",
+      "? Que dit le petit robot quand il attrape le crayon ?",
+      "> Le petit robot dit : C’est une règle.",
+      "? Que dit le petit lapin ?",
+      "> Le petit lapin dit : « C’est le crayon de Nora »."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  }
+ ]
+}

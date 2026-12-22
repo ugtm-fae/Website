@@ -12,7 +12,7 @@ const [, , dir, list, workers = '4'] = process.argv;
       const r = await p.evaluate(async () => {
         await document.fonts.ready; await new Promise(f => setTimeout(f, 60));
         const wide = [...document.querySelectorAll('.bx,.hub,.meta,.kv,.fr')].some(x => x.scrollWidth > x.clientWidth + 1 || x.getBoundingClientRect().left < 0);
-        return {k: +(document.body.dataset.k || 1), over: document.documentElement.scrollHeight > 1697 || document.querySelector('.map').getBoundingClientRect().bottom > 1698 || wide, font: document.fonts.check('700 20px "Noto Kufi Arabic"', 'ع')};
+        return {k: +(document.body.dataset.k || 1), over: document.documentElement.scrollHeight > 1697 || document.querySelector('.map').getBoundingClientRect().bottom > 1698 || wide, font: document.documentElement.dir === 'ltr' ? document.fonts.check('700 20px "Nunito"', 'é') : document.fonts.check('700 20px "Noto Kufi Arabic"', 'ع')};
       });
       if (r.over || !r.font) { bad++; console.log('BAD', j.html, JSON.stringify(r)); } else if (r.k < .74) { small++; console.log('small', j.html, r.k); }
       if (j.jpg) { fs.mkdirSync(path.dirname(j.jpg), {recursive: true}); await p.screenshot({path: j.jpg, type: 'jpeg', quality: 80}); }

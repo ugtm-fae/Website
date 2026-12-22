@@ -53,8 +53,18 @@ body{{font-family:'Noto Kufi Arabic';color:var(--ink);display:flex;flex-directio
 .m bdi,.li bdi{{unicode-bidi:isolate;white-space:nowrap}}.fg{{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 26px;zoom:calc(1.1*var(--k,1))}}.fx .kv{{font-size:22px}}.ltr{{direction:ltr;text-align:left}}
 .fx .pc:not(.big) i{{font-size:calc(62px*var(--k,1))}}.fx .pc.big i{{font-size:calc(100px*var(--k,1))}}.fx .pc.q{{gap:10px;display:grid;grid-template-columns:repeat(4,1fr)}}.fx .pc.q div{{min-width:0;padding:12px 4px;font-size:16.5px}}.fx .pc.big{{flex-wrap:wrap}}.fx .pc.big div{{white-space:normal}}
 '''
+CSS += '''/* free boxes (French, Arabic): four {h, m} boxes; m lines: "# " heading, "- " bullet, "1. " step, "= a | b" word chips, "? " question, "> " answer */
+.ff .bd{justify-content:flex-start;gap:0}.ff .mm{flex:1;justify-content:space-evenly}.ff .m.s{font-weight:800}.ff .m{font-size:calc(23px*var(--k,1));line-height:1.55}
+.ff .m.b,.ff .m.s{padding-inline-start:4px}.cp{display:flex;flex-wrap:wrap;gap:calc(9px*var(--k,1))}.cp span{background:#FBEFF5;color:var(--b);border:1.5px solid var(--line);border-radius:12px;padding:calc(5px*var(--k,1)) calc(16px*var(--k,1));font-weight:700;font-size:calc(22px*var(--k,1))}
+.m.q{font-weight:700;display:flex;gap:11px}.m.q::before{content:'';flex:none;width:.5em;height:.5em;background:var(--c);transform:rotate(45deg);margin-top:.55em}
+.m.a{color:#1F5A29;padding-inline-start:1.1em;display:flex;gap:.45em}.m.a::before{content:'←';color:var(--g);font-weight:800}[dir=ltr] .m.a::before{content:'→'}
+[dir=ltr] body{font-family:'Nunito','Noto Kufi Arabic'}[dir=ltr] .ff .m,[dir=ltr] .cp span{font-size:calc(25px*var(--k,1));line-height:1.42}[dir=ltr] .bx h2{font-size:29px}[dir=ltr] .hub h1{line-height:1.3;font-size:39px}[dir=ltr] .hub small{font-size:22px}[dir=ltr] .meta span{font-size:20px}
+.ff .hub{max-width:1000px}.ff .wd{grid-column:1/-1}
+'''
 FIT = '''<script>document.fonts.ready.then(()=>{const m=document.querySelector('.map'),over=()=>m.getBoundingClientRect().bottom>1698||document.documentElement.scrollHeight>1697||m.scrollHeight>m.clientHeight+1||[...document.querySelectorAll('.bd,.bx')].some(x=>x.scrollWidth>x.clientWidth+1);
-let k=1.24;document.body.style.setProperty('--kk',k);while(over()&&k>.62){k-=.02;document.body.style.setProperty('--kk',k)}document.body.dataset.k=k.toFixed(2);document.body.dataset.over=over()?1:0})</script>'''
+let k=1.24;document.body.style.setProperty('--kk',k);while(over()&&k>.62){k-=.02;document.body.style.setProperty('--kk',k)}if(document.body.classList.contains('ff'))for(const x of document.querySelectorAll('.bx')){const h=m.scrollHeight,t=x.getBoundingClientRect().height,ok=()=>!over()&&x.getBoundingClientRect().height<=t+1;let j=k;while(j<1.46){x.style.setProperty('--kk',j+.02);if(!ok()){x.style.setProperty('--kk',j);break}j+=.02}}
+if(document.body.classList.contains('ff'))for(const x of document.querySelectorAll('.ff .mm')){const c=[...x.children],n=c.length,f=x.getBoundingClientRect().height-c.reduce((t,y)=>{const g=getComputedStyle(y);return t+y.getBoundingClientRect().height+parseFloat(g.marginTop)+parseFloat(g.marginBottom)},0);x.style.justifyContent='flex-start';x.style.gap=Math.max(0,Math.min(26,f/n-1))+'px'}
+document.body.dataset.k=k.toFixed(2);document.body.dataset.over=over()?1:0})</script>'''
 
 SVG = {
  'circ': '<svg viewBox="0 0 150 104"><circle cx="75" cy="52" r="40" fill="none" stroke="#7A1145" stroke-width="6" stroke-dasharray="205 47" transform="rotate(-60 75 52)"/><path d="M34 22 L62 14 L52 40 Z" fill="#7A1145"/><circle cx="75" cy="52" r="13" fill="#E2A72B"/></svg>',
@@ -69,11 +79,25 @@ def mem(xs):
     for x in xs:
         if x[:2] == '# ': r += f'<div class="m h">{m(x[2:])}</div>'
         elif x[:2] == '- ': r += f'<div class="m b"><span>{m(x[2:])}</span></div>'
+        elif x[:2] == '= ': r += '<div class="cp">' + ''.join(f'<span>{m(w)}</span>' for w in x[2:].split(' | ')) + '</div>'
+        elif x[:2] == '? ': r += f'<div class="m q"><span>{m(x[2:])}</span></div>'
+        elif x[:2] == '> ': r += f'<div class="m a"><span>{m(x[2:])}</span></div>'
         elif x[:1].isdigit() and x[1:3] == '. ': r += f'<div class="m s"><b>{x[0]}</b><span>{m(x[3:])}</span></div>'
         else: r += f'<div class="m">{m(x)}</div>'
     return f'<div class="mm">{r}</div>'
 def box(c, t, b, k=''): return f'<section class="bx {k}" style="--c:{c}"><h2>{t}</h2><div class="bd">{b}</div></section>'
+COL = ['#7A1145', '#B7791F', '#2E7D3A', '#1F5F8B']
+def free(L):
+    fr = spec.get('lang') == 'fr'; w = ('Carte mentale', 'Niveau', 'Période', 'Semaine', 'Séance') if fr else ('بطاقة ذهنية', 'المستوى', 'المرحلة', 'الأسبوع', 'الحصة')
+    n = len(L['boxes']); a, b, c, *d = (box(x.get('c', COL[i]), e(x['h']), mem(x['m']), 'wd' if n == 3 and i == 2 else '') for i, x in enumerate(L['boxes'])); d = ''.join(d)
+    title = f'{spec["subject"]} - {w[1]} {spec["level"]} - {L["title"]}'
+    return f'''<!DOCTYPE html><html lang="{'fr' if fr else 'ar'}" dir="{'ltr' if fr else 'rtl'}"><head><meta charset="utf-8"><title>{e(title)}</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Nunito:wght@600;700;800;900&display=block" rel="stylesheet"><style>{CSS}</style></head><body class="fx ff">
+<div class="meta"><span class="k">{w[0]}</span><span class="s">{e(spec["subject"])}</span><span class="s">{w[1]} {e(str(spec["level"]))}</span>{"".join(f"<span>{e(x)}</span>" for x in L.get("meta") or (f"{w[2]} {L['stage']}", f"{w[3]} {L['week']}", f"{w[4]} {L['session']}"))}</div>
+<main class="map">{a}{b}<div class="hub"><small>{e(L["lab"])}</small><h1>{e(L["title"])}</h1></div>{c}{d}</main>{FIT}</body></html>'''
 for L in spec['lessons']:
+    if 'boxes' in L:
+        open(os.path.join(out, L['src'] + '.html'), 'w', encoding='utf-8').write(free(L)); continue
     rev = 'review' in L; new = isinstance(L['book'], list); mx = max(m or 0 for _, m in L['phases'])
     ph = ''.join(f'<div class="ph"><span>{i}. {e(t)}</span><b>{mn} د</b><div class="t"><u style="width:{mn / mx * 100:.0f}%"></u></div></div>' for i, (t, mn) in enumerate(L['phases'], 1)) if mx else mem(f'{i}. {t}' for i, (t, _) in enumerate(L['phases'], 1)).replace('class="mm"', 'class="mm st"')
     if new: kv = L['book']
