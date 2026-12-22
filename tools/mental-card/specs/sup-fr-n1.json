@@ -1,0 +1,1446 @@
+{
+"subject": "Soutien en français",
+"lang": "fr",
+"level": "1",
+"lessons": [
+{
+"src": "REM_FR_N1_P1_PAR1_S1",
+"stage": "",
+"week": "",
+"session": 1,
+"lab": "Jour 1",
+"meta": [
+"Les lettres",
+"Jour 1"
+],
+"dir": "",
+"title": "La lettre A",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends à dire et à répondre.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre A",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je parle",
+"m": [
+"# Je dis",
+"> Bonjour !",
+"> Au revoir !"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= A",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- A comme ananas",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S2",
+"stage": "",
+"week": "",
+"session": 2,
+"lab": "Jour 2",
+"meta": [
+"Les lettres",
+"Jour 2"
+],
+"dir": "",
+"title": "La lettre B",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends à dire et à répondre.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre B",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je parle",
+"m": [
+"# Je dis",
+"? Comment ça va ?",
+"> Ça va bien, merci."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= B",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- B comme banane",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S3",
+"stage": "",
+"week": "",
+"session": 3,
+"lab": "Jour 3",
+"meta": [
+"Les lettres",
+"Jour 3"
+],
+"dir": "",
+"title": "La lettre C",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends à dire et à répondre.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre C",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je parle",
+"m": [
+"# Je dis",
+"> Bonjour !",
+"? Comment ça va ?",
+"> Ça va bien, merci.",
+"> Au revoir !"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= C",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- C comme cadeau",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S4",
+"stage": "",
+"week": "",
+"session": 4,
+"lab": "Jour 4",
+"meta": [
+"Les lettres",
+"Jour 4"
+],
+"dir": "",
+"title": "La lettre D",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends à dire et à répondre.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre D",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je parle",
+"m": [
+"# Je dis",
+"? Comment tu t’appelles ?",
+"> Je m’appelle …"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= D",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- D comme dindon",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S5",
+"stage": "",
+"week": "",
+"session": 5,
+"lab": "Jour 5",
+"meta": [
+"Les lettres",
+"Jour 5"
+],
+"dir": "",
+"title": "Les lettres E et F",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends à dire et à répondre.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres E et F",
+"4. Clôture",
+"- Le jeu « Tic tac toc » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je parle",
+"m": [
+"# Je dis",
+"? Comment tu t’appelles ?",
+"> Je m’appelle …"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= E | F",
+"- Je les trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettres et mots repères",
+"- E comme robe",
+"- F comme fleur",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S6",
+"stage": "",
+"week": "",
+"session": 6,
+"lab": "Jour 6",
+"meta": [
+"Les lettres",
+"Jour 6"
+],
+"dir": "",
+"title": "Révision : les lettres",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- Je revois les mots des séances précédentes.",
+"3. Lecture et écriture",
+"- Je relis les lettres.",
+"- Le test de suivi",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je revois mes mots",
+"m": [
+"= bonjour | au revoir | comment ça va ? | ça va bien, merci | comment tu t’appelles ? | je m’appelle …"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je relis",
+"m": [
+"# Je lis les lettres",
+"= A | B | C | D | E | F",
+"# Je les écris",
+"- En majuscule"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S7",
+"stage": "",
+"week": "",
+"session": 7,
+"lab": "Jour 7",
+"meta": [
+"Les lettres",
+"Jour 7"
+],
+"dir": "",
+"title": "Les lettres G et H",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres G et H",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= fille | garçon | bébé",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= G | H",
+"- Je les trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettres et mots repères",
+"- G comme gâteau",
+"- H comme huit",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S8",
+"stage": "",
+"week": "",
+"session": 8,
+"lab": "Jour 8",
+"meta": [
+"Les lettres",
+"Jour 8"
+],
+"dir": "",
+"title": "La lettre I",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre I",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= famille | papa | maman",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= I",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- I comme immeuble",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S9",
+"stage": "",
+"week": "",
+"session": 9,
+"lab": "Jour 9",
+"meta": [
+"Les lettres",
+"Jour 9"
+],
+"dir": "",
+"title": "La lettre J",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre J",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= famille | papa | maman | fille | garçon | bébé",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= J",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- J comme jupe",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S10",
+"stage": "",
+"week": "",
+"session": 10,
+"lab": "Jour 10",
+"meta": [
+"Les lettres",
+"Jour 10"
+],
+"dir": "",
+"title": "La lettre K",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre K",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= poupée | ballon",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= K",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- K comme karaté",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S11",
+"stage": "",
+"week": "",
+"session": 11,
+"lab": "Jour 11",
+"meta": [
+"Les lettres",
+"Jour 11"
+],
+"dir": "",
+"title": "La lettre L",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre L",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= maison | jardin",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= L",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- L comme livre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S12",
+"stage": "",
+"week": "",
+"session": 12,
+"lab": "Jour 12",
+"meta": [
+"Les lettres",
+"Jour 12"
+],
+"dir": "",
+"title": "Révision : les lettres",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- Je revois les mots des séances précédentes.",
+"3. Lecture et écriture",
+"- Je relis les lettres.",
+"- Le test de suivi",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je revois mes mots",
+"m": [
+"= fille | garçon | bébé | famille | papa | maman | poupée | ballon | maison | jardin"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je relis",
+"m": [
+"# Je lis les lettres",
+"= G | H | I | J | K | L",
+"# Je les écris",
+"- En majuscule"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S13",
+"stage": "",
+"week": "",
+"session": 13,
+"lab": "Jour 13",
+"meta": [
+"Les lettres",
+"Jour 13"
+],
+"dir": "",
+"title": "Les lettres M et N",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres M et N",
+"4. Clôture",
+"- Le jeu « Tic tac toc » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= école | ami",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= M | N",
+"- Je les trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettres et mots repères",
+"- M comme moto",
+"- N comme nez",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S14",
+"stage": "",
+"week": "",
+"session": 14,
+"lab": "Jour 14",
+"meta": [
+"Les lettres",
+"Jour 14"
+],
+"dir": "",
+"title": "La lettre O",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre O",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= cartable | livre | ardoise",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= O",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- O comme olive",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S15",
+"stage": "",
+"week": "",
+"session": 15,
+"lab": "Jour 15",
+"meta": [
+"Les lettres",
+"Jour 15"
+],
+"dir": "",
+"title": "La lettre P",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre P",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= cartable | livre | ardoise | école | ami",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= P",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- P comme pomme",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S16",
+"stage": "",
+"week": "",
+"session": 16,
+"lab": "Jour 16",
+"meta": [
+"Les lettres",
+"Jour 16"
+],
+"dir": "",
+"title": "La lettre Q",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre Q",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= trousse | gomme | cahier",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= Q",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- Q comme quatre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S17",
+"stage": "",
+"week": "",
+"session": 17,
+"lab": "Jour 17",
+"meta": [
+"Les lettres",
+"Jour 17"
+],
+"dir": "",
+"title": "La lettre R",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre R",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= règle | crayon",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= R",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- R comme robe",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S18",
+"stage": "",
+"week": "",
+"session": 18,
+"lab": "Jour 18",
+"meta": [
+"Les lettres",
+"Jour 18"
+],
+"dir": "",
+"title": "Révision : les lettres",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- Je revois les mots des séances précédentes.",
+"3. Lecture et écriture",
+"- Je relis les lettres.",
+"- Le test de suivi",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je revois mes mots",
+"m": [
+"= école | ami | cartable | livre | ardoise | trousse | gomme | cahier | règle | crayon"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je relis",
+"m": [
+"# Je lis les lettres",
+"= M | N | O | P | Q | R",
+"# Je les écris",
+"- En majuscule"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S19",
+"stage": "",
+"week": "",
+"session": 19,
+"lab": "Jour 19",
+"meta": [
+"Les lettres",
+"Jour 19"
+],
+"dir": "",
+"title": "La lettre S",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre S",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= tête | pied",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= S",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- S comme salade",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S20",
+"stage": "",
+"week": "",
+"session": 20,
+"lab": "Jour 20",
+"meta": [
+"Les lettres",
+"Jour 20"
+],
+"dir": "",
+"title": "La lettre T",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire la lettre T",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= main | doigt",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche la lettre",
+"= T",
+"- Je la trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- T comme trousse",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S21",
+"stage": "",
+"week": "",
+"session": 21,
+"lab": "Jour 21",
+"meta": [
+"Les lettres",
+"Jour 21"
+],
+"dir": "",
+"title": "Les lettres U et V",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres U et V",
+"4. Clôture",
+"- Le jeu « Tic tac toc » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= tête | pied | main | doigt",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= U | V",
+"- Je les trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettres et mots repères",
+"- U comme usine",
+"- V comme vélo",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S22",
+"stage": "",
+"week": "",
+"session": 22,
+"lab": "Jour 22",
+"meta": [
+"Les lettres",
+"Jour 22"
+],
+"dir": "",
+"title": "Les lettres W et X",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres W et X",
+"4. Clôture",
+"- Le jeu « Tic tac toc » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= nez | oreilles",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= W | X",
+"- Je les trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettres et mots repères",
+"- W comme kiwi",
+"- X comme taxi",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S23",
+"stage": "",
+"week": "",
+"session": 23,
+"lab": "Jour 23",
+"meta": [
+"Les lettres",
+"Jour 23"
+],
+"dir": "",
+"title": "Les lettres Y et Z",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres Y et Z",
+"4. Clôture",
+"- Le jeu « Tic tac toc » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= tête | pied | main | doigt | nez | oreille",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= Y | Z",
+"- Je les trouve dans une liste de lettres."
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettres et mots repères",
+"- Y comme stylo",
+"- Z comme zèbre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N1_P1_PAR1_S24",
+"stage": "",
+"week": "",
+"session": 24,
+"lab": "Jour 24",
+"meta": [
+"Les lettres",
+"Jour 24"
+],
+"dir": "",
+"title": "Révision : les lettres",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- Je revois les mots des séances précédentes.",
+"3. Lecture et écriture",
+"- Je relis les lettres.",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je revois mes mots",
+"m": [
+"= bonjour | au revoir | comment ça va ? | ça va bien, merci | comment tu t’appelles ? | je m’appelle … | fille | garçon | bébé | famille | papa | maman | poupée | ballon | maison | jardin | école | ami | cartable | livre | ardoise | trousse | gomme | cahier | règle | crayon | tête | pied | main | doigt | nez | oreilles"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je relis",
+"m": [
+"# Je lis les lettres",
+"= A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z",
+"# Je les écris",
+"- En majuscule"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris."
+],
+"c": "#2E7D3A"
+}
+]
+}
+]
+}

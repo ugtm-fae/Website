@@ -1,0 +1,1479 @@
+{
+"subject": "Soutien en français",
+"lang": "fr",
+"level": "2",
+"lessons": [
+{
+"src": "REM_FR_N2_P1_PAR1_S1",
+"stage": "",
+"week": "",
+"session": 1,
+"lab": "Jour 1",
+"meta": [
+"Les lettres",
+"Jour 1"
+],
+"dir": "",
+"title": "Les lettres a et i",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres a et i",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= ananas | immeuble | fille | garçon",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= a | i"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- A a comme ananas",
+"- I i comme immeuble",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S2",
+"stage": "",
+"week": "",
+"session": 2,
+"lab": "Jour 2",
+"meta": [
+"Les lettres",
+"Jour 2"
+],
+"dir": "",
+"title": "Les lettres b et d",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres b et d",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= banane | dindon | ballon | bébé",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= b | d"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- B b comme banane",
+"- D d comme dindon",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S3",
+"stage": "",
+"week": "",
+"session": 3,
+"lab": "Jour 3",
+"meta": [
+"Les lettres",
+"Jour 3"
+],
+"dir": "",
+"title": "Les lettres j et l",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres j et l",
+"4. Clôture",
+"- Le jeu « Sauter sur les lettres » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= jupe | livre | cahier | jardin",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= j | l"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- J j comme jupe",
+"- L l comme livre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S4",
+"stage": "",
+"week": "",
+"session": 4,
+"lab": "Jour 4",
+"meta": [
+"Les lettres",
+"Jour 4"
+],
+"dir": "",
+"title": "Les lettres m et n",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres m et n",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= moto | nez | mère | père | maman | papa",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= m | n"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- M m comme moto",
+"- N n comme nez",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S5",
+"stage": "",
+"week": "",
+"session": 5,
+"lab": "Jour 5",
+"meta": [
+"Les lettres",
+"Jour 5"
+],
+"dir": "",
+"title": "Les lettres t, f, h et k",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres t, f, h et k",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= trousse | fleur | huit | karaté | famille",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= t | f | h | k"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- T t comme trousse",
+"- F f comme fleur",
+"- H h comme huit",
+"- K k comme karaté",
+"# Attention",
+"- La lettre h ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S6",
+"stage": "",
+"week": "",
+"session": 6,
+"lab": "Jour 6",
+"meta": [
+"Les lettres",
+"Jour 6"
+],
+"dir": "",
+"title": "Révision : les lettres",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- Je revois les mots des séances précédentes.",
+"3. Lecture et écriture",
+"- Je relis les lettres.",
+"- Le test de suivi",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je revois mes mots",
+"m": [
+"= ananas | immeuble | fille | garçon | banane | dindon | ballon | bébé | jupe | livre | cahier | jardin | moto | nez | mère | père | maman | papa | trousse | fleur | huit | karaté | famille"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je relis",
+"m": [
+"# Je lis les lettres",
+"= a | i | b | d | j | l | m | n | t | f | h | k",
+"# Je les écris",
+"- En majuscule et en minuscule"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"- Une lettre a un nom et un son.",
+"- Elle s’écrit en majuscule et en minuscule.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S7",
+"stage": "",
+"week": "",
+"session": 7,
+"lab": "Jour 7",
+"meta": [
+"Les lettres",
+"Jour 7"
+],
+"dir": "",
+"title": "Les lettres r, s, c et e",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres r, s, c et e",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= robe | salade | cadeau | école",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= r | s | c | e"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- R r comme robe",
+"- S s comme salade",
+"- C c comme cadeau",
+"- E e comme robe",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S8",
+"stage": "",
+"week": "",
+"session": 8,
+"lab": "Jour 8",
+"meta": [
+"Les lettres",
+"Jour 8"
+],
+"dir": "",
+"title": "Les lettres o et g",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres o et g",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= olive | gâteau | gomme | règle",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= o | g"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- O o comme olive",
+"- G g comme gâteau",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S9",
+"stage": "",
+"week": "",
+"session": 9,
+"lab": "Jour 9",
+"meta": [
+"Les lettres",
+"Jour 9"
+],
+"dir": "",
+"title": "Les lettres p et q",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres p et q",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= pomme | quatre | tapis | porte | poupée",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= p | q"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- P p comme pomme",
+"- Q q comme quatre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S10",
+"stage": "",
+"week": "",
+"session": 10,
+"lab": "Jour 10",
+"meta": [
+"Les lettres",
+"Jour 10"
+],
+"dir": "",
+"title": "Les lettres u et v",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les lettres u et v",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= usine | vélo | crayon | stylo | vache",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre la lettre et je dis son son.",
+"# Je cherche les lettres",
+"= u | v"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- U u comme usine",
+"- V v comme vélo",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S11",
+"stage": "",
+"week": "",
+"session": 11,
+"lab": "Jour 11",
+"meta": [
+"Les lettres",
+"Jour 11"
+],
+"dir": "",
+"title": "Les graphèmes ou et ch",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les graphèmes ou et ch",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= chat | ours | poule | loup | cheval",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je m’entraîne",
+"m": [
+"# Je dis le son",
+"- Je montre les deux lettres et je dis le son.",
+"# Je cherche les lettres",
+"= ou | ch"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Lettre et mot repère",
+"- ou comme ours",
+"- ch comme chat",
+"# Attention",
+"- o + u = ou : un seul son",
+"- c + h = ch : un seul son"
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S12",
+"stage": "",
+"week": "",
+"session": 12,
+"lab": "Jour 12",
+"meta": [
+"Les lettres",
+"Jour 12"
+],
+"dir": "",
+"title": "Révision : les lettres",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la chanson",
+"2. Vocabulaire",
+"- Je revois les mots des séances précédentes.",
+"3. Lecture et écriture",
+"- Je relis les lettres.",
+"- Le test de validation",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Je revois mes mots",
+"m": [
+"= ananas | immeuble | fille | garçon | banane | dindon | ballon | bébé | jupe | livre | cahier | jardin | moto | nez | mère | père | maman | papa | trousse | fleur | huit | karaté | famille | robe | salade | cadeau | école | olive | gâteau | gomme | règle | pomme"
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je relis",
+"m": [
+"# Je lis les lettres",
+"= a | i | b | d | j | l | m | n | t | f | h | k | r | s | c | e | o | g | p | q | u | v | ou | ch",
+"# Je les écris",
+"- En majuscule et en minuscule"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"- Une lettre a un nom et un son.",
+"- Elle s’écrit en majuscule et en minuscule.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S13",
+"stage": "",
+"week": "",
+"session": 13,
+"lab": "Jour 13",
+"meta": [
+"Les mots simples",
+"Jour 13"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec l",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec l",
+"4. Clôture",
+"- Le jeu « Sauter sur les syllabes » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= lit | lune | lapin | lézard",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= la | lo | li | lu | lé | le",
+"# Je lis les mots",
+"= lilas",
+"# Les mots outils",
+"= le | la | les"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- l + a = la",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S14",
+"stage": "",
+"week": "",
+"session": 14,
+"lab": "Jour 14",
+"meta": [
+"Les mots simples",
+"Jour 14"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec r",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec r",
+"4. Clôture",
+"- Le jeu « Sauter sur les syllabes » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= rat | rapide | rire | girafe | renard",
+"# Dans une phrase",
+"- Le garçon est rapide."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= ra | ro | ri | ru | ré | re",
+"# Je lis les mots",
+"= rit | riz | rue | robes",
+"# Les mots outils",
+"= un | une | des | le | la | les"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- r + a = ra",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S15",
+"stage": "",
+"week": "",
+"session": 15,
+"lab": "Jour 15",
+"meta": [
+"Les mots simples",
+"Jour 15"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec f et j",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec f et j",
+"4. Clôture",
+"- Le jeu « Sauter sur les syllabes » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= fort | forêt | fenêtre | joli | jus",
+"# Dans une phrase",
+"- Le garçon est fort.",
+"- Raja a une jolie robe."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= fa | fo | fi | fu | fé | fe",
+"= ja | jo | ji | ju | jé | je",
+"# Je lis les mots",
+"= folie | juré | refus | fée",
+"# Les mots outils",
+"= je | tu | un | une | des"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- f + a = fa",
+"- j + a = ja",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S16",
+"stage": "",
+"week": "",
+"session": 16,
+"lab": "Jour 16",
+"meta": [
+"Les mots simples",
+"Jour 16"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec s",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec s",
+"4. Clôture",
+"- Le jeu « Sauter sur les syllabes » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= sale | soleil | sortir | sucre",
+"# Dans une phrase",
+"- La jupe est sale.",
+"- Sara sort de l’école."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= sa | so | si | su | sé | se",
+"# Je lis les mots",
+"= sort | salé | salut | sot | salir | sol",
+"# Les mots outils",
+"= il | elle | un | une | des | je | tu"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- s : « s » (sale, soleil)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S17",
+"stage": "",
+"week": "",
+"session": 17,
+"lab": "Jour 17",
+"meta": [
+"Les mots simples",
+"Jour 17"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec m et n",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec m et n",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= mur | ami | malade | nid | nager",
+"# Dans une phrase",
+"- Le garçon est malade."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= ma | mo | mi | mu | mé | me",
+"= na | no | ni | nu | né | ne",
+"# Je lis les mots",
+"= lama | nage | menu | numéro | fumée | âne | mule | lune | mari | narine | mare | fini | momie",
+"# Les mots outils",
+"= est | c’est | voici | un | une | des"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- m + a = ma",
+"- n + a = na",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S18",
+"stage": "",
+"week": "",
+"session": 18,
+"lab": "Jour 18",
+"meta": [
+"Les mots simples",
+"Jour 18"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec v et z",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec v et z",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= voler | valise | vert | zéro | bazar | voiture",
+"# Dans une phrase",
+"- La valise est verte.",
+"- Le chat est sous la voiture.",
+"- La valise est sur le lit."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= va | vo | vi | vu | vé | ve",
+"= za | zo | zi | zu | zé | ze",
+"# Je lis les mots",
+"= vole | lézard | lavé | zoo | vomi | avis | vue | vol | vif | ravi | rêve | vélo | levé | navire",
+"# Les mots outils",
+"= sous | sur | est | je | tu | il | elle | un"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- v + a = va",
+"- z + a = za",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S19",
+"stage": "",
+"week": "",
+"session": 19,
+"lab": "Jour 19",
+"meta": [
+"Les mots simples",
+"Jour 19"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec ch",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec ch",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= machine | chanter | chaise | lire | ruche",
+"# Dans une phrase",
+"- Amine et Jamal chantent."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= cha | cho | chi | chu | ché | che",
+"# Je lis les mots",
+"= chante | fâché | chili | achat | chimie | chat | riche | châle | moche | vache | lâché | cheval",
+"# Les mots outils",
+"= et | est | c’est | voici | sous | sur | les | des"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- c + h = ch : un seul son (chat, vache)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S20",
+"stage": "",
+"week": "",
+"session": 20,
+"lab": "Jour 20",
+"meta": [
+"Les mots simples",
+"Jour 20"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec b",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec b",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= lavabo | bus | robot | bleu",
+"# Dans une phrase",
+"- La robe est bleue.",
+"- Le lavabo est bleu.",
+"- La robe est sale."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= ba | bo | bi | bu | bé | be",
+"# Je lis les mots",
+"= bébé | sabot | bol | bal | robe | bas | rabat | banane",
+"# Les mots outils",
+"= dans | avec | c’est | est | et | les | des"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- b + a = ba",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S21",
+"stage": "",
+"week": "",
+"session": 21,
+"lab": "Jour 21",
+"meta": [
+"Les mots simples",
+"Jour 21"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec d",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec d",
+"4. Clôture",
+"- Le jeu « Sauter sur les syllabes » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= dormir | dune | radis | dame",
+"# Je m’entraîne",
+"- J’écoute le mot et je montre l’image.",
+"- Je regarde l’image et je dis le mot."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= da | do | di | du | dé | de",
+"# Je lis les mots",
+"= dort | midi | début | idée | dos | dur | domino",
+"# Les mots outils",
+"= je | tu | il | elle | et | est | c’est | voici"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- d + a = da",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S22",
+"stage": "",
+"week": "",
+"session": 22,
+"lab": "Jour 22",
+"meta": [
+"Les mots simples",
+"Jour 22"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec p et t",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec p et t",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= parasol | soupe | tomate | tortue | table | tirer",
+"# Dans une phrase",
+"- Le livre est sur la table.",
+"- Elle tire une valise.",
+"- Le parasol est vert."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= pa | po | pi | pu | pé | pe",
+"= ta | to | ti | tu | té | te",
+"# Je lis les mots",
+"= râpé | chanter | petit | tapis | rapide | tôt | papa | tamis | pot | tiré | repas | tulipe | purée | tétine",
+"# Les mots outils",
+"= pour | avec | dans | et | je | tu | il | elle"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- p + a = pa",
+"- t + a = ta",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S23",
+"stage": "",
+"week": "",
+"session": 23,
+"lab": "Jour 23",
+"meta": [
+"Les mots simples",
+"Jour 23"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec c et ou",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec c et ou",
+"4. Clôture",
+"- Le jeu et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= mouton | four | jouer | courir | cerise | citron",
+"# Dans une phrase",
+"- Elle court dans le jardin.",
+"- Il joue au ballon.",
+"- Il joue avec son ami."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= ca | co | cu | ce | ci",
+"= lou | mou | cou | fou",
+"# Je lis les mots",
+"= court | cou | pou | caméra | chou | épice | puce | mou | cime | fou | car | poule | céleri | mouche | cube | loup",
+"# Les mots outils",
+"= ma | mon | sa | son | il | elle | est | et"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- c + a, o, u : « k » (cage, école)",
+"- c + e, i : « s » (cerise, citron)",
+"- o + u = ou : un seul son (loup, mouton)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+},
+{
+"src": "REM_FR_N2_P1_PAR1_S24",
+"stage": "",
+"week": "",
+"session": 24,
+"lab": "Jour 24",
+"meta": [
+"Les mots simples",
+"Jour 24"
+],
+"dir": "",
+"title": "Les syllabes et les mots avec g",
+"boxes": [
+{
+"h": "Plan de la séance",
+"m": [
+"1. Rituel",
+"- Le comportement du jour et la dictée flash",
+"2. Vocabulaire",
+"- J’apprends et je mémorise les mots.",
+"3. Lecture et écriture",
+"- Lire et écrire les syllabes et les mots avec g",
+"4. Clôture",
+"- Le jeu « Sauter sur les syllabes et les mots » et les devoirs"
+],
+"c": "#7A1145"
+},
+{
+"h": "Mes mots",
+"m": [
+"= guitare | regarder | cage | rouge | plage",
+"# Dans une phrase",
+"- La guitare est sur la table.",
+"- Elle regarde le chat.",
+"- Le tapis est rouge."
+],
+"c": "#1F5F8B"
+},
+{
+"h": "Je lis",
+"m": [
+"# Je lis les syllabes",
+"= ga | go | gu | ge | gi",
+"# Je lis les mots",
+"= gâté | légume | gui | âgé | genou | goûté | girafe | gare | guide | gué | goût | âge",
+"# Les mots outils",
+"= je | tu | il | elle | et | est | c’est | voici"
+],
+"c": "#B7791F"
+},
+{
+"h": "À retenir",
+"m": [
+"# Je forme une syllabe",
+"- g + a, o, u : « g » (gomme, garage)",
+"- g + e, i : « j » (rouge, girafe)",
+"- gu + e, i : « g » (guitare)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+],
+"c": "#2E7D3A"
+}
+]
+}
+]
+}
