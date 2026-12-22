@@ -1367,12 +1367,15 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
 </head>
 <body>
-<script>/* torch-lighting opening + logo spark burst (CLAUDE.md §8). Opening: once per browser session (session cookie: plays again after the browser is fully closed, not when only the tab closes); never with a link to a post (#… or ?from=), for bots or reduced motion; a tap/key skips it; it removes itself after 4s whatever happens. ?intro forces it (tests). */
+<script>/* torch-lighting opening + logo spark burst (CLAUDE.md §8). Opening: once per browser session (session cookie: plays again after the browser is fully closed, not when only the tab closes), and again after 30 min away from the site (Chrome keeps session cookies when it restores tabs); never with a link to a post (#… or ?from=), for bots or reduced motion; a tap/key skips it; it removes itself after 4s whatever happens. ?intro forces it (tests). */
 (function(){
 var D=document,H=D.documentElement,W=window,q=location.search,RM=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function seen(){try{return !navigator.cookieEnabled||/(^|; )fae-intro=1/.test(D.cookie)}catch(e){return 1}}
+function seen(){try{if(!navigator.cookieEnabled)return 1;var l=+localStorage.getItem('fae-last')||0;return /(^|; )fae-intro=1/.test(D.cookie)&&Date.now()-l<18e5}catch(e){return 1}}
+function stamp(){try{localStorage.setItem('fae-last',Date.now())}catch(e){}}
+W.addEventListener('pagehide',stamp);D.addEventListener('visibilitychange',function(){if(D.hidden)stamp()});
 var force=/[?&]intro\b/.test(q);
-if(!RM&&(force||(!location.hash&&!/[?&](from|t)=/.test(q)&&!navigator.webdriver&&!seen()))){
+var sn=seen();stamp();
+if(!RM&&(force||(!location.hash&&!/[?&](from|t)=/.test(q)&&!navigator.webdriver&&!sn))){
  try{D.cookie='fae-intro=1; path=/; SameSite=Lax'}catch(e){}
  var fr=/[?&]lang=fr/.test(q)||(function(){try{return sessionStorage.getItem('fae-lang')==='fr'}catch(e){}})();
  var o=D.createElement('div');o.id='intro';o.setAttribute('aria-hidden','true');
@@ -2323,9 +2326,9 @@ if(el){
   el.querySelector('.gr-x').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem('fae-greet',g.k)}catch(e){}});
  }
 }
-/* golden reading line: only when the post is longer than one screen (not on per-item bulletin pages) */
+/* golden reading line: news and articles only (.rd), and only when longer than one screen; never on announcements, bulletin pages or galleries */
 var vb=document.getElementById('vBody'),vp=document.getElementById('vProg');
-if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;if(vb.querySelector('.sld')||m<Math.max(120,vb.clientHeight*.25)){vp.classList.remove('on');return}vp.classList.add('on');vp.style.setProperty('--p',Math.min(100,Math.max(0,vb.scrollTop/m*100))+'%')}
+if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;if(!vb.querySelector('.rd')||m<Math.max(120,vb.clientHeight*.25)){vp.classList.remove('on');return}vp.classList.add('on');vp.style.setProperty('--p',Math.min(100,Math.max(0,vb.scrollTop/m*100))+'%')}
  vb.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(upd)},{passive:true});
  new MutationObserver(function(){setTimeout(upd,400)}).observe(vb,{childList:true,subtree:true});window.addEventListener('resize',upd);vb.addEventListener('load',function(){if(!raf)raf=requestAnimationFrame(upd)},true);if(window.ResizeObserver)new ResizeObserver(function(){if(!raf)raf=requestAnimationFrame(upd)}).observe(vb)}
 })();

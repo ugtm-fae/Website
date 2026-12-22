@@ -38,9 +38,9 @@ if(el){
   el.querySelector('.gr-x').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem('fae-greet',g.k)}catch(e){}});
  }
 }
-/* golden reading line: only when the post is longer than one screen (not on per-item bulletin pages) */
+/* golden reading line: news and articles only (.rd), and only when longer than one screen; never on announcements, bulletin pages or galleries */
 var vb=document.getElementById('vBody'),vp=document.getElementById('vProg');
-if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;if(vb.querySelector('.sld')||m<Math.max(120,vb.clientHeight*.25)){vp.classList.remove('on');return}vp.classList.add('on');vp.style.setProperty('--p',Math.min(100,Math.max(0,vb.scrollTop/m*100))+'%')}
+if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;if(!vb.querySelector('.rd')||m<Math.max(120,vb.clientHeight*.25)){vp.classList.remove('on');return}vp.classList.add('on');vp.style.setProperty('--p',Math.min(100,Math.max(0,vb.scrollTop/m*100))+'%')}
  vb.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(upd)},{passive:true});
  new MutationObserver(function(){setTimeout(upd,400)}).observe(vb,{childList:true,subtree:true});window.addEventListener('resize',upd);vb.addEventListener('load',function(){if(!raf)raf=requestAnimationFrame(upd)},true);if(window.ResizeObserver)new ResizeObserver(function(){if(!raf)raf=requestAnimationFrame(upd)}).observe(vb)}
 })();
