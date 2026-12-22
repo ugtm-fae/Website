@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html bb8dd5950a92: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html ab5b3c53f7a6: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -65,13 +65,13 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
 </head>
 <body data-page="maqalat">
-<script>/* torch-lighting opening + logo spark burst (CLAUDE.md §8). Opening: first visit only; never with a link to a post (#… or ?from=), for bots or reduced motion; a tap/key skips it; it removes itself after 4s whatever happens. ?intro forces it (tests). */
+<script>/* torch-lighting opening + logo spark burst (CLAUDE.md §8). Opening: once per browser session (session cookie: plays again after the browser is fully closed, not when only the tab closes); never with a link to a post (#… or ?from=), for bots or reduced motion; a tap/key skips it; it removes itself after 4s whatever happens. ?intro forces it (tests). */
 (function(){
 var D=document,H=D.documentElement,W=window,q=location.search,RM=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function seen(){try{return localStorage.getItem('fae-intro')}catch(e){return 1}}
+function seen(){try{return !navigator.cookieEnabled||/(^|; )fae-intro=1/.test(D.cookie)}catch(e){return 1}}
 var force=/[?&]intro\b/.test(q);
 if(!RM&&(force||(!location.hash&&!/[?&](from|t)=/.test(q)&&!navigator.webdriver&&!seen()))){
- try{localStorage.setItem('fae-intro','1')}catch(e){}
+ try{D.cookie='fae-intro=1; path=/; SameSite=Lax'}catch(e){}
  var fr=/[?&]lang=fr/.test(q)||(function(){try{return sessionStorage.getItem('fae-lang')==='fr'}catch(e){}})();
  var o=D.createElement('div');o.id='intro';o.setAttribute('aria-hidden','true');
  o.innerHTML='<div class="in-em"><img src="assets/emblem.png" alt=""><img class="in-fl" src="assets/emblem.png" alt=""><span class="emsp"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>'+
