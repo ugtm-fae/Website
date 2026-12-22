@@ -163,6 +163,16 @@
     if(navigator.share){navigator.share({title:i.title,url:i.url}).catch(function(){});return}
     var done=function(){var o=b.getAttribute('aria-label');b.classList.add('ok');b.setAttribute('aria-label',SL('تم نسخ الرابط','Lien copié'));b.title=SL('تم نسخ الرابط','Lien copié');setTimeout(function(){b.classList.remove('ok');b.setAttribute('aria-label',o);b.title=o},1800)};
     if(navigator.clipboard)navigator.clipboard.writeText(i.url).then(done,function(){prompt('',i.url)});else prompt('',i.url)});
+  /* share button in the document viewer: shows when a statement is open (opened from any list, the hero card or a #doc- link) */
+  (function(){var vb=document.getElementById('vSh'),vw=document.getElementById('viewer');if(!vb||!vw)return;
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-arcfile]');if(!a||(vw.contains(a)&&!vw.open))return;
+      var f=a.getAttribute('data-arcfile'),x=null;for(var i=0;i<DOCS.length;i++){if(DOCS[i].file===f){x=DOCS[i];break}}
+      if(x){vb.dataset.doc=x.id;vb.hidden=false}else if(!vw.contains(a)){vb.hidden=true}},true);
+    vw.addEventListener('close',function(){vb.hidden=true});
+    vb.addEventListener('click',function(){var x=byId[vb.dataset.doc];if(!x)return;var i=shareInfo(vb),tx=root.lang==='ar'&&TX[x.id]&&TX[x.id].wa;
+      if(navigator.share){navigator.share(tx?{text:tx}:{title:i.title,url:i.url}).catch(function(){});return}
+      var t=document.getElementById('toast'),ok=function(){if(!t)return;t.textContent=SL('تم نسخ رابط البلاغ، الصقه في واتساب أو فيسبوك','Lien copié : collez-le dans WhatsApp ou Facebook');t.hidden=false;setTimeout(function(){t.hidden=true},2800)};
+      if(navigator.clipboard)navigator.clipboard.writeText(i.url).then(ok,function(){prompt('',i.url)});else prompt('',i.url)})})();
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[ً-ٰٟـ]/g,'').replace(/[̀-ͯ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي')}
   function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function hl(s,q){if(!q)return esc(s);var n=norm(s),i=n.indexOf(q);if(i<0||n.length!==s.length)return esc(s);return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))}
