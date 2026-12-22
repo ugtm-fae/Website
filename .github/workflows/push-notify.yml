@@ -1,0 +1,45 @@
+# Send a push notification to the site's subscribers (OneSignal), from anywhere.
+# Run it from GitHub (Actions → "Send push notification" → Run workflow), or by API.
+# Needs the repo secret ONESIGNAL_REST_KEY (OneSignal → Settings → Keys & IDs → App API key).
+# The key is never written in the repo. Only send after the office approves the text.
+name: Send push notification
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Title"
+        required: true
+      message:
+        description: "Message"
+        required: true
+      url:
+        description: "Link (https://ugtm-fae-taounate.org/...)"
+        required: true
+        default: "https://ugtm-fae-taounate.org/"
+      segment:
+        description: "OneSignal segment"
+        required: true
+        default: "Total Subscriptions"
+permissions: {}
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send
+        env:
+          KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+          TITLE: ${{ inputs.title }}
+          MSG: ${{ inputs.message }}
+          URL: ${{ inputs.url }}
+          SEG: ${{ inputs.segment }}
+        run: |
+          set -euo pipefail
+          if [ -z "${KEY:-}" ]; then echo "Missing secret ONESIGNAL_REST_KEY"; exit 1; fi
+          case "$URL" in https://ugtm-fae-taounate.org/*) ;; *) echo "Link must be on ugtm-fae-taounate.org"; exit 1;; esac
+          BODY=$(jq -n --arg t "$TITLE" --arg m "$MSG" --arg u "$URL" --arg s "$SEG" \
+            '{app_id:"9b5c5819-4156-4432-86b0-59c473a109c2",included_segments:[$s],headings:{en:$t,ar:$t},contents:{en:$m,ar:$m},url:$u,isAnyWeb:true}')
+          RES=$(curl -sS -w '\n%{http_code}' -X POST 'https://api.onesignal.com/notifications?c=push' \
+            -H "Authorization: Key $KEY" -H 'Content-Type: application/json' -d "$BODY")
+          CODE=$(echo "$RES" | tail -n1); OUT=$(echo "$RES" | sed '$d')
+          echo "HTTP $CODE"; echo "$OUT"
+          echo "$OUT" | jq -e '.id and (.id|length>0) and ((.errors//[])|length==0)' >/dev/null || { echo "Not sent"; exit 1; }
