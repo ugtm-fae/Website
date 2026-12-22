@@ -19,7 +19,7 @@ on:
       segment:
         description: "OneSignal segment"
         required: true
-        default: "Total Subscriptions"
+        default: "Total Users"
       dry_run:
         description: "Only list segments, send nothing"
         type: boolean
