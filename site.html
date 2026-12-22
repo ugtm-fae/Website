@@ -147,6 +147,44 @@ section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 :root[data-theme="dark"] .crest .emsp i{background:#FFD27A;box-shadow:0 0 5px 1.5px rgb(255 160 50 / .8)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .crest .emfx::before{width:150%;background:radial-gradient(closest-side,rgb(255 206 110 / .7),rgb(255 150 40 / .3) 36%,rgb(255 120 30 / .1) 66%,transparent)}:root:not([data-theme="light"]) .crest .emsp i{background:#FFD27A;box-shadow:0 0 5px 1.5px rgb(255 160 50 / .8)}}
 @media (prefers-reduced-motion:reduce){.emfx::before,.emfx .emfl{animation:none}.emsp{display:none}}
+/* torch-lighting opening: first visit only, ~2.5s, a tap or key skips it; built by the inline script after <body> */
+@property --ir{syntax:"<length>";inherits:false;initial-value:0px}
+#intro{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(.6rem,2.2vh,1.2rem);padding:1.5rem;text-align:center;cursor:pointer;color:#fff;background:radial-gradient(ellipse at 50% 38%,#8E1A53 0%,#7A1145 30%,#540A2F 72%,#2E0418 100%);--ir:0px;-webkit-mask:radial-gradient(circle at var(--ix,50%) var(--iy,40%),transparent calc(var(--ir) - 36px),#000 var(--ir));mask:radial-gradient(circle at var(--ix,50%) var(--iy,40%),transparent calc(var(--ir) - 36px),#000 var(--ir))}
+#intro::before{content:"";position:absolute;inset:-60px;background:#E2A72B;opacity:.06;-webkit-mask:url(assets/decor/star-tile.svg) 0 0/90px 90px repeat;mask:url(assets/decor/star-tile.svg) 0 0/90px 90px repeat;pointer-events:none}
+#intro .in-em{position:relative;width:min(46vw,30vh,250px);isolation:isolate;animation:inEm 1.1s cubic-bezier(.2,.7,.2,1) both}
+#intro .in-em img{display:block;width:100%;height:auto;filter:brightness(.28) saturate(.6);animation:inLit .9s .45s ease-out forwards}
+#intro .in-em .in-fl{position:absolute;inset:0;filter:brightness(1.5) saturate(1.15);-webkit-mask:linear-gradient(#000 17%,transparent 21%);mask:linear-gradient(#000 17%,transparent 21%);opacity:0;animation:inFl .5s .4s ease-out forwards,emFl 2.6s 1s ease-in-out infinite}
+#intro .in-em::before{content:"";position:absolute;left:50%;top:11%;width:170%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.2);background:radial-gradient(closest-side,rgb(255 206 110 / .78),rgb(255 150 40 / .34) 34%,rgb(255 120 30 / .1) 66%,transparent);z-index:-1;opacity:0;animation:inGlow 1s .4s cubic-bezier(.2,.7,.2,1) forwards}
+#intro .emsp{top:9%}
+#intro .emsp i{width:4px;height:4px;margin:-2px;box-shadow:0 0 9px 3px rgb(255 160 50 / .8);animation-name:inSp;animation-delay:calc(.55s + var(--k,0) * .22s)}
+#intro .emsp i:nth-child(1){--k:0}#intro .emsp i:nth-child(2){--k:2}#intro .emsp i:nth-child(3){--k:1}#intro .emsp i:nth-child(4){--k:3}#intro .emsp i:nth-child(5){--k:1.5}#intro .emsp i:nth-child(6){--k:2.5}
+#intro .in-nm{font-family:var(--ff-ar-display);font-weight:800;font-size:clamp(1.45rem,5.6vw,2.6rem);line-height:1.3;opacity:0;animation:inUp .6s .85s ease-out forwards}
+#intro .in-nm small{display:block;font-weight:600;font-size:.52em;color:#F3C766;margin-top:.25em}
+#intro .in-mt{font-family:var(--ff-ruqaa);font-size:clamp(1.7rem,7vw,3.1rem);color:#E2A72B;line-height:1.5;display:flex;gap:.5em;justify-content:center}
+#intro .in-mt span{opacity:0;animation:inWord .55s ease-out forwards}
+#intro .in-mt span:nth-child(1){animation-delay:1.15s}#intro .in-mt span:nth-child(2){animation-delay:1.45s}#intro .in-mt span:nth-child(3){animation-delay:1.75s}
+#intro .in-sk{position:absolute;bottom:max(1.2rem,env(safe-area-inset-bottom));left:0;right:0;font-size:.8rem;color:rgb(255 255 255 / .55);opacity:0;animation:inUp .5s 1s ease-out forwards}
+#intro.out{animation:inOut .9s cubic-bezier(.55,0,.35,1) forwards}
+#intro.out .in-em,#intro.out .in-nm,#intro.out .in-mt{transition:opacity .35s,transform .7s;opacity:0;transform:scale(1.08)}
+#intro.skip{animation:inFade .22s ease-out forwards}
+html.intro-on,html.intro-on body{overflow:hidden}
+@keyframes inEm{from{opacity:0;transform:translateY(18px) scale(.9)}}
+@keyframes inLit{to{filter:none}}
+@keyframes inFl{to{opacity:.8}}
+@keyframes inGlow{60%{opacity:1}to{opacity:.85;transform:translate(-50%,-50%) scale(1)}}
+@keyframes inSp{0%{opacity:0;transform:translate(var(--x),0)}15%{opacity:1}50%{transform:translate(calc(var(--x)*2 + var(--d)*2),-45px)}80%{opacity:.5}100%{opacity:0;transform:translate(calc(var(--x)*2 - var(--d)*2),-90px)}}
+@keyframes inUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes inWord{0%{opacity:0;transform:translateY(14px) scale(.9);text-shadow:none}55%{opacity:1;transform:scale(1.08);text-shadow:0 0 28px rgb(255 200 90 / .9)}100%{opacity:1;transform:none;text-shadow:0 0 10px rgb(255 200 90 / .35)}}
+@keyframes inOut{70%{opacity:1}to{--ir:150vmax;opacity:0}}
+@keyframes inFade{to{opacity:0}}
+@media (prefers-reduced-motion:reduce){#intro{display:none!important}}
+/* tap the logo: golden sparks burst out of the torch and the motto shows for a moment */
+.emfx{cursor:pointer}
+.emb-p{position:fixed;left:0;top:0;width:6px;height:6px;margin:-3px;border-radius:50%;background:#FFD27A;box-shadow:0 0 8px 2px rgb(255 160 50 / .85);pointer-events:none;z-index:2147482000}
+.emb-p.lt{background:#F5861F;box-shadow:0 0 6px 1.5px rgb(214 80 10 / .8)}
+.emb-m{position:fixed;z-index:2147482001;pointer-events:none;transform:translate(-50%,0);white-space:nowrap;font-family:var(--ff-ruqaa);font-size:1.35rem;line-height:1;color:#FFD56B;padding:.45em .9em .55em;border-radius:999px;background:linear-gradient(180deg,#6A0E3B,#3E0622);box-shadow:0 10px 24px -8px rgb(0 0 0 / .5),0 0 0 2px #E2A72B;animation:embM 1.9s ease-out forwards}
+html[lang="fr"] .emb-m{font-family:var(--ff-fr-display);font-size:1.05rem;letter-spacing:.04em}
+@keyframes embM{0%{opacity:0;transform:translate(-50%,8px) scale(.85)}14%{opacity:1;transform:translate(-50%,0) scale(1.04)}22%{transform:translate(-50%,0) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-6px)}}
 .brand .t1{font-family:var(--ff-ar-display);font-weight:800;font-size:clamp(1.15rem,2.4vw,1.55rem);color:var(--green);line-height:1.3}
 :root[data-theme="dark"] .brand .t1{color:var(--on-green)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .t1{color:var(--on-green)}}
@@ -1305,6 +1343,47 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
 </head>
 <body>
+<script>/* torch-lighting opening + logo spark burst (CLAUDE.md §8). Opening: first visit only; never with a link to a post (#… or ?from=), for bots or reduced motion; a tap/key skips it; it removes itself after 4s whatever happens. ?intro forces it (tests). */
+(function(){
+var D=document,H=D.documentElement,W=window,q=location.search,RM=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function seen(){try{return localStorage.getItem('fae-intro')}catch(e){return 1}}
+var force=/[?&]intro\b/.test(q);
+if(!RM&&(force||(!location.hash&&!/[?&](from|t)=/.test(q)&&!navigator.webdriver&&!seen()))){
+ try{localStorage.setItem('fae-intro','1')}catch(e){}
+ var fr=/[?&]lang=fr/.test(q)||(function(){try{return sessionStorage.getItem('fae-lang')==='fr'}catch(e){}})();
+ var o=D.createElement('div');o.id='intro';o.setAttribute('aria-hidden','true');
+ o.innerHTML='<div class="in-em"><img src="assets/emblem.png" alt=""><img class="in-fl" src="assets/emblem.png" alt=""><span class="emsp"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>'+
+  (fr?'<div class="in-nm" dir="ltr">Fédération Autonome de l\'Enseignement<small>Bureau provincial de Taounate</small></div><div class="in-mt" dir="ltr" style="font-family:var(--ff-fr-display)"><span>Unité</span><span>Lutte</span><span>Dignité</span></div>'
+     :'<div class="in-nm">الجامعة الحرة للتعليم<small>المكتب الإقليمي بتاونات</small></div><div class="in-mt"><span>وحدة،</span><span>نضال،</span><span>كرامة</span></div>')+
+  '<div class="in-sk">'+(fr?'Touchez pour passer':'المس الشاشة للتخطي')+'</div>';
+ H.classList.add('intro-on');
+ var gone=false,t1,t2;
+ function end(fast){if(gone)return;gone=true;clearTimeout(t1);clearTimeout(t2);
+  var e=o.querySelector('.in-em');if(e){var r=e.getBoundingClientRect();o.style.setProperty('--ix',(r.left+r.width/2)+'px');o.style.setProperty('--iy',(r.top+r.height*.12)+'px')}
+  o.classList.add(fast?'skip':'out');H.classList.remove('intro-on');
+  setTimeout(function(){o.remove()},fast?260:960);
+  ['pointerdown','keydown','wheel','touchmove'].forEach(function(v){W.removeEventListener(v,skip,true)})}
+ function skip(){end(true)}
+ function start(){(D.body||H).appendChild(o);t1=setTimeout(function(){end(false)},2650);
+  ['pointerdown','keydown','wheel','touchmove'].forEach(function(v){W.addEventListener(v,skip,true)})}
+ t2=setTimeout(function(){if(!gone){gone=true;H.classList.remove('intro-on');o.remove()}},4200);
+ if(D.body)start();else D.addEventListener('DOMContentLoaded',start);
+}
+/* logo tap: golden sparks from the torch + the motto for a moment */
+D.addEventListener('click',function(ev){
+ var fx=ev.target.closest&&ev.target.closest('.emfx');if(!fx||RM||!fx.animate)return;
+ var r=fx.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height*.1,n=24,i,bg=getComputedStyle(fx.closest('.crest,footer')||D.body).backgroundColor.match(/\d+/g)||[0,0,0],lt=(+bg[0]*.3+ +bg[1]*.59+ +bg[2]*.11)>150;
+ for(i=0;i<n;i++){(function(i){var p=D.createElement('i');p.className='emb-p'+(lt?' lt':'');D.body.appendChild(p);
+  var a=-Math.PI/2+(i/(n-1)-.5)*Math.PI*1.5+(Math.random()-.5)*.25,v=38+Math.random()*48,dx=Math.cos(a)*v,dy=Math.sin(a)*v,s=.6+Math.random()*.8,d=700+Math.random()*500;
+  p.animate([{transform:'translate('+x+'px,'+y+'px) scale('+s+')',opacity:1},{transform:'translate('+(x+dx)+'px,'+(y+dy)+'px) scale('+s+')',opacity:1,offset:.55},{transform:'translate('+(x+dx*1.15)+'px,'+(y+dy+34)+'px) scale(.2)',opacity:0}],{duration:d,easing:'cubic-bezier(.15,.7,.3,1)'}).onfinish=function(){p.remove()}})(i)}
+ var old=D.querySelector('.emb-m');if(old)old.remove();
+ var m=D.createElement('div');m.className='emb-m';m.setAttribute('aria-hidden','true');m.textContent=H.lang==='fr'?'Unité · Lutte · Dignité':'وحدة، نضال، كرامة';
+ var below=r.bottom+10,top=below+48>innerHeight?r.top-52:below;m.style.left=Math.min(Math.max(x,110),innerWidth-110)+'px';m.style.top=top+'px';D.body.appendChild(m);setTimeout(function(){m.remove()},2000);
+ var a=fx.closest('a[href]');
+ if(a&&a.getAttribute('href').charAt(0)!=='#'&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0){ev.preventDefault();var h=a.href;setTimeout(function(){location.href=h},650)}
+},true);
+})();
+</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <pattern id="zp" width="60" height="60" patternUnits="userSpaceOnUse">
