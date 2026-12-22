@@ -20,6 +20,10 @@ on:
         description: "OneSignal segment"
         required: true
         default: "Total Subscriptions"
+      dry_run:
+        description: "Only list segments, send nothing"
+        type: boolean
+        default: false
 permissions: {}
 jobs:
   send:
@@ -32,9 +36,12 @@ jobs:
           MSG: ${{ inputs.message }}
           URL: ${{ inputs.url }}
           SEG: ${{ inputs.segment }}
+          DRY: ${{ inputs.dry_run }}
         run: |
           set -euo pipefail
           if [ -z "${KEY:-}" ]; then echo "Missing secret ONESIGNAL_REST_KEY"; exit 1; fi
+          echo "Segments:"; curl -sS "https://api.onesignal.com/apps/9b5c5819-4156-4432-86b0-59c473a109c2/segments?limit=50" -H "Authorization: Key $KEY" | jq -c '[.segments[]?|{name,is_active}], .errors?'
+          if [ "$DRY" = "true" ]; then echo "Dry run: nothing sent"; exit 0; fi
           case "$URL" in https://ugtm-fae-taounate.org/*) ;; *) echo "Link must be on ugtm-fae-taounate.org"; exit 1;; esac
           BODY=$(jq -n --arg t "$TITLE" --arg m "$MSG" --arg u "$URL" --arg s "$SEG" \
             '{app_id:"9b5c5819-4156-4432-86b0-59c473a109c2",included_segments:[$s],headings:{en:$t,ar:$t},contents:{en:$m,ar:$m},url:$u,target_channel:"push"}')
