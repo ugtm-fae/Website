@@ -125,6 +125,28 @@ section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 .crest .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1rem}
 .brand{display:flex;align-items:center;gap:1rem;text-decoration:none;min-width:0}
 .brand img{width:76px;height:auto;flex:none;filter:drop-shadow(0 3px 6px rgb(0 0 0 / .18))}
+/* emblem: soft torch glow + small rising sparks (as on the end card of the promo video, draft 8; the flame itself stays still) */
+.emfx{position:relative;display:inline-block;flex:none;line-height:0;isolation:isolate}
+.emfx::before{content:"";position:absolute;left:50%;top:12%;width:150%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgb(255 206 110 / .62),rgb(255 150 40 / .26) 36%,rgb(255 120 30 / .08) 66%,transparent);z-index:-1;pointer-events:none;animation:emGlow 3.4s ease-in-out infinite}
+.emfx .emfl{position:absolute;inset:0;width:100%!important;height:auto;filter:brightness(1.45) saturate(1.1)!important;-webkit-mask:linear-gradient(#000 17%,transparent 21%);mask:linear-gradient(#000 17%,transparent 21%);pointer-events:none;opacity:.25;animation:emFl 2.6s ease-in-out infinite}
+.emsp{position:absolute;left:50%;top:9%;width:0;height:0;pointer-events:none}
+.emsp i{position:absolute;left:0;top:0;width:2.5px;height:2.5px;margin:-1.25px;border-radius:50%;background:#FFD27A;box-shadow:0 0 5px 1.5px rgb(255 160 50 / .8);opacity:0;animation:emSp 2.4s linear infinite}
+.emsp i:nth-child(1){--x:-5px;--d:3px;animation-delay:0s}
+.emsp i:nth-child(2){--x:4px;--d:-4px;animation-duration:2.9s;animation-delay:.5s;width:2px;height:2px}
+.emsp i:nth-child(3){--x:-1px;--d:5px;animation-duration:2.1s;animation-delay:1.1s;width:3px;height:3px}
+.emsp i:nth-child(4){--x:6px;--d:2px;animation-duration:2.7s;animation-delay:1.6s;width:2px;height:2px}
+.emsp i:nth-child(5){--x:-7px;--d:-3px;animation-duration:2.5s;animation-delay:2s}
+.emsp i:nth-child(6){--x:2px;--d:-5px;animation-duration:3.1s;animation-delay:.8s;width:2px;height:2px}
+@keyframes emGlow{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(.94)}35%{opacity:.95;transform:translate(-50%,-50%) scale(1.02)}55%{opacity:.75}75%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes emFl{0%,100%{opacity:.25}30%{opacity:.7}50%{opacity:.45}70%{opacity:.85}}
+@keyframes emSp{0%{opacity:0;transform:translate(var(--x),0)}15%{opacity:.95}50%{transform:translate(calc(var(--x) + var(--d)),-17px)}80%{opacity:.5}100%{opacity:0;transform:translate(calc(var(--x) - var(--d)),-34px)}}
+/* light header: softer, smaller glow and deeper orange sparks so they show on pink; footer and dark mode keep the video look */
+.crest .emfx::before{width:118%;background:radial-gradient(closest-side,rgb(255 190 80 / .5),rgb(255 150 40 / .16) 45%,transparent 75%)}
+.crest .emsp i{background:#F5861F;box-shadow:0 0 4px 1px rgb(214 80 10 / .75)}
+:root[data-theme="dark"] .crest .emfx::before,footer .emfx::before{width:150%;background:radial-gradient(closest-side,rgb(255 206 110 / .7),rgb(255 150 40 / .3) 36%,rgb(255 120 30 / .1) 66%,transparent)}
+:root[data-theme="dark"] .crest .emsp i{background:#FFD27A;box-shadow:0 0 5px 1.5px rgb(255 160 50 / .8)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .crest .emfx::before{width:150%;background:radial-gradient(closest-side,rgb(255 206 110 / .7),rgb(255 150 40 / .3) 36%,rgb(255 120 30 / .1) 66%,transparent)}:root:not([data-theme="light"]) .crest .emsp i{background:#FFD27A;box-shadow:0 0 5px 1.5px rgb(255 160 50 / .8)}}
+@media (prefers-reduced-motion:reduce){.emfx::before,.emfx .emfl{animation:none}.emsp{display:none}}
 .brand .t1{font-family:var(--ff-ar-display);font-weight:800;font-size:clamp(1.15rem,2.4vw,1.55rem);color:var(--green);line-height:1.3}
 :root[data-theme="dark"] .brand .t1{color:var(--on-green)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .t1{color:var(--on-green)}}
@@ -1304,7 +1326,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
 <header class="crest" id="top">
   <div class="wrap">
     <a class="brand" href="#top">
-      <img src="assets/emblem.png" alt="شعار الجامعة الحرة للتعليم UGTM / FAE">
+      <span class="emfx"><img src="assets/emblem.png" alt="شعار الجامعة الحرة للتعليم UGTM / FAE"><img class="emfl" src="assets/emblem.png" alt="" aria-hidden="true"><span class="emsp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
       <div>
         <div class="t1"><span class="nm"><span class="ar">الجامعة الحرة للتعليم</span><span class="fr">Fédération Autonome de l'Enseignement</span></span><span class="abbr" dir="ltr" lang="fr">FAE</span></div>
         <div class="t2"><span class="ar"><b>المكتب الإقليمي بتاونات</b><span class="t2x"> · الاتحاد العام للشغالين بالمغرب</span></span><span class="fr"><b>Bureau provincial de Taounate</b><span class="t2x"> · UGTM</span></span></div>
@@ -2084,7 +2106,7 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
 <footer>
   <div class="fd fd-stars" aria-hidden="true"></div><svg aria-hidden="true" class="fd fd-arc f-arc" viewBox="0 0 1200 300" preserveAspectRatio="none"><defs><linearGradient id="fga" x1="0" x2="1"><stop offset="0" stop-color="#E2A72B" stop-opacity="0"/><stop offset=".45" stop-color="#F6CF6A" stop-opacity=".85"/><stop offset="1" stop-color="#E2A72B" stop-opacity="0"/></linearGradient></defs><path d="M-40 250 C 260 60, 620 10, 1240 40" fill="none" stroke="url(#fga)" stroke-width="3"/><path d="M-40 268 C 300 90, 640 40, 1240 70" fill="none" stroke="url(#fga)" stroke-width="1" opacity=".6"/></svg><div class="fd fd-laurel" aria-hidden="true"></div><div class="fd fd-crowd" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="brand"><img src="assets/emblem.png" alt=""><div><div class="ftitle"><span class="ar">الجامعة الحرة للتعليم · تاونات</span><span class="fr">FAE · Taounate</span></div><div><span class="ar">عضو الاتحاد العام للشغالين بالمغرب</span><span class="fr">Membre de l'UGTM</span></div></div></div>
+    <div class="brand"><span class="emfx"><img src="assets/emblem.png" alt=""><img class="emfl" src="assets/emblem.png" alt="" aria-hidden="true"><span class="emsp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></span><div><div class="ftitle"><span class="ar">الجامعة الحرة للتعليم · تاونات</span><span class="fr">FAE · Taounate</span></div><div><span class="ar">عضو الاتحاد العام للشغالين بالمغرب</span><span class="fr">Membre de l'UGTM</span></div></div></div>
     <div class="fsoc">
       <a data-link="facebook" href="https://www.facebook.com/share/17mMh5FZfk/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg></a>
       <a data-link="channel" href="https://whatsapp.com/channel/0029Vb9TmzhLNSa5LWgemf2R" target="_blank" rel="noopener" aria-label="قناة واتساب"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
