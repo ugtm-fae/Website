@@ -41,7 +41,9 @@
   function load(id){if(asked[id])return;if(!gcReady){gcQ.push(function(){load(id)});return}asked[id]=1;
     fetch(GC+encodeURIComponent('مشاهدة/'+id)+'.json').then(function(r){return r.ok?r.json():{count:'0'}}).then(function(j){
       var n=parseInt(String(j.count||'0').replace(/\D/g,''),10)||0;if(fresh[id])n++;else if(seen[id]&&n<1)n=1;cnt[id]=n;paint()}).catch(function(){})}
-  function decorate(){document.querySelectorAll(SEL).forEach(function(a){if(a.querySelector('.vw'))return;var id=pid(a);
+  /* view counts are counted but NOT shown to visitors (user 2026-12-22) */
+  var SHOW_VIEWS=false;
+  function decorate(){if(!SHOW_VIEWS)return;document.querySelectorAll(SEL).forEach(function(a){if(a.querySelector('.vw'))return;var id=pid(a);
       var spot=a.querySelector('.act')||a.querySelector('.mt')||a.querySelector('.ac-f > span');if(!spot)return;
       var b=document.createElement('span');b.className='vw';b.hidden=true;b.dataset.views=id;
       if(spot.classList.contains('act'))spot.insertBefore(b,spot.firstChild);else{spot.appendChild(document.createTextNode(' '));spot.appendChild(b)}

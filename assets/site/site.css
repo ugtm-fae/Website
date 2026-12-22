@@ -509,6 +509,29 @@ html[data-theme="dark"] .ugb-lyr summary{color:#F4C55C}
 .doc .doc-th{display:block;margin:.7rem 0 .9rem;border-radius:12px;overflow:hidden;aspect-ratio:8/5;border:1px solid rgba(226,167,43,.55);box-shadow:0 6px 18px rgba(84,10,47,.18);position:relative;z-index:1}
 .doc .doc-th img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .doc .doc-th:hover img{transform:scale(1.03)}
+.swr{position:relative}
+.swr-track{display:flex!important;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--gold) 60%,transparent) transparent;overscroll-behavior-x:contain;--cw:calc((100% - 2rem)/3)}
+.swr-track>*{flex:0 0 var(--cw);min-width:0;scroll-snap-align:start}
+@media (max-width:900px){.swr-track{--cw:calc((100% - 1rem)/2)}}
+@media (max-width:620px){.swr-track{--cw:84%}}
+.swr-track:empty{display:none!important}
+.swr-track>.arc-empty{flex-basis:100%}
+.swr-track>.arc{display:flex;flex-direction:column;align-items:stretch;gap:.5rem;padding:.8rem .8rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.swr-track>.arc:last-child{border-bottom:1px solid var(--line)}
+.swr-track>.arc>div:not(.no):not(.act){flex:1}
+.swr-track>.arc .act{justify-content:flex-start;padding-top:.3rem;border-top:1px dashed var(--line)}
+.swr-track>.arc .no{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+.swr-track>.arc .no b{display:inline}
+.swr-btn{position:absolute;top:calc(50% - 22px);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid color-mix(in srgb,var(--gold) 70%,transparent);background:var(--card);color:var(--green);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(84,10,47,.22);transition:opacity .2s,transform .2s}
+.swr-btn:hover{transform:scale(1.06)}
+.swr-btn[disabled]{opacity:0;pointer-events:none}
+.swr-next{inset-inline-end:-24px}.swr-prev{inset-inline-start:-24px}
+html[dir="rtl"] .swr-btn svg{transform:scaleX(-1)}
+@media (hover:none),(max-width:620px){.swr-btn{display:none}}
+.swr-dots{display:flex;justify-content:center;gap:6px;margin-top:.2rem}
+.swr-dots i{width:7px;height:7px;border-radius:50%;background:color-mix(in srgb,var(--green) 25%,transparent);transition:width .25s,background .25s}
+.swr-dots i.on{width:20px;border-radius:4px;background:var(--gold)}
+#nwLead:empty{display:none}#nwLead{margin-bottom:1rem}
 .arc:last-child{border-bottom:1px solid var(--line)}
 /* Post thumbnails (picture + hook, tools/thumbs, user 2026-12-22, like ugtm.ma) */
 .stmt.has-th,.arc.has-th{grid-template-columns:176px 110px 1fr auto;grid-template-areas:"t n x a"}

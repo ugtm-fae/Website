@@ -176,8 +176,8 @@
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[ً-ٰٟـ]/g,'').replace(/[̀-ͯ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي')}
   function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function hl(s,q){if(!q)return esc(s);var n=norm(s),i=n.indexOf(q);if(i<0||n.length!==s.length)return esc(s);return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))}
-  var aq=document.getElementById('aq'),at=document.getElementById('at'),ay=document.getElementById('ay'),al=document.getElementById('alist'),ac=document.getElementById('acount'),am=document.getElementById('amore');
-  var shown=6;
+  var aq=document.getElementById('aq'),at=document.getElementById('at'),ay=document.getElementById('ay'),al=document.getElementById('alist'),ac=document.getElementById('acount'),am=null;
+  var shown=1e9;
   var SHARE_HTML=function(id){return '<span class="share"><a class="sh wa" href="#" target="_blank" rel="noopener" data-net="wa" data-doc="'+id+'" aria-label="'+SL('مشاركة على واتساب','Partager sur WhatsApp')+'"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a><a class="sh fb" href="#" target="_blank" rel="noopener" data-net="fb" data-doc="'+id+'" aria-label="'+SL('مشاركة على فيسبوك','Partager sur Facebook')+'"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg></a><button type="button" class="sh nshare" data-doc="'+id+'" aria-label="'+SL('مشاركة أو نسخ الرابط','Partager / copier le lien')+'" title="'+SL('مشاركة أو نسخ الرابط','Partager / copier le lien')+'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button></span>'};
   window.SHARE_HTML=SHARE_HTML;
   function renderArc(){
@@ -186,16 +186,14 @@
     var res=DOCS.filter(function(x){if(t&&x.t!==t)return false;if(y&&x.d.slice(0,4)!==y)return false;if(!q)return true;return norm([x.ar,x.fr,x.sar,x.sfr,x.no,(x.items?(x.intro||[]).join(' ')+' '+x.items.map(function(i){return i.join(' ')}).join(' '):''),TYPE[x.t][0],TYPE[x.t][1]].join(' ')).indexOf(q)>=0});
     res.sort(function(a,b){return a.d<b.d?1:-1});
     ac.textContent=l==='ar'?(res.length+' وثيقة'):(res.length+' document'+(res.length>1?'s':''));
-    if(!res.length){al.innerHTML='<div class="arc-empty">'+(l==='ar'?'لا توجد نتائج. جرّب كلمة أخرى أو أزل التصفية.':'Aucun résultat. Essayez un autre mot ou retirez les filtres.')+'</div>';am.parentNode.hidden=true;return}
+    if(!res.length){al.innerHTML='<div class="arc-empty">'+(l==='ar'?'لا توجد نتائج. جرّب كلمة أخرى أو أزل التصفية.':'Aucun résultat. Essayez un autre mot ou retirez les filtres.')+'</div>';return}
     al.innerHTML=res.slice(0,shown).map(function(x){var ty=TYPE[x.t],dt=x.d.split('-').reverse().join('.');
       return '<article class="arc'+(x.th?' has-th':'')+'" id="doc-'+x.id+'">'+(x.th?'<button class="sth" type="button" data-arcfile="'+x.file+'" data-title="'+esc(x.ar)+'" aria-label="'+esc(x[l])+'"><img src="'+x.th+'" alt="" width="800" height="500" loading="lazy" decoding="async"></button>':'')+'<div class="no"><b>'+hl(x.no,q)+'</b>'+dt+'</div><div><h3>'+hl(x[l],q)+'</h3><p>'+hl(l==='ar'?x.sar:x.sfr,q)+'</p></div><div class="act"><span class="pill '+ty[2]+'">'+(l==='ar'?ty[0]:ty[1])+'</span>'+(x.demo?'<span class="ph-tag">'+(l==='ar'?'محتوى مؤقت':'Contenu provisoire')+'</span>':'')+(x.file?'<button class="lnk" type="button" data-arcfile="'+x.file+'" data-title="'+esc(x[l])+'">PDF ↓</button>':'<button class="lnk demo" type="button">PDF ↓</button>')+SHARE_HTML(x.id)+'</div></article>'}).join('');
-    am.parentNode.hidden=res.length<=shown;
   }
-  if(al){[aq,at,ay].forEach(function(el){el.addEventListener('input',function(){shown=6;renderArc()})});
-  am.addEventListener('click',function(){shown+=6;renderArc()});
+  if(al){[aq,at,ay].forEach(function(el){el.addEventListener('input',function(){renderArc();al.scrollLeft=0})});
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',renderArc)});}
   renderArc();
-  function docHash(){if(!/^#doc-/.test(location.hash))return;/* the latest bulletin (hero card): open it over the front page, no jump to the list (user 2026-12-13) */var hm=document.querySelector('article.doc a.more[href="'+location.hash+'"]');if(hm){window.scrollTo(0,0);setTimeout(function(){window.scrollTo(0,0);hm.click()},400);addEventListener('load',function(){setTimeout(function(){window.scrollTo(0,0)},0)},{once:true});return}var tgt=document.getElementById(location.hash.slice(1));if(!tgt){shown=99;renderArc();tgt=document.getElementById(location.hash.slice(1))}if(tgt){tgt.scrollIntoView({block:'center'});/* a shared link (#doc-<id>, s/<id>.html) opens the bulletin itself, like #akh- and #article- */setTimeout(function(){var b=tgt.querySelector('[data-arcfile]');if(b)b.click()},400)}}
+  function docHash(){if(!/^#doc-/.test(location.hash))return;/* the latest bulletin (hero card): open it over the front page, no jump to the list (user 2026-12-13) */var hm=document.querySelector('article.doc a.more[href="'+location.hash+'"]');if(hm){window.scrollTo(0,0);setTimeout(function(){window.scrollTo(0,0);hm.click()},400);addEventListener('load',function(){setTimeout(function(){window.scrollTo(0,0)},0)},{once:true});return}var tgt=document.getElementById(location.hash.slice(1));if(!tgt){shown=1e9;renderArc();tgt=document.getElementById(location.hash.slice(1))}if(tgt){tgt.scrollIntoView({block:'center'});/* a shared link (#doc-<id>, s/<id>.html) opens the bulletin itself, like #akh- and #article- */setTimeout(function(){var b=tgt.querySelector('[data-arcfile]');if(b)b.click()},400)}}
   docHash();window.addEventListener('hashchange',docHash); /* also when the installed app is already open and the link only changes the hash */
 
 
@@ -721,16 +719,16 @@
     function fr(){return root.lang==='fr'}
     function T(x,k){return fr()&&x[k+'Fr']!=null?x[k+'Fr']:x[k]}
     function byN(id){return NEWS.filter(function(x){return x.id===id})[0]}
-    var shown=4;
+    var shown=1e9,leadBox=document.getElementById('nwLead');
     function render(){var f=fr();
-      box.innerHTML=NEWS.slice(0,shown).map(function(x,i){var pts=T(x,'pts')||[];
+      var html=NEWS.slice(0,shown).map(function(x,i){var pts=T(x,'pts')||[];
         return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+(x.img?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'"><img loading="lazy" src="'+e2(x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
           +'<div class="nw-top"><span class="nw-tag">'+e2(x.tag[f?1:0])+'</span><span class="nw-d">'+fd(x.d)+'</span></div>'
           +'<h3>'+e2(f?x.fr:x.ar)+'</h3><p>'+e2(f?x.sfr:x.sar)+'</p>'
           +(pts.length?'<ul class="nw-pts">'+pts.slice(0,i===0?4:3).map(function(p){return '<li>'+e2(p[0])+'</li>'}).join('')+(pts.length>(i===0?4:3)?'<li class="nw-more">+'+(pts.length-(i===0?4:3))+'</li>':'')+'</ul>':'')
           +'<div class="act nw-f"><button type="button" class="btn btn-ink btn-sm" data-akh="'+e2(x.id)+'">'+(f?'Lire l’info':'اقرأ الخبر كاملا')+'</button>'
-          +window.SHARE_HTML(x.id).replace(/data-doc="[^"]*"/g,'data-share="akh-'+e2(x.id)+'" data-title="'+e2(f?x.fr:x.ar)+'"')+'</div></article>'}).join('');
-      var mb=document.getElementById('nwMore');if(mb)mb.hidden=NEWS.length<=shown}
+          +window.SHARE_HTML(x.id).replace(/data-doc="[^"]*"/g,'data-share="akh-'+e2(x.id)+'" data-title="'+e2(f?x.fr:x.ar)+'"')+'</div></article>'});
+      if(leadBox){leadBox.innerHTML=html[0]||'';box.innerHTML=html.slice(1).join('')}else box.innerHTML=html.join('')}
     function openN(x){++vToken;var f=fr();vTitle.textContent=f?x.fr:x.ar;vDl.hidden=!x.doc;if(x.doc){vDl.href=x.doc;vDl.setAttribute('download',x.doc.split('/').pop())}
       var em=(document.querySelector('.brand img')||{}).src||'',pts=T(x,'pts')||[];
       vBody.innerHTML='<article class="rd nw-rd" dir="'+(f?'ltr':'rtl')+'" lang="'+(f?'fr':'ar')+'"><div class="rd-org">'+(em?'<img src="'+em+'" alt="">':'')+(f?'FAE · Taounate':'الجامعة الحرة للتعليم · تاونات')+'</div>'
@@ -744,7 +742,6 @@
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.nw-rel a');if(!a)return;e.preventDefault();var id=a.getAttribute('href').slice(1);
       if(viewer.open)(viewer.faeCloseNow||viewer.close).call(viewer);try{history.pushState(null,'','#'+id)}catch(_){}
       var el=document.getElementById(id);if(el)el.scrollIntoView({block:'center'});setTimeout(function(){var b=el&&el.querySelector('[data-arcfile]');if(b)b.click()},250)});
-    var mb=document.getElementById('nwMore');if(mb)mb.addEventListener('click',function(){shown+=6;render()});
     function fromHash(){var h=location.hash.slice(1);if(h.indexOf('akh-')!==0)return;var x=byN(h.slice(4));if(!x)return;
       setTimeout(function(){var el=document.getElementById(h);if(!el&&NEWS.indexOf(x)>=shown){shown=NEWS.indexOf(x)+1;render();el=document.getElementById(h)}if(el)el.scrollIntoView({block:'start'});openN(x)},80)}
     document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setTimeout(render,0)})});
