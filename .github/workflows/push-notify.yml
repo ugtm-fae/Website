@@ -44,7 +44,7 @@ jobs:
           if [ "$DRY" = "true" ]; then echo "Dry run: nothing sent"; exit 0; fi
           case "$URL" in https://ugtm-fae-taounate.org/*) ;; *) echo "Link must be on ugtm-fae-taounate.org"; exit 1;; esac
           BODY=$(jq -n --arg t "$TITLE" --arg m "$MSG" --arg u "$URL" --arg s "$SEG" \
-            '{app_id:"9b5c5819-4156-4432-86b0-59c473a109c2",included_segments:[$s],headings:{en:$t,ar:$t},contents:{en:$m,ar:$m},url:$u,target_channel:"push"}')
+            '{app_id:"9b5c5819-4156-4432-86b0-59c473a109c2",included_segments:[$s],headings:{en:$t,ar:$t},contents:{en:$m,ar:$m},url:$u,target_channel:"push",chrome_web_badge:"https://ugtm-fae-taounate.org/assets/notification-badge.png",chrome_web_icon:"https://ugtm-fae-taounate.org/icon-192.png",firefox_icon:"https://ugtm-fae-taounate.org/icon-192.png"}')
           RES=$(curl -sS -w '\n%{http_code}' -X POST 'https://api.onesignal.com/notifications?c=push' \
             -H "Authorization: Key $KEY" -H 'Content-Type: application/json' -d "$BODY")
           CODE=$(echo "$RES" | tail -n1); OUT=$(echo "$RES" | sed '$d')
