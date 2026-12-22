@@ -1176,7 +1176,7 @@ form.f.art-f .or::before,form.f.art-f .or::after{content:"";flex:1;height:1px;ba
 .v-pg{display:block;margin:0 auto 14px;box-shadow:0 2px 10px rgba(0,0,0,.12);background:#fff}
 .subj{display:flex;flex-wrap:wrap;gap:.45rem;margin:-.4rem 0 1.2rem;padding:.55rem;border-radius:14px;background:rgb(122 17 69 / .05)}
 .subj .chip{padding:.32rem .9rem;font-size:.8rem;background:transparent;border-color:transparent}
-.subj .chip[aria-pressed="true"]{background:var(--card);color:var(--ink);border-color:var(--green);box-shadow:0 1px 3px rgb(0 0 0 / .08)}
+.subj .chip[aria-pressed="true"]{background:var(--card);color:var(--green);border-color:var(--green);box-shadow:0 1px 3px rgb(0 0 0 / .08)}
 .subj .chip.soon{opacity:.6}
 @keyframes pgOut{to{opacity:0;transform:translateX(var(--pgx,0))}}
 @keyframes pgIn{from{opacity:0;transform:translateX(var(--pgx,0))}to{opacity:1;transform:none}}
