@@ -72,6 +72,14 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
+/* smooth page-to-page transition (browsers with cross-document view transitions; others just load normally) */
+@view-transition{navigation:auto}
+.mbar{view-transition-name:mbar}
+::view-transition-old(root){animation:pgOut .16s ease-in both}
+::view-transition-new(root){animation:pgIn .32s cubic-bezier(.2,.7,.3,1) both}
+@keyframes pgOut{to{opacity:0;transform:translateY(-6px)}}
+@keyframes pgIn{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{background:var(--paper);color:var(--ink);font-family:var(--ff-body);font-size:16px;line-height:1.75}
 html[lang="ar"] .fr, html[lang="fr"] .ar{display:none!important}
