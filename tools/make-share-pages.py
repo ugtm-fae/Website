@@ -118,7 +118,9 @@ def texts(p):
          ([''] + [desc] if desc else []) + ([''] + pts if pts else []) + ['',
          '📌 التفاصيل والوثائق كاملة على موقع المكتب الإقليمي، وكل جديد يصلكم أولا بأول عبر قناتنا على واتساب «الجامعة الحرة للتعليم بتاونات».', '',
          f'#الجامعة_الحرة_للتعليم #الاتحاد_العام_للشغالين_بالمغرب #تاونات #نساء_ورجال_التعليم {TAGS[p["group"]]}']
-    return '\n'.join(wa), '\n'.join(fb)
+    # Even a bare web address (e.g. espaceadherent.fm6education.ma) counts as a link on the page (user 2026-12-22): replace it.
+    fbt = re.sub(r'(?:https?://)?(?:www\.)?(?:[A-Za-z0-9-]+\.)+(?:ma|com|org|net|gov)\b[^\s،]*', 'الموقع الرسمي للمؤسسة', '\n'.join(fb))
+    return '\n'.join(wa), fbt
 
 order = sorted(posts, key=lambda p: p['date'] or '', reverse=True)
 out = {p['id']: dict(zip(('wa', 'fb'), texts(p))) for p in order}
