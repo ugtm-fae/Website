@@ -50,7 +50,7 @@ body{{font-family:'Noto Kufi Arabic';color:var(--ink);display:flex;flex-directio
 .m.b,.m.s{{display:flex;gap:12px;padding-inline-start:12px}}.m.b::before{{content:'';flex:none;width:.42em;height:.42em;border-radius:50%;background:var(--g);margin-top:.62em}}
 .m.s b{{flex:none;width:1.65em;height:1.65em;line-height:1.65em;border-radius:50%;background:var(--c);color:#fff;text-align:center;font-size:.82em;margin-top:.12em}}
 .mm.st{{flex:1;justify-content:space-evenly}}.kv span{{white-space:nowrap}}
-.m bdi,.li bdi{{unicode-bidi:isolate;white-space:nowrap}}.fg{{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 26px;zoom:calc(1.1*var(--k,1))}}.fx .kv{{font-size:22px}}.ltr{{direction:ltr;text-align:left}}
+.m bdi,.li bdi{{unicode-bidi:isolate;white-space:nowrap}}.fg{{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 26px;zoom:calc(1.1*var(--k,1))}}.fx .kv{{font-size:22px}}.fq{{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;font-size:.82em;margin:0 .12em}}.fq i{{font-style:normal;padding:0 .16em}}.fq i:first-child{{border-bottom:.09em solid currentColor;padding-bottom:.1em}}.fq i+i{{padding-top:.1em}}bdi sup{{font-size:.66em;line-height:0}}.ltr{{direction:ltr;text-align:left}}
 .fx .pc:not(.big) i{{font-size:calc(62px*var(--k,1))}}.fx .pc.big i{{font-size:calc(100px*var(--k,1))}}.fx .pc.q{{gap:10px;display:grid;grid-template-columns:repeat(4,1fr)}}.fx .pc.q div{{min-width:0;padding:12px 4px;font-size:16.5px}}.fx .pc.big{{flex-wrap:wrap}}.fx .pc.big div{{white-space:normal}}
 '''
 CSS += '''/* free boxes (French, Arabic): four {h, m} boxes; m lines: "# " heading, "- " bullet, "1. " step, "= a | b" word chips, "? " question, "> " answer */
@@ -71,8 +71,13 @@ SVG = {
  'line': '<svg viewBox="0 0 190 104"><circle cx="164" cy="52" r="16" fill="#E2A72B"/><path d="M136 52 H40" stroke="#7A1145" stroke-width="6"/><path d="M18 52 L46 37 V67 Z" fill="#7A1145"/></svg>'}
 def pics(xs):
     return f'<div class="pc{" big" if len(xs) < 3 else " q" if len(xs) == 4 else ""}">' + ''.join('<div>' + (SVG[g[4:]] if g[:4] == 'svg:' else f'<i>{g}</i>') + e(t) + '</div>' for g, t in xs) + '</div>'
-MATH = re.compile(r'\d[\d ]*(?:\s*(?:&lt;|&gt;|[-+−×=])\s*(?:\d[\d ]*|\?))+|\d{1,3}(?: \d{3})+|&lt;|&gt;')
-def m(x): return MATH.sub(lambda k: '<bdi dir="ltr">' + k[0].strip().replace(' - ', ' − ') + '</bdi>' + (' ' if k[0][-1] == ' ' else ''), e(x))
+NUM = r'\(*\d[\d ]*(?:,\d+)?(?:\^\d+)?(?:/\d+)?\)*'
+MATH = re.compile(NUM + r'(?:\s*(?:&lt;|&gt;|[-+−×÷=])\s*(?:' + NUM + r'|\(*\?\)*))+|\d+/\d+|\d+,\d+|\d+\^\d+|\d{1,3}(?: \d{3})+|&lt;|&gt;')
+def expr(t):
+    """one written calculation: real minus sign, stacked fractions, raised powers"""
+    t = re.sub(r'(?<=\d)\^(\d+)', r'<sup>\1</sup>', re.sub(r'(?<=[\d)]) ?- ?(?=[\d(?])', ' − ', t))
+    return re.sub(r'(\d+)/(\d+)', r'<span class="fq"><i>\1</i><i>\2</i></span>', t)
+def m(x): return MATH.sub(lambda k: '<bdi dir="ltr">' + expr(k[0].strip()) + '</bdi>' + (' ' if k[0][-1] == ' ' else ''), e(x))
 def li(xs): return ''.join(f'<div class="li"><i></i><span>{m(x)}</span></div>' for x in xs)
 def mem(xs):
     r = ''
@@ -87,14 +92,15 @@ def mem(xs):
     return f'<div class="mm">{r}</div>'
 def box(c, t, b, k=''): return f'<section class="bx {k}" style="--c:{c}"><h2>{t}</h2><div class="bd">{b}</div></section>'
 COL = ['#7A1145', '#B7791F', '#2E7D3A', '#1F5F8B']
+def LV(w): return e(('المستويان' if w == 'المستوى' and ' و' in str(spec['level']) else w) + f' {spec["level"]}')
 def free(L):
     fr = spec.get('lang') == 'fr'; w = ('Carte mentale', 'Niveau', 'Période', 'Semaine', 'Séance') if fr else ('بطاقة ذهنية', 'المستوى', 'المرحلة', 'الأسبوع', 'الحصة')
-    n = len(L['boxes']); a, b, c, *d = (box(x.get('c', COL[i]), e(x['h']), mem(x['m']), 'wd' if n == 3 and i == 2 else '') for i, x in enumerate(L['boxes'])); d = ''.join(d)
+    n = len(L['boxes']); a, b, c, *d = (box(x.get('c', COL[i]), e(x['h']), (pics(x['pics']) if x.get('pics') else '') + (f'<div class="fg">{"".join(map(fig, x["figs"]))}</div>' if x.get('figs') else '') + mem(x['m']), 'wd' if n == 3 and i == 2 else '') for i, x in enumerate(L['boxes'])); d = ''.join(d)
     title = f'{spec["subject"]} - {w[1]} {spec["level"]} - {L["title"]}'
     return f'''<!DOCTYPE html><html lang="{'fr' if fr else 'ar'}" dir="{'ltr' if fr else 'rtl'}"><head><meta charset="utf-8"><title>{e(title)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Nunito:wght@600;700;800;900&display=block" rel="stylesheet"><style>{CSS}</style></head><body class="fx ff">
-<div class="meta"><span class="k">{w[0]}</span><span class="s">{e(spec["subject"])}</span><span class="s">{w[1]} {e(str(spec["level"]))}</span>{"".join(f"<span>{e(x)}</span>" for x in L.get("meta") or (f"{w[2]} {L['stage']}", f"{w[3]} {L['week']}", f"{w[4]} {L['session']}"))}</div>
-<main class="map">{a}{b}<div class="hub"><small>{e(L["lab"])}</small><h1>{e(L["title"])}</h1></div>{c}{d}</main>{FIT}</body></html>'''
+<div class="meta"><span class="k">{w[0]}</span><span class="s">{e(spec["subject"])}</span><span class="s">{LV(w[1])}</span>{"".join(f"<span>{e(x)}</span>" for x in L.get("meta") or (f"{w[2]} {L['stage']}", f"{w[3]} {L['week']}", f"{w[4]} {L['session']}"))}</div>
+<main class="map">{a}{b}<div class="hub"><small>{e(L["lab"])}</small><h1>{e(L["title"]).replace(chr(10), "<br>")}</h1></div>{c}{d}</main>{FIT}</body></html>'''
 for L in spec['lessons']:
     if 'boxes' in L:
         open(os.path.join(out, L['src'] + '.html'), 'w', encoding='utf-8').write(free(L)); continue
@@ -122,7 +128,7 @@ for L in spec['lessons']:
     title = f'{spec["subject"]} - المستوى {spec["level"]} - {L["title"]}'
     doc = f'''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>{e(title)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700;800&display=block" rel="stylesheet"><style>{CSS}</style></head><body class="{'rv' if rev else 'fx' if new else ''}">
-<div class="meta"><span class="k">بطاقة ذهنية</span><span class="s">{e(spec["subject"])}</span><span class="s">المستوى {spec["level"]}</span><span>المرحلة {L["stage"]}</span>{"<span>الوحدة " + L["unit_no"] + "</span>" if L.get("unit_no") else ""}<span>الأسبوع {L["week"]}</span><span>الحصة {L["session"]}</span></div>
+<div class="meta"><span class="k">بطاقة ذهنية</span><span class="s">{e(spec["subject"])}</span><span class="s">{LV("المستوى")}</span><span>المرحلة {L["stage"]}</span>{"<span>الوحدة " + L["unit_no"] + "</span>" if L.get("unit_no") else ""}<span>الأسبوع {L["week"]}</span><span>الحصة {L["session"]}</span></div>
 <main class="map">{a}{b}<div class="hub"><small>{lab}</small><h1>{e(L["title"].replace("مراجعة وتوليف وتثبيت: ", ""))}</h1></div>{c}{d}</main>{FIT if new else ''}
 </body></html>'''
     open(os.path.join(out, L['src'] + '.html'), 'w', encoding='utf-8').write(doc)

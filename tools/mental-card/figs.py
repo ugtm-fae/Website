@@ -98,5 +98,73 @@ def ngrad(a):
     f, v = (int(x) for x in a.split(',')); s = ln(10, 50, 490, 50, B, 4)
     for i in range(11): s += ln(25 + i * 45, 34 if i % 10 == 0 else 42, 25 + i * 45, 66 if i % 10 == 0 else 58, B, 4 if i % 10 == 0 else 3)
     x = 25 + (v - f) * 45; return svg(500, 104, s + tx(38, 96, f, 24) + tx(462, 96, f + 10, 24) + f"<path d='M{x} 40 l-9 -16 h18z' fill='{R}'/>" + tx(x, 18, v, 22, R))
+def fx(a):
+    """fx:7/9 + 5/3 = 66/27 -> written calculation with stacked fractions"""
+    x = 26; s = ''
+    for t in a.split():
+        if '/' in t:
+            n, d = t.split('/'); w = max(len(n), len(d)) * 21 + 10; s += tx(x + w / 2, 44, n, 34, R) + ln(x + 2, 56, x + w - 2, 56, B, 4) + tx(x + w / 2, 94, d, 34); x += w + 14
+        else: w = len(t) * 21 + 4; s += tx(x + w / 2, 69, t, 34, B if t[0].isdigit() else GR); x += w + 14
+    return svg(x + 12, 112, rc(2, 2, x + 8, 108, '#FBEFF5', G, 3, 16) + s)
+def mul(a):
+    """mul:26,34,104,780,884 -> long multiplication with the partial products"""
+    v = a.split(','); q = 32; n = max(map(len, v)); W = 56 + n * q; s = ''; y = 40
+    for i, t in enumerate(v):
+        s += ''.join(tx(W - 22 - (len(t) - 1 - j) * q, y, c, 36, GR if i == len(v) - 1 else U if i > 1 else B) for j, c in enumerate(t))
+        if i in (1, len(v) - 2): s += ln(8, y + 12, W - 4, y + 12, B, 4); y += 12
+        y += 44
+    return svg(W, y - 26, s + tx(18, 84, '×', 34, R) + (tx(18, 184, '+', 34, R) if len(v) == 5 else ''))
+def div(a):
+    """div:648,15,43,3 -> dividend, divisor, quotient, remainder"""
+    D, d, q, r = a.split(','); w = len(D) * 26 + 24; x = w + max(len(d), len(q)) * 26 + 26
+    return svg(x + 4, 122, tx(w - 12, 42, D, 38, B, 'end') + ln(w, 8, w, 114, B, 5) + ln(w, 56, x, 56, B, 5) + tx(w + 14, 42, d, 38, U, 'start') + tx(w + 14, 102, q, 38, GR, 'start') + tx(w - 12, 102, r, 38, R, 'end'))
+def geo(a):
+    """geo:perp|paral|para|rhomb|trap|tri|rect|square -> labelled geometry sketch"""
+    f = lambda d: f"<path d='{d}' fill='#FBEFF5' stroke='{B}' stroke-width='5' stroke-linejoin='round'/>"; h = lambda x, y, y2: ln(x, y, x, y2, R, 4, "stroke-dasharray='8 8'") + f"<path d='M{x} {y2 - 15} h15 v15' fill='none' stroke='{R}' stroke-width='3'/>"
+    if a == 'perp': return svg(210, 150, ln(20, 76, 190, 76, B, 5) + ln(105, 8, 105, 142, U, 5) + f"<path d='M105 58 h18 v18' fill='none' stroke='{R}' stroke-width='4'/>")
+    if a == 'paral': return svg(230, 120, ln(16, 36, 214, 36, B, 5) + ln(16, 88, 214, 88, U, 5) + ln(115, 36, 115, 88, R, 3, "stroke-dasharray='7 7'"))
+    if a == 'para': return svg(290, 150, f('M70 14 H276 L216 112 H10 Z') + h(110, 14, 112) + tx(94, 74, 'h', 26, R) + tx(120, 143, 'b', 26, U))
+    if a == 'tri': return svg(250, 150, f('M96 12 L236 112 H12 Z') + h(96, 12, 112) + tx(80, 82, 'h', 26, R) + tx(150, 143, 'b', 26, U))
+    if a == 'trap': return svg(280, 172, f('M80 36 H200 L262 134 H14 Z') + h(110, 36, 134) + tx(94, 98, 'h', 26, R) + tx(140, 25, 'b', 26, U) + tx(140, 165, 'B', 26, U))
+    if a == 'rhomb': return svg(260, 160, f('M130 8 L250 80 L130 152 L10 80 Z') + ln(130, 8, 130, 152, R, 4, "stroke-dasharray='8 8'") + ln(10, 80, 250, 80, U, 4, "stroke-dasharray='8 8'") + tx(144, 52, 'd', 26, R) + tx(196, 72, 'D', 26, U))
+    w, hh = (200, 110) if a == 'rect' else (120, 120); k = f"<path d='M{{}} {{}} h{{}} v{{}}' fill='none' stroke='{R}' stroke-width='3'/>"
+    return svg(w + 20, hh + 20, rc(10, 10, w, hh, '#FBEFF5', B, 5, 0) + ''.join(f"<rect x='{x}' y='{y}' width='15' height='15' fill='none' stroke='{R}' stroke-width='3'/>" for x in (10, w - 5) for y in (10, hh - 5)))
+def ang3(a):
+    """ang3:1 -> acute, right and obtuse angle"""
+    s = ''
+    for i, (x, y, t, c) in enumerate(((66, 30, 'حادة', U), (0, 14, 'قائمة', R), (-44, 30, 'منفرجة', GR))):
+        o = 26 + i * 150 + (44 if i == 2 else 0); s += ln(o, 104, o + x, y, c, 6) + ln(o, 104, o + 92, 104, c, 6) + ci(o, 104, 7, G) + tx(o + 40, 138, t, 22, c) + (f"<path d='M{o} 84 h20 v20' fill='none' stroke='{c}' stroke-width='3'/>" if i == 1 else '')
+    return svg(480, 148, s)
+def bars(a):
+    """bars:14,8,12,16 -> bar chart; broken:... -> line chart of the same values"""
+    return chart(a, 0)
+def broken(a): return chart(a, 1)
+def chart(a, k):
+    v = [int(x) for x in a.split(',')]; t = max(v); X = lambda i: 62 + i * 62; Y = lambda z: 150 - z * 118 / t; s = ln(30, 12, 30, 150, B, 4) + ln(30, 150, 62 * len(v) + 50, 150, B, 4)
+    if k: s += f"<polyline points='{' '.join(f'{X(i)},{Y(z):.0f}' for i, z in enumerate(v))}' fill='none' stroke='{U}' stroke-width='5'/>" + ''.join(ci(X(i), Y(z), 7, R) for i, z in enumerate(v))
+    else: s += ''.join(rc(X(i) - 18, Y(z), 36, 150 - Y(z), (R, G, U, GR)[i % 4], B, 2, 3) for i, z in enumerate(v))
+    return svg(62 * len(v) + 60, 160, s + ''.join(tx(X(i), Y(z) - 11, z, 20) for i, z in enumerate(v)))
+def pvd(a):
+    """pvd:17,283 -> decimal place table"""
+    x, y = a.split(','); h = ['مئات', 'عشرات', 'وحدات'][-len(x):] + ['أعشار', 'أج. المئة', 'أج. الألف'][:len(y)]; w = 92; s = ''
+    for i, (c, t) in enumerate(zip(x + y, h)): s += rc(4 + i * w, 4, w, 36, B if i < len(x) else U, '#fff', 3, 0) + tx(4 + i * w + w / 2, 29, t, 16, '#fff') + rc(4 + i * w, 40, w, 58, '#fff', B, 3, 0) + tx(4 + i * w + w / 2, 83, c, 38, B if i < len(x) else U)
+    return svg(len(x + y) * w + 8, 112, s + tx(4 + len(x) * w, 96, ',', 54, R))
+def rep(a):
+    """rep:12,8,96 -> n equal parts and the whole (? allowed)"""
+    n, p, t = a.split(','); k = min(int(n), 6); w = 432 / k; f = lambda v: R if v == '?' else B; s = rc(4, 4, 432, 50, '#FBF1DC', B, 4, 6) + tx(220, 40, t, 28, f(t))
+    for i in range(k): s += rc(4 + i * w, 66, w, 50, '#F9D9E4', B, 3, 4) + tx(4 + i * w + w / 2, 100, '…' if int(n) > 6 and i == 4 else p, 24, f(p))
+    return svg(440, 152, s + tx(220, 146, f'{n} ×', 24, U))
+def cmp(a):
+    """cmp:175,138,37 -> comparison bars: big, small, difference"""
+    x, y, d = a.split(','); f = lambda v, c: R if v == '?' else c
+    return svg(440, 124, rc(4, 4, 432, 52, '#FBF1DC', B, 4, 6) + tx(220, 40, x, 28, f(x, B)) + rc(4, 68, 280, 52, '#DCEAF4', B, 4, 6) + tx(144, 104, y, 28, f(y, B)) + f"<rect x='288' y='70' width='146' height='48' rx='6' fill='none' stroke='{R}' stroke-width='3' stroke-dasharray='8 7'/>" + tx(361, 104, d, 26, R))
+def nlf(a):
+    """nlf:7,4,2 -> number line 0..2 cut in quarters, 7/4 marked"""
+    n, d, u = (int(x) for x in a.split(',')); q = 440 / (d * u); s = ln(14, 66, 486, 66, B, 4)
+    for i in range(d * u + 1): k = i % d == 0; s += ln(30 + i * q, 48 if k else 57, 30 + i * q, 84 if k else 75, B, 5 if k else 3) + (tx(30 + i * q, 112, i // d, 24) if k else '')
+    x = 30 + n * q; return svg(500, 118, s + f"<path d='M{x} 60 l-9 -15 h18z' fill='{R}'/>" + tx(x, 36, f'{n}/{d}', 24, R))
+def prop(a):
+    """prop:3,6,9;12,24,36 -> proportionality table"""
+    r = [x.split(',') for x in a.split(';')]; w = 78; return svg(len(r[0]) * w + 8, 112, ''.join(rc(4 + i * w, 4 + j * 52, w, 52, '#FBF1DC' if j == 0 else '#fff', B, 3, 0) + tx(4 + i * w + w / 2, 41 + j * 52, v, 28, R if v == '?' else B if j == 0 else U) for j, q in enumerate(r) for i, v in enumerate(q)))
 F = {k: v for k, v in list(globals().items()) if callable(v) and k not in ('svg', 'tx', 'ln', 'ci', 'rc')}
 def fig(s): n, _, a = s.partition(':'); return F[n](a)
