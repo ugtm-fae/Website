@@ -513,7 +513,7 @@ html[data-theme="dark"] .ugb-lyr summary{color:#F4C55C}
 .swr-track{display:flex!important;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--gold) 60%,transparent) transparent;overscroll-behavior-x:contain;--cw:calc((100% - 2rem)/3)}
 .swr-track>*{flex:0 0 var(--cw);min-width:0;scroll-snap-align:start}
 @media (max-width:900px){.swr-track{--cw:calc((100% - 1rem)/2)}}
-@media (max-width:620px){.swr-track{--cw:84%}}
+@media (max-width:620px){.swr-track{--cw:90%;gap:.7rem}}
 .swr-track:empty{display:none!important}
 .swr-track>.arc-empty{flex-basis:100%}
 .swr-track>.arc{display:flex;flex-direction:column;align-items:stretch;gap:.5rem;padding:.8rem .8rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
