@@ -13,7 +13,7 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;c
   /* weather warning data: always straight from the network */
   if(/\/weather\.json$/.test(u.pathname))return;
   /* videos and partial (Range) requests go straight to the network: iPhone needs real partial answers to play video */
-  if(r.headers.has('range')||/\.(mp4|webm|mov|m4v)$/i.test(u.pathname))return;
+  if(r.headers.has('range')||/\.(mp4|webm|mov|m4v|mp3)$/i.test(u.pathname))return;
   if(r.mode==='navigate'){
     /* the site's pages (home + one page per section, tools/build-pages.py, 2026-12-22) are saved as offline copies (not share-texts.html or s/ pages) */
     const m=/\/((index|man-nahnu|anshita|balaghat|akhbar|dalil|sawt|khadamat|maqalat)\.html)?$/.exec(u.pathname),pg=m?(m[1]||'index.html'):null;

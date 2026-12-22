@@ -54,6 +54,8 @@
     S('stm','أرشيف البلاغات والبيانات','Archive des communiqués','بحث بالرقم أو النوع أو السنة','Par numéro, type, année','ارشيف بلاغ بيان archive communique',function(){jump(document.getElementById('archive'),'archive')});
     S('site','من نحن','Qui sommes-nous','المكتب الإقليمي بتاونات','Bureau provincial','من نحن تعريف المكتب about',function(){jump(document.getElementById('about'),'about')});
     S('site','كلمة الكاتب الإقليمي','Mot du secrétaire provincial','د. محمد كنوني','Dr Mohamed Guennouni','كلمة الكاتب كنوني guennouni secretaire',function(){jump(document.getElementById('secretary'),'secretary')});
+    S('site','الاتحاد العام للشغالين بالمغرب في سطور','L\'UGTM en bref','التأسيس، المؤتمرات، الكتاب العامون','Fondation, congrès, secrétaires généraux','الاتحاد العام للشغالين ugtm تأسيس 1960 مؤتمر كاتب عام علاكوش ميارة شباط افيلال',function(){jump(document.getElementById('ugtm'),'ugtm')});
+    S('site','نشيد الاتحاد العام للشغالين بالمغرب','Hymne de l\'UGTM','استمع وحمّل النشيد مع كلماته','Écouter et télécharger','نشيد النشيد اغنية hymne chant',function(){jump(document.querySelector('.ugb-anthem'),'ugtm')});
     S('site','آراء المتابعين','Avis des abonnés','قالوا عنا','Ils parlent de nous','قالوا عنا تعليقات اراء avis',function(){jump(document.getElementById('voices'),'voices')});
     S('site','شهادات بالفيديو','Témoignages vidéo','أرسل شهادتك','Envoyez votre témoignage','فيديو شهادة شهادات video temoignage',function(){jump(document.getElementById('videos'),'videos')});
     S('site','استطلاع رأي المنخرطين','Sondage des adhérents','صوّت وشاهد النتائج','Votez et voyez les résultats','استطلاع تصويت راي sondage vote',function(){jump(document.getElementById('poll-sec'),'poll-sec')});

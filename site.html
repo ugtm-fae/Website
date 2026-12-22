@@ -512,6 +512,35 @@ button.sh{cursor:pointer;padding:0;font:inherit}
 .arc-list{display:grid}
 .arc{display:grid;grid-template-columns:110px 1fr auto;gap:1.2rem;align-items:center;padding:1rem .3rem;border-top:1px solid var(--line)}
 body[data-page="home"] .stmts>.stmt:nth-of-type(n+5){display:none}
+/* UGTM in brief + anthem (About page, 2026-12-22) */
+.ugb{display:grid;grid-template-columns:1.15fr 1fr;gap:1.4rem;margin-top:2.6rem;align-items:start}
+.ugb-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem 1.5rem;position:relative;overflow:hidden}
+.ugb-card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#7A1145,#E2A72B,#2E7D3A)}
+.ugb-card h3{font-family:var(--ff-ar-display);font-size:1.3rem;margin:.3rem 0 1rem;line-height:1.4}
+.ugb-card h4{font-size:1rem;margin:1.1rem 0 .55rem;color:var(--ink-soft)}
+.ugb-keys{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.ugb-keys>div{display:flex;gap:.7rem;align-items:center;background:linear-gradient(150deg,#7A1145,#540A2F);color:#fff;border:1.5px solid #E2A72B;border-radius:12px;padding:.7rem .85rem}
+.ugb-keys b{font-size:1.75rem;line-height:1;color:#F4C55C;font-family:var(--ff-ar-display);flex:none}
+.ugb-keys>div>span{font-size:.86rem;line-height:1.55}
+.ugb-sg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1rem}
+.ugb-sg li{display:flex;justify-content:space-between;gap:.6rem;padding:.4rem 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.ugb-sg li time[dir=ltr]{text-align:end}
+.ugb-sg li time{color:var(--ink-soft);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.85rem}
+.ugb-sg li.now b{color:#7A1145}
+html[data-theme="dark"] .ugb-sg li.now b{color:#F4C55C}
+.ugb-intl{font-size:.9rem;color:var(--ink-soft);margin:1rem 0 .6rem;line-height:1.7}
+.ugb-src,.ugb-dl{font-size:.85rem;font-weight:700;color:var(--green-zel);text-decoration:none}
+.ugb-src:hover,.ugb-dl:hover{text-decoration:underline}
+.ugb-cred{font-size:.9rem;color:var(--ink-soft);margin:-.4rem 0 .9rem}
+.ugb-audio{width:100%;display:block;margin-bottom:.9rem;border-radius:99px}
+.ugb-lyr{border:1px solid var(--line);border-radius:12px;padding:.2rem .9rem;margin-bottom:.9rem;background:var(--paper)}
+.ugb-lyr summary{cursor:pointer;font-weight:700;padding:.55rem 0;color:#7A1145}
+html[data-theme="dark"] .ugb-lyr summary{color:#F4C55C}
+.ugb-lyr ol{font-variant-ligatures:no-common-ligatures no-discretionary-ligatures;list-style:none;margin:.2rem 0 .8rem;padding:0;font-family:"El Messiri",var(--ff-body),sans-serif;font-weight:600;font-size:1.05rem}
+.ugb-lyr li{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:.25rem 0;text-align:center}
+.ugb-lyr li:nth-child(4n){margin-bottom:.6rem}
+@media (max-width:900px){.ugb{grid-template-columns:1fr}}
+@media (max-width:560px){.ugb-keys,.ugb-sg{grid-template-columns:1fr}.ugb-card{padding:1.2rem 1.05rem}.ugb-lyr li{grid-template-columns:1fr;gap:0;text-align:right}.ugb-lyr li span+span{padding-inline-start:1.4rem}}
 .arc:last-child{border-bottom:1px solid var(--line)}
 /* Post thumbnails (picture + hook, tools/thumbs, user 2026-12-22, like ugtm.ma) */
 .stmt.has-th,.arc.has-th{grid-template-columns:176px 110px 1fr auto;grid-template-areas:"t n x a"}
@@ -1337,6 +1366,29 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
           <div class="pillar"><div class="n">3</div><h3><span class="ar">الحوار والترافع</span><span class="fr">Dialoguer et plaider</span></h3><p><span class="ar">تمثيل الشغيلة التعليمية لدى الإدارة.</span><span class="fr">Représenter le personnel auprès de l'administration.</span></p></div>
           <div class="pillar"><div class="n">4</div><h3><span class="ar">الإعلام والشفافية</span><span class="fr">Informer en transparence</span></h3><p><span class="ar">نشر البلاغات والتقارير ومستجدات القطاع.</span><span class="fr">Publier communiqués, rapports et actualités.</span></p></div>
         </div>
+      </div>
+          <!-- UGTM in brief + anthem (2026-12-22, user request; facts from ugtm.ma pages «كرونولوجيا» and «التأسيس و أهداف المنظمة», anthem file and credits from its «نشيد الاتحاد العام» page) -->
+      <div class="ugb" id="ugtm">
+        <article class="ugb-card ugb-facts">
+          <div class="eyebrow"><span class="ar">المنظمة الأم</span><span class="fr">L'organisation mère</span></div>
+          <h3><span class="ar">الاتحاد العام للشغالين بالمغرب في سطور</span><span class="fr">L'UGTM en bref</span></h3>
+          <div class="ugb-keys">
+            <div><b>1960</b><span><span class="ar">تأسس يوم 20 مارس 1960، والجامعة الحرة للتعليم إحدى جامعاته الوطنية</span><span class="fr">Fondée le 20 mars 1960 ; la FAE est l'une de ses fédérations nationales</span></span></div>
+            <div><b>12</b><span><span class="ar">المؤتمر الوطني الثاني عشر، من 2 إلى 4 فبراير 2024</span><span class="fr">12e congrès national, du 2 au 4 février 2024</span></span></div>
+          </div>
+          <h4><span class="ar">الكتّاب العامون المتعاقبون</span><span class="fr">Secrétaires généraux successifs</span></h4>
+          <ol class="ugb-sg"><li><b><span class="ar">هاشم أمين</span><span class="fr">Hachem Amine</span></b><time dir="ltr"><span class="ar">1960–1964</span><span class="fr">1960–1964</span></time></li><li><b><span class="ar">عبد الرزاق أفيلال</span><span class="fr">Abderrazak Afilal</span></b><time dir="ltr"><span class="ar">1964–2005</span><span class="fr">1964–2005</span></time></li><li><b><span class="ar">محمد بنجلون الأندلسي</span><span class="fr">Mohamed Benjelloun Andaloussi</span></b><time dir="ltr"><span class="ar">2006–2009</span><span class="fr">2006–2009</span></time></li><li><b><span class="ar">حميد شباط</span><span class="fr">Hamid Chabat</span></b><time dir="ltr"><span class="ar">2009–2014</span><span class="fr">2009–2014</span></time></li><li><b><span class="ar">محمد كافي شراط</span><span class="fr">Mohamed Kafi Cherrat</span></b><time dir="ltr"><span class="ar">2014–2017</span><span class="fr">2014–2017</span></time></li><li><b><span class="ar">النعم ميارة</span><span class="fr">Enaam Mayara</span></b><time dir="ltr"><span class="ar">2017–2026</span><span class="fr">2017–2026</span></time></li><li class=now><b><span class="ar">يوسف علاكوش</span><span class="fr">Youssef Allakouch</span></b><time><span class="ar">منذ 2026</span><span class="fr">depuis 2026</span></time></li></ol>
+          <p class="ugb-intl"><span class="ar">دوليا: عضو في الكونفدرالية النقابية الدولية (CSI) وفي منظمة العمل العربية، ومن مؤسسي منظمة الوحدة النقابية الإفريقية (OUSA).</span><span class="fr">À l'international : membre de la Confédération syndicale internationale (CSI) et de l'Organisation arabe du travail, membre fondateur de l'OUSA.</span></p>
+          <a class="ugb-src" href="https://ugtm.ma/" target="_blank" rel="noopener"><span class="ar">المصدر: الموقع الرسمي للاتحاد العام ugtm.ma ↗</span><span class="fr">Source : site officiel de l'UGTM, ugtm.ma ↗</span></a>
+        </article>
+        <article class="ugb-card ugb-anthem">
+          <div class="eyebrow"><span class="ar">النشيد</span><span class="fr">L'hymne</span></div>
+          <h3><span class="ar">نشيد الاتحاد العام للشغالين بالمغرب</span><span class="fr">Hymne de l'UGTM</span></h3>
+          <p class="ugb-cred"><span class="ar">كلمات: محمد شيبة ماء العينين · ألحان: عبد الأحد شوقي</span><span class="fr">Paroles : Mohamed Chiba Maelainine · Musique : Abdelahad Chaouki</span></p>
+          <audio class="ugb-audio" controls preload="none" src="assets/audio/نشيد الاتحاد العام للشغالين بالمغرب.mp3"></audio>
+          <details class="ugb-lyr"><summary><span class="ar">كلمات النشيد</span><span class="fr">Paroles (en arabe)</span></summary><ol lang="ar" dir="rtl"><li><span>اشدد يديك في يدي</span><span>وقف على ساق العمل</span></li><li><span>ثبّت خطاك والتزم</span><span>خط النضال المتصل</span></li><li><span>نبني اتحادا قد صمد</span><span>للشغالين قد شمل</span></li><li><span>لو جي تي إيم، لو جي تي إيم</span><span>أعلى الطموح والأمل</span></li><li><span>ارفع جبين من عمل</span><span>بلا هوان أو كلل</span></li><li><span>فباتحاد مستمر</span><span>نحمي الأجير والعمل</span></li><li><span>هيا تحدى من ظلم</span><span>كسر قيود المستغل</span></li><li><span>في الحقل كنت تشتغل</span><span>أو في المعامل يا بطل</span></li><li><span>ارفع شعار رافضا</span><span>كل استغلال محتمل</span></li><li><span>أعطوا المعامل من عمل</span><span>والأرض للفلاح قل</span></li><li><span>أعطي الجميع حقه</span><span>في الحكم ليس مختزل</span></li><li><span>لن ننخذل، لن ننخذل</span><span>لن ننخذل، لن ننخذل</span></li><li><span>فبالحوار ننتصر</span><span>أو بالنضال المتصل</span></li></ol></details>
+          <a class="ugb-dl" href="assets/audio/نشيد الاتحاد العام للشغالين بالمغرب.mp3" download><span class="ar">تحميل النشيد MP3</span><span class="fr">Télécharger l'hymne (MP3)</span></a>
+        </article>
       </div>
     </div>
   </section>
@@ -3649,6 +3701,8 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('stm','أرشيف البلاغات والبيانات','Archive des communiqués','بحث بالرقم أو النوع أو السنة','Par numéro, type, année','ارشيف بلاغ بيان archive communique',function(){jump(document.getElementById('archive'),'archive')});
     S('site','من نحن','Qui sommes-nous','المكتب الإقليمي بتاونات','Bureau provincial','من نحن تعريف المكتب about',function(){jump(document.getElementById('about'),'about')});
     S('site','كلمة الكاتب الإقليمي','Mot du secrétaire provincial','د. محمد كنوني','Dr Mohamed Guennouni','كلمة الكاتب كنوني guennouni secretaire',function(){jump(document.getElementById('secretary'),'secretary')});
+    S('site','الاتحاد العام للشغالين بالمغرب في سطور','L\'UGTM en bref','التأسيس، المؤتمرات، الكتاب العامون','Fondation, congrès, secrétaires généraux','الاتحاد العام للشغالين ugtm تأسيس 1960 مؤتمر كاتب عام علاكوش ميارة شباط افيلال',function(){jump(document.getElementById('ugtm'),'ugtm')});
+    S('site','نشيد الاتحاد العام للشغالين بالمغرب','Hymne de l\'UGTM','استمع وحمّل النشيد مع كلماته','Écouter et télécharger','نشيد النشيد اغنية hymne chant',function(){jump(document.querySelector('.ugb-anthem'),'ugtm')});
     S('site','آراء المتابعين','Avis des abonnés','قالوا عنا','Ils parlent de nous','قالوا عنا تعليقات اراء avis',function(){jump(document.getElementById('voices'),'voices')});
     S('site','شهادات بالفيديو','Témoignages vidéo','أرسل شهادتك','Envoyez votre témoignage','فيديو شهادة شهادات video temoignage',function(){jump(document.getElementById('videos'),'videos')});
     S('site','استطلاع رأي المنخرطين','Sondage des adhérents','صوّت وشاهد النتائج','Votez et voyez les résultats','استطلاع تصويت راي sondage vote',function(){jump(document.getElementById('poll-sec'),'poll-sec')});
