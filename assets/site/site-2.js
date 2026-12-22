@@ -76,28 +76,44 @@
   if(Notification.permission==='denied')return;
   var card=document.getElementById('hnt'),sbtn=document.getElementById('pushSheetBtn'),btns=document.querySelectorAll('[data-push]'),hints=document.querySelectorAll('[data-push-hint]');
   if(card&&!phone)card.classList.add('is-pc');
-  var loading=null;
+  /* SDK: loaded once. OneSignal.init can run only once per page, so after a failed init the next tap reloads the page (2026-12-22 fix) */
+  var loading=null,initFailed=false;
   function sdk(){if(loading)return loading;loading=new Promise(function(res,rej){
+      var t=setTimeout(function(){rej('timeout')},20000);
       window.OneSignalDeferred=window.OneSignalDeferred||[];
-      window.OneSignalDeferred.push(function(OS){OS.init({appId:ID,serviceWorkerPath:'sw.js',serviceWorkerParam:{scope:'/'}}).then(function(){res(OS)},rej)});
-      var s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;s.onerror=rej;document.head.appendChild(s)});
-    loading.catch(function(){loading=null});return loading}
+      window.OneSignalDeferred.push(function(OS){OS.init({appId:ID,serviceWorkerPath:'sw.js',serviceWorkerParam:{scope:'/'}}).then(function(){clearTimeout(t);res(OS)},function(e){clearTimeout(t);initFailed=true;rej(e)})});
+      var s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;
+      s.onerror=function(){clearTimeout(t);s.remove();rej('blocked')};document.head.appendChild(s)});
+    loading.catch(function(e){if(e==='blocked'||e==='timeout')loading=null});return loading}
   function fr(){return document.documentElement.lang==='fr'}
   function hint(ar,f){hints.forEach(function(h){h.textContent=fr()?f:ar;h.hidden=false})}
   function show(v){if(card)card.hidden=!v;if(sbtn)sbtn.hidden=!v}
   function done(){hints.forEach(function(h){h.hidden=true});if(sbtn)sbtn.hidden=true;
     if(card){card.classList.add('on');var b=card.querySelector('[data-push]');if(b)b.innerHTML='<span class="ar">✓ مفعّلة</span><span class="fr">✓ Activées</span>';setTimeout(function(){card.hidden=true},5000)}}
+  function denied(){hint('الإشعارات محجوبة في إعدادات المتصفح لهذا الموقع. يمكنك السماح بها من رمز القفل بجانب العنوان.','Les notifications sont bloquées pour ce site. Autorisez-les via le cadenas à côté de l\'adresse.')}
+  /* subscribe once permission is granted (no tap needed any more at this point) */
+  function subscribe(OS){var P=OS.User.PushSubscription;if(P.optedIn&&P.id)return done();
+    return Promise.resolve(P.optedIn?null:P.optIn()).then(function(){return new Promise(function(res,rej){
+      var n=0;(function w(){if(P.optedIn&&P.id)return res();if(++n>40)return rej('no id');setTimeout(w,250)})()})}).then(done)}
   if(Notification.permission==='granted')window.addEventListener('load',function(){setTimeout(function(){
-    sdk().then(function(OS){if(!OS.User.PushSubscription.optedIn)show(true)}).catch(function(){})},1500)});
+    sdk().then(function(OS){var P=OS.User.PushSubscription;if(!(P.optedIn&&P.id))show(true)}).catch(function(){show(true)})},1500)});
   else show(true);
   btns.forEach(function(b){b.addEventListener('click',function(){
     if(card&&card.classList.contains('on'))return;
     if(iosOut){hint('على آيفون: ثبّت التطبيق أولا (زر المشاركة ثم «إضافة إلى الشاشة الرئيسية»)، ثم افتحه من الشاشة الرئيسية واضغط «فعّل».','iPhone : installez d\'abord l\'application (Partager puis « Sur l\'écran d\'accueil »), ouvrez-la depuis l\'écran d\'accueil puis touchez « Activer ».');return}
-    b.disabled=true;
-    sdk().then(function(OS){return OS.Notifications.requestPermission().then(function(){
-      if(Notification.permission==='granted'){if(!OS.User.PushSubscription.optedIn)return OS.User.PushSubscription.optIn().then(done);done()}
-      else if(Notification.permission==='denied')hint('الإشعارات محجوبة في إعدادات المتصفح لهذا الموقع. يمكنك السماح بها من رمز القفل بجانب العنوان.','Les notifications sont bloquées pour ce site. Autorisez-les via le cadenas à côté de l\'adresse.')})})
-    .catch(function(){hint('تعذّر التفعيل الآن. حاول مرة أخرى بعد قليل.','Activation impossible pour l\'instant. Réessayez plus tard.')})
+    if(initFailed){location.reload();return}
+    b.disabled=true;hints.forEach(function(h){h.hidden=true});
+    /* the browser's own permission window opens AT ONCE, inside the tap (2026-12-22 fix): Safari (iPhone app), Firefox and Chrome refuse or hide
+       a permission request made seconds later, after the SDK has downloaded; that was the «تعذّر التفعيل» error. The SDK loads at the same time. */
+    var ask=Notification.permission==='granted'?Promise.resolve('granted'):new Promise(function(res){
+      try{var p=Notification.requestPermission(res);if(p&&p.then)p.then(res,function(){res(Notification.permission)})}catch(e){res(Notification.permission)}});
+    var lib=sdk();lib.catch(function(){});
+    ask.then(function(perm){
+      if(perm==='denied'||Notification.permission==='denied'){denied();return}
+      if(perm!=='granted')return; /* window closed without a choice: the button simply stays */
+      return lib.then(subscribe)})
+    .catch(function(e){if(e==='blocked')hint('تعذّر تحميل خدمة الإشعارات. إن كان في المتصفح مانع للإعلانات فاسمح لهذا الموقع، أو تحقق من الاتصال ثم أعد المحاولة.','Le service de notifications n\'a pas pu se charger. Si un bloqueur de publicités est actif, autorisez ce site, ou vérifiez la connexion puis réessayez.');
+      else hint('تعذّر إكمال التفعيل. اضغط «فعّل» مرة أخرى.','Activation non terminée. Touchez « Activer » à nouveau.')})
     .then(function(){b.disabled=false})})});
 })();
 
