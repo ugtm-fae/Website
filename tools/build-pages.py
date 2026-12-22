@@ -18,9 +18,7 @@ SITE = re.search(r'<link rel="canonical" href="([^"]+)"', src).group(1)  # set b
 
 # page -> (file, sections kept, Arabic title, description)
 PAGES = [
-    ('home', 'index.html', ['hero', 'quick', 'statements', 'akhbar'], None, None),
-    ('man-nahnu', 'man-nahnu.html', ['about', 'secretary'], 'من نحن',
-     'المكتب الإقليمي للجامعة الحرة للتعليم بتاونات (الاتحاد العام للشغالين بالمغرب): من نحن، وكلمة الكاتب الإقليمي.'),
+    ('home', 'index.html', ['hero', 'quick', 'about', 'secretary', 'statements'], None, None),
     ('anshita', 'anshita.html', ['news'], 'الأنشطة', 'أنشطة المكتب الإقليمي للجامعة الحرة للتعليم بتاونات بالصور: لقاءات، تأسيس مكاتب، انتخابات.'),
     ('balaghat', 'balaghat.html', ['statements', 'archive'], 'البلاغات والبيانات',
      'بلاغات وبيانات الجامعة الحرة للتعليم ومكتبها الإقليمي بتاونات، مؤرخة وقابلة للتحميل، مع أرشيف للبحث.'),
@@ -188,4 +186,10 @@ for key, fn, keep, title, desc in PAGES:
     page = page.replace('<html', f'<!-- built by tools/build-pages.py from site.html {SRC_HASH}: edit site.html, not this file -->\n<html', 1)
     open(os.path.join(ROOT, fn), 'w', encoding='utf-8').write(page)
     print(f'{fn:16} {len(page.encode()) // 1024:4} KB  sections: {", ".join(keep)}')
+# «من نحن» moved to the home page (2026-12-22): the old page address keeps working
+open(os.path.join(ROOT, 'man-nahnu.html'), 'w', encoding='utf-8').write(
+    '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>من نحن · ' + BRAND + '</title>'
+    '<meta name="robots" content="noindex"><link rel="canonical" href="' + SITE + '">'
+    '<script>location.replace("./"+location.search+(location.hash||"#about"))</script>'
+    '<meta http-equiv="refresh" content="0;url=./#about"></head><body><a href="./#about">من نحن</a></body></html>\n')
 print('shared files in assets/site/:', ', '.join(sorted(os.listdir(outdir))))

@@ -5,7 +5,7 @@ photos, icons). Runs on GitHub after each push; run it yourself with:
 import os, re, sys, json, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # site.html = the master file; the pages built from it (tools/build-pages.py) also point at assets/site/*
-PAGES = ['site.html', 'index.html', 'man-nahnu.html', 'anshita.html', 'balaghat.html', 'akhbar.html', 'dalil.html', 'sawt.html', 'khadamat.html', 'maqalat.html']
+PAGES = ['site.html', 'index.html', 'anshita.html', 'balaghat.html', 'akhbar.html', 'dalil.html', 'sawt.html', 'khadamat.html', 'maqalat.html']
 src = '\n'.join(open(os.path.join(ROOT, p), encoding='utf-8').read() for p in PAGES)
 src = re.sub(r'/\*[\s\S]*?\*/|<!--[\s\S]*?-->', '', src)  # ignore examples in comments
 refs = set()

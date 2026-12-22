@@ -4,7 +4,7 @@
 **Handover / تسليم:** `HANDOVER-AR.md` (دليل المالكين والمحررين) · `CLAUDE.md` (القواعد التي يقرأها Claude تلقائيا).
 Static website (Arabic + French) for the provincial office of the Fédération Autonome de l'Enseignement (UGTM) in Taounate, hosted on GitHub Pages at https://ugtm-fae-taounate.org/ (repo owned by the union's GitHub organization `ugtm-fae`).
 
-- `site.html` – the master file of the whole site (Arabic RTL by default, French toggle). Edit only this file, then run `python3 tools/build-pages.py`: it writes `index.html` (home) and one page per section (`man-nahnu.html`, `anshita.html`, `balaghat.html`, `akhbar.html`, `dalil.html`, `sawt.html`, `khadamat.html`, `maqalat.html`), plus the shared CSS/JS in `assets/site/`. Old links (`#doc-…`, `#akh-…`, `#rukhas`…) still work: a small router sends them to the right page.
+- `site.html` – the master file of the whole site (Arabic RTL by default, French toggle). Edit only this file, then run `python3 tools/build-pages.py`: it writes `index.html` (home, which also holds «About us») and one page per section (`anshita.html`, `balaghat.html`, `akhbar.html`, `dalil.html`, `sawt.html`, `khadamat.html`, `maqalat.html`), plus the shared CSS/JS in `assets/site/`. Old links (`#doc-…`, `#akh-…`, `#rukhas`…) still work: a small router sends them to the right page.
 - `assets/` – logos and photos.
 - Contact form posts to Formspree: set `FORMSPREE_ID` in `site.html`.
 - Custom domain: add a `CNAME` file containing the domain, then point DNS to GitHub Pages.

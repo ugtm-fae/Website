@@ -506,6 +506,9 @@ html[data-theme="dark"] .ugb-lyr summary{color:#F4C55C}
 .ugb-lyr li:nth-child(4n){margin-bottom:.6rem}
 @media (max-width:900px){.ugb{grid-template-columns:1fr}}
 @media (max-width:560px){.ugb-keys,.ugb-sg{grid-template-columns:1fr}.ugb-card{padding:1.2rem 1.05rem}.ugb-lyr li{grid-template-columns:1fr;gap:0;text-align:right}.ugb-lyr li span+span{padding-inline-start:1.4rem}}
+.doc .doc-th{display:block;margin:.7rem 0 .9rem;border-radius:12px;overflow:hidden;aspect-ratio:8/5;border:1px solid rgba(226,167,43,.55);box-shadow:0 6px 18px rgba(84,10,47,.18);position:relative;z-index:1}
+.doc .doc-th img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.doc .doc-th:hover img{transform:scale(1.03)}
 .arc:last-child{border-bottom:1px solid var(--line)}
 /* Post thumbnails (picture + hook, tools/thumbs, user 2026-12-22, like ugtm.ma) */
 .stmt.has-th,.arc.has-th{grid-template-columns:176px 110px 1fr auto;grid-template-areas:"t n x a"}
