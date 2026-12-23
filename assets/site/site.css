@@ -107,9 +107,8 @@ section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 
 /* logo + name that follow on scroll (preview, his question 2026-12-22): appears once the header has scrolled away; PC = start of the sticky menu, phone = slim top bar */
 nav.main a.mini-id,.mini-id{padding:0;border:0;font-size:1rem;display:flex;align-items:center;gap:.55rem;flex:none;text-decoration:none;color:var(--ink);max-width:0;opacity:0;overflow:hidden;transition:max-width .45s ease,opacity .35s ease,margin .45s ease;white-space:nowrap}
-.mini-id .emfx{width:34px;overflow:visible}
-.mini-id .emfx img{width:34px;height:auto;display:block}
-.mini-id .emfx::before{width:120%;background:radial-gradient(closest-side,rgb(255 190 80 / .5),rgb(255 150 40 / .16) 45%,transparent 75%)}
+.mini-id .mi-em{width:34px;flex:none}
+.mini-id .mi-em img{width:34px;height:auto;display:block}
 .mini-id .mi-nm{line-height:1.15}.mini-id .mi-nm b,.mini-id .mi-nm small{display:block}
 html.scl nav.main ul a{padding-inline:.64rem}
 .mini-id b{font-family:var(--ff-ar-display);font-weight:800;font-size:.9rem;color:var(--green)}
@@ -121,7 +120,7 @@ html.scl nav.main a.mini-id{max-width:260px;opacity:1;margin-inline-end:.6rem;pa
 @media (max-width:760px){
   .mtop{display:flex;align-items:center;justify-content:center;position:fixed;left:0;right:0;top:0;z-index:40;height:calc(46px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgb(84 10 47 / .08);transform:translateY(-105%);transition:transform .35s ease}
   .mtop .mini-id{max-width:none;opacity:1}
-  .mtop .mini-id .emfx,.mtop .mini-id .emfx img{width:30px}
+  .mtop .mini-id .mi-em,.mtop .mini-id .mi-em img{width:30px}
   html.scl .mtop{transform:none}
 }
 @media (prefers-reduced-motion:reduce){.mini-id,.mtop{transition:none}}
