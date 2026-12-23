@@ -927,7 +927,7 @@
   (function(){var bs=[].slice.call(document.querySelectorAll('[data-theme-toggle]')),mq=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)');
     function isDark(){var t=root.getAttribute('data-theme');return t?t==='dark':!!(mq&&mq.matches)}
     function sync(){var d=isDark();var l=root.lang==='ar'?(d?'الوضع النهاري':'الوضع الليلي'):(d?'Mode clair':'Mode sombre');bs.forEach(function(b){b.title=l;b.setAttribute('aria-label',l)})}
-    var saved='';try{saved=localStorage.getItem('fae-theme')||''}catch(e){} if(saved)root.setAttribute('data-theme',saved);
+    var saved='';try{saved=localStorage.getItem('fae-theme')||''}catch(e){} root.setAttribute('data-theme',saved||'dark');
     bs.forEach(function(b){b.addEventListener('click',function(){var t=isDark()?'light':'dark';root.setAttribute('data-theme',t);try{localStorage.setItem('fae-theme',t)}catch(e){}sync()})});
     document.querySelectorAll('.lang button').forEach(function(x){x.addEventListener('click',sync)});
     if(mq&&mq.addEventListener)mq.addEventListener('change',sync); sync();
