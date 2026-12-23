@@ -87,7 +87,7 @@ def store(text, ext, name):
     return f'assets/site/{fn}?v={h}'
 shared = src
 big_style = max(re.finditer(r'<style>(.*?)</style>', shared, re.S), key=lambda m: len(m.group(1)))
-css_text = re.sub(r'url\((["\']?)(?!data:|https?:|/|#|\.\./)', r'url(\1../../', big_style.group(1))  # paths from assets/site/
+css_text = re.sub(r'url\((?!["\']?(?:data:|https?:|/|#|\.\./))(["\']?)', r'url(\1../../', big_style.group(1))  # paths from assets/site/
 css_url = store(css_text, 'css', 'site')
 shared = shared[:big_style.start()] + f'<link rel="stylesheet" href="{css_url}">' + shared[big_style.end():]
 n = 0
