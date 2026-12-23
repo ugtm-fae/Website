@@ -45,8 +45,8 @@
 /* Layout: institutional portal. Utility bar, crest header, sticky nav, then a green zellige hero with a "latest statement" document,
    followed by alternating paper / green bands. Moroccan arches frame photos. */
 :root{
-  --paper:#FAEBF2; --paper-2:#F4DCE8; --card:#FFF7E3;
-  --ink:#2B0F1E; --ink-soft:#6B4759; --line:#EBCF9C;
+  --paper:#FAEBF2; --paper-2:#F4DCE8; --card:#FCEFCC;
+  --ink:#2B0F1E; --ink-soft:#6B4759; --line:#DDB560;
   --green:#7A1145; --green-deep:#540A2F; --green-zel:#9E1A5C;
   --red:#2E7D3A; --gold:#E2A72B; --gold-soft:#F8E4B0;
   --on-green:#FFF5F9; --on-green-soft:#F1C9DB;
@@ -280,6 +280,8 @@ html[lang="fr"] .doc{transform:rotate(1.2deg)}
 .qa{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.2rem;display:flex;gap:.9rem;align-items:flex-start;text-decoration:none;transition:border-color .15s,transform .15s}
 .qa:hover{border-color:var(--gold);transform:translateY(-2px)}
 .qa .ic{flex:none;width:42px;height:42px;border-radius:10px;background:var(--paper-2);display:grid;place-items:center;color:var(--green-zel)}
+:root[data-theme="light"] .qa .ic{background:var(--gold-soft);color:var(--green)}
+:root[data-theme="light"] .qa,:root[data-theme="light"] .pillar{box-shadow:0 3px 12px rgb(190 130 20 / .14)}
 .qa b{display:block;font-size:.98rem}
 .qa span{font-size:.84rem;color:var(--ink-soft);line-height:1.5}
 
