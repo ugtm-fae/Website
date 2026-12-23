@@ -509,7 +509,26 @@
       img:'assets/news/<اسم عربي>.jpg' (اختياري، مع cap:['تعليق','Légende'])}
      Link: #akh-<id> · share page s/akh-<id>.html (tools/make-share-pages.py). */
   var NEWS=[
-    {id:'n1219a',d:'2026-12-19',tag:['مباريات','Concours'],
+    {id:'n1223a',d:'2026-12-23',tag:['مؤسسة محمد السادس','Fondation Mohammed VI'],
+     ar:'منحة «استحقاق» لأبنائكم: أجل جديد لإيداع شهادة التسجيل إلى غاية 15 يناير 2027',
+     fr:'Bourse « Istihqaq » de vos enfants : dépôt du certificat d’inscription prolongé jusqu’au 15 janvier 2027',
+     sar:'أعلنت مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين، يوم 22 دجنبر 2026، تمديد أجل إيداع شهادات التسجيل الخاصة بتجديد الاستفادة من منحة «استحقاق» إلى غاية 15 يناير 2027، بعدما كان محددا في 22 دجنبر 2026.',
+     sfr:'La Fondation Mohammed VI de promotion des œuvres sociales de l’éducation-formation a annoncé, le 22 décembre 2026, la prolongation jusqu’au 15 janvier 2027 du délai de dépôt des certificats d’inscription pour le renouvellement de la bourse « Istihqaq », initialement fixé au 22 décembre 2026.',
+     pts:[
+       ['من المعنيون؟','أبناء المنخرطين المستفيدون من المنحة في الأفواج السابقة، المسجلون في السنة الثانية أو الثالثة من التعليم العالي، والذين لم يودعوا بعد شهادة التسجيل برسم السنة الجامعية 2026-2027.'],
+       ['ما الذي يجب أن تتضمنه الشهادة؟','رمز مسار الطالب أو رقم بطاقته الوطنية للتعريف الإلكترونية، ومستوى الدراسة والسنة الجامعية.'],
+       ['كيف يتم الإيداع؟','خطوتان إلزاميتان: إيداع الشهادة عبر المنصة الإلكترونية للمنح (bourse.fm6education.ma)، ثم إيداع نسختها الورقية أو إرسالها إلى أقرب وحدة إدارية جهوية للمؤسسة.'],
+       ['ماذا لو لم تُستكمل الخطوتان؟','تُعلَّق المنحة، ولن يُقبل أي ملف بعد 15 يناير 2027.']],
+     ptsFr:[
+       ['Qui est concerné ?','Les enfants d’adhérents bénéficiaires de la bourse dans les promotions précédentes, inscrits en 2e ou 3e année de l’enseignement supérieur, qui n’ont pas encore déposé leur certificat d’inscription pour l’année universitaire 2026-2027.'],
+       ['Que doit contenir le certificat ?','Le code Massar de l’étudiant ou le numéro de sa CNIE, ainsi que le niveau d’études et l’année universitaire.'],
+       ['Comment déposer ?','Deux étapes obligatoires : déposer le certificat sur la plateforme électronique des bourses (bourse.fm6education.ma), puis remettre ou envoyer sa copie papier à la cellule régionale la plus proche.'],
+       ['Et si les deux étapes ne sont pas faites ?','La bourse est suspendue, et aucun dossier ne sera accepté après le 15 janvier 2027.']],
+     src:['بلاغ مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين (22 دجنبر 2026)','Communiqué de la Fondation Mohammed VI (22 décembre 2026)'],
+     img:'assets/news/منحة استحقاق - تمديد أجل شهادات التسجيل إلى 15 يناير 2027.jpg',
+     cap:['منحة «استحقاق»: آخر أجل 15 يناير 2027','Bourse « Istihqaq » : dernier délai le 15 janvier 2027']},
+    
+{id:'n1219a',d:'2026-12-19',tag:['مباريات','Concours'],
      ar:'مباراة الأساتذة المساعدين: الوزارة تعيد الاختبارات في 5 تخصصات بعد البحث في الشكايات',
      fr:'Concours des professeurs assistants : le ministère refait les épreuves dans 5 spécialités après enquête',
      sar:'أعلنت وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل، في بلاغ إخباري مؤرخ في 18 دجنبر 2026، إعادة إجراء مباراة توظيف الأساتذة المساعدين (دورة 2026) في خمسة تخصصات موزعة على ثلاثة مراكز، وذلك بعد بحث وتحرٍّ أُنجز إثر شكايات وتظلمات توصلت بها بشأن بعض النتائج.',
@@ -753,6 +772,7 @@
      until:'YYYY-MM-DD' اختياري. كل عنصر يختفي وحده بعد 10 أيام من d (أو بعد until)، والشريط يختفي إن لم يبق شيء. 5 عناصر كحد أقصى، الأهم أولا.
      لا يُضاف عنصر إلا بموافقة المستخدم (يقترحه رصد الأخبار مرتين يوميا). */
   var TREND=[
+    {d:'2026-12-23',akh:'n1223a',t:['منحة «استحقاق»: أجل جديد إلى 15 يناير 2027','Bourse « Istihqaq » : nouveau délai au 15 janvier 2027'],src:['مؤسسة محمد السادس','Fondation Mohammed VI']},
     {d:'2026-12-19',akh:'n1219a',t:['مباراة الأساتذة المساعدين: إعادة الاختبارات في 5 تخصصات','Professeurs assistants : épreuves refaites dans 5 spécialités'],src:['بلاغ الوزارة','Communiqué du ministère']},
     {d:'2026-12-15',akh:'n1215a',t:['تصوير التلاميذ في القسم: ما الذي تمنعه المذكرة الجديدة؟','Filmer les élèves : ce que la nouvelle note interdit'],src:['مذكرة الوزير','Note du ministre']},
     {d:'2026-12-12',akh:'n1212c',t:['السبت عطلة للأساتذة؟ الوزارة مستعدة لدراسة الملف','Samedi chômé ? Le ministère prêt à étudier la question'],src:['وزارة التربية الوطنية','Ministère de l’Éducation nationale']},
