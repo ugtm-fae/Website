@@ -1,0 +1,15 @@
+{
+ "_note": "News pictures in the thumbnail style (photo + hook). n1223a: 16:9 news img = same HTML at 400x225, shot at 3x; thumb = 800x500.",
+ "items": [
+  {
+   "id": "n1223a",
+   "kind": "خبر",
+   "photo": "pexels-31367498.jpg",
+   "pos": "40% 30%",
+   "hook": [
+    "15 يناير 2027",
+    "آخر أجل لشهادة التسجيل · منحة «استحقاق»"
+   ]
+  }
+ ]
+}
