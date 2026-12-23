@@ -525,6 +525,7 @@
        ['Comment déposer ?','Deux étapes obligatoires : déposer le certificat sur la plateforme électronique des bourses (bourse.fm6education.ma), puis remettre ou envoyer sa copie papier à la cellule régionale la plus proche.'],
        ['Et si les deux étapes ne sont pas faites ?','La bourse est suspendue, et aucun dossier ne sera accepté après le 15 janvier 2027.']],
      src:['بلاغ مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين (22 دجنبر 2026)','Communiqué de la Fondation Mohammed VI (22 décembre 2026)'],
+     th:'assets/thumbs/منحة استحقاق - تمديد أجل شهادات التسجيل إلى 15 يناير 2027 - مصغرة.jpg',
      img:'assets/news/منحة استحقاق - تمديد أجل شهادات التسجيل إلى 15 يناير 2027.jpg',
      cap:['منحة «استحقاق»: آخر أجل 15 يناير 2027','Bourse « Istihqaq » : dernier délai le 15 janvier 2027']},
     
@@ -741,7 +742,7 @@
     var shown=1e9,leadBox=document.getElementById('nwLead');
     function render(){var f=fr();
       var html=NEWS.slice(0,shown).map(function(x,i){var pts=T(x,'pts')||[];
-        return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+(x.img?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'"><img loading="lazy" src="'+e2(x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
+        return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+((x.th||x.img)?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'"><img loading="lazy" src="'+e2(x.th||x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
           +'<div class="nw-top"><span class="nw-tag">'+e2(x.tag[f?1:0])+'</span><span class="nw-d">'+fd(x.d)+'</span></div>'
           +'<h3>'+e2(f?x.fr:x.ar)+'</h3><p>'+e2(f?x.sfr:x.sar)+'</p>'
           +(pts.length?'<ul class="nw-pts">'+pts.slice(0,i===0?4:3).map(function(p){return '<li>'+e2(p[0])+'</li>'}).join('')+(pts.length>(i===0?4:3)?'<li class="nw-more">+'+(pts.length-(i===0?4:3))+'</li>':'')+'</ul>':'')

@@ -53,7 +53,7 @@ for a in js_array('ARTICLES'):
 
 for n in js_array('NEWS'):  # أخبار التعليم (#akhbar)
     posts.append(dict(id='akh-' + n['id'], hash='akh-' + n['id'], title=n.get('ar', ''), desc=n.get('sar', ''),
-                      img=n.get('img'), kind='خبر', date=n.get('d', ''), group='news', pts=n.get('pts') or []))
+                      img=n.get('th') or n.get('img'), kind='خبر', date=n.get('d', ''), group='news', pts=n.get('pts') or []))
 
 os.makedirs(os.path.join(ROOT, 's', 'img'), exist_ok=True)
 def thumb(path, pid):
