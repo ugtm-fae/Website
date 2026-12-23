@@ -88,6 +88,9 @@ html[lang="fr"] h1,html[lang="fr"] h2,html[lang="fr"] h3{font-family:var(--ff-fr
 p{margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+/* logo links: no blue tap box on phones (his request 2026-12-23); the tap spark effect stays */
+.brand,.brand *,.mini-id,.mini-id *,.emfx{-webkit-tap-highlight-color:transparent}
+.brand:focus:not(:focus-visible),.mini-id:focus:not(:focus-visible){outline:none}
 .wrap{max-width:1180px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.08em;color:var(--red);display:flex;align-items:center;gap:.6rem}
 html[lang="fr"] .eyebrow{text-transform:uppercase;letter-spacing:.14em}
