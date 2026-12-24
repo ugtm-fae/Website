@@ -522,7 +522,48 @@
     exCats.innerHTML=EXCAT.map(function(c){return '<button type="button" class="chip" data-x="'+c[0]+'" aria-pressed="'+(c[0]===exCat)+'">'+(l==='ar'?c[1]:c[2])+'</button>'}).join('');
     exList.innerHTML=EXAM.filter(function(d){return exIn(d,exCat)}).map(function(d){return '<button type="button" class="exi" data-arcfile="'+esc(d.file)+'" data-title="'+esc(d.file.split('/').pop().replace(/\.pdf$/,''))+'"><b>'+esc(d[l])+'</b><small>PDF · '+d.n+(l==='ar'?(d.n>2&&d.n<11?' صفحات':' صفحة'):' p.')+'</small></button>'}).join('')}
   if(exCats){exCats.addEventListener('click',function(e){var b=e.target.closest('[data-x]');if(b&&b.dataset.x!==exCat){exCat=b.dataset.x;renderExam()}});}
-  function renderGuide(){fillCommunes();renderDocs();renderSch();renderLinks();renderExam()}
+
+  /* ===== Past exam papers (candidates' copies, see CLAUDE.md «مواضيع الدورات السابقة»). Pages are PNG. ===== */
+  var PAST=[
+    {y:2026,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2026 - علوم التربية - التعليم الابتدائي.pdf",n:5,ar:"علوم التربية",fr:"Sciences de l’éducation"},
+    {y:2026,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2026 - ديداكتيك اللغة العربية - التعليم الابتدائي.pdf",n:7,ar:"ديداكتيك اللغة العربية",fr:"Didactique de l’arabe"},
+    {y:2026,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2026 - ديداكتيك اللغة الفرنسية - التعليم الابتدائي.pdf",n:10,ar:"ديداكتيك اللغة الفرنسية",fr:"Didactique du français"},
+    {y:2026,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2026 - ديداكتيك الرياضيات - التعليم الابتدائي.pdf",n:5,ar:"ديداكتيك الرياضيات",fr:"Didactique des mathématiques"},
+    {y:2026,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2026 - ديداكتيك النشاط العلمي - التعليم الابتدائي.pdf",n:3,ar:"ديداكتيك النشاط العلمي",fr:"Didactique de l’activité scientifique"},
+    {y:2026,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2026 - دراسة وضعية أو وضعيات مهنية - التعليم الابتدائي.pdf",n:18,ar:"دراسة وضعية أو وضعيات مهنية",fr:"Étude de situation(s) professionnelle(s)"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - علوم التربية - التعليم الابتدائي.pdf",n:5,ar:"علوم التربية",fr:"Sciences de l’éducation"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك اللغة العربية - التعليم الابتدائي.pdf",n:7,ar:"ديداكتيك اللغة العربية",fr:"Didactique de l’arabe"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك اللغة الفرنسية - التعليم الابتدائي.pdf",n:8,ar:"ديداكتيك اللغة الفرنسية",fr:"Didactique du français"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الرياضيات - التعليم الابتدائي.pdf",n:5,ar:"ديداكتيك الرياضيات",fr:"Didactique des mathématiques"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك النشاط العلمي - التعليم الابتدائي.pdf",n:3,ar:"ديداكتيك النشاط العلمي",fr:"Didactique de l’activité scientifique"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك اللغة الأمازيغية - التعليم الابتدائي.pdf",n:16,ar:"ديداكتيك اللغة الأمازيغية",fr:"Didactique de l’amazighe"},
+    {y:2025,g:'p',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - دراسة وضعية أو وضعيات مهنية - التعليم الابتدائي.pdf",n:15,ar:"دراسة وضعية أو وضعيات مهنية",fr:"Étude de situation(s) professionnelle(s)",part:1},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - علوم التربية - الثانوي الإعدادي.pdf",n:6,ar:"علوم التربية",fr:"Sciences de l’éducation"},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - دراسة وضعية أو وضعيات مهنية - الثانوي الإعدادي.pdf",n:18,ar:"دراسة وضعية أو وضعيات مهنية",fr:"Étude de situation(s) professionnelle(s)"},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك اللغة الإنجليزية - الثانوي الإعدادي.pdf",n:18,ar:"ديداكتيك اللغة الإنجليزية",fr:"Didactique de l’anglais"},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الاجتماعيات - الثانوي الإعدادي.pdf",n:13,ar:"ديداكتيك الاجتماعيات",fr:"Didactique des sciences sociales"},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الفيزياء والكيمياء - الثانوي الإعدادي.pdf",n:21,ar:"ديداكتيك الفيزياء والكيمياء",fr:"Didactique de la physique-chimie"},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الرياضيات - الثانوي الإعدادي.pdf",n:15,ar:"ديداكتيك الرياضيات",fr:"Didactique des mathématiques"},
+    {y:2025,g:'c',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك علوم الحياة والأرض - الثانوي الإعدادي.pdf",n:19,ar:"ديداكتيك علوم الحياة والأرض",fr:"Didactique des SVT"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - علوم التربية - الثانوي التأهيلي.pdf",n:5,ar:"علوم التربية",fr:"Sciences de l’éducation",part:1},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - دراسة وضعية أو وضعيات مهنية - الثانوي التأهيلي.pdf",n:15,ar:"دراسة وضعية أو وضعيات مهنية",fr:"Étude de situation(s) professionnelle(s)"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك اللغة الإنجليزية - الثانوي التأهيلي.pdf",n:17,ar:"ديداكتيك اللغة الإنجليزية",fr:"Didactique de l’anglais"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك التربية الإسلامية - الثانوي التأهيلي.pdf",n:16,ar:"ديداكتيك التربية الإسلامية",fr:"Didactique de l’éducation islamique"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الفيزياء والكيمياء - الثانوي التأهيلي.pdf",n:24,ar:"ديداكتيك الفيزياء والكيمياء",fr:"Didactique de la physique-chimie"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك التاريخ والجغرافيا - الثانوي التأهيلي.pdf",n:13,ar:"ديداكتيك التاريخ والجغرافيا",fr:"Didactique de l’histoire-géographie"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك اللغة الفرنسية - الثانوي التأهيلي.pdf",n:11,ar:"ديداكتيك اللغة الفرنسية",fr:"Didactique du français",part:1},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الرياضيات - الثانوي التأهيلي.pdf",n:15,ar:"ديداكتيك الرياضيات",fr:"Didactique des mathématiques"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك التربية البدنية والرياضية - الثانوي التأهيلي.pdf",n:14,ar:"ديداكتيك التربية البدنية والرياضية",fr:"Didactique de l’EPS"},
+    {y:2025,g:'l',file:"docs/موضوع امتحان الكفاءة المهنية 2025 - ديداكتيك الفلسفة - الثانوي التأهيلي.pdf",n:12,ar:"ديداكتيك الفلسفة",fr:"Didactique de la philosophie",part:1}
+  ];
+  var PPLV=[['p','الابتدائي','Primaire'],['c','الثانوي الإعدادي','Collège'],['l','الثانوي التأهيلي','Lycée']],ppY=2026,ppG='p',ppYr=document.getElementById('ppYr'),ppLv=document.getElementById('ppLv'),ppList=document.getElementById('ppList');
+  function renderPast(){if(!ppList)return;var ar=root.lang==='ar';
+    ppYr.innerHTML=[2026,2025].map(function(y){return '<button type="button" class="chip" data-py="'+y+'" aria-pressed="'+(y===ppY)+'">'+(y===2026?(ar?'دورة 19 دجنبر 2026':'Session du 19 déc. 2026'):(ar?'دورة 2025':'Session 2025'))+'</button>'}).join('');
+    ppLv.innerHTML=PPLV.map(function(c){var n=PAST.filter(function(d){return d.y===ppY&&d.g===c[0]}).length;return '<button type="button" class="chip'+(n?'':' soon')+'" data-pg="'+c[0]+'" aria-pressed="'+(c[0]===ppG)+'">'+(ar?c[1]:c[2])+(n?' ('+n+')':' · '+(ar?'قريبًا':'bientôt'))+'</button>'}).join('');
+    var res=PAST.filter(function(d){return d.y===ppY&&d.g===ppG});
+    ppList.innerHTML=res.length?res.map(function(d){return '<button type="button" class="exi" data-arcfile="'+esc(d.file)+'" data-title="'+esc(d.file.split('/').pop().replace(/\.pdf$/,''))+'"><b>'+esc(ar?d.ar:d.fr)+'</b><small>PDF · '+d.n+(ar?(d.n>2&&d.n<11?' صفحات':' صفحة'):' p.')+(d.part?(ar?' · نسخة ناقصة':' · copie incomplète'):'')+'</small></button>'}).join(''):'<p class="pp-none">'+(ar?'لم تُتداول مواضيع هذا السلك بعد. ستُضاف هنا حين تتوفر نسخة كاملة.':'Pas encore diffusés pour ce cycle. Ils seront ajoutés dès qu’une copie complète circule.')+'</p>'}
+  if(ppYr){ppYr.addEventListener('click',function(e){var b=e.target.closest('[data-py]');if(b){ppY=+b.dataset.py;renderPast()}});ppLv.addEventListener('click',function(e){var b=e.target.closest('[data-pg]');if(b){ppG=b.dataset.pg;renderPast()}});}
+  function renderGuide(){fillCommunes();renderDocs();renderSch();renderLinks();renderExam();renderPast()}
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',renderGuide)});
   renderGuide();
 
@@ -1483,5 +1524,5 @@
   window.addEventListener('scroll',function(){if(Date.now()-navLock<1200||PGX&&PGX!=='home')return;var y=window.scrollY+140,cur=null;allSecs.forEach(function(s){if(s.offsetTop<=y)cur=s});var cid=cur?(ALIAS[cur.id]||cur.id):'top';var idx=-1;links.forEach(function(a,i){if(a.getAttribute('href')==='#'+cid)idx=i});
     if(!PGX&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)idx=links.length-1;
     links.forEach(function(a,i){a.classList.toggle('on',i===idx)})},{passive:true});
-  window.FAE_IDX={EXAM:EXAM,ULINKS:ULINKS,ULCAT:ULCAT,DOCSG:DOCSG,ORGS:ORGS,CUR:CUR,CURCY:CURCY,SCH:SCH,COMMUNES:COMMUNES,NOTES:NOTES,norm:norm};
+  window.FAE_IDX={EXAM:EXAM,PAST:PAST,ULINKS:ULINKS,ULCAT:ULCAT,DOCSG:DOCSG,ORGS:ORGS,CUR:CUR,CURCY:CURCY,SCH:SCH,COMMUNES:COMMUNES,NOTES:NOTES,norm:norm};
 })();

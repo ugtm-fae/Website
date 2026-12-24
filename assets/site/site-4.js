@@ -24,6 +24,7 @@
   function build(){var I=[],on={};X.ORGS.forEach(function(o){on[o[0]]=o});
     X.DOCSG.forEach(function(d){var o=on[d.o]||['','',''];I.push({c:'docs',ar:d.ar,fr:d.fr,sar:o[1]+(d.dar?' · '+d.dar:''),sfr:o[2]+(d.dfr?' · '+d.dfr:''),k:[d.ar,d.fr,d.dar,d.dfr,o[1],o[2]].join(' '),
       file:d.file,go:d.file?null:function(){goTab('tabDocs',function(){var q=document.getElementById('dq');q.value=d.ar;q.dispatchEvent(new Event('input'))},'dq')}})});
+    (X.PAST||[]).forEach(function(d){I.push({c:'docs',ar:'موضوع امتحان الكفاءة المهنية '+d.y+': '+d.ar,fr:'Sujet de l’examen professionnel '+d.y+' : '+d.fr,sar:'الامتحان المهني · نسخة متداولة',sfr:'Examen professionnel · copie de candidat',k:['موضوع مواضيع امتحان الكفاءة المهنية الامتحان المهني',d.y,d.ar,d.fr,'sujet examen professionnel'].join(' '),file:d.file})});
     (X.EXAM||[]).forEach(function(d){I.push({c:'docs',ar:'توصيف امتحان الكفاءة المهنية 2026: '+d.ar,fr:'Examen d’aptitude professionnelle 2026 : '+d.fr,sar:'الامتحان المهني · وثيقة رسمية',sfr:'Examen professionnel · document officiel',k:['توصيف امتحان الكفاءة المهنية الامتحان المهني',d.ar,d.fr,'examen aptitude professionnelle'].join(' '),file:d.file})});
     var uc={};(X.ULCAT||[]).forEach(function(c){uc[c[0]]=c});
     (X.ULINKS||[]).forEach(function(x){var c=uc[x.c]||['','',''];I.push({c:'links',ar:x.ar,fr:x.fr,sar:c[1]+' · '+x.dar,sfr:c[2]+' · '+x.dfr,k:[x.ar,x.fr,x.dar,x.dfr,x.u,c[1],c[2]].join(' '),url:x.u})});
