@@ -1291,6 +1291,22 @@ details.lv[open]>summary{border-bottom:1px solid var(--line)}
 .lv-chips i.lv-nopay{background:transparent;border:1px solid var(--line);color:var(--ink-soft)}
 details.lv ul{margin:0;padding:.7rem 1rem .2rem;padding-inline-start:2rem;display:grid;gap:.45rem;font-size:.9rem;line-height:1.7}
 details.lv .lv-ref{padding:0 1rem .8rem}
+/* leave guide tile grid (his pick 2026-12-24, option B): 2 tiles per row on the phone, 4 on PC; an open tile spans the row */
+.lv-grp{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:.5rem;margin-bottom:.4rem}
+.lv-grp>.lv-g{grid-column:1/-1;margin-bottom:.1rem}
+:root[data-theme=dark] .lv-g{color:var(--gold)}
+.lv-grp details.lv{margin:0;position:relative}
+.lv-grp details.lv[open]{grid-column:1/-1}
+.lv-grp details.lv:not([open])>summary{flex-direction:column;align-items:flex-start;height:100%;padding:.6rem .7rem;gap:.35rem}
+.lv-grp details.lv:not([open])>summary>b{flex:0 0 auto;font-size:.85rem;line-height:1.4;padding-inline-end:1rem}
+.lv-grp details.lv:not([open])>summary::after{position:absolute;inset-inline-end:.5rem;top:.4rem}
+.lv-grp details.lv:not([open]) .lv-chips i{font-size:.68rem;padding:.1rem .45rem;white-space:normal}
+@media(min-width:900px){.lv-grp{grid-template-columns:repeat(4,1fr)}}
+/* the 3 key facts: swipe on the phone, 3 side by side on PC */
+.lv-key ol{list-style:none;padding:0;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;gap:.7rem;padding-bottom:.4rem;counter-reset:k;overscroll-behavior-x:contain}
+.lv-key ol>li{scroll-snap-align:start;background:var(--paper-2);border-radius:10px;padding:.7rem .8rem;font-size:.85rem;line-height:1.6;counter-increment:k}
+.lv-key ol>li::before{content:counter(k);display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--gold);color:#3a2300;font-weight:800;margin-inline-end:.4rem}
+@media(min-width:760px){.lv-key ol{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
 details.lv-src a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
 .lv-help{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;justify-content:space-between;background:var(--paper-2);border-radius:var(--r);padding:.9rem 1.1rem;margin:1.2rem 0 .6rem}
 .lv-help p{margin:0;font-size:.9rem;flex:1 1 16rem}
@@ -1942,6 +1958,7 @@ D.addEventListener('click',function(ev){
           </ol>
         </div>
 
+        <div class="lv-grp">
         <h3 class="lv-g"><span class="ar">الرخص الإدارية</span><span class="fr">Congés administratifs</span></h3>
         <details class="lv"><summary><b><span class="ar">الرخصة السنوية (عطلة الصيف)</span><span class="fr">Congé annuel (vacances d’été)</span></b><span class="lv-chips"><i><span class="ar">عطلة نهاية السنة الدراسية</span><span class="fr">vacances de fin d’année</span></i></span></summary>
           <ul><li><span class="ar">يستفيد الأستاذ(ة) من رخصته السنوية خلال عطلة نهاية السنة الدراسية التي يحدد الوزير تاريخها بقرار، لا خلال السنة الدراسية، ويمكن لأطر التدريس أن تتجاوز فيها شهرا.</span><span class="fr">L’enseignant(e) prend son congé annuel pendant les vacances de fin d’année scolaire fixées par arrêté du ministre, et non pendant l’année ; les enseignants peuvent y dépasser un mois.</span></li>
@@ -1966,7 +1983,9 @@ D.addEventListener('click',function(ev){
           <ul><li><span class="ar">بطلب منك وبعد موافقة رئيس الإدارة، مرة واحدة كل سنتين، لا تتعدى شهرا واحدا غير قابل للتجزئة.</span><span class="fr">Sur demande et après accord du chef d’administration, une fois tous les deux ans, dans la limite d’un mois non divisible.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 مكرر من النظام الأساسي العام</span><span class="fr">Texte : art. 46 bis du statut général</span></p>
         </details>
+        </div>
 
+        <div class="lv-grp">
         <h3 class="lv-g"><span class="ar">الرخص لأسباب صحية</span><span class="fr">Congés pour raisons de santé</span></h3>
         <details class="lv"><summary><b><span class="ar">رخصة المرض قصيرة الأمد</span><span class="fr">Congé de maladie de courte durée</span></b><span class="lv-chips"><i><span class="ar">حتى 6 أشهر في 12 شهرا</span><span class="fr">jusqu’à 6 mois sur 12</span></i><i class="lv-pay"><span class="ar">3 أشهر كاملة ثم النصف</span><span class="fr">3 mois plein, puis moitié</span></i></span></summary>
           <ul><li><span class="ar">لا تتعدى 6 أشهر في كل 12 شهرا متتابعة: الأجرة كاملة خلال الأشهر الثلاثة الأولى، ثم نصفها خلال الأشهر الثلاثة التالية.</span><span class="fr">Au plus 6 mois par période de 12 mois consécutifs : salaire entier les 3 premiers mois, puis moitié les 3 mois suivants.</span></li>
@@ -1994,7 +2013,9 @@ D.addEventListener('click',function(ev){
           <li><span class="ar">في انتظار البت في حالتك، تُمنح رخصة مرض قصيرة الأمد ثم تُسوّى وضعيتك النهائية.</span><span class="fr">En attendant qu’il soit statué sur votre cas, un congé de courte durée est accordé, puis la situation est régularisée.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 45 من النظام الأساسي العام · المرسوم 2.99.1219 (المواد 10 إلى 14)</span><span class="fr">Texte : art. 45 du statut général · décret 2.99.1219 (art. 10 à 14)</span></p>
         </details>
+        </div>
 
+        <div class="lv-grp">
         <h3 class="lv-g"><span class="ar">الولادة والأبوة والكفالة والرضاعة</span><span class="fr">Maternité, paternité, kafala et allaitement</span></h3>
         <details class="lv"><summary><b><span class="ar">رخصة الولادة</span><span class="fr">Congé de maternité</span></b><span class="lv-chips"><i><span class="ar">14 أسبوعا</span><span class="fr">14 semaines</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
           <ul><li><span class="ar">14 أسبوعا تتقاضين خلالها أجرتك كاملة.</span><span class="fr">14 semaines à salaire entier.</span></li>
@@ -2014,6 +2035,7 @@ D.addEventListener('click',function(ev){
           <ul><li><span class="ar">لكفالة طفل يقل عمره عن 24 شهرا، طبقا للقانون: 14 أسبوعا للموظفة و15 يوما متصلة للموظف، ابتداء من تاريخ تنفيذ الأمر بإسناد الكفالة.</span><span class="fr">Pour la kafala d’un enfant de moins de 24 mois : 14 semaines pour la fonctionnaire, 15 jours continus pour le fonctionnaire, à compter de l’exécution de l’ordonnance de kafala.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 من النظام الأساسي العام (القانون 30.22)</span><span class="fr">Texte : art. 46 du statut général (loi 30.22)</span></p>
         </details>
+        </div>
 
         <div class="lv-help"><p><span class="ar">لك سؤال عن وضعيتك الخاصة في موضوع الرخص؟ يمكنك عرضه على المكتب الإقليمي.</span><span class="fr">Une question sur votre situation en matière de congés ? Vous pouvez la soumettre au bureau provincial.</span></p><a class="btn btn-gold btn-sm" href="#services" data-tab="tabLegal" data-slug="istichara"><span class="ar">اطلب استشارة قانونية</span><span class="fr">Demander un conseil juridique</span></a></div>
 
@@ -3711,6 +3733,23 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
   /* generic tabs */
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
+  /* leave guide tiles: an opening tile grows to full width, the others step aside (FLIP) */
+  (function(){var P=document.getElementById('pLeave');if(!P||!P.animate)return;
+    P.addEventListener('click',function(e){var sm=e.target.closest('.lv-grp details.lv>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll('details.lv'));
+      var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
+      var E='cubic-bezier(.2,.8,.2,1)',D=420;
+      tiles.forEach(function(t,i){var f=first[i],l=t.getBoundingClientRect(),dx=f.left-l.left,dy=f.top-l.top;
+        if(t===d&&opening){t.style.zIndex=2;setTimeout(function(){t.style.zIndex=''},D+50);
+          t.animate([{transform:'translateY('+dy+'px)',clipPath:'inset(0px '+(l.right-f.right)+'px '+(l.height-f.height)+'px '+(f.left-l.left)+'px round 4px)'},{transform:'none',clipPath:'inset(0px 0px 0px 0px round 4px)'}],{duration:D,easing:E});
+          [].forEach.call(t.querySelectorAll(':scope>ul,:scope>.lv-ref'),function(c,k){c.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:320,delay:160+k*60,easing:'ease-out',fill:'backwards'})});
+        }else if(t===d){t.animate([{opacity:0,transform:'scale(.95)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
+        }else if(Math.abs(dx)>2){t.animate([{opacity:0,transform:'translateY(10px) scale(.97)'},{opacity:1,transform:'none'}],{duration:340,delay:140,easing:'ease-out',fill:'backwards'});
+        }else if(Math.abs(dy)>2){t.animate([{transform:'translateY('+dy+'px)'},{transform:'none'}],{duration:D,easing:E});}
+      });
+      if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
+    });
+  })();
   tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* links that open a specific services tab and jump to its form */

@@ -1248,6 +1248,22 @@ details.lv[open]>summary{border-bottom:1px solid var(--line)}
 .lv-chips i.lv-nopay{background:transparent;border:1px solid var(--line);color:var(--ink-soft)}
 details.lv ul{margin:0;padding:.7rem 1rem .2rem;padding-inline-start:2rem;display:grid;gap:.45rem;font-size:.9rem;line-height:1.7}
 details.lv .lv-ref{padding:0 1rem .8rem}
+/* leave guide tile grid (his pick 2026-12-24, option B): 2 tiles per row on the phone, 4 on PC; an open tile spans the row */
+.lv-grp{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:.5rem;margin-bottom:.4rem}
+.lv-grp>.lv-g{grid-column:1/-1;margin-bottom:.1rem}
+:root[data-theme=dark] .lv-g{color:var(--gold)}
+.lv-grp details.lv{margin:0;position:relative}
+.lv-grp details.lv[open]{grid-column:1/-1}
+.lv-grp details.lv:not([open])>summary{flex-direction:column;align-items:flex-start;height:100%;padding:.6rem .7rem;gap:.35rem}
+.lv-grp details.lv:not([open])>summary>b{flex:0 0 auto;font-size:.85rem;line-height:1.4;padding-inline-end:1rem}
+.lv-grp details.lv:not([open])>summary::after{position:absolute;inset-inline-end:.5rem;top:.4rem}
+.lv-grp details.lv:not([open]) .lv-chips i{font-size:.68rem;padding:.1rem .45rem;white-space:normal}
+@media(min-width:900px){.lv-grp{grid-template-columns:repeat(4,1fr)}}
+/* the 3 key facts: swipe on the phone, 3 side by side on PC */
+.lv-key ol{list-style:none;padding:0;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;gap:.7rem;padding-bottom:.4rem;counter-reset:k;overscroll-behavior-x:contain}
+.lv-key ol>li{scroll-snap-align:start;background:var(--paper-2);border-radius:10px;padding:.7rem .8rem;font-size:.85rem;line-height:1.6;counter-increment:k}
+.lv-key ol>li::before{content:counter(k);display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--gold);color:#3a2300;font-weight:800;margin-inline-end:.4rem}
+@media(min-width:760px){.lv-key ol{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
 details.lv-src a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
 .lv-help{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;justify-content:space-between;background:var(--paper-2);border-radius:var(--r);padding:.9rem 1.1rem;margin:1.2rem 0 .6rem}
 .lv-help p{margin:0;font-size:.9rem;flex:1 1 16rem}

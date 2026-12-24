@@ -1183,6 +1183,23 @@
   /* generic tabs */
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
+  /* leave guide tiles: an opening tile grows to full width, the others step aside (FLIP) */
+  (function(){var P=document.getElementById('pLeave');if(!P||!P.animate)return;
+    P.addEventListener('click',function(e){var sm=e.target.closest('.lv-grp details.lv>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll('details.lv'));
+      var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
+      var E='cubic-bezier(.2,.8,.2,1)',D=420;
+      tiles.forEach(function(t,i){var f=first[i],l=t.getBoundingClientRect(),dx=f.left-l.left,dy=f.top-l.top;
+        if(t===d&&opening){t.style.zIndex=2;setTimeout(function(){t.style.zIndex=''},D+50);
+          t.animate([{transform:'translateY('+dy+'px)',clipPath:'inset(0px '+(l.right-f.right)+'px '+(l.height-f.height)+'px '+(f.left-l.left)+'px round 4px)'},{transform:'none',clipPath:'inset(0px 0px 0px 0px round 4px)'}],{duration:D,easing:E});
+          [].forEach.call(t.querySelectorAll(':scope>ul,:scope>.lv-ref'),function(c,k){c.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:320,delay:160+k*60,easing:'ease-out',fill:'backwards'})});
+        }else if(t===d){t.animate([{opacity:0,transform:'scale(.95)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
+        }else if(Math.abs(dx)>2){t.animate([{opacity:0,transform:'translateY(10px) scale(.97)'},{opacity:1,transform:'none'}],{duration:340,delay:140,easing:'ease-out',fill:'backwards'});
+        }else if(Math.abs(dy)>2){t.animate([{transform:'translateY('+dy+'px)'},{transform:'none'}],{duration:D,easing:E});}
+      });
+      if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
+    });
+  })();
   tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* links that open a specific services tab and jump to its form */
