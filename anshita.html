@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 54870edc64e8: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 1687ea382d79: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -153,7 +153,7 @@ D.addEventListener('click',function(ev){
   var flip=function(){var b=D.querySelector('[data-theme-toggle]');if(b)b.click()};
   if(D.startViewTransition){H.classList.add('vt-wave');w.style.viewTransitionName='emrring';
    var vt=D.startViewTransition(function(){flip();D.body.appendChild(w)});
-   vt.ready.then(function(){H.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+R+'px at '+x+'px '+y+'px)']},{duration:T,easing:E,pseudoElement:'::view-transition-new(root)'})});
+   vt.ready.then(function(){H.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+R+'px at '+x+'px '+y+'px)']},{duration:T,easing:E,fill:'forwards',pseudoElement:'::view-transition-new(root)'})});
    vt.finished.then(function(){H.classList.remove('vt-wave');w.remove()})}
   else{D.body.appendChild(w);setTimeout(flip,T*.35);setTimeout(function(){w.remove()},T+100)}
   sp(x,y,26,Math.PI*2,90,900,1)}
