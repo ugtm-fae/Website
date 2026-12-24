@@ -258,7 +258,8 @@ html[lang="fr"] .emb-m{font-family:var(--ff-fr-display);font-size:1.05rem;letter
 .emr-card em{display:block;font-style:normal;font-size:.74rem;opacity:.8;margin-bottom:.55rem}
 .emr-card a{color:#FFD56B;font-weight:700;font-size:.85rem;text-decoration:none}
 @keyframes emrCard{from{opacity:0;transform:translateX(-50%) translateY(10px) scale(.94)}}
-.emr-ten{position:fixed;inset:0;z-index:2147481999;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgb(84 10 47 / .82),rgb(30 3 16 / .9));animation:emrBg .45s ease}
+.emr-ten{position:fixed;inset:0;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;z-index:2147481999;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgb(84 10 47 / .82),rgb(30 3 16 / .9));animation:emrBg .45s ease}
+.emr-ten *{user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
 .emr-ten.out{opacity:0;transition:opacity .45s}
 @keyframes emrBg{from{opacity:0}}
 .emr-t{text-align:center;color:#FBE9F1}
