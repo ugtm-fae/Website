@@ -1129,6 +1129,7 @@ dialog.cdlg::backdrop{background:rgba(20,4,12,.72);backdrop-filter:blur(3px)}
 .ex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
 .ex-c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.2rem;border-top:4px solid var(--green-zel)}
 .ex-c h3{font-size:1.05rem;margin-bottom:.5rem}
+.ex-c h4.ex-pp{font-size:.92rem;margin:.9rem 0 .35rem;color:var(--ink)}.ex-c .ex-soon{font-size:.85rem;margin:.4rem 0 0}
 .ex-c ul{margin:0;padding-inline-start:1.1rem;display:grid;gap:.35rem;font-size:.9rem;color:var(--ink-soft)}
 .ex-c p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .7rem;line-height:1.6}
 .ex-c .soonb{font-size:.68rem;font-weight:700;color:var(--ink-soft);background:var(--paper-2);border-radius:999px;padding:.05rem .45rem;margin-inline-start:.3rem}

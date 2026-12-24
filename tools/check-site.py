@@ -22,7 +22,7 @@ if pp:
         pages = json.loads(re.sub(r"'", '"', pp.group(1)))
         for pdf, n in pages.items():
             base = 'docs/pages/' + re.sub(r'^docs/', '', pdf)[:-4]
-            for i in range(1, int(n) + 1): refs.add(f'{base} - صفحة {i}.jpg')
+            for i in range(1, int(n) + 1): refs.add(f'{base} - صفحة {i}.' + ('png' if base.startswith('docs/pages/موضوع امتحان ') else 'jpg'))
     except Exception as e:
         print('note: could not read PDF_PAGES:', e)
 # the pages must be rebuilt after every change to site.html (python3 tools/build-pages.py)
