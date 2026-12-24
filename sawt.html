@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 6bbab76a999d: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html d0eb794b7fe9: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=f596634c81">
+<link rel="stylesheet" href="assets/site/site.css?v=b4016dd379">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -146,7 +146,7 @@ D.addEventListener('click',function(ev){
    hiv=setInterval(function(){var q=Math.min(1,(Date.now()-hs)/3000);fx.style.setProperty('--hq',q.toFixed(2));var g2=D.querySelector('.emr-glow');if(g2)g2.style.setProperty('--hq',q.toFixed(2));sp(r.left+r.width/2,r.top+r.height*.12,1+Math.round(q*2),1.1,30+q*60,800);
     if(q>=1&&!fx.classList.contains('full')){fx.classList.add('full')}},170)},520)},true);
  function up(e){if(!hfx)return;clearTimeout(ht);clearInterval(hiv);var fx=hfx,held=Date.now()-hs;hfx=null;H.classList.remove('emb-hold');fx.classList.remove('hold','full');var g3=D.querySelector('.emr-glow');if(g3){g3.classList.add('out');setTimeout(function(){g3.remove()},500)}fx.style.removeProperty('--hq');
-  if(held<520||(e&&e.type==='pointercancel'&&held<1500))return;wave(fx);if(held>=3000)anthem()}
+  if(held<520||(e&&e.type==='pointercancel'&&held<1500))return;if(held>=3000)anthem();else wave(fx)}
  D.addEventListener('pointerup',up,true);D.addEventListener('pointercancel',up,true);
  D.addEventListener('contextmenu',function(e){if(e.target.closest&&e.target.closest('.emfx'))e.preventDefault()},true);
  function wave(fx){var r=fx.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height*.45,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))+30,T=1300,E='cubic-bezier(.3,.55,.35,1)';
@@ -161,10 +161,11 @@ D.addEventListener('click',function(ev){
    setTimeout(function(){D.body.appendChild(fl);fl.animate([{opacity:0},{opacity:1,offset:.45},{opacity:1,offset:.6},{opacity:0}],{duration:760,easing:'ease-in-out'}).onfinish=function(){fl.remove()};setTimeout(flip,380)},T*.28);setTimeout(function(){w.remove()},T+100)}
   sp(x,y,26,Math.PI*2,90,900,1)}
  function anthem(){rm('.emr-an');var c=D.createElement('div');c.className='emr-an';c.dir=fr()?'ltr':'rtl';
-  c.innerHTML='<img src="assets/emblem.png" alt=""><div><small>'+(fr()?'Hymne':'النشيد')+'</small><b>'+(fr()?'Hymne de l\u2019UGTM':'نشيد الاتحاد العام للشغالين بالمغرب')+'</b></div><button type="button" class="emr-play" aria-label="play">\u25B6</button><button type="button" class="emr-x" aria-label="close">\u2715</button>';
+  c.innerHTML='<span class="an-beam"></span><span class="an-em"><img src="assets/emblem.png" alt=""></span><div class="an-tx"><small>'+(fr()?'Hymne':'النشيد')+'</small><b>'+(fr()?'Hymne de l\u2019UGTM':'نشيد الاتحاد العام للشغالين بالمغرب')+'</b><em>'+(fr()?'<span>Paroles : Mohamed Chiba Maelainine</span><span>Musique : Abdelahad Chaouki</span>':'<span>كلمات: محمد شيبة ماء العينين</span><span>ألحان: عبد الأحد شوقي</span>')+'</em><span class="an-eq"><i></i><i></i><i></i><i></i><i></i></span></div><button type="button" class="emr-play" aria-label="play">\u25B6</button><button type="button" class="emr-x" aria-label="close">\u2715</button>';
   D.body.appendChild(c);var au=null,b=c.querySelector('.emr-play');
-  b.onclick=function(){if(!au){au=new Audio('assets/audio/'+encodeURIComponent('نشيد الاتحاد العام للشغالين بالمغرب')+'.mp3');au.onended=function(){b.textContent='\u25B6'}}if(au.paused){au.play();b.textContent='\u275A\u275A'}else{au.pause();b.textContent='\u25B6'}};
-  c.querySelector('.emr-x').onclick=function(){if(au)au.pause();c.classList.add('out');setTimeout(function(){c.remove()},300)}}
+  setTimeout(function(){if(!c.isConnected)return;var r=c.getBoundingClientRect();sp(r.left+r.width/2,r.top+4,18,Math.PI,70,800,1)},900);
+  b.onclick=function(){if(!au){au=new Audio('assets/audio/'+encodeURIComponent('نشيد الاتحاد العام للشغالين بالمغرب')+'.mp3');au.onended=function(){b.textContent='\u25B6';c.classList.remove('on')}}if(au.paused){au.play();b.textContent='\u275A\u275A';c.classList.add('on')}else{au.pause();b.textContent='\u25B6';c.classList.remove('on')}};
+  c.querySelector('.emr-x').onclick=function(){if(au)au.pause();c.classList.add('out');setTimeout(function(){c.remove()},450)}}
 })();
 })();
 </script>
