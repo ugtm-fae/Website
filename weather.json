@@ -2,9 +2,9 @@
  "province": "Taounate",
  "level": "yellow",
  "color": "#FEFE00",
- "ar": "أمطار غزيرة",
- "fr": "Fortes pluies",
+ "ar": "رياح قوية",
+ "fr": "Vents violents",
  "source": "https://www.marocmeteo.ma/ar/vigilance/generale",
- "checked": "2026-12-22",
- "since": "2026-12-22"
+ "checked": "2026-12-24",
+ "since": "2026-12-24"
 }
