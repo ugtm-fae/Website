@@ -127,6 +127,7 @@ section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 .crest{background:var(--card);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .crest .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1rem}
 .brand{display:flex;align-items:center;gap:1rem;text-decoration:none;min-width:0}
+.emfx,.emfx img{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}.brand:focus:not(:focus-visible),.mini-id:focus:not(:focus-visible){outline:none}
 .brand img{width:76px;height:auto;flex:none;filter:drop-shadow(0 3px 6px rgb(0 0 0 / .18))}
 /* emblem: soft torch glow + small rising sparks (as on the end card of the promo video, draft 8; the flame itself stays still) */
 .emfx{position:relative;display:inline-block;flex:none;line-height:0;isolation:isolate}
@@ -1435,7 +1436,7 @@ D.addEventListener('click',function(ev){
  var m=D.createElement('div');m.className='emb-m';m.setAttribute('aria-hidden','true');m.textContent=H.lang==='fr'?'Unité · Lutte · Dignité':'وحدة، نضال، كرامة';
  var below=r.bottom+10,top=below+48>innerHeight?r.top-52:below;m.style.left=Math.min(Math.max(x,110),innerWidth-110)+'px';m.style.top=top+'px';D.body.appendChild(m);setTimeout(function(){m.remove()},2000);
  var a=fx.closest('a[href]');
- if(a&&a.getAttribute('href').charAt(0)!=='#'&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0){ev.preventDefault();var h=a.href;setTimeout(function(){location.href=h},650)}
+ if(a&&a.getAttribute('href').charAt(0)!=='#'&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0){ev.preventDefault();var h=a.href,t=Date.now();W.__embN=t-(W.__embT||0)<900?(W.__embN||0)+1:1;W.__embT=t;clearTimeout(W.__embNav);if(W.__embN===1)W.__embNav=setTimeout(function(){location.href=h},650)}
 },true);
 })();
 </script>

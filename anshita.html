@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 504001e8584a: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html c412c62f420f: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -58,7 +58,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=bf4e2bbb40">
+<link rel="stylesheet" href="assets/site/site.css?v=0417464aff">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -104,7 +104,7 @@ D.addEventListener('click',function(ev){
  var m=D.createElement('div');m.className='emb-m';m.setAttribute('aria-hidden','true');m.textContent=H.lang==='fr'?'Unité · Lutte · Dignité':'وحدة، نضال، كرامة';
  var below=r.bottom+10,top=below+48>innerHeight?r.top-52:below;m.style.left=Math.min(Math.max(x,110),innerWidth-110)+'px';m.style.top=top+'px';D.body.appendChild(m);setTimeout(function(){m.remove()},2000);
  var a=fx.closest('a[href]');
- if(a&&a.getAttribute('href').charAt(0)!=='#'&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0){ev.preventDefault();var h=a.href;setTimeout(function(){location.href=h},650)}
+ if(a&&a.getAttribute('href').charAt(0)!=='#'&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0){ev.preventDefault();var h=a.href,t=Date.now();W.__embN=t-(W.__embT||0)<900?(W.__embN||0)+1:1;W.__embT=t;clearTimeout(W.__embNav);if(W.__embN===1)W.__embNav=setTimeout(function(){location.href=h},650)}
 },true);
 })();
 </script>

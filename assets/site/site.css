@@ -84,6 +84,7 @@ section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 .crest{background:var(--card);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .crest .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1rem}
 .brand{display:flex;align-items:center;gap:1rem;text-decoration:none;min-width:0}
+.emfx,.emfx img{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}.brand:focus:not(:focus-visible),.mini-id:focus:not(:focus-visible){outline:none}
 .brand img{width:76px;height:auto;flex:none;filter:drop-shadow(0 3px 6px rgb(0 0 0 / .18))}
 /* emblem: soft torch glow + small rising sparks (as on the end card of the promo video, draft 8; the flame itself stays still) */
 .emfx{position:relative;display:inline-block;flex:none;line-height:0;isolation:isolate}

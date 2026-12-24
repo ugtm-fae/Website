@@ -1,5 +1,5 @@
 /* FAE Taounate: offline support. Bump VERSION after each site update. */
-const VERSION='fae-v177';
+const VERSION='fae-v178';
 /* phone/computer notifications (OneSignal web push, 2026-12-21): its worker code shares this file (scope /). try: a CDN failure must never stop the offline worker from installing */
 try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}
 const SHELL=['./','index.html','assets/emblem.png','assets/emblem-tiny.png','assets/secretary-portrait.jpg','icon-192.png','favicon-48.png'];
