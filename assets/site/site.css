@@ -132,6 +132,11 @@ html.scl nav.main a.mini-id{max-width:260px;opacity:1;margin-inline-end:.6rem;pa
 .greet{position:relative;overflow:hidden;background:linear-gradient(90deg,#540A2F,#7A1145 30%,#8E1A53 50%,#7A1145 70%,#540A2F);color:#fff;border-bottom:2px solid #E2A72B}
 .greet::before{content:"";position:absolute;inset:0;background:#E2A72B;opacity:.09;-webkit-mask:url(../../assets/decor/star-tile.svg) 0 0/56px 56px repeat;mask:url(../../assets/decor/star-tile.svg) 0 0/56px 56px repeat}
 .greet::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-40%;background:linear-gradient(100deg,transparent,rgb(255 230 170 / .22),transparent);animation:grSh 5s 1s ease-in-out infinite}
+.greet::before{opacity:.12}
+.greet .gsx{position:absolute;inset:0;pointer-events:none}
+.greet .gsx i{position:absolute;width:var(--z);height:var(--z);margin:calc(var(--z) / -2);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill%3D%27%23FFD56B%27%20d%3D%27M12%201.5l3%207.6%208.2.5-6.3%205.2%202.1%207.9L12%2018.3l-7%204.4%202.1-7.9L.8%209.6%209%209.1z%27/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 0 6px rgb(255 200 90 / .9));animation:grTw 2.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes grTw{0%,100%{opacity:.35;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.1) rotate(18deg)}}
+@media (prefers-reduced-motion:reduce){.greet .gsx i{animation:none;opacity:.8}}
 .greet .wrap{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:.8rem;padding-block:.6rem;min-height:3rem}
 .greet .gr-ic{flex:none;width:2.1rem;height:2.1rem;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE7A6,#E2A72B 60%,#B97A14);color:#4A0826;box-shadow:0 0 14px rgb(255 190 70 / .55)}
 .greet .gr-ic svg{width:1.25rem;height:1.25rem}

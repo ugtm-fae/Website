@@ -6,6 +6,7 @@ BK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" 
 TR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c1.8 2.2 3.2 3.9 3.2 6a3.2 3.2 0 0 1-6.4 0c0-1.2.5-2.2 1.3-3.2.2 1.2.9 1.9 1.6 2 .3-1.6.1-3.1.3-4.8zM8.5 11.5h7l-1.4 2.2h-4.2zM10.4 14.5h3.2L13 22.5h-2z"/></svg>';
 var GREET_ON=true;/* special-day ribbon waits for his yes: true = shown on the day; ?greet=<k> previews one anyway */
 var GREET=[
+ {k:'newyear',d:'01-01',n:1,ic:ST,ar:'<b>سنة ميلادية سعيدة</b> · كل عام وأنتم بخير، ونتمنى لنساء ورجال التعليم سنة من الصحة والعطاء والإنصاف',fr:'<b>Bonne année</b> · Santé, engagement et équité aux enseignantes et aux enseignants'},
  {k:'manifesto',d:'01-11',n:1,ic:ST,ar:'<b>ذكرى تقديم وثيقة المطالبة بالاستقلال</b> · كل عام والوطن بخير',fr:'<b>Anniversaire du Manifeste de l\'Indépendance</b> · Bonne fête au Maroc'},
  {k:'yennayer',d:'01-14',n:1,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو أمباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas ameggaz à toutes et à tous'},
  {k:'ugtm',d:'03-20',n:1,ic:TR,ar:'<b>ذكرى تأسيس الاتحاد العام للشغالين بالمغرب</b> (20 مارس 1960) · وحدة، نضال، كرامة',fr:'<b>Anniversaire de la fondation de l\'UGTM</b> (20 mars 1960) · Unité, lutte, dignité'},
@@ -33,7 +34,8 @@ if(el){
  var shut;try{shut=sessionStorage.getItem('fae-greet')}catch(e){}
  if(g&&(pv||(GREET_ON&&shut!==g.k))){
   var sp=function(t){return t.replace('</b> · ','</b><i class="gr-s"> · </i>')};
-  el.innerHTML='<div class="wrap"><span class="gr-ic" aria-hidden="true">'+g.ic+'</span><p class="gr-t"><span class="ar">'+sp(g.ar)+'</span><span class="fr">'+sp(g.fr)+'</span></p><button type="button" class="gr-x" aria-label="إغلاق">×</button></div>';
+  var SX=[[4,25,14],[12,70,9],[22,20,8],[30,78,12],[70,22,10],[78,72,13],[88,30,9],[95,70,15],[50,12,7],[45,85,8]];
+  el.innerHTML='<div class="gsx" aria-hidden="true">'+SX.map(function(q,i){return '<i style="left:'+q[0]+'%;top:'+q[1]+'%;--z:'+q[2]+'px;--d:'+((i*.37)%2.6).toFixed(2)+'s"></i>'}).join('')+'</div><div class="wrap"><span class="gr-ic" aria-hidden="true">'+g.ic+'</span><p class="gr-t"><span class="ar">'+sp(g.ar)+'</span><span class="fr">'+sp(g.fr)+'</span></p><button type="button" class="gr-x" aria-label="إغلاق">×</button></div>';
   el.hidden=false;
   el.querySelector('.gr-x').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem('fae-greet',g.k)}catch(e){}});
  }
