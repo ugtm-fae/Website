@@ -516,11 +516,11 @@
      sfr:'Le Conseil d’administration de la Caisse marocaine des retraites, réuni le lundi 21 décembre 2026 sous la présidence du ministre de l’Économie et des Finances, a approuvé le budget et le plan d’action 2027 de la Caisse, dont la priorité est la mise en œuvre des mesures de la loi de finances 2027 relatives aux pensions.',
      pts:[
        ['الحد الأدنى للمعاش','يُرفع إلى 1700 درهم شهريا ابتداء من يناير 2027، في أفق بلوغه 3000 درهم شهريا بشكل تدريجي، دون تحديد موعد هذه المرحلة.'],
-       ['معاشات الأرامل','ترتفع نسبة معاش الأرملة من 50% إلى 100%، ولم يُحدَّد بعد تاريخ سريان هذا الإجراء.'],
+       ['معاشات الأرامل','ترتفع نسبة تحويل معاشات الأرامل من 50% إلى 100%، ولم يُحدَّد بعد تاريخ سريان هذا الإجراء.'],
        ['ما الذي ينتظر الإعلان؟','التواريخ التفصيلية وطريقة التطبيق. سيتابع المكتب الإقليمي الموضوع وينشر كل جديد رسمي.']],
      ptsFr:[
        ['Pension minimale','Portée à 1 700 DH par mois à compter de janvier 2027, avec l’objectif d’atteindre progressivement 3 000 DH par mois, sans date fixée pour cette étape.'],
-       ['Pensions de veuvage','Le taux de la pension de veuve passe de 50 % à 100 % ; la date d’entrée en vigueur n’est pas encore fixée.'],
+       ['Pensions de veuvage','Le taux de réversion des pensions de veuvage passe de 50 % à 100 % ; la date d’entrée en vigueur n’est pas encore fixée.'],
        ['Ce qui reste à annoncer','Les dates détaillées et les modalités d’application. Le bureau provincial suivra le dossier et publiera toute nouveauté officielle.']],
      src:['بلاغ وزارة الاقتصاد والمالية حول اجتماع مجلس إدارة الصندوق المغربي للتقاعد (21 دجنبر 2026)','Communiqué du ministère de l’Économie et des Finances (21 décembre 2026)'],
      img:'assets/news/معاشات التقاعد - ما الذي يتغير في 2027.jpg',
