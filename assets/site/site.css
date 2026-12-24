@@ -229,9 +229,9 @@ html[lang="fr"] .emb-m{font-family:var(--ff-fr-display);font-size:1.05rem;letter
 .emr-flash{position:fixed;inset:0;z-index:2147481997;pointer-events:none;opacity:0}
 .emr-wave{position:fixed;z-index:2147481998;pointer-events:none;border-radius:50%}
 .emr-wave i{position:absolute;inset:0;border-radius:50%;transform:scale(0)}
-.emr-wave .r1{background:radial-gradient(closest-side,transparent 88%,rgb(255 214 120 / .25) 93%,rgb(255 236 180 / .95) 98.5%,rgb(255 200 90 / .7) 99.5%,transparent 100%);filter:drop-shadow(0 0 10px rgb(255 190 80 / .8));animation:emrR 1.3s cubic-bezier(.3,.55,.35,1) forwards}
-.emr-wave .r2{background:radial-gradient(closest-side,transparent 91%,rgb(255 220 140 / .6) 96%,transparent 99%);animation:emrR 1.3s cubic-bezier(.3,.55,.35,1) .16s forwards}
-@keyframes emrR{0%{transform:scale(0);opacity:1}85%{opacity:1}100%{transform:scale(1);opacity:0}}
+.emr-wave .r1{background:radial-gradient(closest-side,transparent 88%,rgb(255 214 120 / .25) 93%,rgb(255 236 180 / .95) 98.5%,rgb(255 200 90 / .7) 99.5%,transparent 100%);filter:drop-shadow(0 0 10px rgb(255 190 80 / .8));animation:emrR 1.5s cubic-bezier(.3,.45,.5,1) forwards}
+.emr-wave .r2{background:radial-gradient(closest-side,transparent 91%,rgb(255 220 140 / .6) 96%,transparent 99%);animation:emrR 1.5s cubic-bezier(.3,.45,.5,1) .16s forwards}
+@keyframes emrR{0%{transform:scale(0);opacity:1}82%{opacity:1}100%{transform:scale(1.5);opacity:0}}
 html.vt-wave::view-transition-old(root),html.vt-wave::view-transition-new(root){animation:none;mix-blend-mode:normal}
 html.vt-wave .mbar{view-transition-name:none}
 ::view-transition-group(emrring),::view-transition-old(emrring),::view-transition-new(emrring){animation:none}
