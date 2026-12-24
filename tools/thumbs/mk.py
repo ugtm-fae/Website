@@ -1,6 +1,6 @@
 """Post thumbnails (picture + short hook), like the photo thumbnails on ugtm.ma (user 2026-12-22).
 
-400x250 layout shot at 2x = 800x500 JPG. Photo full bleed, burgundy shade, emblem in a gold ring,
+400x250 layout shot at 4x = 1600x1000 JPG (sharp on big PC cards, user 2026-12-24). News items set "h":225 = 16:9, 2400x1350 at 6x. Photo full bleed, burgundy shade, emblem in a gold ring,
 gold type badge, big hook line (numbers in gold) and a small line under it.
 
 Usage:
@@ -29,7 +29,7 @@ for it in sp['items']:
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;700;800;900&display=block" rel="stylesheet">
 <style>
 *{{margin:0;padding:0;box-sizing:border-box}}
-html,body{{width:400px;height:250px;overflow:hidden}}
+html,body{{width:400px;height:{it.get('h',250)}px;overflow:hidden}}
 body{{position:relative;font-family:'Noto Kufi Arabic',sans-serif;color:#fff;background:#540A2F}}
 .ph{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{it.get('pos','50% 50%')};filter:saturate(.9) contrast(1.04)}}
 .sh{{position:absolute;inset:0;background:
