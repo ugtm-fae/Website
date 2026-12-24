@@ -523,6 +523,7 @@
        ['Pensions de veuvage','Le taux de réversion des pensions de veuvage passe de 50 % à 100 % ; la date d’entrée en vigueur n’est pas encore fixée.'],
        ['Ce qui reste à annoncer','Les dates détaillées et les modalités d’application. Le bureau provincial suivra le dossier et publiera toute nouveauté officielle.']],
      src:['بلاغ وزارة الاقتصاد والمالية حول اجتماع مجلس إدارة الصندوق المغربي للتقاعد (21 دجنبر 2026)','Communiqué du ministère de l’Économie et des Finances (21 décembre 2026)'],
+     th:'assets/thumbs/معاشات التقاعد - ما الذي يتغير في 2027 - مصغرة.jpg',
      img:'assets/news/معاشات التقاعد - ما الذي يتغير في 2027.jpg',
      cap:['معاشات 2027: 1700 درهم حدا أدنى','Pensions 2027 : 1 700 DH minimum']},
     {id:'n1223a',d:'2026-12-23',tag:['مؤسسة محمد السادس','Fondation Mohammed VI'],

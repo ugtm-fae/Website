@@ -2,6 +2,16 @@
  "_note": "News pictures in the thumbnail style (photo + hook). n1223a: 16:9 news img = same HTML at 400x225, shot at 3x; thumb = 800x500.",
  "items": [
   {
+   "id": "n1224a",
+   "kind": "خبر",
+   "photo": "pexels-6975091.jpg",
+   "pos": "50% 40%",
+   "hook": [
+    "1700 درهم",
+    "حد أدنى للمعاش · ومعاشات الأرامل 100%"
+   ]
+  },
+  {
    "id": "n1223a",
    "kind": "خبر",
    "photo": "pexels-31367498.jpg",
