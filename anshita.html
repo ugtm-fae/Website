@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 3592cf389d26: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html e827a3962b83: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -58,7 +58,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=bac64000f8">
+<link rel="stylesheet" href="assets/site/site.css?v=ffcb4e9814">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -137,15 +137,15 @@ D.addEventListener('click',function(ev){
   o.innerHTML='<div class="emr-t"><img src="assets/emblem.png" alt=""><div class="emr-w"'+(fr()?' dir="ltr"':'')+'>'+w.map(function(x,i){return '<span style="animation-delay:'+(.45+i*.42)+'s">'+x+'</span>'}).join('')+'</div><small>'+(fr()?'FAE · Bureau provincial de Taounate':'الجامعة الحرة للتعليم · المكتب الإقليمي بتاونات')+'</small></div>';
   D.body.appendChild(o);var W2=innerWidth,H2=innerHeight,k=0;
   var iv=setInterval(function(){k++;sp(W2*.12,H2,14,.5,H2*.55,1500,1);sp(W2*.88,H2,14,.5,H2*.55,1500,1);if(k%2)sp(W2*(.3+Math.random()*.4),H2*(.25+Math.random()*.2),22,Math.PI*2,120,1100,1);if(k>9)clearInterval(iv)},260);
-  var end=function(){clearInterval(iv);o.classList.add('out');setTimeout(function(){o.remove()},450)};o.addEventListener('pointerdown',end);setTimeout(end,3900)}
+  var end=function(){clearInterval(iv);o.classList.add('out');setTimeout(function(){o.remove()},450)};setTimeout(end,3900)}
  /* press and hold */
  var ht=0,hs=0,hiv=0,hfx=null;
- D.addEventListener('pointerdown',function(e){var fx=e.target.closest&&e.target.closest('.emfx');if(!fx||RM||e.button>0)return;W.__embHeld=0;hfx=fx;hs=Date.now();
+ D.addEventListener('pointerdown',function(e){var fx=e.target.closest&&e.target.closest('.emfx');if(!fx||RM||e.button>0)return;W.__embHeld=0;hfx=fx;hs=Date.now();try{fx.setPointerCapture(e.pointerId)}catch(_){}
   ht=setTimeout(function(){W.__embHeld=1;H.classList.add('emb-hold');fx.classList.add('hold');var r=fx.getBoundingClientRect();rm('.emr-glow');var gl=D.createElement('div');gl.className='emr-glow';gl.style.left=(r.left+r.width/2)+'px';gl.style.top=(r.top+r.height*.14)+'px';gl.style.setProperty('--s',r.width/100);D.body.appendChild(gl);
-   hiv=setInterval(function(){var q=Math.min(1,(Date.now()-hs)/3000);fx.style.setProperty('--hq',q.toFixed(2));var g2=D.querySelector('.emr-glow');if(g2)g2.style.setProperty('--hq',q.toFixed(2));sp(r.left+r.width/2,r.top+r.height*.12,2+Math.round(q*4),1.1,30+q*60,900);
-    if(q>=1&&!fx.classList.contains('full')){fx.classList.add('full')}},90)},380)},true);
+   hiv=setInterval(function(){var q=Math.min(1,(Date.now()-hs)/3000);fx.style.setProperty('--hq',q.toFixed(2));var g2=D.querySelector('.emr-glow');if(g2)g2.style.setProperty('--hq',q.toFixed(2));sp(r.left+r.width/2,r.top+r.height*.12,1+Math.round(q*2),1.1,30+q*60,800);
+    if(q>=1&&!fx.classList.contains('full')){fx.classList.add('full')}},170)},520)},true);
  function up(e){if(!hfx)return;clearTimeout(ht);clearInterval(hiv);var fx=hfx,held=Date.now()-hs;hfx=null;H.classList.remove('emb-hold');fx.classList.remove('hold','full');var g3=D.querySelector('.emr-glow');if(g3){g3.classList.add('out');setTimeout(function(){g3.remove()},500)}fx.style.removeProperty('--hq');
-  if(held<380||(e&&e.type==='pointercancel'))return;wave(fx);if(held>=3000)anthem()}
+  if(held<520||(e&&e.type==='pointercancel'&&held<1500))return;wave(fx);if(held>=3000)anthem()}
  D.addEventListener('pointerup',up,true);D.addEventListener('pointercancel',up,true);
  D.addEventListener('contextmenu',function(e){if(e.target.closest&&e.target.closest('.emfx'))e.preventDefault()},true);
  function wave(fx){var r=fx.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height*.45,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))+30,T=1300,E='cubic-bezier(.3,.55,.35,1)';
