@@ -522,7 +522,7 @@
        ['Enseignants de l’article 85','Accord pour retenir la situation la plus favorable aux enseignants affectés hors de leur cadre d’origine, bénéficiaires de la formation spéciale prévue par l’article 85 du statut.'],
        ['Date d’effet','Le ministère n’a pas encore annoncé officiellement la date d’effet de la nouvelle situation pour chaque promotion. Le bureau provincial suit le dossier et publiera la date dès sa parution officielle.'],
        ['Postes de l’administration pédagogique','Le désaccord persiste sur l’organisation d’un mouvement régional pour les postes de l’administration pédagogique et sur les relèvements de fonctions de certains administrateurs pédagogiques.']],
-     src:['ما نقلته النقابات التعليمية المشاركة في لقاء 22 دجنبر 2026 بمديرية الموارد البشرية، ومنها الجامعة الحرة للتعليم','Compte rendu des syndicats participant à la réunion du 22 décembre 2026 à la Direction des ressources humaines, dont la FAE'],
+     src:['النقابات التعليمية الأكثر تمثيلية، لقاء 22 دجنبر 2026 بمديرية الموارد البشرية','Syndicats de l’enseignement les plus représentatifs, réunion du 22 décembre 2026 à la Direction des ressources humaines'],
      th:'assets/thumbs/أساتذة المادة 85 - الوضعية الأفضل متفق عليها - مصغرة.jpg',
      img:'assets/news/أساتذة المادة 85 - الوضعية الأفضل متفق عليها.jpg',
      cap:['لقاء 22 دجنبر: ما الذي تقرر؟','Réunion du 22 décembre : ce qui est décidé']},
