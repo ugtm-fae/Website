@@ -669,6 +669,29 @@
       img:'assets/news/<اسم عربي>.jpg' (اختياري، مع cap:['تعليق','Légende'])}
      Link: #akh-<id> · share page s/akh-<id>.html (tools/make-share-pages.py). */
   var NEWS=[
+    {id:'n1224c',d:'2026-12-24',tag:['الحوار الاجتماعي','Dialogue social'],
+     ar:'ما الذي يطلبه منشور رئيسة الحكومة من الوزراء في الحوار الاجتماعي القطاعي؟',
+     fr:'Que demande la circulaire de la Cheffe du gouvernement aux ministres sur le dialogue social sectoriel ?',
+     sar:'وجّهت رئيسة الحكومة، السيدة فاطمة الزهراء المنصوري، بتاريخ 21 دجنبر 2026، منشورا إلى أعضاء الحكومة تدعوهم فيه إلى تفعيل الحوار الاجتماعي القطاعي وضمان انتظامه وتعزيز تتبع مخرجاته، استنادا إلى الميثاق الوطني لمأسسة الحوار الاجتماعي الموقع في 30 أبريل 2022. ويشمل المنشور أيضا المؤسسات والمقاولات العمومية الخاضعة لوصاية القطاعات الوزارية. وهذه أبرز مضامينه كما نشرتها الصحافة الوطنية، في انتظار نشر نصه الرسمي.',
+     sfr:'Le 21 décembre 2026, la Cheffe du gouvernement, Mme Fatima Zahra Mansouri, a adressé aux membres du gouvernement une circulaire les appelant à activer le dialogue social sectoriel, à en assurer la régularité et à renforcer le suivi de ses résultats, sur la base de la Charte nationale d’institutionnalisation du dialogue social signée le 30 avril 2022. La circulaire concerne aussi les établissements et entreprises publics sous tutelle des départements ministériels. Voici ses principaux points tels que rapportés par la presse nationale, en attendant la publication de son texte officiel.',
+     pts:[
+       ['لقاءات منتظمة','يعقد كل قطاع وزاري لقاءات الحوار القطاعي بانتظام مع الشركاء الاجتماعيين، ويحصر الملفات المطلبية العالقة.'],
+       ['حصيلة 2026 وبرنامج 2027','إعداد حصيلة لسنة 2026 تبيّن النتائج ووضعية الالتزامات السابقة والملفات العالقة، وبرنامج عمل لسنة 2027 يحدد القضايا ذات الأولوية وجدولة زمنية لمعالجتها.'],
+       ['التزامات مكتوبة بآجال','توثيق مخرجات كل لقاء، وتحديد الالتزامات المتفق عليها وإجراءات تنفيذها وآجالها.'],
+       ['الإجراءات ذات الكلفة المالية','كل إجراء له أثر مالي أو يقتضي تعديلا تشريعيا أو تنظيميا يستلزم تنسيقا مسبقا، في حدود الإمكانات المتاحة في الميزانية.'],
+       ['التتبع','يعيّن كل قطاع مخاطَبا مؤسساتيا لدى القطاع الحكومي المكلف بالتشغيل، الذي يرفع تقريرا تركيبيا كل ستة أشهر إلى رئيسة الحكومة.']],
+     ptsFr:[
+       ['Des réunions régulières','Chaque département ministériel tient régulièrement les réunions du dialogue sectoriel avec les partenaires sociaux et recense les dossiers revendicatifs en suspens.'],
+       ['Bilan 2026 et programme 2027','Préparer un bilan 2026 présentant les résultats, l’état des engagements antérieurs et les dossiers en suspens, ainsi qu’un programme de travail 2027 fixant les questions prioritaires et un calendrier pour les traiter.'],
+       ['Des engagements écrits et datés','Consigner les résultats de chaque réunion et préciser les engagements convenus, leurs mesures d’exécution et leurs délais.'],
+       ['Les mesures à impact financier','Toute mesure ayant un impact financier ou nécessitant une modification législative ou réglementaire exige une coordination préalable, dans la limite des moyens budgétaires disponibles.'],
+       ['Le suivi','Chaque département désigne un interlocuteur institutionnel auprès du département chargé de l’emploi, qui remet tous les six mois un rapport de synthèse à la Cheffe du gouvernement.']],
+     end:'لا يتضمن المنشور، حسب ما نشرته الصحافة، أي مكسب جديد، ولا يذكر قطاع التربية الوطنية بالاسم، لكنه موجه إلى كل القطاعات الوزارية، ومنها وزارة التربية الوطنية، ويطلب منها حوارا منتظما مع النقابات والتزامات مكتوبة بآجال محددة. وسيتابع المكتب الإقليمي تطبيقه في قطاع التعليم، وينشر كل جديد رسمي.',
+     endFr:'Selon la presse, la circulaire n’apporte aucun acquis nouveau et ne cite pas nommément le secteur de l’éducation nationale ; mais elle s’adresse à tous les départements ministériels, dont le ministère de l’Éducation nationale, et leur demande un dialogue régulier avec les syndicats et des engagements écrits assortis de délais précis. Le bureau provincial suivra son application dans le secteur de l’enseignement et publiera toute nouveauté officielle.',
+     src:['منشور رئيسة الحكومة بتاريخ 21 دجنبر 2026، كما نشرته الصحافة الوطنية (اليوم 24، أشكاين، العمق)','Circulaire de la Cheffe du gouvernement du 21 décembre 2026, telle que rapportée par la presse nationale (Alyaoum24, Achkayen, Al3omk)'],
+     th:'assets/thumbs/الحوار القطاعي - ما الذي يطلبه منشور رئيسة الحكومة - مصغرة.jpg',
+     img:'assets/news/الحوار القطاعي - ما الذي يطلبه منشور رئيسة الحكومة.jpg',
+     cap:['الحوار القطاعي: التزامات مكتوبة بآجال','Dialogue sectoriel : des engagements écrits et datés']},
     {id:'n1224b',d:'2026-12-24',tag:['الحوار القطاعي','Dialogue sectoriel'],
      ar:'أساتذة المادة 85: اتفاق على «الوضعية الأفضل»، وتاريخ السريان ينتظر الإعلان الرسمي',
      fr:'Enseignants de l’article 85 : accord sur « la situation la plus favorable », la date d’effet reste à annoncer',

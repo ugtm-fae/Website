@@ -2,6 +2,17 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1224c",
+   "kind": "خبر",
+   "photo": "pexels-6814526.jpg",
+   "pos": "50% 50%",
+   "hook": [
+    "التزامات بآجال",
+    "منشور رئيسة الحكومة حول الحوار القطاعي"
+   ],
+   "h": 225
+  },
+  {
    "id": "n1224b",
    "kind": "خبر",
    "photo": "pexels-8363162.jpg",
