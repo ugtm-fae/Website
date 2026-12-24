@@ -1,7 +1,7 @@
 /* special-day greetings + golden reading line (CLAUDE.md §8). GREET: d = 'MM-DD' every year or 'YYYY-MM-DD' (religious days: set once the ministry of Habous announces the date), n = days shown. ?greet=<k> previews one. */
 (function(){
 var CR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 3.2A8.8 8.8 0 1 0 20.8 15 7 7 0 1 1 14.5 3.2z"/></svg>',
-ST='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 2.8l2.7 8.2H23l-6.7 4.9 2.6 8.2L12 19l-6.9 5.1 2.6-8.2L1 11h8.3z"/></svg>',
+ST='<svg viewBox="-1.5 -1 27 27" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 2.8l2.7 8.2H23l-6.7 4.9 2.6 8.2L12 19l-6.9 5.1 2.6-8.2L1 11h8.3z"/></svg>',
 BK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 4.8v13C7 17.5 10 18 12 19.5c2-1.5 5-2 8.5-1.7v-13C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg>',
 TR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c1.8 2.2 3.2 3.9 3.2 6a3.2 3.2 0 0 1-6.4 0c0-1.2.5-2.2 1.3-3.2.2 1.2.9 1.9 1.6 2 .3-1.6.1-3.1.3-4.8zM8.5 11.5h7l-1.4 2.2h-4.2zM10.4 14.5h3.2L13 22.5h-2z"/></svg>';
 var GREET_ON=true;/* special-day ribbon waits for his yes: true = shown on the day; ?greet=<k> previews one anyway */
