@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 1687ea382d79: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 4b882affe366: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -58,7 +58,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=ffcb4e9814">
+<link rel="stylesheet" href="assets/site/site.css?v=814ca80e8d">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -151,11 +151,13 @@ D.addEventListener('click',function(ev){
  function wave(fx){var r=fx.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height*.45,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))+30,T=1300,E='cubic-bezier(.3,.55,.35,1)';
   var w=D.createElement('div');w.className='emr-wave';w.style.cssText='left:'+(x-R)+'px;top:'+(y-R)+'px;width:'+2*R+'px;height:'+2*R+'px';w.innerHTML='<i class="r1"></i><i class="r2"></i>';
   var flip=function(){var b=D.querySelector('[data-theme-toggle]');if(b)b.click()};
-  if(D.startViewTransition){H.classList.add('vt-wave');w.style.viewTransitionName='emrring';
+  var touch=W.matchMedia&&matchMedia('(hover:none)').matches;
+  if(D.startViewTransition&&!touch){H.classList.add('vt-wave');w.style.viewTransitionName='emrring';
    var vt=D.startViewTransition(function(){flip();D.body.appendChild(w)});
    vt.ready.then(function(){H.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+R+'px at '+x+'px '+y+'px)']},{duration:T,easing:E,fill:'forwards',pseudoElement:'::view-transition-new(root)'})});
    vt.finished.then(function(){H.classList.remove('vt-wave');w.remove()})}
-  else{D.body.appendChild(w);setTimeout(flip,T*.35);setTimeout(function(){w.remove()},T+100)}
+  else{D.body.appendChild(w);var fl=D.createElement('div');fl.className='emr-flash';fl.style.background='radial-gradient(circle at '+x+'px '+y+'px,rgb(255 236 180 / .95),rgb(255 200 90 / .75) 45%,rgb(226 167 43 / .6))';
+   setTimeout(function(){D.body.appendChild(fl);fl.animate([{opacity:0},{opacity:1,offset:.45},{opacity:1,offset:.6},{opacity:0}],{duration:760,easing:'ease-in-out'}).onfinish=function(){fl.remove()};setTimeout(flip,380)},T*.28);setTimeout(function(){w.remove()},T+100)}
   sp(x,y,26,Math.PI*2,90,900,1)}
  function anthem(){rm('.emr-an');var c=D.createElement('div');c.className='emr-an';c.dir=fr()?'ltr':'rtl';
   c.innerHTML='<img src="assets/emblem.png" alt=""><div><small>'+(fr()?'Hymne':'النشيد')+'</small><b>'+(fr()?'Hymne de l\u2019UGTM':'نشيد الاتحاد العام للشغالين بالمغرب')+'</b></div><button type="button" class="emr-play" aria-label="play">\u25B6</button><button type="button" class="emr-x" aria-label="close">\u2715</button>';
