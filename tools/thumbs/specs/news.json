@@ -2,6 +2,17 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1224b",
+   "kind": "خبر",
+   "photo": "pexels-10987722.jpg",
+   "pos": "50% 50%",
+   "hook": [
+    "الوضعية الأفضل",
+    "أساتذة المادة 85 · والتاريخ لم يُعلن بعدُ"
+   ],
+   "h": 225
+  },
+  {
    "id": "n1224a",
    "kind": "خبر",
    "photo": "pexels-6975091.jpg",

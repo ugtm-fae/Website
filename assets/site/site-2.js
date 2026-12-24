@@ -509,6 +509,23 @@
       img:'assets/news/<اسم عربي>.jpg' (اختياري، مع cap:['تعليق','Légende'])}
      Link: #akh-<id> · share page s/akh-<id>.html (tools/make-share-pages.py). */
   var NEWS=[
+    {id:'n1224b',d:'2026-12-24',tag:['الحوار القطاعي','Dialogue sectoriel'],
+     ar:'أساتذة المادة 85: اتفاق على «الوضعية الأفضل»، وتاريخ السريان ينتظر الإعلان الرسمي',
+     fr:'Enseignants de l’article 85 : accord sur « la situation la plus favorable », la date d’effet reste à annoncer',
+     sar:'جمع لقاءٌ يوم الثلاثاء 22 دجنبر 2026، بمقر مديرية الموارد البشرية بالرباط، النقابات التعليمية الأكثر تمثيلية بوفد من وزارة التربية الوطنية يرأسه مدير الموارد البشرية. وهذه خلاصة ما تأكد من مخرجاته حسب النقابات المشاركة، في انتظار بلاغ رسمي من الوزارة.',
+     sfr:'Le mardi 22 décembre 2026, au siège de la Direction des ressources humaines à Rabat, les syndicats de l’enseignement les plus représentatifs ont rencontré une délégation du ministère de l’Éducation nationale conduite par le directeur des ressources humaines. Voici ce qui est confirmé de ses résultats selon les syndicats participants, en attendant un communiqué officiel du ministère.',
+     pts:[
+       ['أساتذة المادة 85','اتُّفق على اعتماد الوضعية الأفضل لفائدة الأساتذة المكلفين خارج إطارهم الأصلي، المستفيدين من التكوين الخاص المنصوص عليه في المادة 85 من النظام الأساسي.'],
+       ['تاريخ السريان','لم تُعلن الوزارة بعدُ رسميا تاريخ سريان الوضعية الجديدة لكل فوج. سيتابع المكتب الإقليمي الملف وينشر التاريخ فور صدوره من مصدر رسمي.'],
+       ['مناصب الإدارة التربوية','لا يزال الخلاف قائما حول إجراء حركة جهوية لمناصب الإدارة التربوية، وحول الإعفاءات التي طالت بعض المتصرفين التربويين.']],
+     ptsFr:[
+       ['Enseignants de l’article 85','Accord pour retenir la situation la plus favorable aux enseignants affectés hors de leur cadre d’origine, bénéficiaires de la formation spéciale prévue par l’article 85 du statut.'],
+       ['Date d’effet','Le ministère n’a pas encore annoncé officiellement la date d’effet de la nouvelle situation pour chaque promotion. Le bureau provincial suit le dossier et publiera la date dès sa parution officielle.'],
+       ['Postes de l’administration pédagogique','Le désaccord persiste sur l’organisation d’un mouvement régional pour les postes de l’administration pédagogique et sur les relèvements de fonctions de certains administrateurs pédagogiques.']],
+     src:['ما نقلته النقابات التعليمية المشاركة في لقاء 22 دجنبر 2026 بمديرية الموارد البشرية، ومنها الجامعة الحرة للتعليم','Compte rendu des syndicats participant à la réunion du 22 décembre 2026 à la Direction des ressources humaines, dont la FAE'],
+     th:'assets/thumbs/أساتذة المادة 85 - الوضعية الأفضل متفق عليها - مصغرة.jpg',
+     img:'assets/news/أساتذة المادة 85 - الوضعية الأفضل متفق عليها.jpg',
+     cap:['لقاء 22 دجنبر: ما الذي تقرر؟','Réunion du 22 décembre : ce qui est décidé']},
     {id:'n1224a',d:'2026-12-24',tag:['التقاعد','Retraite'],
      ar:'معاشات التقاعد: حد أدنى بـ1700 درهم من يناير 2027، ومعاشات الأرامل من 50% إلى 100%',
      fr:'Pensions de retraite : un minimum de 1 700 DH dès janvier 2027, et les pensions de veuvage de 50 % à 100 %',
