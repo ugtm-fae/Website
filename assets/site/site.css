@@ -1105,6 +1105,16 @@ dialog.cdlg::backdrop{background:rgba(20,4,12,.72);backdrop-filter:blur(3px)}
 .ex-c ul{margin:0;padding-inline-start:1.1rem;display:grid;gap:.35rem;font-size:.9rem;color:var(--ink-soft)}
 .ex-c p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .7rem;line-height:1.6}
 .ex-c .soonb{font-size:.68rem;font-weight:700;color:var(--ink-soft);background:var(--paper-2);border-radius:999px;padding:.05rem .45rem;margin-inline-start:.3rem}
+.ex-key{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:var(--r);padding:1rem 1.2rem;margin-bottom:1.4rem}
+.ex-key h3{font-size:1.02rem;margin:0 0 .5rem}
+.ex-key ul{margin:0;padding-inline-start:1.1rem;display:grid;gap:.45rem;font-size:.9rem;line-height:1.7;color:var(--ink-soft)}
+.ex-sec{margin-bottom:1.6rem}.ex-h{font-size:1.1rem;margin:0 0 .35rem}.ex-src{font-size:.86rem;color:var(--ink-soft);margin:0 0 .9rem;line-height:1.6}
+.exl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.6rem}
+.exi{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;cursor:pointer;font:inherit;color:var(--ink);border-inline-start:3px solid var(--green-zel)}
+.exi b{font-size:.92rem;font-weight:700;line-height:1.5}.exi small{font-size:.75rem;color:var(--ink-soft)}
+.exi:hover,.exi:focus-visible{border-color:var(--green-zel)}
+.ex-refs{list-style:none;padding:0!important}.ex-ref{background:none;border:0;padding:0;font:inherit;color:var(--green-zel);text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:start;line-height:1.5}
+@media (max-width:560px){#exCats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}#exCats::-webkit-scrollbar{display:none}#exCats .chip{flex:none}.exl{grid-template-columns:1fr}}
 .poll{margin-top:2.2rem;display:grid;grid-template-columns:1.1fr 1fr;gap:1.2rem}.poll:not(:has(> div.pl-c:not([hidden]))){grid-template-columns:minmax(0,760px)}
 .pl-c{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.2rem 1.3rem}
 .pl-demo{margin:.6rem 0 .2rem;padding:.7rem .9rem;border:1.5px dashed var(--gold);border-radius:12px;background:color-mix(in srgb,var(--gold) 12%,transparent);font-size:.86rem;line-height:1.7;color:var(--ink)}
