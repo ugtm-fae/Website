@@ -509,6 +509,22 @@
       img:'assets/news/<اسم عربي>.jpg' (اختياري، مع cap:['تعليق','Légende'])}
      Link: #akh-<id> · share page s/akh-<id>.html (tools/make-share-pages.py). */
   var NEWS=[
+    {id:'n1224a',d:'2026-12-24',tag:['التقاعد','Retraite'],
+     ar:'معاشات التقاعد: حد أدنى بـ1700 درهم من يناير 2027، ومعاشات الأرامل من 50% إلى 100%',
+     fr:'Pensions de retraite : un minimum de 1 700 DH dès janvier 2027, et les pensions de veuvage de 50 % à 100 %',
+     sar:'صادق مجلس إدارة الصندوق المغربي للتقاعد، في اجتماعه يوم الإثنين 21 دجنبر 2026 برئاسة وزير الاقتصاد والمالية، على ميزانية الصندوق وبرنامج عمله لسنة 2027، وفي مقدمة أولوياته تنزيل إجراءات قانون المالية 2027 الخاصة بالمعاشات.',
+     sfr:'Le Conseil d’administration de la Caisse marocaine des retraites, réuni le lundi 21 décembre 2026 sous la présidence du ministre de l’Économie et des Finances, a approuvé le budget et le plan d’action 2027 de la Caisse, dont la priorité est la mise en œuvre des mesures de la loi de finances 2027 relatives aux pensions.',
+     pts:[
+       ['الحد الأدنى للمعاش','يُرفع إلى 1700 درهم شهريا ابتداء من يناير 2027، في أفق بلوغه 3000 درهم شهريا بشكل تدريجي، دون تحديد موعد هذه المرحلة.'],
+       ['معاشات الأرامل','ترتفع نسبة معاش الأرملة من 50% إلى 100%، ولم يُحدَّد بعد تاريخ سريان هذا الإجراء.'],
+       ['ما الذي ينتظر الإعلان؟','التواريخ التفصيلية وطريقة التطبيق. سيتابع المكتب الإقليمي الموضوع وينشر كل جديد رسمي.']],
+     ptsFr:[
+       ['Pension minimale','Portée à 1 700 DH par mois à compter de janvier 2027, avec l’objectif d’atteindre progressivement 3 000 DH par mois, sans date fixée pour cette étape.'],
+       ['Pensions de veuvage','Le taux de la pension de veuve passe de 50 % à 100 % ; la date d’entrée en vigueur n’est pas encore fixée.'],
+       ['Ce qui reste à annoncer','Les dates détaillées et les modalités d’application. Le bureau provincial suivra le dossier et publiera toute nouveauté officielle.']],
+     src:['بلاغ وزارة الاقتصاد والمالية حول اجتماع مجلس إدارة الصندوق المغربي للتقاعد (21 دجنبر 2026)','Communiqué du ministère de l’Économie et des Finances (21 décembre 2026)'],
+     img:'assets/news/معاشات التقاعد - ما الذي يتغير في 2027.jpg',
+     cap:['معاشات 2027: 1700 درهم حدا أدنى','Pensions 2027 : 1 700 DH minimum']},
     {id:'n1223a',d:'2026-12-23',tag:['مؤسسة محمد السادس','Fondation Mohammed VI'],
      ar:'منحة «استحقاق» لأبنائكم: أجل جديد لإيداع شهادة التسجيل إلى غاية 15 يناير 2027',
      fr:'Bourse « Istihqaq » de vos enfants : dépôt du certificat d’inscription prolongé jusqu’au 15 janvier 2027',
