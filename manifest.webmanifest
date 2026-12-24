@@ -8,6 +8,7 @@
   "start_url": "./?source=app",
   "scope": "./",
   "display": "standalone",
+  "launch_handler": {"client_mode": ["navigate-existing", "auto"]},
   "background_color": "#FAEBF2",
   "theme_color": "#7A1145",
   "icons": [

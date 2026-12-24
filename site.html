@@ -3735,7 +3735,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   function sdk(){if(loading)return loading;loading=new Promise(function(res,rej){
       var t=setTimeout(function(){rej('timeout')},20000);
       window.OneSignalDeferred=window.OneSignalDeferred||[];
-      window.OneSignalDeferred.push(function(OS){OS.init({appId:ID,serviceWorkerPath:'sw.js',serviceWorkerParam:{scope:'/'}}).then(function(){clearTimeout(t);res(OS)},function(e){clearTimeout(t);initFailed=true;rej(e)})});
+      window.OneSignalDeferred.push(function(OS){OS.init({appId:ID,serviceWorkerPath:'sw.js',serviceWorkerParam:{scope:'/'},notificationClickHandlerMatch:'origin',notificationClickHandlerAction:'navigate'}).then(function(){clearTimeout(t);res(OS)},function(e){clearTimeout(t);initFailed=true;rej(e)})});
       var s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;
       s.onerror=function(){clearTimeout(t);s.remove();rej('blocked')};document.head.appendChild(s)});
     loading.catch(function(e){if(e==='blocked'||e==='timeout')loading=null});return loading}
