@@ -682,7 +682,7 @@
     var list=REPORTAGES.slice().sort(function(a,b){return (b.d||'').localeCompare(a.d||'')});
     function fd(d){var p=(d||'').split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:''}
     function render(){
-      var l=root.lang;empty.hidden=list.length>0;grid.hidden=!list.length;
+      var l=root.lang;empty.hidden=list.length>0;grid.hidden=!list.length;var rt=document.getElementById('tabRep');if(rt&&rt.parentNode)rt.parentNode.hidden=!list.length;
       grid.innerHTML=list.map(function(x){var n=(x.photos||[]).length+(x.cover?1:0);
         return '<article class="rpg" id="rep-'+e2(x.id)+'"><div class="rcv">'+(x.cover?'<img loading="lazy" src="'+e2(x.cover)+'" alt="">':'')+(n?'<span class="rn">📷 '+n+(l==='ar'?' صورة':' photos')+'</span>':'')+'</div><div class="rbd"><span class="rmeta">'+fd(x.d)+' · '+e2(l==='fr'&&x.placeFr?x.placeFr:(x.place||''))+'</span><h3>'+e2(l==='fr'&&x.fr?x.fr:x.ar)+'</h3><p>'+e2(l==='fr'&&x.sfr?x.sfr:(x.sar||''))+'</p><div class="rft"><button class="lnk" type="button" data-rep="'+e2(x.id)+'">'+(l==='ar'?'قراءة الربورتاج ←':'Lire le reportage →')+'</button><span class="share"><a class="sh fb rsh" href="#" target="_blank" rel="noopener" data-net="fb" data-rep="'+e2(x.id)+'" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.2-.6.6-.6z"/></svg></a><a class="sh wa rsh" href="#" target="_blank" rel="noopener" data-net="wa" data-rep="'+e2(x.id)+'" aria-label="قناة واتساب"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a></span></div></div></article>'}).join('');
     }
@@ -698,7 +698,7 @@
       if(s){var y=byRep(s.dataset.rep),u=location.href.split('#')[0]+'#rep-'+(y?y.id:''),t=y?((root.lang==='fr'&&y.fr?y.fr:y.ar)+' — '+(root.lang==='ar'?'الجامعة الحرة للتعليم بتاونات':'FAE Taounate')):document.title;s.href=s.dataset.net==='fb'?'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u):'https://wa.me/?text='+encodeURIComponent(t+'\n'+u);e.stopImmediatePropagation();return}
       var b=e.target.closest&&e.target.closest('button[data-rep]');if(b){var x=byRep(b.dataset.rep);if(x)openRep(x)}
     },true);
-    function fromHash(){var h=location.hash.slice(1);if(h!=='reportages'&&h.indexOf('rep-')!==0)return;var t=document.getElementById('tabRep');if(t)t.click();setTimeout(function(){var el=document.getElementById(h)||document.getElementById('statements');if(el)el.scrollIntoView({block:'start'});var x=byRep(h.slice(4));if(x)openRep(x)},80)}
+    function fromHash(){var h=location.hash.slice(1);if(!list.length||(h!=='reportages'&&h.indexOf('rep-')!==0))return;var t=document.getElementById('tabRep');if(t)t.click();setTimeout(function(){var el=document.getElementById(h)||document.getElementById('statements');if(el)el.scrollIntoView({block:'start'});var x=byRep(h.slice(4));if(x)openRep(x)},80)}
     document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',render)});
     render();setTimeout(fromHash,30);window.addEventListener('hashchange',fromHash);
   })();
@@ -1204,6 +1204,19 @@
   })();
   tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
+  /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
+  (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;
+    var tabs=[].slice.call(tl.querySelectorAll('[role=tab]')),gb=[].slice.call(G.querySelectorAll('.gdb'));
+    if(!CUR.length){var c=document.getElementById('tabCur');if(c)c.dataset.off='1'}
+    function live(g){return tabs.filter(function(t){return t.dataset.g===g&&!t.dataset.off})}
+    gb.forEach(function(b){if(!live(b.dataset.g).length)b.hidden=true});
+    function sync(){var on=tabs.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0];if(!on)return;
+      if(on.dataset.off){var f=live('docs')[0];if(f&&f!==on){f.click();return}}
+      var g=on.dataset.g,n=0;gb.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.g===g))});
+      tabs.forEach(function(t){var v=t.dataset.g===g&&!t.dataset.off;t.hidden=!v;if(v)n++});tl.hidden=n<2}
+    tabs.forEach(function(t){t.addEventListener('click',sync)});
+    G.addEventListener('click',function(e){var b=e.target.closest('.gdb');if(!b||b.getAttribute('aria-pressed')==='true')return;var t=live(b.dataset.g)[0];if(t)t.click()});
+    sync()})();
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};
     function go(id,smooth){var b=document.getElementById(id);if(!b)return;b.click();var p=document.getElementById(b.getAttribute('aria-controls'));var f=p&&p.querySelector('form');(f||document.getElementById('services')).scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}

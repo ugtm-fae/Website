@@ -765,6 +765,18 @@ html[dir="rtl"] .swr-btn svg{transform:scaleX(-1)}
 .tabs{display:inline-flex;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap}
 .tabs button{border:0;background:transparent;color:var(--ink-soft);font:600 .9rem var(--ff-body);padding:.55rem 1.1rem;border-radius:999px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--green);color:var(--on-green)}
+.gdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;margin:0 0 1.3rem}
+.gdb{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;text-align:start;padding:1rem 1.1rem 1.05rem;border-radius:var(--r);border:1px solid var(--line);background:var(--card);color:var(--ink);font-family:var(--ff-body);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s,box-shadow .15s,background .2s}
+.gdb:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgb(84 10 47 / .14)}
+.gdb .gdi{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--green);color:var(--gold);margin-bottom:.15rem}
+.gdb b{font:700 1.12rem var(--ff-ar-display);line-height:1.4}
+.gdb small{font-size:.84rem;line-height:1.55;color:var(--ink-soft)}
+.gdb[aria-pressed="true"]{background:linear-gradient(160deg,var(--green),var(--green-deep));color:var(--on-green);border-color:var(--gold);box-shadow:0 0 0 2px var(--gold),0 10px 26px rgb(84 10 47 / .25)}
+.gdb[aria-pressed="true"] .gdi{background:var(--gold);color:var(--green-deep)}
+.gdb[aria-pressed="true"] small{color:var(--on-green-soft)}
+.gdb[hidden],.gd-tabs [hidden]{display:none}
+.gd-tabs{margin:0 0 1.2rem}
+@media (max-width:860px){.gdg{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.gdb{padding:.85rem .85rem .9rem}.gdb .gdi{width:40px;height:40px}.gdb b{font-size:1rem}.gdb small{font-size:.78rem}}
 .g-tools{display:grid;grid-template-columns:1fr 200px 160px;gap:.7rem;margin-bottom:1rem}
 #pDocs .g-tools{grid-template-columns:1fr}
 .g-tools input,.g-tools select{width:100%;font:inherit;font-size:.95rem;padding:.75rem .9rem;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}

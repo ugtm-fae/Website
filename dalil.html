@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html ea51ba93ab3b: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html f393608f6e4f: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=fefd870d1d">
+<link rel="stylesheet" href="assets/site/site.css?v=5026680f80">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -230,15 +230,22 @@ D.addEventListener('click',function(ev){
 <main><section id="guide" class="guide">
     <div class="wrap">
       <div class="sec-head">
-        <div><div class="eyebrow"><span class="ar">دليل الأستاذ</span><span class="fr">Guide de l'enseignant</span></div><h2><span class="ar">وثائقك ومؤسسات الإقليم في مكان واحد</span><span class="fr">Vos documents et les écoles de la province, au même endroit</span></h2></div>
-        <div class="tabs" role="tablist">
-          <button type="button" role="tab" id="tabDocs" aria-selected="true" aria-controls="pDocs"><span class="ar">الوثائق الإدارية</span><span class="fr">Documents administratifs</span></button>
-          <button type="button" role="tab" id="tabCur" aria-selected="false" aria-controls="pCur"><span class="ar">المقررات الدراسية</span><span class="fr">Programmes scolaires</span></button>
-          <button type="button" role="tab" id="tabSch" aria-selected="false" aria-controls="pSch"><span class="ar">المؤسسات التعليمية</span><span class="fr">Établissements</span></button>
-          <button type="button" role="tab" id="tabLeave" aria-selected="false" aria-controls="pLeave"><span class="ar">الرخص</span><span class="fr">Congés</span></button>
-          <button type="button" role="tab" id="tabExam" aria-selected="false" aria-controls="pExam"><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></button>
-          <button type="button" role="tab" id="tabLinks" aria-selected="false" aria-controls="pLinks"><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></button>
-        </div>
+        <div><div class="eyebrow"><span class="ar">دليل الأستاذ</span><span class="fr">Guide de l'enseignant</span></div><h2><span class="ar">دليلك المهني في مكان واحد</span><span class="fr">Votre guide professionnel, au même endroit</span></h2></div>
+      </div>
+      <!-- four big buttons; each tab below carries data-g = its group. A new guide (e.g. «ماذا أفعل إذا…؟», CNOPS→CNSS, calendar) = a new tab+panel with the right data-g; the small tab row shows only when a group has 2+ tabs -->
+      <div class="gdg" id="gdGroups" role="group">
+        <button type="button" class="gdb" data-g="docs" aria-pressed="true"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><b><span class="ar">وثائقي</span><span class="fr">Mes documents</span></b><small><span class="ar">استمارات CNOPS والمؤسسة والتعاضدية والتقاعد</span><span class="fr">Formulaires CNOPS, Fondation, MGEN et CMR</span></small></button>
+        <button type="button" class="gdb" data-g="rights" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span><b><span class="ar">حقوقي</span><span class="fr">Mes droits</span></b><small><span class="ar">الرخص: المدة والأجرة والمسطرة وسندها القانوني</span><span class="fr">Congés : durée, salaire, démarches et textes</span></small></button>
+        <button type="button" class="gdb" data-g="career" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4v-6H3zM10 20h4V9h-4zM17 20h4V4h-4z"/></svg></span><b><span class="ar">مساري المهني</span><span class="fr">Ma carrière</span></b><small><span class="ar">امتحان الكفاءة المهنية ومواضيع دوراته السابقة</span><span class="fr">Examen d’aptitude professionnelle et anciens sujets</span></small></button>
+        <button type="button" class="gdb" data-g="places" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v9h14v-9M10 19v-5h4v5"/></svg></span><b><span class="ar">المؤسسات والروابط</span><span class="fr">Écoles et liens</span></b><small><span class="ar">مؤسسات إقليم تاونات والمواقع الرسمية المفيدة</span><span class="fr">Écoles de la province de Taounate et sites officiels utiles</span></small></button>
+      </div>
+      <div class="tabs gd-tabs" role="tablist" hidden>
+          <button type="button" role="tab" id="tabDocs" data-g="docs" aria-selected="true" aria-controls="pDocs"><span class="ar">الوثائق الإدارية</span><span class="fr">Documents administratifs</span></button>
+          <button type="button" role="tab" id="tabSch" data-g="places" aria-selected="false" aria-controls="pSch"><span class="ar">المؤسسات التعليمية</span><span class="fr">Établissements</span></button>
+          <button type="button" role="tab" id="tabLeave" data-g="rights" aria-selected="false" aria-controls="pLeave"><span class="ar">الرخص</span><span class="fr">Congés</span></button>
+          <button type="button" role="tab" id="tabExam" data-g="career" aria-selected="false" aria-controls="pExam"><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></button>
+          <button type="button" role="tab" id="tabLinks" data-g="places" aria-selected="false" aria-controls="pLinks"><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></button>
+          <button type="button" role="tab" id="tabCur" data-g="places" aria-selected="false" aria-controls="pCur"><span class="ar">المقررات الدراسية</span><span class="fr">Programmes scolaires</span></button>
       </div>
 
       <div id="pDocs" role="tabpanel" aria-labelledby="tabDocs">
@@ -487,7 +494,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=d2f8c8c115"></script>
+<script src="assets/site/site-2.js?v=0b670fd2a9"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
@@ -497,7 +504,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 </script>
 <script src="assets/site/site-3.js?v=50ec6edb0f"></script>
-<script src="assets/site/site-4.js?v=39431a1919"></script>
+<script src="assets/site/site-4.js?v=d85af6e1a4"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();
