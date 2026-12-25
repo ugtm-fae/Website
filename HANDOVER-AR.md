@@ -21,7 +21,7 @@
 | **Namecheap** · domain `ugtm-fae-taounate.org` | عنوان الموقع وسجلات DNS (Advanced DNS) | حساب ببريد النقابة، المسجِّل: د. محمد كنوني؛ التجديد السنوي قبل 2027-12-09 (فعّلوا Auto-Renew) |
 | **Formspree** (خطة مجانية) | يستقبل النماذج ويرسلها بالبريد: تواصل، انخراط، مقالات، طلبات، شكاية سرية (نموذج خاص منفصل يصل إلى بريد الكاتب الإقليمي). الخطة المجانية لا ترسل ملفات مرفقة | حساب ببريد النقابة |
 | **GoatCounter** · https://ugtmfae.goatcounter.com | إحصائيات الزوار + نتائج الاستطلاع + عدد المشاهدات على كل منشور | حساب ببريد النقابة |
-| **OneSignal** (خطة مجانية) · https://onesignal.com | إشعارات الهاتف والحاسوب (web push): الزائر يضغط «فعّل» فيصله كل منشور جديد؛ الإرسال من لوحة OneSignal أو عن بعد بالـ workflow «Send push notification» في GitHub Actions (المفتاح في secret `ONESIGNAL_REST_KEY`). الـ App ID في `site.html` (`FAE_PUSH_ID`)، ومفتاح REST API سرّي خارج الـ repo | حساب ببريد النقابة (2026-12-21) |
+| **OneSignal** (خطة مجانية) · https://onesignal.com | إشعارات الهاتف والحاسوب (web push): الزائر يضغط «فعّل» فتصله إشعارات المكتب (لا يُرسل إشعار إلا بعد سؤال المستخدم: ليس كل منشور يستحقه، 2026-12-25)؛ الإرسال من لوحة OneSignal أو عن بعد بالـ workflow «Send push notification» في GitHub Actions (المفتاح في secret `ONESIGNAL_REST_KEY`). الـ App ID في `site.html` (`FAE_PUSH_ID`)، ومفتاح REST API سرّي خارج الـ repo | حساب ببريد النقابة (2026-12-21) |
 | صفحة Facebook + قناة WhatsApp | التواصل الوحيد المعروض على الموقع | المكتب |
 | Claude | المساعد الذي يعدّل وينشر | حساب كل محرر (Claude Pro أو أعلى) |
 
