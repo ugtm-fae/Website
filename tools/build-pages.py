@@ -106,7 +106,7 @@ ROUTER = r'''<script>/* page router (tools/build-pages.py): an old or cross-page
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil'}[h];if(s)return s;
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',rouznama:'dalil'}[h];if(s)return s;
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;

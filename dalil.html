@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html f393608f6e4f: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 5ef7fa1b4c07: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -14,7 +14,7 @@
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil'}[h];if(s)return s;
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',rouznama:'dalil'}[h];if(s)return s;
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=5026680f80">
+<link rel="stylesheet" href="assets/site/site.css?v=ba5cbd56c2">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -233,16 +233,18 @@ D.addEventListener('click',function(ev){
         <div><div class="eyebrow"><span class="ar">دليل الأستاذ</span><span class="fr">Guide de l'enseignant</span></div><h2><span class="ar">دليلك المهني في مكان واحد</span><span class="fr">Votre guide professionnel, au même endroit</span></h2></div>
       </div>
       <!-- four big buttons; each tab below carries data-g = its group. A new guide (e.g. «ماذا أفعل إذا…؟», CNOPS→CNSS, calendar) = a new tab+panel with the right data-g; the small tab row shows only when a group has 2+ tabs -->
+      <button type="button" class="gdn" id="gdNext" hidden></button>
       <div class="gdg" id="gdGroups" role="group">
         <button type="button" class="gdb" data-g="docs" aria-pressed="true"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><b><span class="ar">وثائقي</span><span class="fr">Mes documents</span></b><small><span class="ar">استمارات CNOPS والمؤسسة والتعاضدية والتقاعد</span><span class="fr">Formulaires CNOPS, Fondation, MGEN et CMR</span></small></button>
         <button type="button" class="gdb" data-g="rights" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span><b><span class="ar">حقوقي</span><span class="fr">Mes droits</span></b><small><span class="ar">الرخص: المدة والأجرة والمسطرة وسندها القانوني</span><span class="fr">Congés : durée, salaire, démarches et textes</span></small></button>
-        <button type="button" class="gdb" data-g="career" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4v-6H3zM10 20h4V9h-4zM17 20h4V4h-4z"/></svg></span><b><span class="ar">مساري المهني</span><span class="fr">Ma carrière</span></b><small><span class="ar">امتحان الكفاءة المهنية ومواضيع دوراته السابقة</span><span class="fr">Examen d’aptitude professionnelle et anciens sujets</span></small></button>
+        <button type="button" class="gdb" data-g="career" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4v-6H3zM10 20h4V9h-4zM17 20h4V4h-4z"/></svg></span><b><span class="ar">مساري المهني</span><span class="fr">Ma carrière</span></b><small><span class="ar">رزنامة الموسم الدراسي وامتحان الكفاءة المهنية</span><span class="fr">Calendrier de l’année scolaire et examen d’aptitude professionnelle</span></small></button>
         <button type="button" class="gdb" data-g="places" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v9h14v-9M10 19v-5h4v5"/></svg></span><b><span class="ar">المؤسسات والروابط</span><span class="fr">Écoles et liens</span></b><small><span class="ar">مؤسسات إقليم تاونات والمواقع الرسمية المفيدة</span><span class="fr">Écoles de la province de Taounate et sites officiels utiles</span></small></button>
       </div>
       <div class="tabs gd-tabs" role="tablist" hidden>
           <button type="button" role="tab" id="tabDocs" data-g="docs" aria-selected="true" aria-controls="pDocs"><span class="ar">الوثائق الإدارية</span><span class="fr">Documents administratifs</span></button>
           <button type="button" role="tab" id="tabSch" data-g="places" aria-selected="false" aria-controls="pSch"><span class="ar">المؤسسات التعليمية</span><span class="fr">Établissements</span></button>
           <button type="button" role="tab" id="tabLeave" data-g="rights" aria-selected="false" aria-controls="pLeave"><span class="ar">الرخص</span><span class="fr">Congés</span></button>
+          <button type="button" role="tab" id="tabCal" data-g="career" aria-selected="false" aria-controls="pCal"><span class="ar">رزنامة الأستاذ</span><span class="fr">Calendrier</span></button>
           <button type="button" role="tab" id="tabExam" data-g="career" aria-selected="false" aria-controls="pExam"><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></button>
           <button type="button" role="tab" id="tabLinks" data-g="places" aria-selected="false" aria-controls="pLinks"><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></button>
           <button type="button" role="tab" id="tabCur" data-g="places" aria-selected="false" aria-controls="pCur"><span class="ar">المقررات الدراسية</span><span class="fr">Programmes scolaires</span></button>
@@ -392,6 +394,11 @@ D.addEventListener('click',function(ev){
         </details>
         <p class="g-note"><span class="ar">هذا الدليل تبسيط للنصوص الرسمية المذكورة ولا يعوّضها. لاحظت خطأ أو تغييرا في النصوص؟ راسلنا.</span><span class="fr">Ce guide simplifie les textes officiels cités et ne les remplace pas. Une erreur ou un texte modifié ? Écrivez-nous.</span></p>
       </div>
+      <div id="pCal" role="tabpanel" aria-labelledby="tabCal" hidden>
+        <p class="g-intro"><span class="ar">مواعيد الموسم الدراسي 2026-2027 التي تهمك في مكان واحد: العطل، والتقويم والامتحانات، والآجال الإدارية. كل تاريخ مأخوذ من نص رسمي مذكور تحته، وما مضى يختفي تلقائيا.</span><span class="fr">Les dates de l’année scolaire 2026-2027 qui vous concernent, au même endroit : vacances, évaluations et examens, échéances administratives. Chaque date vient d’un texte officiel cité dessous ; les dates passées disparaissent d’elles-mêmes.</span></p>
+        <div class="cal-bar"><div class="orgs" id="calK" role="group"></div><div class="orgs" id="calCy" role="group"></div></div>
+        <div id="calList"></div>
+      </div>
       <div id="pExam" role="tabpanel" aria-labelledby="tabExam" hidden>
         <p class="g-intro"><span class="ar">فضاء للتحضير لامتحانات الكفاءة المهنية والترقية، بتأطير من الكاتب الإقليمي د. محمد كنوني، وبمساعدة زملاء أساتذة عند الحاجة.</span><span class="fr">Un espace pour préparer les examens d'aptitude professionnelle et de promotion, encadré par le secrétaire provincial, le Dr Mohamed Guennouni, avec l'appui de collègues professeurs si besoin.</span></p>
         <div class="ex-key"><h3><span class="ar">باختصار: من يجتاز الامتحان؟</span><span class="fr">En bref : qui passe l’examen ?</span></h3><ul><li><span class="ar">الترقي من الدرجة الثانية إلى الدرجة الأولى يتم إما بعد النجاح في امتحان الكفاءة المهنية، في حدود 14% سنويا من المترشحين الذين قضوا 6 سنوات على الأقل في الدرجة، أو بالاختيار في حدود 22% لمن قضى 10 سنوات على الأقل (المادة 50 من النظام الأساسي).</span><span class="fr">La promotion du 2e au 1er grade se fait soit après réussite à l’examen d’aptitude professionnelle, dans la limite de 14 % par an des candidats ayant au moins 6 ans dans le grade, soit au choix dans la limite de 22 % pour ceux qui ont au moins 10 ans (article 50 du statut).</span></li><li><span class="ar">الأقدمية (6 سنوات) تُحسب إلى غاية 31 دجنبر من سنة الامتحان، ومن نجح قبل استكمالها لا يُعيَّن إلا بعد استيفائها (المادة 51).</span><span class="fr">L’ancienneté (6 ans) est comptée jusqu’au 31 décembre de l’année de l’examen ; un lauréat qui ne l’a pas encore n’est nommé qu’une fois qu’il l’atteint (article 51).</span></li><li><span class="ar">دورة 2026: أُجريت الاختبارات الكتابية يوم السبت 19 دجنبر 2026، بعد إرجائها من 5 دجنبر. لأطر التدريس اختباران، مدة كل منهما 3 ساعات بمعامل 1: دراسة وضعية أو وضعيات مهنية، ثم علوم التربية وديداكتيك مادة التخصص (المذكرة 115X26). وتحدد بطاقات التوصيف أسئلة من نوع الاختيار من متعدد (QCM).</span><span class="fr">Session 2026 : les épreuves écrites ont eu lieu le samedi 19 décembre 2026, après report du 5 décembre. Le personnel enseignant passe deux épreuves de 3 heures chacune, coefficient 1 : étude de situation(s) professionnelle(s), puis sciences de l’éducation et didactique de la discipline (note 115X26). Les fiches descriptives prévoient des questions à choix multiples (QCM).</span></li><li><span class="ar">كل اختبار يُنقط من 0 إلى 20، وكل نقطة تقل عن 5 من 20 إقصائية. وتضاف نقطة مهنية من 0 إلى 20 بمعامل يعادل 30% من مجموع نقط الامتحان (المذكرة 115X26، تطبيقا للمادة 3 من المرسوم 2.04.403).</span><span class="fr">Chaque épreuve est notée de 0 à 20, et toute note inférieure à 5/20 est éliminatoire. S’y ajoute une note professionnelle de 0 à 20, affectée d’un coefficient égal à 30 % du total des notes de l’examen (note 115X26, en application de l’article 3 du décret 2.04.403).</span></li><li><span class="ar">النقطة المهنية تقيّم خمسة عناصر: إنجاز الأعمال المرتبطة بالوظيفة، والمردودية، والسلوك المهني، والقدرة على التنظيم، والبحث والابتكار. ويُنجز تقييم الأداء المهني للمترشحين، من طرف المديريات الإقليمية والرؤساء المباشرين والمفتشين، في أجل أقصاه 15 يناير 2027.</span><span class="fr">La note professionnelle évalue cinq éléments : l’exécution des tâches liées à la fonction, le rendement, le comportement professionnel, la capacité d’organisation, et la recherche et l’innovation. L’évaluation est faite par les directions provinciales, les supérieurs hiérarchiques directs et les inspecteurs, au plus tard le 15 janvier 2027.</span></li></ul></div>
@@ -494,7 +501,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=0b670fd2a9"></script>
+<script src="assets/site/site-2.js?v=1bf2c0a84d"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
@@ -504,7 +511,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 </script>
 <script src="assets/site/site-3.js?v=50ec6edb0f"></script>
-<script src="assets/site/site-4.js?v=d85af6e1a4"></script>
+<script src="assets/site/site-4.js?v=3bca90dbc8"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();
