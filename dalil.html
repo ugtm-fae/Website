@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html b155444da14c: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 85e24f4dff53: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -397,8 +397,14 @@ D.addEventListener('click',function(ev){
         </div>
       </div>
       <div id="pPay" role="tabpanel" aria-labelledby="tabPay" hidden>
-        <p class="g-intro"><span class="ar">احسب أجرتك الشهرية الصافية ابتداء من يناير 2027، بندا بندا، من النصوص الرسمية وحدها: سلم الأرقام الاستدلالية، والتعويضات، واقتطاعات التقاعد والتأمين عن المرض، والضريبة على الدخل حسب قانون المالية لسنة 2027.</span><span class="fr">Calculez votre salaire mensuel net à partir de janvier 2027, ligne par ligne, d’après les seuls textes officiels : grille indiciaire, indemnités, retenues retraite et assurance maladie, et impôt sur le revenu selon la loi de finances 2027.</span></p>
+        <p class="g-intro"><span class="ar">احسب أجرتك الشهرية الصافية ابتداء من يناير 2027، أو لشهر دجنبر 2026 لمقارنتها مع ورقة أدائك، بندا بندا، من النصوص الرسمية وحدها: سلم الأرقام الاستدلالية، والتعويضات، واقتطاعات التقاعد والتأمين عن المرض، والضريبة على الدخل حسب قانون المالية للسنة المختارة.</span><span class="fr">Calculez votre salaire mensuel net à partir de janvier 2027, ou celui de décembre 2026 pour le comparer à votre bulletin, ligne par ligne, d’après les seuls textes officiels : grille indiciaire, indemnités, retenues retraite et assurance maladie, et impôt sur le revenu selon la loi de finances de l’année choisie.</span></p>
         <form class="f aj-f" id="ajForm" novalidate onsubmit="return false">
+          <div class="fld full"><span class="lbl-s"><span class="ar">الشهر</span><span class="fr">Mois</span></span>
+            <div class="seg">
+              <input type="radio" name="ajy" id="ajy1" value="27" checked><label for="ajy1"><span class="ar">ابتداء من يناير 2027</span><span class="fr">À partir de janvier 2027</span></label>
+              <input type="radio" name="ajy" id="ajy2" value="26"><label for="ajy2"><span class="ar">دجنبر 2026 (للمقارنة مع ورقة الأداء)</span><span class="fr">Décembre 2026 (à comparer au bulletin)</span></label>
+            </div>
+          </div>
           <div class="fld full"><span class="lbl-s"><span class="ar">الإطار</span><span class="fr">Cadre</span></span>
             <div class="seg">
               <input type="radio" name="ajc" id="ajc1" value="p" checked><label for="ajc1"><span class="ar">أستاذ الابتدائي أو الإعدادي</span><span class="fr">Enseignant du primaire ou du collège</span></label>
@@ -412,10 +418,10 @@ D.addEventListener('click',function(ev){
             </div>
           </div>
           <div class="fld"><label for="ajd"><span class="ar">الدرجة</span><span class="fr">Grade</span></label>
-            <select id="ajd"><option value="x">الدرجة الممتازة · Hors classe</option><option value="1">الدرجة الأولى · 1er grade</option><option value="2" selected>الدرجة الثانية · 2e grade</option></select></div>
+            <select id="ajd"><option value="x">الممتازة · HC</option><option value="1">الأولى · 1er</option><option value="2" selected>الثانية · 2e</option></select></div>
           <div class="fld"><label for="aje"><span class="ar">الرتبة</span><span class="fr">Échelon</span></label><select id="aje"></select></div>
           <div class="fld"><label for="ajz"><span class="ar">منطقة التعويض عن الإقامة</span><span class="fr">Zone de l’indemnité de résidence</span></label>
-            <select id="ajz"><option value="B" selected>ب · إقليم تاونات · Zone B (Taounate)</option><option value="A">أ · Zone A</option><option value="C">ج · Zone C</option></select></div>
+            <select id="ajz"><option value="B" selected>ب · تاونات</option><option value="A">أ · A</option><option value="C">ج · C</option></select></div>
           <div class="fld"><label for="ajk"><span class="ar">عدد الأطفال المستفيدين</span><span class="fr">Enfants à charge</span></label>
             <select id="ajk"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
           <div class="fld full aj-chk">
@@ -433,6 +439,7 @@ D.addEventListener('click',function(ev){
             <li><span class="ar"><b>التقاعد (CMR)</b>: القانون 011.71 (الفصل 11): 14% من الراتب الأساسي، وتعويض الإقامة بنسبة المنطقة «ج» (10%)، والتعويضات القارة.</span><span class="fr"><b>Retraite (CMR)</b> : loi 011.71 (art. 11) : 14 % du traitement de base, de l’indemnité de résidence au taux de la zone C (10 %) et des indemnités permanentes.</span></li>
             <li><span class="ar"><b>التأمين الإجباري عن المرض</b>: 2.5% من الأجرة، بين 70 و400 درهم في الشهر. <b>التعاضدية (MGEN)</b>: القطاع التكميلي 1.80% من الراتب الأساسي (بين 72 و600 درهم في السنة)، والصندوق المستقل عند التقاعد والوفاة 2% (بين 648 و1500 درهم في السنة)، حسب موقع mgen.ma.</span><span class="fr"><b>AMO</b> : 2,5 % du salaire, entre 70 et 400 DH par mois. <b>MGEN</b> : secteur complémentaire 1,80 % du traitement de base (72 à 600 DH par an) et caisse autonome retraite et décès 2 % (648 à 1500 DH par an), selon mgen.ma.</span></li>
             <li><span class="ar"><b>الضريبة على الدخل</b>: قانون المالية رقم 60.26 لسنة 2027 (المذكرة التركيبية للمديرية العامة للضرائب): الشطر المعفى حتى 60 000 درهم سنويا، ثم 10% و20% و34% و37%؛ خصم المصاريف المهنية 45% في حدود 35 000 درهم سنويا؛ خصم 700 درهم سنويا عن كل شخص في الكفالة في حدود 4 200 درهم.</span><span class="fr"><b>Impôt sur le revenu</b> : loi de finances n° 60-26 pour 2027 (note synthétique de la DGI) : exonération jusqu’à 60 000 DH par an, puis 10 %, 20 %, 34 % et 37 % ; frais professionnels 45 % plafonnés à 35 000 DH par an ; réduction de 700 DH par an par personne à charge, plafonnée à 4 200 DH.</span></li>
+            <li><span class="ar"><b>الضريبة على الدخل لشهر دجنبر 2026</b>: جدول المادة 73 كما حدده قانون المالية لسنة 2025 (ج.ر 7362): الشطر المعفى حتى 40 000 درهم سنويا، ثم 10% و20% و30% و34% و37%؛ خصم المصاريف المهنية 35% إذا لم يتجاوز الدخل الإجمالي السنوي الخاضع للضريبة 78 000 درهم، و25% فوق ذلك في حدود 35 000 درهم (المادة 59، قانون المالية لسنة 2023)؛ خصم 600 درهم سنويا عن كل شخص في الكفالة في حدود 3 600 درهم (قانون المالية لسنة 2026، المذكرة الدورية 737 للمديرية العامة للضرائب).</span><span class="fr"><b>Impôt sur le revenu de décembre 2026</b> : barème de l’article 73 fixé par la loi de finances 2025 (BO 7362) : exonération jusqu’à 40 000 DH par an, puis 10 %, 20 %, 30 %, 34 % et 37 % ; frais professionnels 35 % si le revenu brut annuel imposable ne dépasse pas 78 000 DH, 25 % au-delà, plafonnés à 35 000 DH (article 59, loi de finances 2023) ; réduction de 600 DH par an par personne à charge, plafonnée à 3 600 DH (loi de finances 2026, note circulaire 737 de la DGI).</span></li>
           </ul>
         </details>
       </div>
@@ -528,7 +535,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=74563f3e30"></script>
+<script src="assets/site/site-2.js?v=61d75926eb"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}

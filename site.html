@@ -2095,8 +2095,14 @@ D.addEventListener('click',function(ev){
         </div>
       </div>
       <div id="pPay" role="tabpanel" aria-labelledby="tabPay" hidden>
-        <p class="g-intro"><span class="ar">احسب أجرتك الشهرية الصافية ابتداء من يناير 2027، بندا بندا، من النصوص الرسمية وحدها: سلم الأرقام الاستدلالية، والتعويضات، واقتطاعات التقاعد والتأمين عن المرض، والضريبة على الدخل حسب قانون المالية لسنة 2027.</span><span class="fr">Calculez votre salaire mensuel net à partir de janvier 2027, ligne par ligne, d’après les seuls textes officiels : grille indiciaire, indemnités, retenues retraite et assurance maladie, et impôt sur le revenu selon la loi de finances 2027.</span></p>
+        <p class="g-intro"><span class="ar">احسب أجرتك الشهرية الصافية ابتداء من يناير 2027، أو لشهر دجنبر 2026 لمقارنتها مع ورقة أدائك، بندا بندا، من النصوص الرسمية وحدها: سلم الأرقام الاستدلالية، والتعويضات، واقتطاعات التقاعد والتأمين عن المرض، والضريبة على الدخل حسب قانون المالية للسنة المختارة.</span><span class="fr">Calculez votre salaire mensuel net à partir de janvier 2027, ou celui de décembre 2026 pour le comparer à votre bulletin, ligne par ligne, d’après les seuls textes officiels : grille indiciaire, indemnités, retenues retraite et assurance maladie, et impôt sur le revenu selon la loi de finances de l’année choisie.</span></p>
         <form class="f aj-f" id="ajForm" novalidate onsubmit="return false">
+          <div class="fld full"><span class="lbl-s"><span class="ar">الشهر</span><span class="fr">Mois</span></span>
+            <div class="seg">
+              <input type="radio" name="ajy" id="ajy1" value="27" checked><label for="ajy1"><span class="ar">ابتداء من يناير 2027</span><span class="fr">À partir de janvier 2027</span></label>
+              <input type="radio" name="ajy" id="ajy2" value="26"><label for="ajy2"><span class="ar">دجنبر 2026 (للمقارنة مع ورقة الأداء)</span><span class="fr">Décembre 2026 (à comparer au bulletin)</span></label>
+            </div>
+          </div>
           <div class="fld full"><span class="lbl-s"><span class="ar">الإطار</span><span class="fr">Cadre</span></span>
             <div class="seg">
               <input type="radio" name="ajc" id="ajc1" value="p" checked><label for="ajc1"><span class="ar">أستاذ الابتدائي أو الإعدادي</span><span class="fr">Enseignant du primaire ou du collège</span></label>
@@ -2110,10 +2116,10 @@ D.addEventListener('click',function(ev){
             </div>
           </div>
           <div class="fld"><label for="ajd"><span class="ar">الدرجة</span><span class="fr">Grade</span></label>
-            <select id="ajd"><option value="x">الدرجة الممتازة · Hors classe</option><option value="1">الدرجة الأولى · 1er grade</option><option value="2" selected>الدرجة الثانية · 2e grade</option></select></div>
+            <select id="ajd"><option value="x">الممتازة · HC</option><option value="1">الأولى · 1er</option><option value="2" selected>الثانية · 2e</option></select></div>
           <div class="fld"><label for="aje"><span class="ar">الرتبة</span><span class="fr">Échelon</span></label><select id="aje"></select></div>
           <div class="fld"><label for="ajz"><span class="ar">منطقة التعويض عن الإقامة</span><span class="fr">Zone de l’indemnité de résidence</span></label>
-            <select id="ajz"><option value="B" selected>ب · إقليم تاونات · Zone B (Taounate)</option><option value="A">أ · Zone A</option><option value="C">ج · Zone C</option></select></div>
+            <select id="ajz"><option value="B" selected>ب · تاونات</option><option value="A">أ · A</option><option value="C">ج · C</option></select></div>
           <div class="fld"><label for="ajk"><span class="ar">عدد الأطفال المستفيدين</span><span class="fr">Enfants à charge</span></label>
             <select id="ajk"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
           <div class="fld full aj-chk">
@@ -2131,6 +2137,7 @@ D.addEventListener('click',function(ev){
             <li><span class="ar"><b>التقاعد (CMR)</b>: القانون 011.71 (الفصل 11): 14% من الراتب الأساسي، وتعويض الإقامة بنسبة المنطقة «ج» (10%)، والتعويضات القارة.</span><span class="fr"><b>Retraite (CMR)</b> : loi 011.71 (art. 11) : 14 % du traitement de base, de l’indemnité de résidence au taux de la zone C (10 %) et des indemnités permanentes.</span></li>
             <li><span class="ar"><b>التأمين الإجباري عن المرض</b>: 2.5% من الأجرة، بين 70 و400 درهم في الشهر. <b>التعاضدية (MGEN)</b>: القطاع التكميلي 1.80% من الراتب الأساسي (بين 72 و600 درهم في السنة)، والصندوق المستقل عند التقاعد والوفاة 2% (بين 648 و1500 درهم في السنة)، حسب موقع mgen.ma.</span><span class="fr"><b>AMO</b> : 2,5 % du salaire, entre 70 et 400 DH par mois. <b>MGEN</b> : secteur complémentaire 1,80 % du traitement de base (72 à 600 DH par an) et caisse autonome retraite et décès 2 % (648 à 1500 DH par an), selon mgen.ma.</span></li>
             <li><span class="ar"><b>الضريبة على الدخل</b>: قانون المالية رقم 60.26 لسنة 2027 (المذكرة التركيبية للمديرية العامة للضرائب): الشطر المعفى حتى 60 000 درهم سنويا، ثم 10% و20% و34% و37%؛ خصم المصاريف المهنية 45% في حدود 35 000 درهم سنويا؛ خصم 700 درهم سنويا عن كل شخص في الكفالة في حدود 4 200 درهم.</span><span class="fr"><b>Impôt sur le revenu</b> : loi de finances n° 60-26 pour 2027 (note synthétique de la DGI) : exonération jusqu’à 60 000 DH par an, puis 10 %, 20 %, 34 % et 37 % ; frais professionnels 45 % plafonnés à 35 000 DH par an ; réduction de 700 DH par an par personne à charge, plafonnée à 4 200 DH.</span></li>
+            <li><span class="ar"><b>الضريبة على الدخل لشهر دجنبر 2026</b>: جدول المادة 73 كما حدده قانون المالية لسنة 2025 (ج.ر 7362): الشطر المعفى حتى 40 000 درهم سنويا، ثم 10% و20% و30% و34% و37%؛ خصم المصاريف المهنية 35% إذا لم يتجاوز الدخل الإجمالي السنوي الخاضع للضريبة 78 000 درهم، و25% فوق ذلك في حدود 35 000 درهم (المادة 59، قانون المالية لسنة 2023)؛ خصم 600 درهم سنويا عن كل شخص في الكفالة في حدود 3 600 درهم (قانون المالية لسنة 2026، المذكرة الدورية 737 للمديرية العامة للضرائب).</span><span class="fr"><b>Impôt sur le revenu de décembre 2026</b> : barème de l’article 73 fixé par la loi de finances 2025 (BO 7362) : exonération jusqu’à 40 000 DH par an, puis 10 %, 20 %, 30 %, 34 % et 37 % ; frais professionnels 35 % si le revenu brut annuel imposable ne dépasse pas 78 000 DH, 25 % au-delà, plafonnés à 35 000 DH (article 59, loi de finances 2023) ; réduction de 600 DH par an par personne à charge, plafonnée à 3 600 DH (loi de finances 2026, note circulaire 737 de la DGI).</span></li>
           </ul>
         </details>
       </div>
@@ -3073,7 +3080,12 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
     var ZONE={A:.25,B:.15,C:.10};
     /* finance law 60-26 (2027), DGI note: annual brackets [upper, rate, deduction] */
     var IR27=[[60000,0,0],[80000,.10,6000],[100000,.20,14000],[180000,.34,28000],[Infinity,.37,33400]];
-    function ir(y){for(var k=0;k<IR27.length;k++)if(y<=IR27[k][0])return Math.max(0,y*IR27[k][1]-IR27[k][2]);return 0}
+    /* 2026: art. 73-I as set by finance law 2025 (BO 7362) */
+    var IR26=[[40000,0,0],[60000,.10,4000],[80000,.20,10000],[100000,.30,18000],[180000,.34,22000],[Infinity,.37,27400]];
+    function ir(y,T){for(var k=0;k<T.length;k++)if(y<=T[k][0])return Math.max(0,y*T[k][1]-T[k][2]);return 0}
+    /* professional expenses (art. 59-I) and family reduction (art. 74-I), annual amounts */
+    var TAX={'27':{T:IR27,fp:function(g){return Math.min(.45*g,35000)},per:700,cap:4200},
+      '26':{T:IR26,fp:function(g){return g<=78000?.35*g:Math.min(.25*g,35000)},per:600,cap:3600}};
     function clamp(v,a,b){return Math.min(b,Math.max(a,v))}
     function calc(c,g,n,i,o){
       var B=base(i),R=B*ZONE[o.z],A=allow(c,g,n),At=A[0]+A[1]+A[2],C=compl(c,g);
@@ -3082,9 +3094,9 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
       var cmr=.14*(B+B*.10+At+C);                       /* law 011.71 art. 11: residence counted at zone C rate */
       var amo=clamp(.025*S,70,400);
       var mc=o.m?clamp(.018*B,6,50):0,ma=o.m?clamp(.02*S,54,125):0;
-      var fp=Math.min(.45*S*12,35000)/12;
+      var X=TAX[o.y],fp=X.fp(S*12)/12;
       var nt=(S-fp-cmr-amo-mc)*12;
-      var pers=Math.min(kids+(o.s?1:0),6),tax=Math.max(0,ir(Math.max(0,nt))-Math.min(pers*700,4200))/12;
+      var pers=Math.min(kids+(o.s?1:0),6),tax=Math.max(0,ir(Math.max(0,nt),X.T)-Math.min(pers*X.per,X.cap))/12;
       var gross=S+F,net=gross-cmr-amo-mc-ma-tax;
       return{B:B,R:R,A:A,C:C,F:F,gross:gross,cmr:cmr,amo:amo,mc:mc,ma:ma,tax:tax,net:net}}
     var nf=function(v){return '<bdi dir="ltr">'+Math.round(v).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+'</bdi>'},pc=function(t){return '<bdi dir="ltr">'+t+'</bdi>'};
@@ -3093,15 +3105,15 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
     var gSel=$('ajd'),eSel=$('aje');
     function cadre(){return f.querySelector('[name=ajc]:checked').value}
     function fillE(){var c=cadre(),g=gSel.value,v=eSel.value,st=steps(c,g);
-      eSel.innerHTML=st.map(function(s){return '<option value="'+s.n+'">'+(s.n==='e'?'الاستثنائية · Exceptionnel':'الرتبة '+s.n+' · Échelon '+s.n)+' ('+s.i+')</option>'}).join('');
+      eSel.innerHTML=st.map(function(s){return '<option value="'+s.n+'">'+(s.n==='e'?'الاستثنائية · Exc.':s.n)+' ('+s.i+')</option>'}).join('');
       if([].some.call(eSel.options,function(x){return x.value===v}))eSel.value=v}
-    function opts(){return{z:$('ajz').value,k:+$('ajk').value,s:$('ajs').checked,m:$('ajm').checked}}
+    function opts(){return{y:f.querySelector('[name=ajy]:checked').value,z:$('ajz').value,k:+$('ajk').value,s:$('ajs').checked,m:$('ajm').checked}}
     function run(){
       var c=cadre(),g=gSel.value;$('ajLyW').hidden=c!=='l';
       var st=steps(c,g),cur=st.filter(function(s){return String(s.n)===eSel.value})[0]||st[0],n=cur.n==='e'?'e':+cur.n;
       var o=opts(),r=calc(c,g,n,cur.i,o);
       var li=function(a,fr,v,cls){return '<li'+(cls?' class="'+cls+'"':'')+'><span>'+B2(a,fr)+'</span><b>'+v+'</b></li>'};
-      var h='<div class="aj-net"><small>'+B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027')+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
+      var h='<div class="aj-net"><small>'+(o.y==='26'?B2('أجرتك الشهرية الصافية لشهر دجنبر 2026','Votre salaire mensuel net de décembre 2026'):B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027'))+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
       h+='<div class="aj-cols"><div class="aj-card"><h4>'+B2('المستحقات الشهرية','Éléments bruts mensuels')+'</h4><ul class="aj-tl">'+
         li('الراتب الأساسي','Traitement de base',nf(r.B))+
         li('التعويض عن الإقامة '+pc(Math.round(ZONE[o.z]*100)+'%'),'Indemnité de résidence '+pc(Math.round(ZONE[o.z]*100)+' %'),nf(r.R))+
@@ -3121,7 +3133,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
       var k=st.indexOf(cur),nx=st[k+1];
       if(nx){var n2=nx.n==='e'?'e':+nx.n,r2=calc(c,g,n2,nx.i,o),d=r2.net-r.net;
         h+='<div class="aj-card aj-next"><h4>'+B2('ماذا لو انتقلت إلى الرتبة الموالية؟','Et si vous passiez à l’échelon suivant ?')+'</h4><p>'+stepName(n2)+B2(' (الرقم الاستدلالي '+nx.i+'): ',' (indice '+nx.i+') : ')+'<b>'+nf(r2.net)+' '+B2('درهم','DH')+'</b> <span class="aj-up">'+pc((d>=0?'+':'−')+Math.round(Math.abs(d)).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '))+' '+B2('درهم شهريا','DH par mois')+'</span></p></div>'}
-      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
+      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم ابتداء من يناير 2027) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH à partir de janvier 2027), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
       $('ajOut').innerHTML=h}
     gSel.addEventListener('change',function(){fillE();run()});
     f.querySelectorAll('[name=ajc]').forEach(function(x){x.addEventListener('change',function(){fillE();run()})});

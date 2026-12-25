@@ -451,7 +451,12 @@
     var ZONE={A:.25,B:.15,C:.10};
     /* finance law 60-26 (2027), DGI note: annual brackets [upper, rate, deduction] */
     var IR27=[[60000,0,0],[80000,.10,6000],[100000,.20,14000],[180000,.34,28000],[Infinity,.37,33400]];
-    function ir(y){for(var k=0;k<IR27.length;k++)if(y<=IR27[k][0])return Math.max(0,y*IR27[k][1]-IR27[k][2]);return 0}
+    /* 2026: art. 73-I as set by finance law 2025 (BO 7362) */
+    var IR26=[[40000,0,0],[60000,.10,4000],[80000,.20,10000],[100000,.30,18000],[180000,.34,22000],[Infinity,.37,27400]];
+    function ir(y,T){for(var k=0;k<T.length;k++)if(y<=T[k][0])return Math.max(0,y*T[k][1]-T[k][2]);return 0}
+    /* professional expenses (art. 59-I) and family reduction (art. 74-I), annual amounts */
+    var TAX={'27':{T:IR27,fp:function(g){return Math.min(.45*g,35000)},per:700,cap:4200},
+      '26':{T:IR26,fp:function(g){return g<=78000?.35*g:Math.min(.25*g,35000)},per:600,cap:3600}};
     function clamp(v,a,b){return Math.min(b,Math.max(a,v))}
     function calc(c,g,n,i,o){
       var B=base(i),R=B*ZONE[o.z],A=allow(c,g,n),At=A[0]+A[1]+A[2],C=compl(c,g);
@@ -460,9 +465,9 @@
       var cmr=.14*(B+B*.10+At+C);                       /* law 011.71 art. 11: residence counted at zone C rate */
       var amo=clamp(.025*S,70,400);
       var mc=o.m?clamp(.018*B,6,50):0,ma=o.m?clamp(.02*S,54,125):0;
-      var fp=Math.min(.45*S*12,35000)/12;
+      var X=TAX[o.y],fp=X.fp(S*12)/12;
       var nt=(S-fp-cmr-amo-mc)*12;
-      var pers=Math.min(kids+(o.s?1:0),6),tax=Math.max(0,ir(Math.max(0,nt))-Math.min(pers*700,4200))/12;
+      var pers=Math.min(kids+(o.s?1:0),6),tax=Math.max(0,ir(Math.max(0,nt),X.T)-Math.min(pers*X.per,X.cap))/12;
       var gross=S+F,net=gross-cmr-amo-mc-ma-tax;
       return{B:B,R:R,A:A,C:C,F:F,gross:gross,cmr:cmr,amo:amo,mc:mc,ma:ma,tax:tax,net:net}}
     var nf=function(v){return '<bdi dir="ltr">'+Math.round(v).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+'</bdi>'},pc=function(t){return '<bdi dir="ltr">'+t+'</bdi>'};
@@ -471,15 +476,15 @@
     var gSel=$('ajd'),eSel=$('aje');
     function cadre(){return f.querySelector('[name=ajc]:checked').value}
     function fillE(){var c=cadre(),g=gSel.value,v=eSel.value,st=steps(c,g);
-      eSel.innerHTML=st.map(function(s){return '<option value="'+s.n+'">'+(s.n==='e'?'الاستثنائية · Exceptionnel':'الرتبة '+s.n+' · Échelon '+s.n)+' ('+s.i+')</option>'}).join('');
+      eSel.innerHTML=st.map(function(s){return '<option value="'+s.n+'">'+(s.n==='e'?'الاستثنائية · Exc.':s.n)+' ('+s.i+')</option>'}).join('');
       if([].some.call(eSel.options,function(x){return x.value===v}))eSel.value=v}
-    function opts(){return{z:$('ajz').value,k:+$('ajk').value,s:$('ajs').checked,m:$('ajm').checked}}
+    function opts(){return{y:f.querySelector('[name=ajy]:checked').value,z:$('ajz').value,k:+$('ajk').value,s:$('ajs').checked,m:$('ajm').checked}}
     function run(){
       var c=cadre(),g=gSel.value;$('ajLyW').hidden=c!=='l';
       var st=steps(c,g),cur=st.filter(function(s){return String(s.n)===eSel.value})[0]||st[0],n=cur.n==='e'?'e':+cur.n;
       var o=opts(),r=calc(c,g,n,cur.i,o);
       var li=function(a,fr,v,cls){return '<li'+(cls?' class="'+cls+'"':'')+'><span>'+B2(a,fr)+'</span><b>'+v+'</b></li>'};
-      var h='<div class="aj-net"><small>'+B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027')+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
+      var h='<div class="aj-net"><small>'+(o.y==='26'?B2('أجرتك الشهرية الصافية لشهر دجنبر 2026','Votre salaire mensuel net de décembre 2026'):B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027'))+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
       h+='<div class="aj-cols"><div class="aj-card"><h4>'+B2('المستحقات الشهرية','Éléments bruts mensuels')+'</h4><ul class="aj-tl">'+
         li('الراتب الأساسي','Traitement de base',nf(r.B))+
         li('التعويض عن الإقامة '+pc(Math.round(ZONE[o.z]*100)+'%'),'Indemnité de résidence '+pc(Math.round(ZONE[o.z]*100)+' %'),nf(r.R))+
@@ -499,7 +504,7 @@
       var k=st.indexOf(cur),nx=st[k+1];
       if(nx){var n2=nx.n==='e'?'e':+nx.n,r2=calc(c,g,n2,nx.i,o),d=r2.net-r.net;
         h+='<div class="aj-card aj-next"><h4>'+B2('ماذا لو انتقلت إلى الرتبة الموالية؟','Et si vous passiez à l’échelon suivant ?')+'</h4><p>'+stepName(n2)+B2(' (الرقم الاستدلالي '+nx.i+'): ',' (indice '+nx.i+') : ')+'<b>'+nf(r2.net)+' '+B2('درهم','DH')+'</b> <span class="aj-up">'+pc((d>=0?'+':'−')+Math.round(Math.abs(d)).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '))+' '+B2('درهم شهريا','DH par mois')+'</span></p></div>'}
-      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
+      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم ابتداء من يناير 2027) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH à partir de janvier 2027), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
       $('ajOut').innerHTML=h}
     gSel.addEventListener('change',function(){fillE();run()});
     f.querySelectorAll('[name=ajc]').forEach(function(x){x.addEventListener('change',function(){fillE();run()})});
