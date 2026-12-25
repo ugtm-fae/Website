@@ -1268,6 +1268,37 @@ html.big{font-size:18px}html.big body{font-size:18px}
 .chk input{margin-top:.3rem;accent-color:var(--green)}
 .hp{position:absolute;left:-9999px}
 .lbl-s{font-size:.85rem;font-weight:600}
+/* net salary calculator (#pPay) */
+.aj-f{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.75rem}
+.aj-f select{appearance:auto}
+.aj-f .seg{position:relative}
+.aj-f .seg input{width:1px;height:1px;inset-inline-start:0;top:0}
+.aj-chk{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+.aj-chk label{display:flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:600;cursor:pointer}
+.aj-chk input{width:1.1rem;height:1.1rem;accent-color:var(--green)}
+.aj-out{display:grid;gap:.7rem;min-width:0}
+.aj-net{text-align:center;border-radius:16px;padding:1rem;background:linear-gradient(160deg,#7A1145,#540A2F);color:#fff;border:2px solid var(--gold)}
+.aj-net small{display:block;font-size:.88rem;opacity:.9}
+.aj-net strong{display:block;font-size:clamp(2rem,7vw,2.6rem);color:var(--gold);line-height:1.25;direction:ltr;unicode-bidi:isolate}
+.aj-net strong span{font-size:.5em;color:#fff}
+.aj-net em{font-style:normal;font-size:.82rem;opacity:.85}
+.aj-cols{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.aj-card{border:1px solid var(--line);border-radius:14px;padding:.8rem .95rem;background:var(--paper);min-width:0}
+.aj-card h4{font-size:1rem;margin:0 0 .5rem;color:var(--green)}
+:root[data-theme="dark"] .aj-card h4,:root[data-theme="dark"] .aj-src summary{color:var(--gold)}
+.aj-tl{list-style:none;margin:0;padding:0;display:grid;gap:.2rem}
+.aj-tl li{display:flex;justify-content:space-between;gap:.8rem;border-bottom:1px dashed var(--line);padding:.32rem 0;font-size:.9rem}
+.aj-tl li:last-child{border-bottom:0}
+.aj-tl li.tot{font-weight:700;border-top:1px solid var(--line);margin-top:.2rem}
+.aj-tl b{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.aj-next p{margin:0;font-size:.93rem;line-height:1.8}
+.aj-next b{white-space:nowrap}
+.aj-up{color:var(--green-zel);font-weight:700;white-space:nowrap}
+.aj-warn{font-size:.8rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.aj-src{margin-top:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1.1rem}
+.aj-src summary{cursor:pointer;font-weight:700;color:var(--green)}
+.aj-src ul{margin:.6rem 0 0;padding-inline-start:1.1rem;display:grid;gap:.45rem;font-size:.86rem;line-height:1.7}
+@media (max-width:640px){.aj-f,.aj-cols{grid-template-columns:minmax(0,1fr)}}
 .f-end{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
 .f .ok.bad{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
 .g-intro{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
@@ -1904,6 +1935,7 @@ D.addEventListener('click',function(ev){
           <button type="button" role="tab" id="tabSch" aria-selected="false" aria-controls="pSch"><span class="ar">المؤسسات التعليمية</span><span class="fr">Établissements</span></button>
           <button type="button" role="tab" id="tabLeave" aria-selected="false" aria-controls="pLeave"><span class="ar">الرخص</span><span class="fr">Congés</span></button>
           <button type="button" role="tab" id="tabExam" aria-selected="false" aria-controls="pExam"><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></button>
+          <button type="button" role="tab" id="tabPay" aria-selected="false" aria-controls="pPay"><span class="ar">الأجرة الصافية</span><span class="fr">Salaire net</span></button>
           <button type="button" role="tab" id="tabLinks" aria-selected="false" aria-controls="pLinks"><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></button>
         </div>
       </div>
@@ -2061,6 +2093,46 @@ D.addEventListener('click',function(ev){
           
           <div class="ex-c"><h3><span class="ar">🎓 حصص تحضيرية</span><span class="fr">🎓 Séances de préparation</span></h3><p><span class="ar">حصص جماعية لفائدة المنخرطين قبل كل دورة. سجّل اسمك لتتوصل بالبرنامج.</span><span class="fr">Séances collectives pour les adhérents avant chaque session. Inscrivez-vous pour recevoir le programme.</span></p><a class="btn btn-ink btn-sm" id="examWa" href="https://wa.me/212657446478" target="_blank" rel="noopener"><span class="ar">التسجيل عبر واتساب</span><span class="fr">S'inscrire via WhatsApp</span></a></div>
         </div>
+      </div>
+      <div id="pPay" role="tabpanel" aria-labelledby="tabPay" hidden>
+        <p class="g-intro"><span class="ar">احسب أجرتك الشهرية الصافية ابتداء من يناير 2027، بندا بندا، من النصوص الرسمية وحدها: سلم الأرقام الاستدلالية، والتعويضات، واقتطاعات التقاعد والتأمين عن المرض، والضريبة على الدخل حسب قانون المالية لسنة 2027.</span><span class="fr">Calculez votre salaire mensuel net à partir de janvier 2027, ligne par ligne, d’après les seuls textes officiels : grille indiciaire, indemnités, retenues retraite et assurance maladie, et impôt sur le revenu selon la loi de finances 2027.</span></p>
+        <form class="f aj-f" id="ajForm" novalidate onsubmit="return false">
+          <div class="fld full"><span class="lbl-s"><span class="ar">الإطار</span><span class="fr">Cadre</span></span>
+            <div class="seg">
+              <input type="radio" name="ajc" id="ajc1" value="p" checked><label for="ajc1"><span class="ar">أستاذ الابتدائي أو الإعدادي</span><span class="fr">Enseignant du primaire ou du collège</span></label>
+              <input type="radio" name="ajc" id="ajc2" value="l"><label for="ajc2"><span class="ar">أستاذ الثانوي التأهيلي</span><span class="fr">Enseignant du secondaire qualifiant</span></label>
+            </div>
+          </div>
+          <div class="fld full" id="ajLyW" hidden><span class="lbl-s"><span class="ar">مقر العمل</span><span class="fr">Lieu de travail</span></span>
+            <div class="seg">
+              <input type="radio" name="ajw" id="ajw1" value="1" checked><label for="ajw1"><span class="ar">ثانوية تأهيلية</span><span class="fr">Lycée qualifiant</span></label>
+              <input type="radio" name="ajw" id="ajw2" value="0"><label for="ajw2"><span class="ar">ثانوية إعدادية</span><span class="fr">Collège</span></label>
+            </div>
+          </div>
+          <div class="fld"><label for="ajd"><span class="ar">الدرجة</span><span class="fr">Grade</span></label>
+            <select id="ajd"><option value="x">الدرجة الممتازة · Hors classe</option><option value="1">الدرجة الأولى · 1er grade</option><option value="2" selected>الدرجة الثانية · 2e grade</option></select></div>
+          <div class="fld"><label for="aje"><span class="ar">الرتبة</span><span class="fr">Échelon</span></label><select id="aje"></select></div>
+          <div class="fld"><label for="ajz"><span class="ar">منطقة التعويض عن الإقامة</span><span class="fr">Zone de l’indemnité de résidence</span></label>
+            <select id="ajz"><option value="B" selected>ب · إقليم تاونات · Zone B (Taounate)</option><option value="A">أ · Zone A</option><option value="C">ج · Zone C</option></select></div>
+          <div class="fld"><label for="ajk"><span class="ar">عدد الأطفال المستفيدين</span><span class="fr">Enfants à charge</span></label>
+            <select id="ajk"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+          <div class="fld full aj-chk">
+            <label><input type="checkbox" id="ajs"> <span class="ar">الزوج(ة) في كفالتي (بلا دخل)</span><span class="fr">Conjoint(e) à charge (sans revenu)</span></label>
+            <label><input type="checkbox" id="ajm" checked> <span class="ar">منخرط في التعاضدية العامة للتربية الوطنية (MGEN)</span><span class="fr">Adhérent à la MGEN</span></label>
+          </div>
+          <div class="full aj-out" id="ajOut" aria-live="polite"></div>
+        </form>
+        <details class="aj-src"><summary><span class="ar">المصادر الرسمية وطريقة الحساب</span><span class="fr">Sources officielles et mode de calcul</span></summary>
+          <ul>
+            <li><span class="ar"><b>الراتب الأساسي</b>: المرسوم 2.73.723 (الفصل 2): 98.85 درهما سنويا لكل نقطة من 1 إلى 100، و79.62 من 101 إلى 150، و50.92 لما زاد على 150. والأرقام الاستدلالية من المادة 66 من المرسوم 2.24.140.</span><span class="fr"><b>Traitement de base</b> : décret 2.73.723 (art. 2) : 98,85 DH par an et par point de 1 à 100, 79,62 de 101 à 150, 50,92 au-delà. Indices : article 66 du décret 2.24.140.</span></li>
+            <li><span class="ar"><b>التعويض عن الإقامة</b>: المرسوم 2.73.723 (الفصل 4 المكرر والمكرر مرتين): 15% في المنطقة «ب» التي يوجد فيها إقليم تاونات، و25% في «أ»، و10% في «ج».</span><span class="fr"><b>Indemnité de résidence</b> : décret 2.73.723 (art. 4 bis et ter) : 15 % en zone B, où se trouve la province de Taounate, 25 % en zone A, 10 % en zone C.</span></li>
+            <li><span class="ar"><b>التعويض عن التعليم والأعباء والتأطير</b>: المادة 59 من المرسوم 2.24.140 (مبالغ فاتح يناير 2025). <b>التعويض التكميلي عن التعليم</b> لأساتذة الثانوي التأهيلي العاملين بالثانويات التأهيلية: المرسوم 2.24.141.</span><span class="fr"><b>Indemnités d’enseignement, de charges et d’encadrement</b> : article 59 du décret 2.24.140 (montants au 1er janvier 2025). <b>Indemnité complémentaire d’enseignement</b> des enseignants du qualifiant en lycée : décret 2.24.141.</span></li>
+            <li><span class="ar"><b>التعويضات العائلية</b>: المرسوم 2.58.1381 (الفصل 8): 300 درهم عن كل طفل في حدود ثلاثة، و100 درهم عن كل طفل بعدهم، في حدود ستة أطفال. معفاة من الضريبة ومن اقتطاع التقاعد.</span><span class="fr"><b>Allocations familiales</b> : décret 2.58.1381 (art. 8) : 300 DH par enfant pour les trois premiers, 100 DH au-delà, dans la limite de six. Exonérées d’impôt et de retenue retraite.</span></li>
+            <li><span class="ar"><b>التقاعد (CMR)</b>: القانون 011.71 (الفصل 11): 14% من الراتب الأساسي، وتعويض الإقامة بنسبة المنطقة «ج» (10%)، والتعويضات القارة.</span><span class="fr"><b>Retraite (CMR)</b> : loi 011.71 (art. 11) : 14 % du traitement de base, de l’indemnité de résidence au taux de la zone C (10 %) et des indemnités permanentes.</span></li>
+            <li><span class="ar"><b>التأمين الإجباري عن المرض</b>: 2.5% من الأجرة، بين 70 و400 درهم في الشهر. <b>التعاضدية (MGEN)</b>: القطاع التكميلي 1.80% من الراتب الأساسي (بين 72 و600 درهم في السنة)، والصندوق المستقل عند التقاعد والوفاة 2% (بين 648 و1500 درهم في السنة)، حسب موقع mgen.ma.</span><span class="fr"><b>AMO</b> : 2,5 % du salaire, entre 70 et 400 DH par mois. <b>MGEN</b> : secteur complémentaire 1,80 % du traitement de base (72 à 600 DH par an) et caisse autonome retraite et décès 2 % (648 à 1500 DH par an), selon mgen.ma.</span></li>
+            <li><span class="ar"><b>الضريبة على الدخل</b>: قانون المالية رقم 60.26 لسنة 2027 (المذكرة التركيبية للمديرية العامة للضرائب): الشطر المعفى حتى 60 000 درهم سنويا، ثم 10% و20% و34% و37%؛ خصم المصاريف المهنية 45% في حدود 35 000 درهم سنويا؛ خصم 700 درهم سنويا عن كل شخص في الكفالة في حدود 4 200 درهم.</span><span class="fr"><b>Impôt sur le revenu</b> : loi de finances n° 60-26 pour 2027 (note synthétique de la DGI) : exonération jusqu’à 60 000 DH par an, puis 10 %, 20 %, 34 % et 37 % ; frais professionnels 45 % plafonnés à 35 000 DH par an ; réduction de 700 DH par an par personne à charge, plafonnée à 4 200 DH.</span></li>
+          </ul>
+        </details>
       </div>
       <div id="pLinks" role="tabpanel" aria-labelledby="tabLinks" hidden>
         <p class="g-intro"><span class="ar">روابط المواقع والمنصات الرسمية التي يحتاجها الأستاذ(ة): مسار، الحركة، الأجرة، التقاعد، التعاضدية، مؤسسة محمد السادس… تُفتح في نافذة جديدة.</span><span class="fr">Les sites et plateformes officiels utiles à l’enseignant : Massar, mouvement, paie, retraite, mutuelle, Fondation Mohammed VI… Ils s’ouvrent dans un nouvel onglet.</span></p>
@@ -2976,6 +3048,88 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
   /* direct link to this tab: #liens */
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
+  /* net salary calculator #ajr (tab «الأجرة الصافية»): official texts only, see the sources list under the form */
+  (function(){
+    var f=document.getElementById('ajForm');if(!f)return;
+    var $=function(id){return document.getElementById(id)};
+    /* decree 2.24.140 art. 66: indices by grade; 'e' = exceptional step (other cadres) */
+    var IDX={'2':[275,300,326,351,377,402,428,456,484,512],
+      '1':[336,369,403,436,472,509,542,574,606,639],'x':[704,746,779,812,840,870,900,930]};
+    var G13=[675,690,704],EXC={'2':564,'1':704};
+    function steps(c,g){var a=IDX[g].map(function(v,i){return{n:i+1,i:v}});
+      if(g==='1'&&c==='p')G13.forEach(function(v,i){a.push({n:11+i,i:v})});
+      else if(c==='l'&&EXC[g])a.push({n:'e',i:EXC[g]});
+      else if(c==='p'&&g==='2')a.push({n:'e',i:EXC[g]});
+      return a}
+    /* decree 2.73.723 art. 2: annual base pay by index brackets */
+    function base(i){var y=Math.min(i,100)*98.85+Math.max(0,Math.min(i,150)-100)*79.62+Math.max(0,i-150)*50.92;return y/12}
+    /* decree 2.24.140 art. 59 (from 1 Jan 2025): [teaching, charges, supervision] */
+    function allow(c,g,n){var hi=n==='e'||n>=6;
+      if(g==='2')return[hi?5928:5741,1000,hi?700:0];
+      if(g==='1'){if(!hi)return[7475,1000,950];if(c==='p'&&n>=11)return[9475,1000,3600];return[9060,1000,3600]}
+      return[n>=3?12677:10758,1000,5500]}
+    /* decree 2.24.141: complementary teaching allowance, qualifying teachers working in a lycée */
+    function compl(c,g){if(c!=='l'||!f.querySelector('[name=ajw]:checked')||f.querySelector('[name=ajw]:checked').value!=='1')return 0;return{'2':646,'1':758,'x':807}[g]||0}
+    var ZONE={A:.25,B:.15,C:.10};
+    /* finance law 60-26 (2027), DGI note: annual brackets [upper, rate, deduction] */
+    var IR27=[[60000,0,0],[80000,.10,6000],[100000,.20,14000],[180000,.34,28000],[Infinity,.37,33400]];
+    function ir(y){for(var k=0;k<IR27.length;k++)if(y<=IR27[k][0])return Math.max(0,y*IR27[k][1]-IR27[k][2]);return 0}
+    function clamp(v,a,b){return Math.min(b,Math.max(a,v))}
+    function calc(c,g,n,i,o){
+      var B=base(i),R=B*ZONE[o.z],A=allow(c,g,n),At=A[0]+A[1]+A[2],C=compl(c,g);
+      var kids=Math.min(o.k,6),F=Math.min(kids,3)*300+Math.max(0,kids-3)*100;
+      var S=B+R+At+C;                                   /* taxable gross (family allowances are exempt) */
+      var cmr=.14*(B+B*.10+At+C);                       /* law 011.71 art. 11: residence counted at zone C rate */
+      var amo=clamp(.025*S,70,400);
+      var mc=o.m?clamp(.018*B,6,50):0,ma=o.m?clamp(.02*S,54,125):0;
+      var fp=Math.min(.45*S*12,35000)/12;
+      var nt=(S-fp-cmr-amo-mc)*12;
+      var pers=Math.min(kids+(o.s?1:0),6),tax=Math.max(0,ir(Math.max(0,nt))-Math.min(pers*700,4200))/12;
+      var gross=S+F,net=gross-cmr-amo-mc-ma-tax;
+      return{B:B,R:R,A:A,C:C,F:F,gross:gross,cmr:cmr,amo:amo,mc:mc,ma:ma,tax:tax,net:net}}
+    var nf=function(v){return '<bdi dir="ltr">'+Math.round(v).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+'</bdi>'},pc=function(t){return '<bdi dir="ltr">'+t+'</bdi>'};
+    var B2=function(a,fr){return '<span class="ar">'+a+'</span><span class="fr">'+fr+'</span>'};
+    function stepName(n){return n==='e'?B2('الرتبة الاستثنائية','Échelon exceptionnel'):B2('الرتبة '+n,'Échelon '+n)}
+    var gSel=$('ajd'),eSel=$('aje');
+    function cadre(){return f.querySelector('[name=ajc]:checked').value}
+    function fillE(){var c=cadre(),g=gSel.value,v=eSel.value,st=steps(c,g);
+      eSel.innerHTML=st.map(function(s){return '<option value="'+s.n+'">'+(s.n==='e'?'الاستثنائية · Exceptionnel':'الرتبة '+s.n+' · Échelon '+s.n)+' ('+s.i+')</option>'}).join('');
+      if([].some.call(eSel.options,function(x){return x.value===v}))eSel.value=v}
+    function opts(){return{z:$('ajz').value,k:+$('ajk').value,s:$('ajs').checked,m:$('ajm').checked}}
+    function run(){
+      var c=cadre(),g=gSel.value;$('ajLyW').hidden=c!=='l';
+      var st=steps(c,g),cur=st.filter(function(s){return String(s.n)===eSel.value})[0]||st[0],n=cur.n==='e'?'e':+cur.n;
+      var o=opts(),r=calc(c,g,n,cur.i,o);
+      var li=function(a,fr,v,cls){return '<li'+(cls?' class="'+cls+'"':'')+'><span>'+B2(a,fr)+'</span><b>'+v+'</b></li>'};
+      var h='<div class="aj-net"><small>'+B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027')+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
+      h+='<div class="aj-cols"><div class="aj-card"><h4>'+B2('المستحقات الشهرية','Éléments bruts mensuels')+'</h4><ul class="aj-tl">'+
+        li('الراتب الأساسي','Traitement de base',nf(r.B))+
+        li('التعويض عن الإقامة '+pc(Math.round(ZONE[o.z]*100)+'%'),'Indemnité de résidence '+pc(Math.round(ZONE[o.z]*100)+' %'),nf(r.R))+
+        li('التعويض عن التعليم','Indemnité d’enseignement',nf(r.A[0]))+
+        li('التعويض عن الأعباء','Indemnité de charges',nf(r.A[1]))+
+        (r.A[2]?li('التعويض عن التأطير','Indemnité d’encadrement',nf(r.A[2])):'')+
+        (r.C?li('التعويض التكميلي عن التعليم','Indemnité complémentaire d’enseignement',nf(r.C)):'')+
+        (r.F?li('التعويضات العائلية','Allocations familiales',nf(r.F)):'')+
+        li('المجموع الخام','Total brut',nf(r.gross),'tot')+'</ul></div>';
+      h+='<div class="aj-card"><h4>'+B2('الاقتطاعات الشهرية','Retenues mensuelles')+'</h4><ul class="aj-tl">'+
+        li('التقاعد (CMR) '+pc('14%'),'Retraite (CMR) '+pc('14 %'),nf(r.cmr))+
+        li('التأمين الإجباري عن المرض '+pc('2.5%'),'Assurance maladie (AMO) '+pc('2,5 %'),nf(r.amo))+
+        (o.m?li('التعاضدية (MGEN)','Mutuelle (MGEN)',nf(r.mc+r.ma)):'')+
+        li('الضريبة على الدخل','Impôt sur le revenu',nf(r.tax))+
+        li('مجموع الاقتطاعات','Total des retenues',nf(r.cmr+r.amo+r.mc+r.ma+r.tax),'tot')+'</ul></div></div>';
+      /* next step, same grade */
+      var k=st.indexOf(cur),nx=st[k+1];
+      if(nx){var n2=nx.n==='e'?'e':+nx.n,r2=calc(c,g,n2,nx.i,o),d=r2.net-r.net;
+        h+='<div class="aj-card aj-next"><h4>'+B2('ماذا لو انتقلت إلى الرتبة الموالية؟','Et si vous passiez à l’échelon suivant ?')+'</h4><p>'+stepName(n2)+B2(' (الرقم الاستدلالي '+nx.i+'): ',' (indice '+nx.i+') : ')+'<b>'+nf(r2.net)+' '+B2('درهم','DH')+'</b> <span class="aj-up">'+pc((d>=0?'+':'−')+Math.round(Math.abs(d)).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '))+' '+B2('درهم شهريا','DH par mois')+'</span></p></div>'}
+      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
+      $('ajOut').innerHTML=h}
+    gSel.addEventListener('change',function(){fillE();run()});
+    f.querySelectorAll('[name=ajc]').forEach(function(x){x.addEventListener('change',function(){fillE();run()})});
+    f.addEventListener('change',run);
+    fillE();eSel.value=eSel.options[Math.min(4,eSel.options.length-1)].value;run();
+    function ajHash(){if(location.hash==='#ajr'){var b=$('tabPay');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+    setTimeout(ajHash,80);window.addEventListener('hashchange',ajHash);
+  })();
   /* direct link to the leave guide: #rukhas */
   function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
@@ -3750,7 +3904,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
     });
   })();
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabPay','pPay'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};
@@ -4450,6 +4604,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('svc','شكاية سرية','Réclamation confidentielle','لا يطّلع عليها إلا المكتب','Vue uniquement par le bureau','شكاية شكوى تظلم سرية plainte reclamation',function(){goTab('tabGriev',null,'form')});
     S('svc','استشارة قانونية','Consultation juridique','عرض ملفك الإداري على المكتب','Votre dossier administratif','استشارة قانون قانونية محامي ملف consultation juridique',function(){goTab('tabLegal',null,'form')});
     S('svc','تواصل مع المكتب','Contacter le bureau','واتساب، فيسبوك أو استمارة','WhatsApp, Facebook ou formulaire','تواصل اتصال واتساب فيسبوك بريد contact whatsapp facebook email',function(){goTab('tabContact',null,'form')});
+    S('pay','حساب الأجرة الصافية','Calcul du salaire net','الراتب الأساسي، التعويضات، الاقتطاعات، الضريبة 2027','Traitement, indemnités, retenues, impôt 2027','اجرة الاجرة الصافية راتب الراتب صافي اجر الضريبة على الدخل اقتطاعات تعويضات التقاعد salaire net traitement impot ir retenues indemnites',function(){goTab('tabPay')});
     S('leave','دليل الرخص','Guide des congés','السنوية، المرضية، الولادة، الأبوة، الحج…','Annuel, maladie, maternité, paternité, pèlerinage…','رخصة رخص الرخص عطلة اجازة مرض مرضية شهادة طبية ولادة امومة ابوة كفالة رضاعة حج استثنائية بدون اجر حادثة شغل conge conges maladie maternite paternite allaitement pelerinage',function(){goTab('tabLeave')});
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
@@ -4470,7 +4625,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
   /* split pages (tools/build-pages.py): a result that lives on another page opens that page (window.faePageOf from the page router) */
-  var TABHASH={tabLeave:'rukhas',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
+  var TABHASH={tabLeave:'rukhas',tabPay:'ajr',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
   function away(id){if(!id||document.getElementById(id)||!window.faePageOf)return false;var p=faePageOf(id);if(!p||p===document.body.dataset.page)return false;closeS();location.href=faePageUrl(p,id);return true}
   function jump(el,id){if(!el&&away(id))return;closeS();if(!el)return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:el.offsetHeight>innerHeight*.7?'start':'center'});flash(el)},60)}
   function goTab(id,after,focus){if(!document.getElementById(id)&&away(TABHASH[id]||id))return;closeS();var b=document.getElementById(id);if(!b)return;b.click();if(after)after();

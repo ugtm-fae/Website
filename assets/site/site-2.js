@@ -426,6 +426,88 @@
   /* direct link to this tab: #liens */
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
+  /* net salary calculator #ajr (tab «الأجرة الصافية»): official texts only, see the sources list under the form */
+  (function(){
+    var f=document.getElementById('ajForm');if(!f)return;
+    var $=function(id){return document.getElementById(id)};
+    /* decree 2.24.140 art. 66: indices by grade; 'e' = exceptional step (other cadres) */
+    var IDX={'2':[275,300,326,351,377,402,428,456,484,512],
+      '1':[336,369,403,436,472,509,542,574,606,639],'x':[704,746,779,812,840,870,900,930]};
+    var G13=[675,690,704],EXC={'2':564,'1':704};
+    function steps(c,g){var a=IDX[g].map(function(v,i){return{n:i+1,i:v}});
+      if(g==='1'&&c==='p')G13.forEach(function(v,i){a.push({n:11+i,i:v})});
+      else if(c==='l'&&EXC[g])a.push({n:'e',i:EXC[g]});
+      else if(c==='p'&&g==='2')a.push({n:'e',i:EXC[g]});
+      return a}
+    /* decree 2.73.723 art. 2: annual base pay by index brackets */
+    function base(i){var y=Math.min(i,100)*98.85+Math.max(0,Math.min(i,150)-100)*79.62+Math.max(0,i-150)*50.92;return y/12}
+    /* decree 2.24.140 art. 59 (from 1 Jan 2025): [teaching, charges, supervision] */
+    function allow(c,g,n){var hi=n==='e'||n>=6;
+      if(g==='2')return[hi?5928:5741,1000,hi?700:0];
+      if(g==='1'){if(!hi)return[7475,1000,950];if(c==='p'&&n>=11)return[9475,1000,3600];return[9060,1000,3600]}
+      return[n>=3?12677:10758,1000,5500]}
+    /* decree 2.24.141: complementary teaching allowance, qualifying teachers working in a lycée */
+    function compl(c,g){if(c!=='l'||!f.querySelector('[name=ajw]:checked')||f.querySelector('[name=ajw]:checked').value!=='1')return 0;return{'2':646,'1':758,'x':807}[g]||0}
+    var ZONE={A:.25,B:.15,C:.10};
+    /* finance law 60-26 (2027), DGI note: annual brackets [upper, rate, deduction] */
+    var IR27=[[60000,0,0],[80000,.10,6000],[100000,.20,14000],[180000,.34,28000],[Infinity,.37,33400]];
+    function ir(y){for(var k=0;k<IR27.length;k++)if(y<=IR27[k][0])return Math.max(0,y*IR27[k][1]-IR27[k][2]);return 0}
+    function clamp(v,a,b){return Math.min(b,Math.max(a,v))}
+    function calc(c,g,n,i,o){
+      var B=base(i),R=B*ZONE[o.z],A=allow(c,g,n),At=A[0]+A[1]+A[2],C=compl(c,g);
+      var kids=Math.min(o.k,6),F=Math.min(kids,3)*300+Math.max(0,kids-3)*100;
+      var S=B+R+At+C;                                   /* taxable gross (family allowances are exempt) */
+      var cmr=.14*(B+B*.10+At+C);                       /* law 011.71 art. 11: residence counted at zone C rate */
+      var amo=clamp(.025*S,70,400);
+      var mc=o.m?clamp(.018*B,6,50):0,ma=o.m?clamp(.02*S,54,125):0;
+      var fp=Math.min(.45*S*12,35000)/12;
+      var nt=(S-fp-cmr-amo-mc)*12;
+      var pers=Math.min(kids+(o.s?1:0),6),tax=Math.max(0,ir(Math.max(0,nt))-Math.min(pers*700,4200))/12;
+      var gross=S+F,net=gross-cmr-amo-mc-ma-tax;
+      return{B:B,R:R,A:A,C:C,F:F,gross:gross,cmr:cmr,amo:amo,mc:mc,ma:ma,tax:tax,net:net}}
+    var nf=function(v){return '<bdi dir="ltr">'+Math.round(v).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+'</bdi>'},pc=function(t){return '<bdi dir="ltr">'+t+'</bdi>'};
+    var B2=function(a,fr){return '<span class="ar">'+a+'</span><span class="fr">'+fr+'</span>'};
+    function stepName(n){return n==='e'?B2('الرتبة الاستثنائية','Échelon exceptionnel'):B2('الرتبة '+n,'Échelon '+n)}
+    var gSel=$('ajd'),eSel=$('aje');
+    function cadre(){return f.querySelector('[name=ajc]:checked').value}
+    function fillE(){var c=cadre(),g=gSel.value,v=eSel.value,st=steps(c,g);
+      eSel.innerHTML=st.map(function(s){return '<option value="'+s.n+'">'+(s.n==='e'?'الاستثنائية · Exceptionnel':'الرتبة '+s.n+' · Échelon '+s.n)+' ('+s.i+')</option>'}).join('');
+      if([].some.call(eSel.options,function(x){return x.value===v}))eSel.value=v}
+    function opts(){return{z:$('ajz').value,k:+$('ajk').value,s:$('ajs').checked,m:$('ajm').checked}}
+    function run(){
+      var c=cadre(),g=gSel.value;$('ajLyW').hidden=c!=='l';
+      var st=steps(c,g),cur=st.filter(function(s){return String(s.n)===eSel.value})[0]||st[0],n=cur.n==='e'?'e':+cur.n;
+      var o=opts(),r=calc(c,g,n,cur.i,o);
+      var li=function(a,fr,v,cls){return '<li'+(cls?' class="'+cls+'"':'')+'><span>'+B2(a,fr)+'</span><b>'+v+'</b></li>'};
+      var h='<div class="aj-net"><small>'+B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027')+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
+      h+='<div class="aj-cols"><div class="aj-card"><h4>'+B2('المستحقات الشهرية','Éléments bruts mensuels')+'</h4><ul class="aj-tl">'+
+        li('الراتب الأساسي','Traitement de base',nf(r.B))+
+        li('التعويض عن الإقامة '+pc(Math.round(ZONE[o.z]*100)+'%'),'Indemnité de résidence '+pc(Math.round(ZONE[o.z]*100)+' %'),nf(r.R))+
+        li('التعويض عن التعليم','Indemnité d’enseignement',nf(r.A[0]))+
+        li('التعويض عن الأعباء','Indemnité de charges',nf(r.A[1]))+
+        (r.A[2]?li('التعويض عن التأطير','Indemnité d’encadrement',nf(r.A[2])):'')+
+        (r.C?li('التعويض التكميلي عن التعليم','Indemnité complémentaire d’enseignement',nf(r.C)):'')+
+        (r.F?li('التعويضات العائلية','Allocations familiales',nf(r.F)):'')+
+        li('المجموع الخام','Total brut',nf(r.gross),'tot')+'</ul></div>';
+      h+='<div class="aj-card"><h4>'+B2('الاقتطاعات الشهرية','Retenues mensuelles')+'</h4><ul class="aj-tl">'+
+        li('التقاعد (CMR) '+pc('14%'),'Retraite (CMR) '+pc('14 %'),nf(r.cmr))+
+        li('التأمين الإجباري عن المرض '+pc('2.5%'),'Assurance maladie (AMO) '+pc('2,5 %'),nf(r.amo))+
+        (o.m?li('التعاضدية (MGEN)','Mutuelle (MGEN)',nf(r.mc+r.ma)):'')+
+        li('الضريبة على الدخل','Impôt sur le revenu',nf(r.tax))+
+        li('مجموع الاقتطاعات','Total des retenues',nf(r.cmr+r.amo+r.mc+r.ma+r.tax),'tot')+'</ul></div></div>';
+      /* next step, same grade */
+      var k=st.indexOf(cur),nx=st[k+1];
+      if(nx){var n2=nx.n==='e'?'e':+nx.n,r2=calc(c,g,n2,nx.i,o),d=r2.net-r.net;
+        h+='<div class="aj-card aj-next"><h4>'+B2('ماذا لو انتقلت إلى الرتبة الموالية؟','Et si vous passiez à l’échelon suivant ?')+'</h4><p>'+stepName(n2)+B2(' (الرقم الاستدلالي '+nx.i+'): ',' (indice '+nx.i+') : ')+'<b>'+nf(r2.net)+' '+B2('درهم','DH')+'</b> <span class="aj-up">'+pc((d>=0?'+':'−')+Math.round(Math.abs(d)).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '))+' '+B2('درهم شهريا','DH par mois')+'</span></p></div>'}
+      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
+      $('ajOut').innerHTML=h}
+    gSel.addEventListener('change',function(){fillE();run()});
+    f.querySelectorAll('[name=ajc]').forEach(function(x){x.addEventListener('change',function(){fillE();run()})});
+    f.addEventListener('change',run);
+    fillE();eSel.value=eSel.options[Math.min(4,eSel.options.length-1)].value;run();
+    function ajHash(){if(location.hash==='#ajr'){var b=$('tabPay');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+    setTimeout(ajHash,80);window.addEventListener('hashchange',ajHash);
+  })();
   /* direct link to the leave guide: #rukhas */
   function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
@@ -1200,7 +1282,7 @@
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
     });
   })();
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabPay','pPay'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};
