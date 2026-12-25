@@ -427,7 +427,7 @@
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
   /* direct link to the leave guide: #rukhas */
-  function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+  function lvHash(){var b=document.getElementById({'#rukhas':'tabLeave','#cnss':'tabHealth'}[location.hash]);if(b){if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
 
   /* ===== Teacher guide: schools (real data; source: etenma.com directory of MEN codes, Facebook pages found online) ===== */
@@ -1186,7 +1186,7 @@
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
   /* leave guide tiles: an opening tile grows to full width, the others step aside (FLIP) */
-  (function(){var P=document.getElementById('pLeave');if(!P||!P.animate)return;
+  ['pLeave','pHealth'].forEach(function(id){var P=document.getElementById(id);if(!P||!P.animate)return;
     P.addEventListener('click',function(e){var sm=e.target.closest('.lv-grp details.lv>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll('details.lv'));
       var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
@@ -1201,8 +1201,8 @@
       });
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
     });
-  })();
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  });
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabHealth','pHealth'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};

@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html ea51ba93ab3b: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html c26bf62cfd6a: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -14,7 +14,7 @@
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil'}[h];if(s)return s;
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',cnss:'dalil'}[h];if(s)return s;
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=fefd870d1d">
+<link rel="stylesheet" href="assets/site/site.css?v=70ff90678b">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -236,6 +236,7 @@ D.addEventListener('click',function(ev){
           <button type="button" role="tab" id="tabCur" aria-selected="false" aria-controls="pCur"><span class="ar">المقررات الدراسية</span><span class="fr">Programmes scolaires</span></button>
           <button type="button" role="tab" id="tabSch" aria-selected="false" aria-controls="pSch"><span class="ar">المؤسسات التعليمية</span><span class="fr">Établissements</span></button>
           <button type="button" role="tab" id="tabLeave" aria-selected="false" aria-controls="pLeave"><span class="ar">الرخص</span><span class="fr">Congés</span></button>
+          <button type="button" role="tab" id="tabHealth" aria-selected="false" aria-controls="pHealth"><span class="ar">التأمين الصحي</span><span class="fr">Assurance maladie</span></button>
           <button type="button" role="tab" id="tabExam" aria-selected="false" aria-controls="pExam"><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></button>
           <button type="button" role="tab" id="tabLinks" aria-selected="false" aria-controls="pLinks"><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></button>
         </div>
@@ -385,6 +386,88 @@ D.addEventListener('click',function(ev){
         </details>
         <p class="g-note"><span class="ar">هذا الدليل تبسيط للنصوص الرسمية المذكورة ولا يعوّضها. لاحظت خطأ أو تغييرا في النصوص؟ راسلنا.</span><span class="fr">Ce guide simplifie les textes officiels cités et ne les remplace pas. Une erreur ou un texte modifié ? Écrivez-nous.</span></p>
       </div>
+      <div id="pHealth" role="tabpanel" aria-labelledby="tabHealth" hidden>
+        <p class="g-intro"><span class="ar">ابتداء من 1 فبراير 2027 يتولى الصندوق الوطني للضمان الاجتماعي (CNSS) تدبير التأمين الإجباري الأساسي عن المرض للموظفين والمتقاعدين بالقطاع العام بدل الصندوق الوطني لمنظمات الاحتياط الاجتماعي (CNOPS). هنا ما ينص عليه القانون 54.23 فعلا، وما زال ينتظر الإعلان الرسمي. محيَّن في 25 دجنبر 2026.</span><span class="fr">À partir du 1er février 2027, la Caisse nationale de sécurité sociale (CNSS) gère l’assurance maladie obligatoire de base des fonctionnaires et retraités du secteur public, à la place de la CNOPS. Voici ce que prévoit réellement la loi 54.23, et ce qui attend encore une annonce officielle. Mis à jour le 25 décembre 2026.</span></p>
+
+        <div class="lv-key">
+          <h3><span class="ar">3 أمور يجب أن يعرفها كل أستاذ(ة)</span><span class="fr">3 choses que chaque enseignant(e) doit savoir</span></h3>
+          <ol>
+            <li><span class="ar"><b>التاريخ 1 فبراير 2027:</b> نُشر القانون 54.23 بالجريدة الرسمية في 29 يناير 2026، ويدخل حيز التنفيذ بعد 12 شهرا تُحتسب من فاتح الشهر الموالي للنشر، أي من 1 فبراير 2026.</span><span class="fr"><b>Date : 1er février 2027.</b> La loi 54.23 a été publiée au Bulletin officiel le 29 janvier 2026 ; elle entre en vigueur 12 mois après le premier jour du mois suivant, soit à partir du 1er février 2026.</span><small><span class="ar">القانون 54.23، المادة 19</span><span class="fr">Loi 54.23, art. 19</span></small></li>
+            <li><span class="ar"><b>التسجيل والاشتراك عبر المشغّل:</b> المشغّل هو الملزم بتسجيل الموظفين لدى CNSS، وهو الذي يقتطع الاشتراك من الأجرة من المنبع ويدفعه إلى الصندوق.</span><span class="fr"><b>Immatriculation et cotisation par l’employeur :</b> c’est l’employeur qui doit immatriculer ses agents à la CNSS ; il prélève la cotisation à la source et la verse à la Caisse.</span><small><span class="ar">القانون 65.00 كما غُيِّر، المادتان 94 و109</span><span class="fr">Loi 65.00 modifiée, art. 94 et 109</span></small></li>
+            <li><span class="ar"><b>الأبناء الطلبة حتى 30 سنة:</b> يمتد سن التغطية إلى 30 سنة للأبناء غير المتزوجين الذين يتابعون دراسة عليا أو تكوينا مهنيا في مؤسسة مرخص لها.</span><span class="fr"><b>Enfants étudiants jusqu’à 30 ans :</b> la couverture s’étend jusqu’à 30 ans pour les enfants non mariés en études supérieures ou en formation professionnelle dans un établissement autorisé.</span><small><span class="ar">القانون 65.00 كما غُيِّر، المادة 5</span><span class="fr">Loi 65.00 modifiée, art. 5</span></small></li>
+          </ol>
+        </div>
+
+        <div class="lv-grp">
+        <h3 class="lv-g"><span class="ar">ما ينص عليه القانون</span><span class="fr">Ce que prévoit la loi</span></h3>
+        <details class="lv"><summary><b><span class="ar">من يدبّر تأمينك الصحي؟</span><span class="fr">Qui gère votre assurance maladie ?</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">CNSS من 1 فبراير 2027</span><span class="fr">CNSS dès le 1er février 2027</span></i></span></summary>
+          <ul><li><span class="ar">يتولى CNSS معالجة الانخراط والتسجيل، وتحصيل الاشتراكات، وإرجاع مصاريف العلاج أو تحملها مباشرة، وإبرام الاتفاقيات مع مقدمي العلاج، والمراقبة الطبية.</span><span class="fr">La CNSS traite les affiliations et immatriculations, recouvre les cotisations, rembourse les soins ou les prend en charge directement, conclut les conventions avec les prestataires de soins et assure le contrôle médical.</span></li>
+          <li><span class="ar">يشمل ذلك الموظفين العاملين والمتقاعدين بالقطاع العام وذوي حقوقهم.</span><span class="fr">Cela concerne les agents en activité et les retraités du secteur public, ainsi que leurs ayants droit.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادتان 82 و84 من القانون 65.00 كما غيّرهما القانون 54.23</span><span class="fr">Texte : art. 82 et 84 de la loi 65.00 modifiés par la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">الاشتراك</span><span class="fr">La cotisation</span></b><span class="lv-chips"><i><span class="ar">يُقتطع من المنبع</span><span class="fr">prélevée à la source</span></i></span></summary>
+          <ul><li><span class="ar">يقتطع المشغّل الاشتراك من المنبع ويدفعه إلى CNSS بدل CNOPS.</span><span class="fr">L’employeur prélève la cotisation à la source et la verse à la CNSS au lieu de la CNOPS.</span></li>
+          <li><span class="ar">أساس الحساب لم يتغير: الراتب الأساسي بالنسبة للمنخرطين في نظام المعاشات المدنية (الصندوق المغربي للتقاعد).</span><span class="fr">L’assiette ne change pas : le traitement de base pour les affiliés au régime des pensions civiles (Caisse marocaine des retraites).</span></li>
+          <li><span class="ar">نسبة الاشتراك تُحدَّد بمرسوم بعد استشارة الفرقاء الاجتماعيين، والقانون 54.23 لم يحدد نسبة جديدة.</span><span class="fr">Le taux est fixé par décret après consultation des partenaires sociaux ; la loi 54.23 ne fixe pas de nouveau taux.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المواد 106 و107 و109 من القانون 65.00 كما غُيِّر</span><span class="fr">Texte : art. 106, 107 et 109 de la loi 65.00 modifiée</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">نسب التعويض وسلة العلاجات</span><span class="fr">Taux de remboursement et panier de soins</span></b><span class="lv-chips"><i><span class="ar">لم يغيّرها القانون</span><span class="fr">non modifiés par la loi</span></i></span></summary>
+          <ul><li><span class="ar">نسب التغطية وشروط إرجاع المصاريف تُحدَّد بنص تنظيمي، والقانون 54.23 لم يغيّر هذه المادة.</span><span class="fr">Les taux de couverture et les conditions de remboursement sont fixés par voie réglementaire ; la loi 54.23 n’a pas modifié cet article.</span></li>
+          <li><span class="ar">حسب ما نقلته SNRT News يوم 17 دجنبر 2025، صرّح وزير الصحة والحماية الاجتماعية أمام لجنة القطاعات الاجتماعية بمجلس النواب بأن المشروع لا يتناول سلة العلاجات ولا الخدمات ولا الاشتراكات.</span><span class="fr">Selon SNRT News (17 décembre 2025), le ministre de la Santé et de la Protection sociale a déclaré devant la commission des secteurs sociaux de la Chambre des représentants que le projet ne touche ni au panier de soins, ni aux prestations, ni aux cotisations.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 10 من القانون 65.00؛ تصريح الوزير كما نقلته SNRT News</span><span class="fr">Texte : art. 10 de la loi 65.00 ; déclaration du ministre rapportée par SNRT News</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">التعاضدية العامة للتربية الوطنية (MGEN)</span><span class="fr">La mutuelle (MGEN)</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">خدماتها مستمرة</span><span class="fr">ses services continuent</span></i></span></summary>
+          <ul><li><span class="ar">يحل CNSS محل CNOPS في الاتفاقيات المبرمة مع الجمعيات التعاضدية، ويستمر العمل بهذه الاتفاقيات لمدة تحدد بمرسوم.</span><span class="fr">La CNSS remplace la CNOPS dans les conventions conclues avec les mutuelles ; ces conventions restent en vigueur pendant une durée fixée par décret.</span></li>
+          <li><span class="ar">يستمر المؤمَّنون وذوو حقوقهم في الاستفادة من الخدمات التي تقدمها التعاضديات في تاريخ دخول القانون حيز التنفيذ، في إطار «الثالث المؤدي»، وفق اتفاقيات تبرم بين CNSS والتعاضديات.</span><span class="fr">Les assurés et leurs ayants droit continuent de bénéficier des services que les mutuelles assurent à la date d’entrée en vigueur, en tiers payant, selon des conventions conclues entre la CNSS et les mutuelles.</span></li>
+          <li><span class="ar">يتم التنسيق بين CNSS والتعاضديات حول مساطر الانخراط والتسجيل.</span><span class="fr">La CNSS et les mutuelles se coordonnent sur les procédures d’adhésion et d’immatriculation.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 12 من القانون 54.23</span><span class="fr">Texte : art. 12 de la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">الأبناء</span><span class="fr">Les enfants</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">حتى 30 سنة للطلبة</span><span class="fr">jusqu’à 30 ans pour les étudiants</span></i></span></summary>
+          <ul><li><span class="ar">يُغطّى الأبناء المتكفل بهم حتى 21 سنة.</span><span class="fr">Les enfants à charge sont couverts jusqu’à 21 ans.</span></li>
+          <li><span class="ar">يمتد السن إلى 30 سنة للأبناء غير المتزوجين الذين يتابعون دراسة عليا أو تكوينا مهنيا في مؤسسة عمومية أو خاصة مرخص لها، ما عدا طلبة طور التعليم النهائي بالتعليم العتيق والمعاهد والمؤسسات التابعة لجامعة القرويين.</span><span class="fr">L’âge passe à 30 ans pour les enfants non mariés en études supérieures ou en formation professionnelle dans un établissement public ou privé autorisé, sauf le cycle terminal de l’enseignement traditionnel et les instituts et établissements de l’Université Al Quaraouiyine.</span></li>
+          <li><span class="ar">الأبناء في وضعية إعاقة تامة ودائمة تمنعهم من أي عمل مأجور يُغطَّون دون تحديد للسن.</span><span class="fr">Les enfants en situation de handicap total et définitif qui les empêche de toute activité rémunérée sont couverts sans limite d’âge.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 5 من القانون 65.00 كما غيّرها القانون 54.23</span><span class="fr">Texte : art. 5 de la loi 65.00 modifié par la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">ملفاتك وأرشيفك</span><span class="fr">Vos dossiers et archives</span></b><span class="lv-chips"><i><span class="ar">تنتقل إلى CNSS</span><span class="fr">transférés à la CNSS</span></i></span></summary>
+          <ul><li><span class="ar">في 1 فبراير 2027 ينتقل إلى CNSS الأرشيف وجميع الوثائق الإدارية والمالية المتعلقة بالتأمين الإجباري عن المرض في القطاع العام التي توجد لدى CNOPS.</span><span class="fr">Le 1er février 2027, les archives et tous les documents administratifs et financiers de l’assurance maladie du secteur public détenus par la CNOPS sont transférés à la CNSS.</span></li>
+          <li><span class="ar">يحل CNSS محل CNOPS في جميع حقوقه والتزاماته، ومنها العقود والاتفاقيات التي لم تُسوَّ نهائيا في ذلك التاريخ.</span><span class="fr">La CNSS succède à la CNOPS dans tous ses droits et obligations, y compris les contrats et conventions non encore réglés à cette date.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادتان 9 و10 من القانون 54.23</span><span class="fr">Texte : art. 9 et 10 de la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">التصريح بتغيّر وضعيتك</span><span class="fr">Déclarer un changement</span></b><span class="lv-chips"><i><span class="ar">داخل 30 يوما</span><span class="fr">sous 30 jours</span></i></span></summary>
+          <ul><li><span class="ar">كل تغيير في محل الإقامة أو المشغّل، وكل تعديل في وضعية المؤمَّن أو أفراد أسرته، يُصرَّح به لدى الهيئة المكلفة بالتدبير داخل 30 يوما، بالوسائل المتاحة ولا سيما إلكترونيا.</span><span class="fr">Tout changement de résidence ou d’employeur, et toute modification de la situation de l’assuré ou de sa famille, doit être déclaré à l’organisme gestionnaire dans les 30 jours, par les moyens disponibles, notamment en ligne.</span></li>
+          <li><span class="ar">الهيئة المكلفة بالتدبير هي CNOPS إلى 31 يناير 2027، ثم CNSS.</span><span class="fr">L’organisme gestionnaire est la CNOPS jusqu’au 31 janvier 2027, puis la CNSS.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 105 من القانون 65.00 كما غُيِّر</span><span class="fr">Texte : art. 105 de la loi 65.00 modifiée</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">احذر رسائل الاحتيال</span><span class="fr">Attention aux arnaques</span></b><span class="lv-chips"><i class="lv-nopay"><span class="ar">بلاغ CNOPS 25 دجنبر 2026</span><span class="fr">CNOPS, 25 déc. 2026</span></i></span></summary>
+          <ul><li><span class="ar">نبّه CNOPS إلى رسائل إلكترونية تنتحل صفته وتطلب تحيين المعطيات عبر روابط مشبوهة، وأكد أنه لم يرسل أي رسالة من هذا النوع وأن تواصله يتم عبر قنواته المعتمدة فقط.</span><span class="fr">La CNOPS signale des courriels frauduleux usurpant son nom et demandant de mettre à jour ses données via des liens suspects ; elle précise n’avoir envoyé aucun message de ce type et ne communiquer que par ses canaux officiels.</span></li>
+          <li><span class="ar">يدعو الصندوق إلى عدم الضغط على هذه الروابط، وعدم الإدلاء بأي معطيات شخصية أو بنكية أو كلمات مرور.</span><span class="fr">Elle invite à ne pas cliquer sur ces liens et à ne communiquer aucune donnée personnelle, bancaire ni mot de passe.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: بلاغ CNOPS، 25 دجنبر 2026</span><span class="fr">Source : communiqué de la CNOPS, 25 décembre 2026</span></p>
+        </details>
+        </div>
+
+        <div class="lv-key cn-wait">
+          <h3><span class="ar">ما زال ينتظر الإعلان الرسمي</span><span class="fr">En attente d’une annonce officielle</span></h3>
+          <ul>
+            <li><span class="ar">أين وكيف تُودَع ملفات المرض وطلبات الموافقة المسبقة ابتداء من 1 فبراير 2027.</span><span class="fr">Où et comment déposer les dossiers maladie et les demandes d’accord préalable à partir du 1er février 2027.</span></li>
+            <li><span class="ar">مآل الملفات المودعة لدى CNOPS قبل هذا التاريخ ولم تُعوَّض بعد: القانون ينقل الأرشيف إلى CNSS، لكن المسطرة لم تُعلَن.</span><span class="fr">Le sort des dossiers déposés à la CNOPS avant cette date et non encore remboursés : la loi transfère les archives à la CNSS, mais la procédure n’est pas annoncée.</span></li>
+            <li><span class="ar">رقم التسجيل والبطاقة لدى CNSS.</span><span class="fr">Le numéro d’immatriculation et la carte CNSS.</span></li>
+            <li><span class="ar">المرسوم الذي يحدد مدة استمرار الاتفاقيات مع التعاضديات.</span><span class="fr">Le décret fixant la durée des conventions avec les mutuelles.</span></li>
+          </ul>
+          <small><span class="ar">سنحيّن هذا الدليل حين تُنشر هذه المعطيات رسميا.</span><span class="fr">Nous mettrons ce guide à jour dès la publication officielle de ces éléments.</span></small>
+        </div>
+
+        <div class="lv-help"><p><span class="ar">لك سؤال عن وضعيتك الخاصة في موضوع التأمين الصحي؟ يمكنك عرضه على المكتب الإقليمي.</span><span class="fr">Une question sur votre situation en matière d’assurance maladie ? Vous pouvez la soumettre au bureau provincial.</span></p><a class="btn btn-gold btn-sm" href="khadamat.html" data-tab="tabLegal" data-slug="istichara"><span class="ar">اطلب استشارة قانونية</span><span class="fr">Demander un conseil juridique</span></a></div>
+
+        <details class="lv lv-src"><summary><b><span class="ar">المصادر الرسمية</span><span class="fr">Sources officielles</span></b></summary>
+          <ul>
+            <li><a href="https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7478_Ar.pdf" target="_blank" rel="noopener">الجريدة الرسمية عدد 7478 (29 يناير 2026): الظهير 1.26.01 بتنفيذ القانون 54.23</a></li>
+            <li><a href="https://adala.justice.gov.ma/api/uploads/2026/03/06/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.02.296%20%D8%B5%D8%A7%D8%AF%D8%B1%20%D9%81%D9%8A%20(2)-1772789292321.pdf" target="_blank" rel="noopener">القانون 65.00 بمثابة مدونة التغطية الصحية الأساسية، النص المحيَّن إلى 29 يناير 2026 (وزارة العدل)</a></li>
+            <li><a href="https://www.cnops.org.ma/ar/node/13121" target="_blank" rel="noopener">بلاغ CNOPS: تحذير من محاولات احتيال عبر البريد الإلكتروني (25 دجنبر 2026)</a></li>
+            <li><a href="https://snrtnews.com/article/143123" target="_blank" rel="noopener">SNRT News: تقديم وزير الصحة والحماية الاجتماعية لمشروع القانون 54.23 بمجلس النواب</a></li>
+          </ul>
+        </details>
+        <p class="g-note"><span class="ar">هذا الدليل تبسيط للنصوص الرسمية المذكورة ولا يعوّضها. لاحظت خطأ أو تغييرا في النصوص؟ راسلنا.</span><span class="fr">Ce guide simplifie les textes officiels cités et ne les remplace pas. Une erreur ou un texte modifié ? Écrivez-nous.</span></p>
+      </div>
       <div id="pExam" role="tabpanel" aria-labelledby="tabExam" hidden>
         <p class="g-intro"><span class="ar">فضاء للتحضير لامتحانات الكفاءة المهنية والترقية، بتأطير من الكاتب الإقليمي د. محمد كنوني، وبمساعدة زملاء أساتذة عند الحاجة.</span><span class="fr">Un espace pour préparer les examens d'aptitude professionnelle et de promotion, encadré par le secrétaire provincial, le Dr Mohamed Guennouni, avec l'appui de collègues professeurs si besoin.</span></p>
         <div class="ex-key"><h3><span class="ar">باختصار: من يجتاز الامتحان؟</span><span class="fr">En bref : qui passe l’examen ?</span></h3><ul><li><span class="ar">الترقي من الدرجة الثانية إلى الدرجة الأولى يتم إما بعد النجاح في امتحان الكفاءة المهنية، في حدود 14% سنويا من المترشحين الذين قضوا 6 سنوات على الأقل في الدرجة، أو بالاختيار في حدود 22% لمن قضى 10 سنوات على الأقل (المادة 50 من النظام الأساسي).</span><span class="fr">La promotion du 2e au 1er grade se fait soit après réussite à l’examen d’aptitude professionnelle, dans la limite de 14 % par an des candidats ayant au moins 6 ans dans le grade, soit au choix dans la limite de 22 % pour ceux qui ont au moins 10 ans (article 50 du statut).</span></li><li><span class="ar">الأقدمية (6 سنوات) تُحسب إلى غاية 31 دجنبر من سنة الامتحان، ومن نجح قبل استكمالها لا يُعيَّن إلا بعد استيفائها (المادة 51).</span><span class="fr">L’ancienneté (6 ans) est comptée jusqu’au 31 décembre de l’année de l’examen ; un lauréat qui ne l’a pas encore n’est nommé qu’une fois qu’il l’atteint (article 51).</span></li><li><span class="ar">دورة 2026: أُجريت الاختبارات الكتابية يوم السبت 19 دجنبر 2026، بعد إرجائها من 5 دجنبر. لأطر التدريس اختباران، مدة كل منهما 3 ساعات بمعامل 1: دراسة وضعية أو وضعيات مهنية، ثم علوم التربية وديداكتيك مادة التخصص (المذكرة 115X26). وتحدد بطاقات التوصيف أسئلة من نوع الاختيار من متعدد (QCM).</span><span class="fr">Session 2026 : les épreuves écrites ont eu lieu le samedi 19 décembre 2026, après report du 5 décembre. Le personnel enseignant passe deux épreuves de 3 heures chacune, coefficient 1 : étude de situation(s) professionnelle(s), puis sciences de l’éducation et didactique de la discipline (note 115X26). Les fiches descriptives prévoient des questions à choix multiples (QCM).</span></li><li><span class="ar">كل اختبار يُنقط من 0 إلى 20، وكل نقطة تقل عن 5 من 20 إقصائية. وتضاف نقطة مهنية من 0 إلى 20 بمعامل يعادل 30% من مجموع نقط الامتحان (المذكرة 115X26، تطبيقا للمادة 3 من المرسوم 2.04.403).</span><span class="fr">Chaque épreuve est notée de 0 à 20, et toute note inférieure à 5/20 est éliminatoire. S’y ajoute une note professionnelle de 0 à 20, affectée d’un coefficient égal à 30 % du total des notes de l’examen (note 115X26, en application de l’article 3 du décret 2.04.403).</span></li><li><span class="ar">النقطة المهنية تقيّم خمسة عناصر: إنجاز الأعمال المرتبطة بالوظيفة، والمردودية، والسلوك المهني، والقدرة على التنظيم، والبحث والابتكار. ويُنجز تقييم الأداء المهني للمترشحين، من طرف المديريات الإقليمية والرؤساء المباشرين والمفتشين، في أجل أقصاه 15 يناير 2027.</span><span class="fr">La note professionnelle évalue cinq éléments : l’exécution des tâches liées à la fonction, le rendement, le comportement professionnel, la capacité d’organisation, et la recherche et l’innovation. L’évaluation est faite par les directions provinciales, les supérieurs hiérarchiques directs et les inspecteurs, au plus tard le 15 janvier 2027.</span></li></ul></div>
@@ -487,7 +570,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=d2f8c8c115"></script>
+<script src="assets/site/site-2.js?v=7e7cc1fa8c"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
@@ -497,7 +580,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 </script>
 <script src="assets/site/site-3.js?v=50ec6edb0f"></script>
-<script src="assets/site/site-4.js?v=39431a1919"></script>
+<script src="assets/site/site-4.js?v=774903aa5f"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();

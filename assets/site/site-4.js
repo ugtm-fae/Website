@@ -10,7 +10,7 @@
   /* contexts: [key, ar label, fr label] */
   var CTX={docs:['الوثائق الإدارية','Documents administratifs'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],links:['روابط مفيدة','Liens utiles'],
     stm:['البلاغات والبيانات','Communiqués'],act:['الأنشطة','Activités'],svc:['الانخراط والخدمات','Adhésion et services'],art:['المقالات','Articles'],site:['أقسام الموقع','Rubriques du site']};
-  var TABCTX={tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabExam:'exam',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
+  var TABCTX={tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabHealth:'health',tabExam:'exam',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
   var SECCTX={news:'act',statements:'stm',archive:'stm',services:'svc',articles:'art'};
   /* where the visitor is now: the section under the upper part of the screen, and its open tab */
   function here(){var secs=[].slice.call(document.querySelectorAll('main>section[id]')),cur=null,lim=innerHeight*.45;
@@ -49,6 +49,7 @@
     S('svc','استشارة قانونية','Consultation juridique','عرض ملفك الإداري على المكتب','Votre dossier administratif','استشارة قانون قانونية محامي ملف consultation juridique',function(){goTab('tabLegal',null,'form')});
     S('svc','تواصل مع المكتب','Contacter le bureau','واتساب، فيسبوك أو استمارة','WhatsApp, Facebook ou formulaire','تواصل اتصال واتساب فيسبوك بريد contact whatsapp facebook email',function(){goTab('tabContact',null,'form')});
     S('leave','دليل الرخص','Guide des congés','السنوية، المرضية، الولادة، الأبوة، الحج…','Annuel, maladie, maternité, paternité, pèlerinage…','رخصة رخص الرخص عطلة اجازة مرض مرضية شهادة طبية ولادة امومة ابوة كفالة رضاعة حج استثنائية بدون اجر حادثة شغل conge conges maladie maternite paternite allaitement pelerinage',function(){goTab('tabLeave')});
+    S('health','دليل التأمين الصحي: من CNOPS إلى CNSS','Assurance maladie : de la CNOPS à la CNSS','ما يتغير يوم 1 فبراير 2027 حسب القانون 54.23','Ce qui change le 1er février 2027 selon la loi 54.23','تامين صحي التأمين الصحي كنوبس الضمان الاجتماعي cnops cnss amo 54.23 تعاضدية mgen تعويض اشتراك ابناء 30 سنة assurance maladie mutuelle remboursement cotisation',function(){goTab('tabHealth')});
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
     S('cur','المقررات الدراسية','Programmes scolaires','حسب السلك والمادة','Par cycle et matière','مقررات دروس منهاج رياضيات فرنسية عربية programmes cours',function(){goTab('tabCur')});
@@ -68,7 +69,7 @@
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
   /* split pages (tools/build-pages.py): a result that lives on another page opens that page (window.faePageOf from the page router) */
-  var TABHASH={tabLeave:'rukhas',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
+  var TABHASH={tabLeave:'rukhas',tabHealth:'cnss',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
   function away(id){if(!id||document.getElementById(id)||!window.faePageOf)return false;var p=faePageOf(id);if(!p||p===document.body.dataset.page)return false;closeS();location.href=faePageUrl(p,id);return true}
   function jump(el,id){if(!el&&away(id))return;closeS();if(!el)return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:el.offsetHeight>innerHeight*.7?'start':'center'});flash(el)},60)}
   function goTab(id,after,focus){if(!document.getElementById(id)&&away(TABHASH[id]||id))return;closeS();var b=document.getElementById(id);if(!b)return;b.click();if(after)after();

@@ -1308,6 +1308,8 @@ details.lv .lv-ref{padding:0 1rem .8rem}
 .lv-key ol>li::before{content:counter(k);display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--gold);color:#3a2300;font-weight:800;margin-inline-end:.4rem}
 @media(min-width:760px){.lv-key ol{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
 details.lv-src a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
+.cn-wait ul{margin:0;padding-inline-start:1.2rem;display:grid;gap:.45rem;font-size:.9rem;line-height:1.7}
+.cn-wait>small{margin-top:.6rem}
 .lv-help{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;justify-content:space-between;background:var(--paper-2);border-radius:var(--r);padding:.9rem 1.1rem;margin:1.2rem 0 .6rem}
 .lv-help p{margin:0;font-size:.9rem;flex:1 1 16rem}
 
@@ -1903,6 +1905,7 @@ D.addEventListener('click',function(ev){
           <button type="button" role="tab" id="tabCur" aria-selected="false" aria-controls="pCur"><span class="ar">المقررات الدراسية</span><span class="fr">Programmes scolaires</span></button>
           <button type="button" role="tab" id="tabSch" aria-selected="false" aria-controls="pSch"><span class="ar">المؤسسات التعليمية</span><span class="fr">Établissements</span></button>
           <button type="button" role="tab" id="tabLeave" aria-selected="false" aria-controls="pLeave"><span class="ar">الرخص</span><span class="fr">Congés</span></button>
+          <button type="button" role="tab" id="tabHealth" aria-selected="false" aria-controls="pHealth"><span class="ar">التأمين الصحي</span><span class="fr">Assurance maladie</span></button>
           <button type="button" role="tab" id="tabExam" aria-selected="false" aria-controls="pExam"><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></button>
           <button type="button" role="tab" id="tabLinks" aria-selected="false" aria-controls="pLinks"><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></button>
         </div>
@@ -2049,6 +2052,88 @@ D.addEventListener('click',function(ev){
             <li><a href="https://adala.justice.gov.ma/api/uploads/2025/12/15/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.24.140%20%D9%81%D9%8A%20%D8%B4%D8%A3%D9%86%20%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-1765810545330.pdf" target="_blank" rel="noopener">المرسوم 2.24.140: النظام الأساسي الخاص بموظفي قطاع التربية الوطنية (المادة 71)</a></li>
           </ul>
           <p class="lv-ref"><span class="ar">النسخة الفرنسية المحيَّنة على موقع الوزارة لم تُدرج بعد تعديل القانون 46.24 في أجرة الرخص المتوسطة والطويلة الأمد؛ النص العربي هو المرجع.</span><span class="fr">La version française consolidée du ministère n’intègre pas encore la loi 46.24 pour le salaire des congés de moyenne et longue durée ; le texte arabe fait foi.</span></p>
+        </details>
+        <p class="g-note"><span class="ar">هذا الدليل تبسيط للنصوص الرسمية المذكورة ولا يعوّضها. لاحظت خطأ أو تغييرا في النصوص؟ راسلنا.</span><span class="fr">Ce guide simplifie les textes officiels cités et ne les remplace pas. Une erreur ou un texte modifié ? Écrivez-nous.</span></p>
+      </div>
+      <div id="pHealth" role="tabpanel" aria-labelledby="tabHealth" hidden>
+        <p class="g-intro"><span class="ar">ابتداء من 1 فبراير 2027 يتولى الصندوق الوطني للضمان الاجتماعي (CNSS) تدبير التأمين الإجباري الأساسي عن المرض للموظفين والمتقاعدين بالقطاع العام بدل الصندوق الوطني لمنظمات الاحتياط الاجتماعي (CNOPS). هنا ما ينص عليه القانون 54.23 فعلا، وما زال ينتظر الإعلان الرسمي. محيَّن في 25 دجنبر 2026.</span><span class="fr">À partir du 1er février 2027, la Caisse nationale de sécurité sociale (CNSS) gère l’assurance maladie obligatoire de base des fonctionnaires et retraités du secteur public, à la place de la CNOPS. Voici ce que prévoit réellement la loi 54.23, et ce qui attend encore une annonce officielle. Mis à jour le 25 décembre 2026.</span></p>
+
+        <div class="lv-key">
+          <h3><span class="ar">3 أمور يجب أن يعرفها كل أستاذ(ة)</span><span class="fr">3 choses que chaque enseignant(e) doit savoir</span></h3>
+          <ol>
+            <li><span class="ar"><b>التاريخ 1 فبراير 2027:</b> نُشر القانون 54.23 بالجريدة الرسمية في 29 يناير 2026، ويدخل حيز التنفيذ بعد 12 شهرا تُحتسب من فاتح الشهر الموالي للنشر، أي من 1 فبراير 2026.</span><span class="fr"><b>Date : 1er février 2027.</b> La loi 54.23 a été publiée au Bulletin officiel le 29 janvier 2026 ; elle entre en vigueur 12 mois après le premier jour du mois suivant, soit à partir du 1er février 2026.</span><small><span class="ar">القانون 54.23، المادة 19</span><span class="fr">Loi 54.23, art. 19</span></small></li>
+            <li><span class="ar"><b>التسجيل والاشتراك عبر المشغّل:</b> المشغّل هو الملزم بتسجيل الموظفين لدى CNSS، وهو الذي يقتطع الاشتراك من الأجرة من المنبع ويدفعه إلى الصندوق.</span><span class="fr"><b>Immatriculation et cotisation par l’employeur :</b> c’est l’employeur qui doit immatriculer ses agents à la CNSS ; il prélève la cotisation à la source et la verse à la Caisse.</span><small><span class="ar">القانون 65.00 كما غُيِّر، المادتان 94 و109</span><span class="fr">Loi 65.00 modifiée, art. 94 et 109</span></small></li>
+            <li><span class="ar"><b>الأبناء الطلبة حتى 30 سنة:</b> يمتد سن التغطية إلى 30 سنة للأبناء غير المتزوجين الذين يتابعون دراسة عليا أو تكوينا مهنيا في مؤسسة مرخص لها.</span><span class="fr"><b>Enfants étudiants jusqu’à 30 ans :</b> la couverture s’étend jusqu’à 30 ans pour les enfants non mariés en études supérieures ou en formation professionnelle dans un établissement autorisé.</span><small><span class="ar">القانون 65.00 كما غُيِّر، المادة 5</span><span class="fr">Loi 65.00 modifiée, art. 5</span></small></li>
+          </ol>
+        </div>
+
+        <div class="lv-grp">
+        <h3 class="lv-g"><span class="ar">ما ينص عليه القانون</span><span class="fr">Ce que prévoit la loi</span></h3>
+        <details class="lv"><summary><b><span class="ar">من يدبّر تأمينك الصحي؟</span><span class="fr">Qui gère votre assurance maladie ?</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">CNSS من 1 فبراير 2027</span><span class="fr">CNSS dès le 1er février 2027</span></i></span></summary>
+          <ul><li><span class="ar">يتولى CNSS معالجة الانخراط والتسجيل، وتحصيل الاشتراكات، وإرجاع مصاريف العلاج أو تحملها مباشرة، وإبرام الاتفاقيات مع مقدمي العلاج، والمراقبة الطبية.</span><span class="fr">La CNSS traite les affiliations et immatriculations, recouvre les cotisations, rembourse les soins ou les prend en charge directement, conclut les conventions avec les prestataires de soins et assure le contrôle médical.</span></li>
+          <li><span class="ar">يشمل ذلك الموظفين العاملين والمتقاعدين بالقطاع العام وذوي حقوقهم.</span><span class="fr">Cela concerne les agents en activité et les retraités du secteur public, ainsi que leurs ayants droit.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادتان 82 و84 من القانون 65.00 كما غيّرهما القانون 54.23</span><span class="fr">Texte : art. 82 et 84 de la loi 65.00 modifiés par la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">الاشتراك</span><span class="fr">La cotisation</span></b><span class="lv-chips"><i><span class="ar">يُقتطع من المنبع</span><span class="fr">prélevée à la source</span></i></span></summary>
+          <ul><li><span class="ar">يقتطع المشغّل الاشتراك من المنبع ويدفعه إلى CNSS بدل CNOPS.</span><span class="fr">L’employeur prélève la cotisation à la source et la verse à la CNSS au lieu de la CNOPS.</span></li>
+          <li><span class="ar">أساس الحساب لم يتغير: الراتب الأساسي بالنسبة للمنخرطين في نظام المعاشات المدنية (الصندوق المغربي للتقاعد).</span><span class="fr">L’assiette ne change pas : le traitement de base pour les affiliés au régime des pensions civiles (Caisse marocaine des retraites).</span></li>
+          <li><span class="ar">نسبة الاشتراك تُحدَّد بمرسوم بعد استشارة الفرقاء الاجتماعيين، والقانون 54.23 لم يحدد نسبة جديدة.</span><span class="fr">Le taux est fixé par décret après consultation des partenaires sociaux ; la loi 54.23 ne fixe pas de nouveau taux.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المواد 106 و107 و109 من القانون 65.00 كما غُيِّر</span><span class="fr">Texte : art. 106, 107 et 109 de la loi 65.00 modifiée</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">نسب التعويض وسلة العلاجات</span><span class="fr">Taux de remboursement et panier de soins</span></b><span class="lv-chips"><i><span class="ar">لم يغيّرها القانون</span><span class="fr">non modifiés par la loi</span></i></span></summary>
+          <ul><li><span class="ar">نسب التغطية وشروط إرجاع المصاريف تُحدَّد بنص تنظيمي، والقانون 54.23 لم يغيّر هذه المادة.</span><span class="fr">Les taux de couverture et les conditions de remboursement sont fixés par voie réglementaire ; la loi 54.23 n’a pas modifié cet article.</span></li>
+          <li><span class="ar">حسب ما نقلته SNRT News يوم 17 دجنبر 2025، صرّح وزير الصحة والحماية الاجتماعية أمام لجنة القطاعات الاجتماعية بمجلس النواب بأن المشروع لا يتناول سلة العلاجات ولا الخدمات ولا الاشتراكات.</span><span class="fr">Selon SNRT News (17 décembre 2025), le ministre de la Santé et de la Protection sociale a déclaré devant la commission des secteurs sociaux de la Chambre des représentants que le projet ne touche ni au panier de soins, ni aux prestations, ni aux cotisations.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 10 من القانون 65.00؛ تصريح الوزير كما نقلته SNRT News</span><span class="fr">Texte : art. 10 de la loi 65.00 ; déclaration du ministre rapportée par SNRT News</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">التعاضدية العامة للتربية الوطنية (MGEN)</span><span class="fr">La mutuelle (MGEN)</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">خدماتها مستمرة</span><span class="fr">ses services continuent</span></i></span></summary>
+          <ul><li><span class="ar">يحل CNSS محل CNOPS في الاتفاقيات المبرمة مع الجمعيات التعاضدية، ويستمر العمل بهذه الاتفاقيات لمدة تحدد بمرسوم.</span><span class="fr">La CNSS remplace la CNOPS dans les conventions conclues avec les mutuelles ; ces conventions restent en vigueur pendant une durée fixée par décret.</span></li>
+          <li><span class="ar">يستمر المؤمَّنون وذوو حقوقهم في الاستفادة من الخدمات التي تقدمها التعاضديات في تاريخ دخول القانون حيز التنفيذ، في إطار «الثالث المؤدي»، وفق اتفاقيات تبرم بين CNSS والتعاضديات.</span><span class="fr">Les assurés et leurs ayants droit continuent de bénéficier des services que les mutuelles assurent à la date d’entrée en vigueur, en tiers payant, selon des conventions conclues entre la CNSS et les mutuelles.</span></li>
+          <li><span class="ar">يتم التنسيق بين CNSS والتعاضديات حول مساطر الانخراط والتسجيل.</span><span class="fr">La CNSS et les mutuelles se coordonnent sur les procédures d’adhésion et d’immatriculation.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 12 من القانون 54.23</span><span class="fr">Texte : art. 12 de la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">الأبناء</span><span class="fr">Les enfants</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">حتى 30 سنة للطلبة</span><span class="fr">jusqu’à 30 ans pour les étudiants</span></i></span></summary>
+          <ul><li><span class="ar">يُغطّى الأبناء المتكفل بهم حتى 21 سنة.</span><span class="fr">Les enfants à charge sont couverts jusqu’à 21 ans.</span></li>
+          <li><span class="ar">يمتد السن إلى 30 سنة للأبناء غير المتزوجين الذين يتابعون دراسة عليا أو تكوينا مهنيا في مؤسسة عمومية أو خاصة مرخص لها، ما عدا طلبة طور التعليم النهائي بالتعليم العتيق والمعاهد والمؤسسات التابعة لجامعة القرويين.</span><span class="fr">L’âge passe à 30 ans pour les enfants non mariés en études supérieures ou en formation professionnelle dans un établissement public ou privé autorisé, sauf le cycle terminal de l’enseignement traditionnel et les instituts et établissements de l’Université Al Quaraouiyine.</span></li>
+          <li><span class="ar">الأبناء في وضعية إعاقة تامة ودائمة تمنعهم من أي عمل مأجور يُغطَّون دون تحديد للسن.</span><span class="fr">Les enfants en situation de handicap total et définitif qui les empêche de toute activité rémunérée sont couverts sans limite d’âge.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 5 من القانون 65.00 كما غيّرها القانون 54.23</span><span class="fr">Texte : art. 5 de la loi 65.00 modifié par la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">ملفاتك وأرشيفك</span><span class="fr">Vos dossiers et archives</span></b><span class="lv-chips"><i><span class="ar">تنتقل إلى CNSS</span><span class="fr">transférés à la CNSS</span></i></span></summary>
+          <ul><li><span class="ar">في 1 فبراير 2027 ينتقل إلى CNSS الأرشيف وجميع الوثائق الإدارية والمالية المتعلقة بالتأمين الإجباري عن المرض في القطاع العام التي توجد لدى CNOPS.</span><span class="fr">Le 1er février 2027, les archives et tous les documents administratifs et financiers de l’assurance maladie du secteur public détenus par la CNOPS sont transférés à la CNSS.</span></li>
+          <li><span class="ar">يحل CNSS محل CNOPS في جميع حقوقه والتزاماته، ومنها العقود والاتفاقيات التي لم تُسوَّ نهائيا في ذلك التاريخ.</span><span class="fr">La CNSS succède à la CNOPS dans tous ses droits et obligations, y compris les contrats et conventions non encore réglés à cette date.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادتان 9 و10 من القانون 54.23</span><span class="fr">Texte : art. 9 et 10 de la loi 54.23</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">التصريح بتغيّر وضعيتك</span><span class="fr">Déclarer un changement</span></b><span class="lv-chips"><i><span class="ar">داخل 30 يوما</span><span class="fr">sous 30 jours</span></i></span></summary>
+          <ul><li><span class="ar">كل تغيير في محل الإقامة أو المشغّل، وكل تعديل في وضعية المؤمَّن أو أفراد أسرته، يُصرَّح به لدى الهيئة المكلفة بالتدبير داخل 30 يوما، بالوسائل المتاحة ولا سيما إلكترونيا.</span><span class="fr">Tout changement de résidence ou d’employeur, et toute modification de la situation de l’assuré ou de sa famille, doit être déclaré à l’organisme gestionnaire dans les 30 jours, par les moyens disponibles, notamment en ligne.</span></li>
+          <li><span class="ar">الهيئة المكلفة بالتدبير هي CNOPS إلى 31 يناير 2027، ثم CNSS.</span><span class="fr">L’organisme gestionnaire est la CNOPS jusqu’au 31 janvier 2027, puis la CNSS.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: المادة 105 من القانون 65.00 كما غُيِّر</span><span class="fr">Texte : art. 105 de la loi 65.00 modifiée</span></p>
+        </details>
+        <details class="lv"><summary><b><span class="ar">احذر رسائل الاحتيال</span><span class="fr">Attention aux arnaques</span></b><span class="lv-chips"><i class="lv-nopay"><span class="ar">بلاغ CNOPS 25 دجنبر 2026</span><span class="fr">CNOPS, 25 déc. 2026</span></i></span></summary>
+          <ul><li><span class="ar">نبّه CNOPS إلى رسائل إلكترونية تنتحل صفته وتطلب تحيين المعطيات عبر روابط مشبوهة، وأكد أنه لم يرسل أي رسالة من هذا النوع وأن تواصله يتم عبر قنواته المعتمدة فقط.</span><span class="fr">La CNOPS signale des courriels frauduleux usurpant son nom et demandant de mettre à jour ses données via des liens suspects ; elle précise n’avoir envoyé aucun message de ce type et ne communiquer que par ses canaux officiels.</span></li>
+          <li><span class="ar">يدعو الصندوق إلى عدم الضغط على هذه الروابط، وعدم الإدلاء بأي معطيات شخصية أو بنكية أو كلمات مرور.</span><span class="fr">Elle invite à ne pas cliquer sur ces liens et à ne communiquer aucune donnée personnelle, bancaire ni mot de passe.</span></li></ul>
+          <p class="lv-ref"><span class="ar">السند: بلاغ CNOPS، 25 دجنبر 2026</span><span class="fr">Source : communiqué de la CNOPS, 25 décembre 2026</span></p>
+        </details>
+        </div>
+
+        <div class="lv-key cn-wait">
+          <h3><span class="ar">ما زال ينتظر الإعلان الرسمي</span><span class="fr">En attente d’une annonce officielle</span></h3>
+          <ul>
+            <li><span class="ar">أين وكيف تُودَع ملفات المرض وطلبات الموافقة المسبقة ابتداء من 1 فبراير 2027.</span><span class="fr">Où et comment déposer les dossiers maladie et les demandes d’accord préalable à partir du 1er février 2027.</span></li>
+            <li><span class="ar">مآل الملفات المودعة لدى CNOPS قبل هذا التاريخ ولم تُعوَّض بعد: القانون ينقل الأرشيف إلى CNSS، لكن المسطرة لم تُعلَن.</span><span class="fr">Le sort des dossiers déposés à la CNOPS avant cette date et non encore remboursés : la loi transfère les archives à la CNSS, mais la procédure n’est pas annoncée.</span></li>
+            <li><span class="ar">رقم التسجيل والبطاقة لدى CNSS.</span><span class="fr">Le numéro d’immatriculation et la carte CNSS.</span></li>
+            <li><span class="ar">المرسوم الذي يحدد مدة استمرار الاتفاقيات مع التعاضديات.</span><span class="fr">Le décret fixant la durée des conventions avec les mutuelles.</span></li>
+          </ul>
+          <small><span class="ar">سنحيّن هذا الدليل حين تُنشر هذه المعطيات رسميا.</span><span class="fr">Nous mettrons ce guide à jour dès la publication officielle de ces éléments.</span></small>
+        </div>
+
+        <div class="lv-help"><p><span class="ar">لك سؤال عن وضعيتك الخاصة في موضوع التأمين الصحي؟ يمكنك عرضه على المكتب الإقليمي.</span><span class="fr">Une question sur votre situation en matière d’assurance maladie ? Vous pouvez la soumettre au bureau provincial.</span></p><a class="btn btn-gold btn-sm" href="#services" data-tab="tabLegal" data-slug="istichara"><span class="ar">اطلب استشارة قانونية</span><span class="fr">Demander un conseil juridique</span></a></div>
+
+        <details class="lv lv-src"><summary><b><span class="ar">المصادر الرسمية</span><span class="fr">Sources officielles</span></b></summary>
+          <ul>
+            <li><a href="https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7478_Ar.pdf" target="_blank" rel="noopener">الجريدة الرسمية عدد 7478 (29 يناير 2026): الظهير 1.26.01 بتنفيذ القانون 54.23</a></li>
+            <li><a href="https://adala.justice.gov.ma/api/uploads/2026/03/06/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.02.296%20%D8%B5%D8%A7%D8%AF%D8%B1%20%D9%81%D9%8A%20(2)-1772789292321.pdf" target="_blank" rel="noopener">القانون 65.00 بمثابة مدونة التغطية الصحية الأساسية، النص المحيَّن إلى 29 يناير 2026 (وزارة العدل)</a></li>
+            <li><a href="https://www.cnops.org.ma/ar/node/13121" target="_blank" rel="noopener">بلاغ CNOPS: تحذير من محاولات احتيال عبر البريد الإلكتروني (25 دجنبر 2026)</a></li>
+            <li><a href="https://snrtnews.com/article/143123" target="_blank" rel="noopener">SNRT News: تقديم وزير الصحة والحماية الاجتماعية لمشروع القانون 54.23 بمجلس النواب</a></li>
+          </ul>
         </details>
         <p class="g-note"><span class="ar">هذا الدليل تبسيط للنصوص الرسمية المذكورة ولا يعوّضها. لاحظت خطأ أو تغييرا في النصوص؟ راسلنا.</span><span class="fr">Ce guide simplifie les textes officiels cités et ne les remplace pas. Une erreur ou un texte modifié ? Écrivez-nous.</span></p>
       </div>
@@ -2977,7 +3062,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
   /* direct link to the leave guide: #rukhas */
-  function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+  function lvHash(){var b=document.getElementById({'#rukhas':'tabLeave','#cnss':'tabHealth'}[location.hash]);if(b){if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
 
   /* ===== Teacher guide: schools (real data; source: etenma.com directory of MEN codes, Facebook pages found online) ===== */
@@ -3736,7 +3821,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
   /* leave guide tiles: an opening tile grows to full width, the others step aside (FLIP) */
-  (function(){var P=document.getElementById('pLeave');if(!P||!P.animate)return;
+  ['pLeave','pHealth'].forEach(function(id){var P=document.getElementById(id);if(!P||!P.animate)return;
     P.addEventListener('click',function(e){var sm=e.target.closest('.lv-grp details.lv>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll('details.lv'));
       var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
@@ -3751,8 +3836,8 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
       });
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
     });
-  })();
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  });
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabHealth','pHealth'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};
@@ -4414,7 +4499,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   /* contexts: [key, ar label, fr label] */
   var CTX={docs:['الوثائق الإدارية','Documents administratifs'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],links:['روابط مفيدة','Liens utiles'],
     stm:['البلاغات والبيانات','Communiqués'],act:['الأنشطة','Activités'],svc:['الانخراط والخدمات','Adhésion et services'],art:['المقالات','Articles'],site:['أقسام الموقع','Rubriques du site']};
-  var TABCTX={tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabExam:'exam',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
+  var TABCTX={tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabHealth:'health',tabExam:'exam',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
   var SECCTX={news:'act',statements:'stm',archive:'stm',services:'svc',articles:'art'};
   /* where the visitor is now: the section under the upper part of the screen, and its open tab */
   function here(){var secs=[].slice.call(document.querySelectorAll('main>section[id]')),cur=null,lim=innerHeight*.45;
@@ -4453,6 +4538,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('svc','استشارة قانونية','Consultation juridique','عرض ملفك الإداري على المكتب','Votre dossier administratif','استشارة قانون قانونية محامي ملف consultation juridique',function(){goTab('tabLegal',null,'form')});
     S('svc','تواصل مع المكتب','Contacter le bureau','واتساب، فيسبوك أو استمارة','WhatsApp, Facebook ou formulaire','تواصل اتصال واتساب فيسبوك بريد contact whatsapp facebook email',function(){goTab('tabContact',null,'form')});
     S('leave','دليل الرخص','Guide des congés','السنوية، المرضية، الولادة، الأبوة، الحج…','Annuel, maladie, maternité, paternité, pèlerinage…','رخصة رخص الرخص عطلة اجازة مرض مرضية شهادة طبية ولادة امومة ابوة كفالة رضاعة حج استثنائية بدون اجر حادثة شغل conge conges maladie maternite paternite allaitement pelerinage',function(){goTab('tabLeave')});
+    S('health','دليل التأمين الصحي: من CNOPS إلى CNSS','Assurance maladie : de la CNOPS à la CNSS','ما يتغير يوم 1 فبراير 2027 حسب القانون 54.23','Ce qui change le 1er février 2027 selon la loi 54.23','تامين صحي التأمين الصحي كنوبس الضمان الاجتماعي cnops cnss amo 54.23 تعاضدية mgen تعويض اشتراك ابناء 30 سنة assurance maladie mutuelle remboursement cotisation',function(){goTab('tabHealth')});
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
     S('cur','المقررات الدراسية','Programmes scolaires','حسب السلك والمادة','Par cycle et matière','مقررات دروس منهاج رياضيات فرنسية عربية programmes cours',function(){goTab('tabCur')});
@@ -4472,7 +4558,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
   /* split pages (tools/build-pages.py): a result that lives on another page opens that page (window.faePageOf from the page router) */
-  var TABHASH={tabLeave:'rukhas',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
+  var TABHASH={tabLeave:'rukhas',tabHealth:'cnss',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
   function away(id){if(!id||document.getElementById(id)||!window.faePageOf)return false;var p=faePageOf(id);if(!p||p===document.body.dataset.page)return false;closeS();location.href=faePageUrl(p,id);return true}
   function jump(el,id){if(!el&&away(id))return;closeS();if(!el)return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:el.offsetHeight>innerHeight*.7?'start':'center'});flash(el)},60)}
   function goTab(id,after,focus){if(!document.getElementById(id)&&away(TABHASH[id]||id))return;closeS();var b=document.getElementById(id);if(!b)return;b.click();if(after)after();

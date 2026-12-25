@@ -1265,6 +1265,8 @@ details.lv .lv-ref{padding:0 1rem .8rem}
 .lv-key ol>li::before{content:counter(k);display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--gold);color:#3a2300;font-weight:800;margin-inline-end:.4rem}
 @media(min-width:760px){.lv-key ol{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
 details.lv-src a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
+.cn-wait ul{margin:0;padding-inline-start:1.2rem;display:grid;gap:.45rem;font-size:.9rem;line-height:1.7}
+.cn-wait>small{margin-top:.6rem}
 .lv-help{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;justify-content:space-between;background:var(--paper-2);border-radius:var(--r);padding:.9rem 1.1rem;margin:1.2rem 0 .6rem}
 .lv-help p{margin:0;font-size:.9rem;flex:1 1 16rem}
 
