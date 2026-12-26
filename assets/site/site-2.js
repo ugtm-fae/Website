@@ -429,6 +429,10 @@
   /* direct link to the leave guide: #rukhas */
   function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
+  /* «ماذا أفعل إذا…؟» (tabWhat): #madha opens the tab, #madha-<key> also opens that situation */
+  function mfHash(){var h=decodeURIComponent(location.hash.slice(1));if(h!=='madha'&&!/^madha-/.test(h))return;var b=document.getElementById('tabWhat');if(!b)return;b.click();
+    var d=h==='madha'?null:document.getElementById(h);if(d&&d.tagName==='DETAILS')d.open=true;setTimeout(function(){(d||document.getElementById('guide')).scrollIntoView({block:'start'})},60)}
+  setTimeout(mfHash,80);window.addEventListener('hashchange',mfHash);
 
   /* ===== Teacher guide: schools (real data; source: etenma.com directory of MEN codes, Facebook pages found online) ===== */
   var COMMUNES=[["تاونات", "Taounate"], ["قرية بامحمد", "Karia Ba Mohamed"], ["غفساي", "Ghafsai"], ["طهر السوق", "Tahar Souk"], ["تيسة", "Tissa"], ["بوشابل", "Bouchabel"], ["اجبابرة", "Jbabra"], ["سيدي العابد", "Sidi El Abed"], ["الولجة", "El Oulja"], ["مولاي عبد الكريم", "Moulay Abdelkrim"], ["بني سنوس", "Bni Snous"], ["مولاي بوشتى", "Moulay Bouchta"], ["المكانسة", "Mkansa"], ["الغوازي", "Ghouazi"], ["كلاز", "Galaz"], ["اورتزاغ", "Ourtzagh"], ["سيدي الحاج امحمد", "Sidi El Haj M'hamed"], ["الرتبة", "Rtiba"], ["البيبان", "Bibane"], ["ودكة", "Oudka"], ["سيدي يحيى بني زروال", "Sidi Yahya Bni Zeroual"], ["سيدي يحيى المخفي", "Sidi Mokhfi"], ["تمزكانة", "Timezgana"], ["كيسان", "Kissane"], ["تبودة", "Tabouda"], ["تافرانت", "Tafrant"], ["عين مديونة", "Ain Mediouna"], ["بني وليد", "Bni Oulid"], ["بوعادل", "Bouadel"], ["بوهودة", "Bouhouda"], ["الزريزر", "Zrizer"], ["الخلالفة", "Khlalfa"], ["ارغيوة", "Rghioua"], ["مزراوة", "Mezraoua"], ["تمضيت", "Tamedit"], ["بني ونجل تافراوت", "Bni Ounjel Tafraout"], ["فناسة باب الحيط", "Fennassa Bab El Hit"], ["البسابسا", "Bsabsa"], ["واد جمعة", "Oued Jemaa"], ["راس الواد", "Ras El Oued"], ["سيدي امحمد بن لحسن", "Sidi M'hamed Ben Lahcen"], ["عين معطوف", "Ain Maatouf"], ["عين عائشة", "Ain Aicha"], ["اولاد داود", "Ouled Daoud"], ["بوعروس", "Bouarous"], ["عين لكدح", "Ain Legdah"], ["اولاد عياد", "Ouled Ayad"], ["مساسة", "Messassa"], ["اوطا بوعبان", "Outa Bouabane"]];
@@ -1309,7 +1313,7 @@
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
     });
   })();
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabLeave','pLeave'],['tabCal','pCal'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabCal','pCal'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
   (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;
@@ -1322,7 +1326,9 @@
       var g=on.dataset.g,n=0;gb.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.g===g))});
       tabs.forEach(function(t){var v=t.dataset.g===g&&!t.dataset.off;t.hidden=!v;if(v)n++});tl.hidden=n<2}
     tabs.forEach(function(t){t.addEventListener('click',sync)});
-    G.addEventListener('click',function(e){var b=e.target.closest('.gdb');if(!b||b.getAttribute('aria-pressed')==='true')return;var t=live(b.dataset.g)[0];if(t)t.click()});
+    G.addEventListener('click',function(e){var b=e.target.closest('.gdb');if(!b||b.getAttribute('aria-pressed')==='true')return;var t=live(b.dataset.g)[0];if(!t)return;t.click();
+      /* phone: bring the group's small cards (or its only panel) into view when they sit low on the screen */
+      setTimeout(function(){var el=tl.hidden?document.getElementById(t.getAttribute('aria-controls')):tl;if(el&&el.getBoundingClientRect().top>innerHeight*.62)el.scrollIntoView({behavior:'smooth',block:'start'})},40)});
     sync()})();
   /* links that open a specific services tab and jump to its form */
   (function(){var SL={adhesion:'tabJoin',chikaya:'tabGriev',talab:'tabReq',istichara:'tabLegal',contact:'tabContact'};
