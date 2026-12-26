@@ -1368,6 +1368,7 @@ details.lv .lv-ref{padding:0 1rem .8rem}
 .lv-grp details.lv[open]{grid-column:1/-1}
 /* «ماذا أفعل إذا…؟» (2026-12-25): guide tab #pWhat (details.mf); home band removed 2026-12-26 (his request: guide only) */
 .mf-head h3{font-size:1.25rem;margin:0 0 .3rem}
+details.mf{scroll-margin-top:72px}
 .mf-list{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:.6rem}
 details.mf{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 details.mf[open]{grid-column:1/-1}
@@ -3982,23 +3983,23 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
   /* generic tabs */
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
-  /* leave guide tiles: an opening tile grows to full width, the others step aside (FLIP) */
-  (function(){var P=document.getElementById('pLeave');if(!P||!P.animate)return;
-    P.addEventListener('click',function(e){var sm=e.target.closest('.lv-grp details.lv>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-      e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll('details.lv'));
+  /* leave guide tiles (and «ماذا أفعل إذا…؟» cards, his request 2026-12-26): an opening tile grows to full width, the others step aside (FLIP) */
+  [['pLeave','.lv-grp details.lv'],['pWhat','.mf-list details.mf']].forEach(function(Q){var P=document.getElementById(Q[0]);if(!P||!P.animate)return;
+    P.addEventListener('click',function(e){var sm=e.target.closest(Q[1]+'>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll(':scope>details'));
       var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
       var E='cubic-bezier(.2,.8,.2,1)',D=420;
       tiles.forEach(function(t,i){var f=first[i],l=t.getBoundingClientRect(),dx=f.left-l.left,dy=f.top-l.top;
         if(t===d&&opening){t.style.zIndex=2;setTimeout(function(){t.style.zIndex=''},D+50);
           t.animate([{transform:'translateY('+dy+'px)',clipPath:'inset(0px '+(l.right-f.right)+'px '+(l.height-f.height)+'px '+(f.left-l.left)+'px round 4px)'},{transform:'none',clipPath:'inset(0px 0px 0px 0px round 4px)'}],{duration:D,easing:E});
-          [].forEach.call(t.querySelectorAll(':scope>ul,:scope>.lv-ref'),function(c,k){c.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:320,delay:160+k*60,easing:'ease-out',fill:'backwards'})});
+          [].forEach.call(t.querySelectorAll(':scope>ul,:scope>.lv-ref,:scope>.mf-b>*'),function(c,k){c.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:320,delay:160+k*60,easing:'ease-out',fill:'backwards'})});
         }else if(t===d){t.animate([{opacity:0,transform:'scale(.95)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
         }else if(Math.abs(dx)>2){t.animate([{opacity:0,transform:'translateY(10px) scale(.97)'},{opacity:1,transform:'none'}],{duration:340,delay:140,easing:'ease-out',fill:'backwards'});
         }else if(Math.abs(dy)>2){t.animate([{transform:'translateY('+dy+'px)'},{transform:'none'}],{duration:D,easing:E});}
       });
-      if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'nearest'})},D);}
+      if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:r.height>innerHeight-140?'start':'nearest'})},D);}
     });
-  })();
+  });
   tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabCal','pCal'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */

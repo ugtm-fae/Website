@@ -1325,6 +1325,7 @@ details.lv .lv-ref{padding:0 1rem .8rem}
 .lv-grp details.lv[open]{grid-column:1/-1}
 /* «ماذا أفعل إذا…؟» (2026-12-25): guide tab #pWhat (details.mf); home band removed 2026-12-26 (his request: guide only) */
 .mf-head h3{font-size:1.25rem;margin:0 0 .3rem}
+details.mf{scroll-margin-top:72px}
 .mf-list{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:.6rem}
 details.mf{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 details.mf[open]{grid-column:1/-1}
