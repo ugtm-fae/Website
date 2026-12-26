@@ -166,5 +166,13 @@ def nlf(a):
 def prop(a):
     """prop:3,6,9;12,24,36 -> proportionality table"""
     r = [x.split(',') for x in a.split(';')]; w = 78; return svg(len(r[0]) * w + 8, 112, ''.join(rc(4 + i * w, 4 + j * 52, w, 52, '#FBF1DC' if j == 0 else '#fff', B, 3, 0) + tx(4 + i * w + w / 2, 41 + j * 52, v, 28, R if v == '?' else B if j == 0 else U) for j, q in enumerate(r) for i, v in enumerate(q)))
+def kid(a):
+    """kid:lines|open|order|by2 -> level 1 pictures: line directions, open/closed line, ordering by length, counting by 2"""
+    if a == 'lines': return svg(420, 130, ln(20, 60, 130, 60, R, 7) + ln(215, 12, 215, 92, U, 7) + ln(300, 92, 390, 16, GR, 7) + tx(75, 122, 'أفقي', 22) + tx(215, 122, 'عمودي', 22) + tx(345, 122, 'مائل', 22))
+    if a == 'open': c = "fill='none' stroke-width='7' stroke-linecap='round'"; return svg(400, 140, f"<ellipse cx='100' cy='55' rx='78' ry='42' stroke='{R}' {c}/><path d='M345 30 A78 42 0 1 0 345 82' stroke='{U}' {c}/>" + tx(100, 130, 'مغلق', 22) + tx(290, 130, 'مفتوح', 22))
+    if a == 'order': return svg(360, 128, ''.join(rc(12, 8 + i * 40, w, 28, c, '#fff', 0, 14) + tx(w + 34, 30 + i * 40, i + 1, 24, c) for i, (w, c) in enumerate(((120, GR), (200, U), (290, R)))))
+    s = ln(10, 76, 440, 76, B, 4)
+    for v in range(10): s += ln(24 + v * 44, 68, 24 + v * 44, 84, B, 3) + tx(24 + v * 44, 110, v, 22, R if v % 2 == 0 and v else B)
+    return svg(450, 118, s + ''.join(f"<path d='M{24 + v * 44} 66 Q{68 + v * 44} 8 {112 + v * 44} 66' fill='none' stroke='{GR}' stroke-width='4'/>" for v in (0, 2, 4, 6)))
 F = {k: v for k, v in list(globals().items()) if callable(v) and k not in ('svg', 'tx', 'ln', 'ci', 'rc')}
 def fig(s): n, _, a = s.partition(':'); return F[n](a)
