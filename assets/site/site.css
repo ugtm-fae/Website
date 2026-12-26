@@ -884,6 +884,10 @@ html[dir="ltr"] .pager .pg-b svg{transform:scaleX(-1)}
 .sch-l .im{background:var(--green)}.sch-c .im{background:color-mix(in srgb,var(--green) 78%,var(--gold,#E2A72B))}.sch-p .im{background:color-mix(in srgb,var(--green) 62%,#fff)}
 .sch .im{aspect-ratio:5/2}
 .sch .code{font-size:.78rem}
+.sch .im.has-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sch .im.has-ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgb(0 0 0 / .05),rgb(0 0 0 / .45))}
+.sch .im.has-ph .cyc,.sch .im.has-ph b,.sch .im .phs{z-index:1}.sch .im .phs{position:absolute;inset-inline-end:8px;bottom:5px;font-size:.62rem;color:rgb(255 255 255 / .85);text-shadow:0 1px 3px rgb(0 0 0 / .7)}
+@media (max-width:640px){.sch .im.has-ph{aspect-ratio:2/1}}.sch .im.has-ph .cyc{text-shadow:0 2px 8px rgb(0 0 0 / .6);color:#fff}
 .slinks{margin-top:auto;padding-top:.7rem;display:flex;flex-wrap:wrap;gap:.4rem}
 .slinks .sl{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:600;padding:.32rem .7rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink)}
 .slinks .sl:hover{border-color:var(--green-zel);color:var(--green-zel)}
