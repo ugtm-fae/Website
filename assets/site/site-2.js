@@ -453,7 +453,7 @@
     var base=SCH.filter(function(s){return (c===''||String(s.c)===c)&&(!q||norm(s.ar+' '+s.fr).indexOf(q)>=0)});
     packs.querySelectorAll('.pack').forEach(function(b){var k=b.dataset.cy,n=base.filter(function(s){return s.cy===k}).length;
       b.querySelector('.pk-n').textContent=ar?(n+' مؤسسة'):(n+' établissement'+(n>1?'s':''));b.setAttribute('aria-pressed',cy===k?'true':'false')});
-    var res=base.filter(function(s){return !cy||s.cy===cy}).sort(function(a,b){return ORD[a.cy]-ORD[b.cy]});
+    var res=base.filter(function(s){return !cy||s.cy===cy}).sort(function(a,b){return ((b.ph?1:0)-(a.ph?1:0))||(ORD[a.cy]-ORD[b.cy])});
     scount.innerHTML=(cy?'<b>'+PKN[cy][ar?0:1]+'</b> · ':'')+(ar?(res.length+' مؤسسة'):(res.length+' établissement'+(res.length>1?'s':'')))+(cy?' <button type="button" class="pk-all" id="pkAll">'+(ar?'عرض كل الأسلاك ×':'Tous les cycles ×')+'</button>':'');
     var per=window.matchMedia('(max-width:640px)').matches?6:9,pages=Math.max(1,Math.ceil(res.length/per));if(spage>=pages)spage=pages-1;if(spage<0)spage=0;
     var last='',out='';res.slice(spage*per,spage*per+per).forEach(function(s){if(!cy&&s.cy!==last){last=s.cy;out+='<h3 class="sch-h">'+PKN[s.cy][ar?0:1]+'</h3>'}out+=schCard(s,l)});
