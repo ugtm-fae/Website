@@ -845,7 +845,7 @@
        ['Administrateurs pédagogiques','Le dossier de ceux qui n’ont pas été promus au titre de 2021, 2022 et 2023 a été discuté, en lien avec la demande d’autorisation exceptionnelle adressée à la Cheffe du gouvernement. Aucune décision n’a été annoncée.'],
        ['Un cahier revendicatif commun','Les cinq syndicats ont convenu d’établir un cahier revendicatif commun pour le corps de l’éducation et de l’enseignement, en particulier les enseignants, et pour toutes les catégories. Le nouveau grade et le dossier de la retraite relèvent, eux, du dialogue social central.']],
      src:['تقرير الجامعة الحرة للتعليم عن اجتماعي اللجنتين، الرباط، 25 دجنبر 2026، ومعطياتها عن وضعية النصوص التنظيمية','Rapport de la Fédération autonome de l’enseignement sur les réunions des deux commissions, Rabat, 25 décembre 2026, et ses données sur l’état des textes d’application'],
-     img:'assets/news/النظام الأساسي - ما الذي تقرر يوم 25 دجنبر.jpg',
+     th:'assets/thumbs/النظام الأساسي - ما الذي تقرر يوم 25 دجنبر - مصغرة.jpg',img:'assets/news/النظام الأساسي - ما الذي تقرر يوم 25 دجنبر.jpg',
      cap:['النظام الأساسي: 62 نصا تنظيميا، 6 منها في طور الدراسة أو الإعداد','Statut : 62 textes d’application, dont 6 à l’étude ou en préparation']},
     {id:'n1226a',d:'2026-12-26',tag:['مؤسسات الريادة','Établissements pionniers'],
      ar:'منحة مؤسسات الريادة بجهة فاس مكناس: هل اقترب موعد الصرف؟',

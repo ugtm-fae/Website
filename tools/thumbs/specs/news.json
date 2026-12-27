@@ -2,6 +2,17 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1226b",
+   "kind": "خبر",
+   "photo": "chatgpt-n1226b-documents.jpg",
+   "pos": "50% 36%",
+   "hook": [
+    "62 نصا تنظيميا",
+    "النظام الأساسي: أين وصلت؟"
+   ],
+   "h": 225
+  },
+  {
    "id": "n1226a",
    "kind": "خبر",
    "photo": "chatgpt-n1226a-classroom.jpg",
