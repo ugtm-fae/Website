@@ -2,6 +2,18 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1227a",
+   "kind": "خبر",
+   "photo": "chatgpt-n1227a-teacher.jpg",
+   "pos": "50% 10%",
+   "hook": [
+    "سنوات RCAR لا تضيع",
+    "أطر الأكاديميات · بعد الانتقال إلى CMR"
+   ],
+   "h": 225,
+   "fs": 32
+  },
+  {
    "id": "n1226b",
    "kind": "خبر",
    "photo": "chatgpt-n1226b-documents.jpg",
