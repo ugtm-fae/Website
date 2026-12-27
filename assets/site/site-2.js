@@ -822,6 +822,26 @@
       img:'assets/news/<اسم عربي>.jpg' (اختياري، مع cap:['تعليق','Légende'])}
      Link: #akh-<id> · share page s/akh-<id>.html (tools/make-share-pages.py). */
   var NEWS=[
+    {id:'n1227a',d:'2026-12-27',tag:['التقاعد','Retraite'],
+     ar:'أطر الأكاديميات: هل تضيع سنوات RCAR بعد الانتقال إلى CMR؟ وزير الاقتصاد والمالية يجيب',
+     fr:'Personnel des académies : les années RCAR sont-elles perdues après le passage à la CMR ? Le ministre répond',
+     sar:'أكد وزير الاقتصاد والمالية، السيد فوزي لقجع، في جواب كتابي مؤرخ في 14 دجنبر 2026 عن سؤال للمستشار البرلماني خالد السطي، أن مدد الانخراط السابقة في النظام الجماعي لمنح رواتب التقاعد (RCAR) تبقى محفوظة لموظفي الأكاديميات الجهوية للتربية والتكوين، الذين صاروا خاضعين لنظام المعاشات المدنية (الصندوق المغربي للتقاعد CMR) منذ 2 غشت 2021 بموجب القانون 01.21.',
+     sfr:'Dans une réponse écrite datée du 14 décembre 2026 à une question du conseiller parlementaire Khalid Essatti, le ministre de l’Économie et des Finances, M. Fouzi Lekjaa, confirme que les périodes d’affiliation antérieures au RCAR restent acquises au personnel des académies régionales, soumis au régime des pensions civiles (CMR) depuis le 2 août 2021 en vertu de la loi 01.21.',
+     pts:[
+       ['أين تُسجَّل سنوات خدمتك؟','المدة السابقة لـ2 غشت 2021 تبقى مسجلة لدى RCAR، والمدة الممتدة من هذا التاريخ تُحتسب لدى CMR.'],
+       ['شرط الاستحقاق','تُجمع مدد الانخراط في النظامين، ما لم تكن متداخلة، للتحقق من استيفاء شروط الحصول على معاش التقاعد (الفصل 5 من الظهير الشريف بمثابة قانون رقم 1.93.29).'],
+       ['كيف يُصفّى المعاش؟','يصفّي كل نظام المعاش المستحق عن مدة الانخراط فيه وفق قواعده، ويجوز الجمع بين المعاشين (الفصلان 5 و8). ويتولى CMR، بصفته آخر نظام، التنسيق مع RCAR عند الإحالة على التقاعد.'],
+       ['ما المطلوب منك؟','التصريح لدى CMR بمدد انخراطك السابقة في أنظمة التقاعد الأخرى (الفصل 4).'],
+       ['مدة ناقصة في سجلك لدى RCAR؟','قدِّم إلى مصالح RCAR طلب مراجعة تحدد فيه الفترة المعنية، مرفقا بالوثائق التي تثبت الخدمة والاقتطاع.']],
+     ptsFr:[
+       ['Où vos années sont-elles enregistrées ?','La période antérieure au 2 août 2021 reste enregistrée au RCAR ; celle qui court depuis cette date est comptée à la CMR.'],
+       ['Condition d’ouverture du droit','Les périodes d’affiliation aux deux régimes, si elles ne se chevauchent pas, sont additionnées pour vérifier les conditions d’obtention de la pension (article 5 du dahir portant loi n° 1.93.29).'],
+       ['Comment la pension est-elle liquidée ?','Chaque régime liquide, selon ses règles, la pension due pour sa propre période, et les deux pensions sont cumulables (articles 5 et 8). La CMR, dernier régime d’affiliation, assure la coordination avec le RCAR au départ à la retraite.'],
+       ['Que devez-vous faire ?','Déclarer à la CMR vos périodes d’affiliation antérieures aux autres régimes de retraite (article 4).'],
+       ['Une période manque dans votre relevé RCAR ?','Adressez au RCAR une demande de révision précisant la période concernée, avec les documents prouvant le service et les retenues.']],
+     src:['جواب كتابي لوزير الاقتصاد والمالية (14 دجنبر 2026) كما نقلته SNRTnews وآشكاين، والظهير الشريف بمثابة قانون رقم 1.93.29 المتعلق بالتنسيق بين أنظمة الاحتياط الاجتماعي','Réponse écrite du ministre de l’Économie et des Finances (14 décembre 2026), rapportée par SNRTnews et Achkayen ; dahir portant loi n° 1.93.29 sur la coordination des régimes de prévoyance sociale'],
+     img:'assets/news/سنوات الانخراط في RCAR بعد الانتقال إلى CMR.jpg',
+     cap:['سنوات RCAR محفوظة، وكل نظام يصفّي معاش مدته','Années RCAR conservées : chaque régime liquide sa période']},
     {id:'n1226b',d:'2026-12-27',tag:['النظام الأساسي','Statut'],
      ar:'النظام الأساسي: 62 نصا تنظيميا، أين وصلت؟ وما الذي تقرر يوم 25 دجنبر؟',
      fr:'Statut : 62 textes d’application, où en est-on ? Et que s’est-il décidé le 25 décembre ?',
