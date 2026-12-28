@@ -2,6 +2,17 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1228a",
+   "kind": "خبر",
+   "photo": "pexels-5921494.jpg",
+   "pos": "50% 20%",
+   "hook": [
+    "60.000 درهم معفاة",
+    "في السنة · الضريبة على الدخل 2027"
+   ],
+   "h": 225
+  },
+  {
    "id": "n1227a",
    "kind": "خبر",
    "photo": "chatgpt-n1227a-teacher.jpg",
