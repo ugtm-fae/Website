@@ -2,6 +2,18 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1229e",
+   "kind": "خبر",
+   "photo": "men-2026-12-29-benabdallah.jpg",
+   "pos": "50% 0%",
+   "hook": [
+    "ترقيات 2025 و2026",
+    "بماذا أجاب الوزير بمجلس المستشارين؟"
+   ],
+   "h": 225,
+   "fs": 34
+  },
+  {
    "id": "n1229b",
    "kind": "خبر",
    "photo": "chatgpt-n1229b-phone.jpg",
