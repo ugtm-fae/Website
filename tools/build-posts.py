@@ -310,7 +310,7 @@ def poster_pdfs():
     for p in posts:
         if p['id'] not in want: continue
         f = f'p/{p["id"]}.html'
-        name = 'ملصق - ' + re.sub(r'[\\/:*?"<>|]+', ' ', p['t']).strip() + '.pdf'
+        name = 'ملصق - ' + re.sub(r'\s*[\\/:*?"<>|]+\s*', ' ', p['t']).strip() + '.pdf'
         b = (f'<a class="btn btn-gold btn-sm" id="pstP" href="pdf/{p["id"]}.pdf?v={want[p["id"]]}" download="{e(name)}">تحميل PDF</a>' if ok(p['id'])
              else '<button type="button" class="btn btn-gold btn-sm" id="pstP">اطبع أو احفظ PDF</button>')
         wr(f, rd(f).replace(PSTBTN, b))
