@@ -1,0 +1,25 @@
+/* Post pages in p/ (tools/build-posts.py). Loaded after assets/site/site.css. */
+.pg-m.v-body{overflow:visible;padding:1.2rem 1rem 2.6rem;touch-action:auto;max-width:none;gap:.9rem}
+.pg-top{width:100%;max-width:820px;display:flex;align-items:center;justify-content:space-between;gap:1rem;font:600 .95rem var(--ff-body)}
+.pg-top a{color:var(--gold);text-decoration:none}.pg-top a::before{content:"→ "}
+.pg-top .btn{display:inline-flex;align-items:center;gap:.45rem}
+.pg-m .rd h1{font-family:var(--ff-ar-display);font-weight:800;color:#540A2F;font-size:clamp(1.3rem,4.6vw,1.75rem);line-height:1.6;margin:.7rem 0 .9rem}
+.pg-m .rd li h2{font:700 1.02rem/1.7 var(--ff-ar-display);color:#7A1145;margin:0}
+.pg-m .rd li p{margin:0}
+.pg-m .rd h2.nw-doch{font-size:1rem}
+.pg-m .rd img{height:auto}
+.pg-m .rd.op h1{font-family:"El Messiri",var(--ff-ar-display);color:#7A1145;text-align:center;font-size:clamp(1.45rem,5vw,2.1rem);line-height:1.45;margin:0 0 .7rem}
+.pg-m .nw-dl{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.pg-full{display:block;width:100%;max-width:620px;margin:0 auto;border-radius:8px;border:1px solid #e7cfda}
+.pg-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem;margin:1rem 0}
+.pg-gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.pg-tx{margin:1.2rem 0 0}.pg-tx summary{cursor:pointer;font:700 1rem var(--ff-ar-display);color:#7A1145;padding:.6rem .9rem;background:#F6E2EC;border-radius:8px}.pg-tx .rd-body{padding-top:1rem}
+.pg-m .vmore h1{font:800 1.5rem var(--ff-ar-display);color:var(--gold);margin:.4rem .2rem 1rem}
+.pg-m .vmore-i img{height:auto}
+.pg-all{text-align:center;margin:1rem 0 0}.pg-all a{color:var(--gold);font-weight:600}
+.pg-m .rd h2.pg-h{font:700 1.08rem/1.7 var(--ff-ar-display);color:#7A1145;margin:1.2rem 0 .5rem}
+.pg-ul{margin:.6rem 0 1rem;padding-inline-start:1.3rem}.pg-m .rd .pg-ul li{display:list-item;padding:.15rem 0;border:0}.pg-ul li::marker{color:#E2A72B}
+.pg-m .vmore{padding:.4rem 0 0;margin:0;background:none;border:0}
+@media(max-width:760px){.pg .crest .wrap{position:relative}.pg .crest .util-r{position:absolute;inset-inline-end:1rem;top:50%;transform:translateY(-50%);width:auto;margin:0;padding:0}}
+@media(max-width:760px){.pg .crest .brand{padding-inline-end:2.6rem}.pg .crest .util-r{inset-inline-end:.6rem}}
+@media(max-width:430px){.pg .crest .abbr{display:none}}

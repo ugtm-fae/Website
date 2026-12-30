@@ -195,3 +195,6 @@ open(os.path.join(ROOT, 'man-nahnu.html'), 'w', encoding='utf-8').write(
     '<script>location.replace("./"+location.search+(location.hash||"#about"))</script>'
     '<meta http-equiv="refresh" content="0;url=./#about"></head><body><a href="./#about">من نحن</a></body></html>\n')
 print('shared files in assets/site/:', ', '.join(sorted(os.listdir(outdir))))
+# one readable page per post in p/ (for Google), and their lines in sitemap.xml
+import subprocess
+subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build-posts.py')], check=True)
