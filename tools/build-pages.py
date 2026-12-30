@@ -106,12 +106,12 @@ ROUTER = r'''<script>/* page router (tools/build-pages.py): an old or cross-page
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',madha:'dalil',rouznama:'dalil'}[h];if(s)return s;if(/^madha-/.test(h))return 'dalil';
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa)-/.test(h))return 'dalil';
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
 var h=decodeURIComponent(location.hash.slice(1)),pg=pageOf(h);if(pg&&pg!==ME&&!document.getElementById(h)){location.replace(url(pg,h));return}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.closest('.dos-l'))return; /* links inside «أين وصل الملف؟» open the post in place */
  var h=decodeURIComponent(a.getAttribute('href').slice(1));if(a.dataset.tab&&!document.getElementById(a.dataset.tab)){e.preventDefault();e.stopImmediatePropagation();location.href=url('khadamat',a.dataset.slug||'');return}
  if(!h||document.getElementById(h))return;var p=pageOf(h);if(p&&p!==ME){e.preventDefault();e.stopImmediatePropagation();location.href=url(p,h)}},true);
 /* #tabXxx opens that tab (search results and tab links from other pages) */
@@ -123,6 +123,8 @@ for key, fn, keep, title, desc in PAGES:
     page = shared
     body = ''.join(SEC[k] for k in keep)
     a = page.index('>', page.index('<main')) + 1; b = page.index('</main>')
+    if '<h1' not in body:   # every page has one main heading: the title of its first section
+        body = re.sub(r'<h2\b([^>]*)>(.*?)</h2>', r'<h1\1>\2</h1>', body, count=1, flags=re.S)
     page = page[:a] + body + page[b:]
     on_page = set(re.findall(r'\bid="([A-Za-z][\w-]*)"', body))
     # head: title, description, canonical, og
@@ -193,3 +195,6 @@ open(os.path.join(ROOT, 'man-nahnu.html'), 'w', encoding='utf-8').write(
     '<script>location.replace("./"+location.search+(location.hash||"#about"))</script>'
     '<meta http-equiv="refresh" content="0;url=./#about"></head><body><a href="./#about">من نحن</a></body></html>\n')
 print('shared files in assets/site/:', ', '.join(sorted(os.listdir(outdir))))
+# one readable page per post in p/ (for Google), and their lines in sitemap.xml
+import subprocess
+subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build-posts.py')], check=True)

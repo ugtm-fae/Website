@@ -1,0 +1,31 @@
+/* Pioneer lesson card, landscape A4 (1697x1200). Drawn by card.js. No emblem or office name on it. */
+.cd,.cd *{box-sizing:border-box;margin:0;padding:0}
+.cd{--b:#7A1145;--b2:#540A2F;--b3:#3D0621;--g:#E2A72B;--g2:#F6CF6A;--ink:#2D1421;--line:#EBCDDA;position:relative;width:1697px;height:1200px;background:#FDF6F9;color:var(--ink);font-family:'Noto Kufi Arabic',sans-serif;display:flex;flex-direction:column;padding:28px 40px 34px;overflow:hidden;text-align:start}
+.cd[dir=ltr]{font-family:'Nunito','Noto Kufi Arabic',sans-serif}
+.cd i{font-style:normal}
+.cd-p{display:flex;justify-content:center;gap:12px;flex:none}
+.cd-p span{border:2px solid var(--line);background:#fff;color:var(--b);border-radius:99px;font-weight:700;font-size:20px;line-height:1.6;padding:4px 22px;white-space:nowrap}
+.cd-p .k{background:var(--g);border-color:var(--g);color:var(--b3)}.cd-p .s{background:var(--b);color:#fff;border-color:var(--b)}
+.cd-o{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin:16px 0 26px;flex:none}
+.cd-o>div{background:#FBF1DC;border:2px solid #E9CE8E;border-radius:18px;padding:10px 22px;font-size:calc(21px*var(--o,1));font-weight:600;line-height:1.55}
+.cd-o b{color:var(--b);font-weight:800}
+.cd-m{flex:1;min-height:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) var(--w,400px) minmax(0,1fr);gap:56px;position:relative}
+.cd-s{display:flex;flex-direction:column;gap:20px;min-height:0;min-width:0;position:relative;z-index:2}
+.cd-b{flex:1 0 auto;background:#fff;border:2px solid var(--line);border-top:8px solid var(--c);border-radius:20px;padding:calc(12px*var(--k,1)) 22px calc(13px*var(--k,1));display:flex;flex-direction:column}
+.cd-b h2{display:flex;align-items:center;gap:12px;color:var(--c);font-size:calc(26px*var(--k,1));line-height:1.45;font-weight:800}
+.cd-b h2 i{flex:none;width:1.55em;height:1.55em;line-height:1.55em;text-align:center;border-radius:50%;background:var(--c);color:#fff;font-size:.86em}
+.cd-b h2 em{flex:none;margin-inline-start:auto;font-style:normal;font-size:.78em;border:2px solid var(--c);border-radius:99px;padding:0 .8em;white-space:nowrap}
+.cd-t{color:var(--c);font-weight:700;font-size:calc(20px*var(--k,1));line-height:1.55;margin-top:calc(4px*var(--k,1))}
+.cd-u{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;margin-top:calc(5px*var(--k,1));gap:calc(3px*var(--k,1))}
+.cd-l{display:flex;gap:.5em;font-size:calc(21.5px*var(--k,1));line-height:1.55;font-weight:600}
+.cd-l>i{flex:none;width:.42em;height:.42em;border-radius:50%;background:var(--g);margin-top:.57em}.cd-l.e{font-weight:800;color:var(--c)}.cd-l.e>i{background:var(--c);border-radius:0}
+.cd-h{align-self:center;position:relative;z-index:2;color:#fff;border-radius:44px;text-align:center;padding:26px 22px 24px;background:url(khatam.png) center/60px,linear-gradient(150deg,#8E1752,#540A2F);box-shadow:0 0 0 5px #FDF6F9,0 0 0 10px var(--g)}
+.cd-h small{display:block;color:var(--g2);font-size:21px;line-height:1.5;font-weight:700}
+.cd-h h1{font-size:calc(32px*var(--h,1));font-weight:800;line-height:1.45;margin:2px 0 14px;text-wrap:balance;overflow-wrap:anywhere}
+.cd-r{background:#fff;color:var(--ink);border-radius:20px;padding:12px 18px;text-align:start;font-size:calc(21px*var(--h,1));line-height:1.6;font-weight:600}
+.cd-r>b{display:block;color:var(--b);font-weight:800;font-size:1.05em}.cd-r .h{color:var(--b);font-weight:800;margin-top:.15em}
+.cd-r .q{font-weight:800}.cd-r .a{color:#1F5A29}.cd-r .l{display:flex;gap:.45em}.cd-r .l>i{flex:none;width:.4em;height:.4em;border-radius:50%;background:var(--g);margin-top:.62em}.cd-r .l>em{flex:none;font-style:normal;font-weight:800;color:var(--b)}
+.cd-r .c{display:flex;flex-wrap:wrap;gap:.3em}.cd-r .c span{background:#FBEFF5;color:var(--b);border:1.5px solid var(--line);border-radius:.5em;padding:0 .55em;font-weight:700}
+.cd bdi{unicode-bidi:isolate;white-space:nowrap}
+.cd svg{position:absolute;inset:0;z-index:1;overflow:visible}
+.cd-r.two{column-count:2;column-gap:22px}.cd-r.two>*{break-inside:avoid}.cd-r.two .h{break-after:avoid}

@@ -1,23 +1,15 @@
-// node tools/mental-card/shots.js <html_dir> <list.json> [workers=4]
-// Many cards at once: list.json = [{html, pdf, jpg?}]; one browser, several tabs. Prints every card that does not fit its page.
-const {chromium} = require('playwright'), fs = require('fs'), path = require('path');
-const [, , dir, list, workers = '4'] = process.argv;
-(async () => {
-  const jobs = JSON.parse(fs.readFileSync(list, 'utf8')), b = await chromium.launch(), total = jobs.length;
-  let bad = 0, small = 0;
-  await Promise.all(Array.from({length: +workers}, async () => {
-    const p = await b.newPage({viewport: {width: 1200, height: 1697}});
-    for (let j; (j = jobs.shift());) {
-      await p.goto('file://' + path.resolve(dir, j.html), {waitUntil: 'load'});
-      const r = await p.evaluate(async () => {
-        await document.fonts.ready; await new Promise(f => setTimeout(f, 60));
-        const wide = [...document.querySelectorAll('.bx,.hub,.meta,.kv,.fr')].some(x => x.scrollWidth > x.clientWidth + 1 || x.getBoundingClientRect().left < 0);
-        return {k: +(document.body.dataset.k || 1), over: document.documentElement.scrollHeight > 1697 || document.querySelector('.map').getBoundingClientRect().bottom > 1698 || wide, font: document.documentElement.dir === 'ltr' ? document.fonts.check('700 20px "Nunito"', 'é') : document.fonts.check('700 20px "Noto Kufi Arabic"', 'ع')};
-      });
-      if (r.over || !r.font) { bad++; console.log('BAD', j.html, JSON.stringify(r)); } else if (r.k < .74) { small++; console.log('small', j.html, r.k); }
-      if (j.jpg) { fs.mkdirSync(path.dirname(j.jpg), {recursive: true}); await p.screenshot({path: j.jpg, type: 'jpeg', quality: 80}); }
-      if (j.pdf) { fs.mkdirSync(path.dirname(j.pdf), {recursive: true}); await p.pdf({path: j.pdf, width: '1200px', height: '1697px', printBackground: true, pageRanges: '1'}); }
-    }
-  }));
-  await b.close(); console.log('cards', total, 'not fitting', bad, 'small text', small);
-})();
+/* Draws every card and reports the ones that don't fit; also takes pictures, PDF and Word files of the ones named.
+   node tools/mental-card/shots.js <out dir> [set prefix or set/lesson ...] [--shot] [--files] ; FONTS=<dir> with NotoKufi.ttf and Nunito.ttf */
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const A=process.argv.slice(2),out=A.shift(),opt=A.filter(a=>a.startsWith('--')),want=A.filter(a=>!a.startsWith('--')),P=path.join(__dirname,'../../assets/pio/'),F=process.env.FONTS||'';
+(async()=>{fs.mkdirSync(out,{recursive:true});const b=await chromium.launch(),jobs=[];
+for(const f of fs.readdirSync(P).filter(f=>/\.json$/.test(f))){const k=f.slice(0,-5),S=JSON.parse(fs.readFileSync(P+f));for(const x of S.l)if(!want.length||want.some(w=>w.includes('/')?w===k+'/'+x.i:k.startsWith(w)))jobs.push([k,S,x])}
+const b64=f=>fs.readFileSync(path.join(F,f)).toString('base64'),face=F?`<style>@font-face{font-family:'Noto Kufi Arabic';font-weight:100 900;src:url(data:font/ttf;base64,${b64('NotoKufi.ttf')})}@font-face{font-family:Nunito;font-weight:200 1000;src:url(data:font/ttf;base64,${b64('Nunito.ttf')})}</style>`:'';
+const html='<!DOCTYPE html><meta charset=utf-8><style>'+fs.readFileSync(P+'card.css','utf8').replace('khatam.png','data:image/png;base64,'+fs.readFileSync(P+'khatam.png').toString('base64'))+'body{margin:0}</style>'+face+'<div id=r></div><img id=t src="data:image/png;base64,'+fs.readFileSync(P+'khatam.png').toString('base64')+'" hidden>';
+let bad=0,ks=[],n=0;
+await Promise.all([0,1,2,3].map(async()=>{const p=await b.newPage({viewport:{width:1697,height:1200}});p.on('pageerror',e=>console.log('ERR',e.message));await p.setContent(html);await p.addScriptTag({path:P+'card.js'});await p.evaluate(()=>Promise.all(['600','700','800'].flatMap(w=>[document.fonts.load(w+' 20px "Noto Kufi Arabic"','ابت 12'),document.fonts.load(w+' 20px Nunito','abc')])));
+let j;while((j=jobs.shift())){const [k,S,x]=j,id=k+'_'+x.i,s={sub:S.sub,lv:S.lv,fr:S.fr};
+const r=await p.evaluate(([s,x])=>{const e=document.getElementById('r');e.innerHTML=FAECard.html(s,x);return FAECard.fit(e.firstChild)},[s,x]);n++;ks.push([r.k,r.h,id]);if(r.over||r.k<.62||r.h<.6){bad++;console.log(id,JSON.stringify(r))}
+if(opt.includes('--shot'))await p.screenshot({path:`${out}/${id}.png`});
+if(opt.includes('--files')){const [pdf,doc,name]=await p.evaluate(async([s,x])=>{const q=async b=>{const u=new Uint8Array(await b.arrayBuffer());let t='';for(let i=0;i<u.length;i+=8192)t+=String.fromCharCode.apply(0,u.subarray(i,i+8192));return btoa(t)};return[await q(FAECard.pdf(document.getElementById('r').firstChild,FAECard.name(s,x),document.getElementById('t'))),await q(FAECard.docx(s,x)),FAECard.name(s,x)]},[s,x]);fs.writeFileSync(`${out}/${id}.pdf`,Buffer.from(pdf,'base64'));fs.writeFileSync(`${out}/${id}.docx`,Buffer.from(doc,'base64'))}}}));
+ks.sort((a,b)=>a[0]-b[0]);console.log(n,'cards,',bad,'to look at; smallest text:',ks.slice(0,6).map(k=>k[2]+' '+k[0]).join(', '));await b.close()})();

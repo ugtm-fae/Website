@@ -265,16 +265,18 @@
           (a.orig&&a.pdf?(a.cover?'<img class="rdo-cov" src="'+esc(a.cover)+'" alt="">':'')+'<h5 class="nw-doch">'+L('المقال كما كتبه صاحبه','L\'article tel que rédigé par son auteur')+'</h5><div class="nw-doc">'+(function(){var h='',n=(window.FAE_PDF_PAGES||{})[a.pdf]||1,b=a.pdf.replace(/^docs\//,'docs/pages/').replace(/\.pdf$/,'');for(var i=1;i<=n;i++)h+='<img loading="lazy" src="'+esc(b+' - صفحة '+i+'.jpg')+'" alt="'+L('صفحة ','Page ')+i+'">';return h})()+'</div>':'<div class="rd-body">'+bod+'</div>')+(a.orig?'':'<div class="rdo-sig"><b>'+esc(a.sig?a.sig[0]:a.author)+'</b>'+(a.sig?'<small>'+esc(a.sig[1])+'</small>':a.role?'<small>'+esc(a.role)+'</small>':'')+'</div>')+
           (dl?'<p class="rdo-img">'+dl+'</p>':'')+(a.foot&&!a.orig?'<p class="rdo-dis">'+esc(a.foot)+'</p>':'')+(a.cat==='opinion'?'<p class="rdo-dis">'+L('مقال رأي يعبّر عن وجهة نظر كاتبه ولا يلزم المكتب.','Tribune : elle n\'engage que son auteur.')+'</p>':'')+'</div>'+
           '<div class="rdo-ft">'+L('معا من أجل مدرسة عمومية ذات جودة، ومن أجل كرامة نساء ورجال التعليم','Ensemble pour une école publique de qualité et pour la dignité des enseignantes et enseignants')+'</div></div>';
-        if(v.faeCancelClose)v.faeCancelClose();vb.scrollTop=0;if(v.showModal&&!v.open)v.showModal();else v.setAttribute('open','');return}
+        faeMore('article-'+a.id);if(v.faeCancelClose)v.faeCancelClose();vb.scrollTop=0;if(v.showModal&&!v.open)v.showModal();else v.setAttribute('open','');return}
       vb.innerHTML='<div class="rd" dir="'+dir+'"><h2 style="margin:0 0 .3rem">'+esc(a.title)+'</h2><div class="rd-meta">'+esc(a.author)+(a.role?' · '+esc(a.role):'')+' · '+esc(fmtDate(a.date))+' · '+esc(L(c[0],c[1]))+'</div><div class="rd-body">'+(a.body||[]).map(blk).join('')+'</div>'+(a.link?'<p><a href="'+esc(a.link)+'" target="_blank" rel="noopener">'+L('فتح الملف الأصلي','Ouvrir le fichier original')+'</a></p>':'')+'<p style="font-size:.8rem;color:#7a5566;margin-top:1.5rem">'+L('المقال يعبّر عن رأي كاتبه ولا يلزم المكتب.','Cet article n\'engage que son auteur.')+'</p></div>';
-      if(v.faeCancelClose)v.faeCancelClose();vb.scrollTop=0;if(v.showModal&&!v.open)v.showModal();else v.setAttribute('open','')}
+      faeMore('article-'+a.id);if(v.faeCancelClose)v.faeCancelClose();vb.scrollTop=0;if(v.showModal&&!v.open)v.showModal();else v.setAttribute('open','')}
+    window.faeOpenArt=openArt;
     if(!list)return;
     chips.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;cur=b.dataset.c;draw()});
     q.addEventListener('input',draw);
     list.addEventListener('click',function(e){var b=e.target.closest('[data-read]');if(b)openArt(b.dataset.read)});
     new MutationObserver(draw).observe(root,{attributes:true,attributeFilter:['lang']});
     draw();
-    if(/^#article-/.test(location.hash)){var id=location.hash.slice(9),el=document.getElementById('article-'+id);if(el){setTimeout(function(){el.scrollIntoView({block:'center'});openArt(id)},300)}}
+    function artHash(){if(!/^#article-/.test(location.hash))return;var id=location.hash.slice(9),el=document.getElementById('article-'+id);if(el)setTimeout(function(){el.scrollIntoView({block:'center'});openArt(id)},300)}
+    artHash();window.addEventListener('hashchange',artHash); /* also when the page is already open and only the hash changes */
     /* submission */
     var fm=document.getElementById('artForm'),ok=fm.querySelector('.ok'),btn=fm.querySelector('button[type=submit]');
     function m(a,f,bad){ok.textContent=L(a,f);ok.classList.toggle('bad',!!bad);ok.hidden=false}

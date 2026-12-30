@@ -1,0 +1,1647 @@
+{
+"REM_FR_N1_P1_PAR1_S1": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : bonjour – au revoir",
+"Identifier, nommer, lire et écrire la lettre A"
+],
+"tools": "Diaporama, livret (page 4), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute",
+"- Chanson action : Bonjour mes amis",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends à dire et à répondre"
+],
+[
+"- Présentation des mots : bonjour – au revoir",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre A"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : A",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre A",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre A. »",
+"Livret, page 4."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- A comme ananas",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S2": {
+"goal": [
+"Comprendre et produire des actes de parole : Comment ça va ? - ça va bien, merci",
+"Identifier, nommer, lire et écrire la lettre B"
+],
+"tools": "Diaporama, livret (page 4), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute",
+"- Chanson action : Bonjour mes amis",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends à dire et à répondre"
+],
+[
+"- Présentation des actes de parole : Comment ça va ? Ça va bien, merci",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je pose une question, tu réponds"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre B"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : B",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre B",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre B. »",
+"Livret, page 4."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- B comme banane",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S3": {
+"goal": [
+"Comprendre et produire des actes de parole : bonjour – au revoir – comment ça va ? - ça va bien, merci",
+"Identifier, nommer, lire et écrire la lettre C"
+],
+"tools": "Diaporama, livret (page 5), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je passe au tableau",
+"- Chanson action : Bonjour mes amis",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends à dire et à répondre"
+],
+[
+"- Présentation des actes de parole",
+"- Mémorisation des actes de parole",
+"Revoir comment poser des questions et y répondre : répéter ensemble."
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre C"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : C",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre C",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre C. »",
+"Livret, page 5."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- C comme cadeau",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S4": {
+"goal": [
+"Comprendre et produire des actes de parole : Comment tu t’appelles ? - Je m’appelle",
+"Identifier, nommer, lire et écrire la lettre D"
+],
+"tools": "Diaporama, livret (page 5), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je passe au tableau",
+"- Chanson action : Et toi, comment tu t’appelles ?",
+"Écouter la chanson « et toi comment tu t’appelles»."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends à dire et à répondre"
+],
+[
+"- Présentation des actes de parole : Comment tu t’appelles ? - Je m’appelle",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Jeu du duel"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre D"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : D",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre D",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre D. »",
+"Livret, page 5."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- D comme dindon",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S5": {
+"goal": [
+"Comprendre et produire des actes de parole : Comment tu t’appelles ? - Je m’appelle",
+"Identifier, nommer, lire et écrire les lettres E et F"
+],
+"tools": "Diaporama, livret (page 6), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Et toi, comment tu t’appelles ?",
+"Écouter la chanson « et toi comment tu t’appelles»."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends à dire et à répondre"
+],
+[
+"- Présentation des actes de parole : Comment tu t’appelles ? - Je m’appelle",
+"- Mémorisation : Jeu du duel",
+"Revoir comment poser des questions et y répondre : répéter ensemble."
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire les lettres E et F"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation des lettres : E et F",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : Les lettres : E et F",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre E. »",
+"Sur l’ardoise : « Écrivez la lettre F. »",
+"Livret, page 6."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Tic – Tac – Toc",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « tic – tac – toc »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettres et mots repères",
+"- E comme robe",
+"- F comme fleur",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S6": {
+"goal": [
+"Comprendre et produire des actes de parole : bonjour – au revoir – comment tu t’appelles ? je m’appelle – Comment ça va ?– ça va bien merci",
+"Identifier, nommer, lire et écrire les lettres A-B-C-D-E-F"
+],
+"tools": "Diaporama, livret (page 7), chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Et toi, comment tu t’appelles ?",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « et toi comment tu t’appelles»."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Révision : Je pose une question, tu réponds",
+"- Test de suivi",
+"Revoir comment poser des questions et y répondre."
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Je relis les lettres",
+"Le test de suivi"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage",
+"- Activités du livret",
+"- Test de suivi",
+"Livret, page 7."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S7": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : fille – garçon – bébé",
+"Identifier, nommer, lire et écrire les lettres G et H"
+],
+"tools": "Diaporama, livret (page 9), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Chanson action : Toute la famille",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « toute la famille »."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : fille – garçon – bébé",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire les lettres G et H"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation des lettres : G et H",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : Les lettres G et H",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre G. »",
+"Sur l’ardoise : « Écrivez la lettre H. »",
+"Livret, page 9."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettres et mots repères",
+"- G comme gâteau",
+"- H comme huit",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S8": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : famille – papa – maman",
+"Identifier, nommer, lire et écrire la lettre I"
+],
+"tools": "Diaporama, livret (page 10), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Chanson action : Toute la famille",
+"Écouter la chanson « toute la famille »."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : famille – papa – maman",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre I"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : I",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre I",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre I. »",
+"Livret, page 10."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- I comme immeuble",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S9": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : famille – papa – maman – fille – garçon – bébé",
+"Identifier, nommer, lire et écrire la lettre J"
+],
+"tools": "Diaporama, livret (page 10), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écris dans mon livret",
+"- Chanson action : Toute la famille",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « toute la famille »."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Révision",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Jeu du duel"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre J"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : J",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre J",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre J. »",
+"Livret, page 10."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- J comme jupe",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S10": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : poupée – ballon",
+"Identifier, nommer, lire et écrire la lettre K"
+],
+"tools": "Diaporama, livret (page 11), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écris dans mon livret",
+"- Chanson action : Les jours de la semaine",
+"Écouter la chanson « les jours de la semaine » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : poupée – ballon",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre K"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : K",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre K",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre K. »",
+"Livret, page 11."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- K comme karaté",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S11": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : maison – jardin",
+"Identifier, nommer, lire et écrire la lettre L"
+],
+"tools": "Diaporama, livret (page 11), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Les jours de la semaine",
+"Écouter la chanson « les jours de la semaine » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : maison – jardin",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre L"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : L",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre L",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre L. »",
+"Livret, page 11."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- L comme livre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S12": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : fille – garçon – bébé – maman – papa – famille – maison – jardin – poupée – ballon",
+"Identifier, nommer, lire et écrire les lettres G-H-I-J-K-L"
+],
+"tools": "Diaporama, livret (page 12), chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Les jours de la semaine",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « les jours de la semaine » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Révision : Jeu du duel",
+"- Test de suivi",
+"Revoir le vocabulaire que nous avons déjà appris."
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Je relis les lettres",
+"Le test de suivi"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage",
+"- Activités du livret",
+"- Test de suivi",
+"Livret, page 12."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les lettres »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S13": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : école – ami",
+"Identifier, nommer, lire et écrire les lettres M et N"
+],
+"tools": "Diaporama, livret (page 14), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je colorie",
+"- Chanson action : À l’école",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « à l’école » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : école – ami",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire les lettres M et N"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation des lettres : M et N",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : Les lettres M et N",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre M. »",
+"Sur l’ardoise : « Écrivez la lettre N. »",
+"Livret, page 14."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Tic – Tac – Toc",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « tic – tac – toc »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettres et mots repères",
+"- M comme moto",
+"- N comme nez",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S14": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : cartable – livre – ardoise",
+"Identifier, nommer, lire et écrire la lettre O"
+],
+"tools": "Diaporama, livret (page 15), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je colorie",
+"- Chanson action : À l’école",
+"Écouter la chanson « à l’école » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : cartable – livre – ardoise",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre O"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : O",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre O",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre O. »",
+"Livret, page 15."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- O comme olive",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S15": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : cartable – livre – ardoise – école – ami",
+"Identifier, nommer, lire et écrire la lettre P"
+],
+"tools": "Diaporama, livret (page 15), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute la consigne",
+"- Chanson action : À l’école",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « à l’école » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Révision",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Jeu du duel"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre P"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : P",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre P",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre P. »",
+"Livret, page 15."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- P comme pomme",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S16": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : trousse – gomme – cahier",
+"Identifier, nommer, lire et écrire la lettre Q"
+],
+"tools": "Diaporama, livret (page 16), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute la consigne",
+"- Chanson action : À l’école",
+"Écouter la chanson « Dans mon cartable » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : trousse – gomme – cahier",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre Q"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : Q",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre Q",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre Q. »",
+"Livret, page 16."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- Q comme quatre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S17": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : règle – crayon",
+"Identifier, nommer, lire et écrire la lettre R"
+],
+"tools": "Diaporama, livret (page 16), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Dans mon cartable",
+"Écouter la chanson « Dans mon cartable » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : règle – crayon",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre R"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : R",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre R",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre R. »",
+"Livret, page 16."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- R comme robe",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S18": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : école – ami – cartable – livre – ardoise – trousse – cahier – gomme – règle – crayon",
+"Identifier, nommer, lire et écrire les lettres M-N-O-P-Q-R"
+],
+"tools": "Diaporama, livret (page 17), chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Dans mon cartable",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « Dans mon cartable » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Révision : Jeu du duel",
+"- Test de suivi",
+"Revoir le vocabulaire que nous avons déjà appris."
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Je relis les lettres",
+"Le test de suivi"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage",
+"- Activités du livret",
+"- Test de suivi",
+"Livret, page 17."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S19": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : tête – pied",
+"Identifier, nommer, lire et écrire la lettre S"
+],
+"tools": "Diaporama, livret (page 19), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je parle",
+"- Chanson action : Bouge ton corps",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « Bouge ton corps » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : tête – pied",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre S"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : S",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre S",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre S. »",
+"Livret, page 19."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- S comme salade",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S20": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : main – doigt",
+"Identifier, nommer, lire et écrire la lettre T"
+],
+"tools": "Diaporama, livret (page 19), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je parle",
+"- Chanson action : Bouge ton corps",
+"Écouter la chanson « Bouge ton corps » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : main – doigt",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire la lettre T"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation de la lettre : T",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : La lettre T",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre T. »",
+"Livret, page 19."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- T comme trousse",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S21": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : tête – pied – main – doigt",
+"Identifier, nommer, lire et écrire les lettres U et V"
+],
+"tools": "Diaporama, livret (page 20), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Chanson action : Bouge ton corps",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « Bouge ton corps » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Révision",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Jeu du duel"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire les lettres U et V"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation des lettres : U et V",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : Les lettres U et V",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre U. »",
+"Sur l’ardoise : « Écrivez la lettre V. »",
+"Livret, page 20."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Tic – Tac – Toc",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « tic – tac – toc »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettres et mots repères",
+"- U comme usine",
+"- V comme vélo",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S22": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : nez – oreilles",
+"Identifier, nommer, lire et écrire les lettres W et X"
+],
+"tools": "Diaporama, livret (page 21), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Chanson action : Tête, épaules, genoux et pieds",
+"Écouter la chanson « Tête, épaules, genoux et pieds » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : nez – oreilles",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Je montre, tu dis"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire les lettres W et X"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation des lettres : W et X",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : Les lettres W et X",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre W. »",
+"Sur l’ardoise : « Écrivez la lettre X. »",
+"Livret, page 21."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Tic – Tac – Toc",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « tic – tac – toc »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettres et mots repères",
+"- W comme kiwi",
+"- X comme taxi",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S23": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire : tête – pied – main – doigt – nez – oreille",
+"Identifier, nommer, lire et écrire les lettres Y et Z"
+],
+"tools": "Diaporama, livret (page 22), ardoises, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Tête, épaules, genoux et pieds",
+"Écouter la chanson « Tête, épaules, genoux et pieds » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Révision",
+"- Mémorisation : Je dis, tu montres",
+"- Mémorisation : Jeu du duel"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Lire et écrire les lettres Y et Z"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Présentation des lettres : Y et Z",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage : La chasse aux lettres",
+"- Écriture : Les lettres Y et Z",
+"- Activités du livret : Coloriage",
+"Sur l’ardoise : « Écrivez la lettre Y. »",
+"Sur l’ardoise : « Écrivez la lettre Z. »",
+"Livret, page 22."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Tic – Tac – Toc",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « tic – tac – toc »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettres et mots repères",
+"- Y comme stylo",
+"- Z comme zèbre",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N1_P1_PAR1_S24": {
+"goal": [
+"Comprendre et produire les mots de vocabulaire vus",
+"Identifier, nommer, lire et écrire les lettres de l’alphabet"
+],
+"tools": "Diaporama, livret (page 23), chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Révision",
+"- Chanson action : Tête, épaules, genoux et pieds",
+"Répétitions individuelles, puis en chœur.",
+"Écouter la chanson « Tête, épaules, genoux et pieds » nous allons chanter ensemble."
+]
+],
+[
+"Vocabulaire",
+20,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Révision : Jeu du duel"
+]
+],
+[
+"Lecture et écriture",
+35,
+[
+"Je relis les lettres"
+],
+[
+"- Rituel : chanson de l’alphabet",
+"- Rebrassage : Je dis, tu montres",
+"- Rebrassage",
+"- Activités du livret",
+"Livret, page 23, activités 1 et 2 : travail en binôme, puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Le panier des lettres",
+"- Jeu du panier : Les étapes de l’activité",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Une lettre a un nom et un son.",
+"- Je l’écris en suivant le bon sens du tracé.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris."
+]
+]
+}
+}

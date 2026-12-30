@@ -2,6 +2,40 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n1230c",
+   "kind": "خبر",
+   "photo": "chatgpt-n1230c-hall.jpg",
+   "pos": "50% 50%",
+   "hook": [
+    "2 يناير بالرباط",
+    "موعد المتصرفين والمساعدين التربويين"
+   ],
+   "h": 225
+  },
+  {
+   "id": "n1230a",
+   "kind": "خبر",
+   "photo": "chatgpt-n1230a-meeting.jpg",
+   "pos": "50% 0%",
+   "hook": [
+    "مشروع مرسوم",
+    "مؤسسات التعليم المدرسي · اجتماع 30 دجنبر"
+   ],
+   "h": 225
+  },
+  {
+   "id": "n1230b",
+   "kind": "خبر",
+   "photo": "chatgpt-n1230b-classroom.jpg",
+   "pos": "50% 0%",
+   "hook": [
+    "شهادة طبية واحدة",
+    "تكفي طيلة المسار الدراسي · الإعاقة الدائمة"
+   ],
+   "h": 225,
+   "fs": 33
+  },
+  {
    "id": "n1229e",
    "kind": "خبر",
    "photo": "men-2026-12-29-benabdallah.jpg",

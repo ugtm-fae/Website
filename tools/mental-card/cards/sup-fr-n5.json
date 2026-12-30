@@ -1,0 +1,5584 @@
+{
+"REM_FR_N5_P1_PAR1_S1": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : ardoise – immeuble – olive – banane – dindon – melon – école – bébé",
+"Identifier, nommer, lire et écrire les lettres : a-i-o-b-d-e-é"
+],
+"tools": "Diaporama, livret (pages 4 et 5), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute",
+"- Chanson action : Bonjour mes amis",
+"Répéter ensemble : « Je ne parle pas. »",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 4."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les lettres a, i, o, b, d, e et é"
+],
+[
+"- Rituel de lecture : chanson de l’alphabet",
+"- Présentation des lettres : a-i-o-b-d-e-é",
+"- Jeu Rituel",
+"- Clôture Rituel",
+"- Rituel Lecture – écriture",
+"- Rebrassage : La chasse aux lettres",
+"Sur l’ardoise : « Écrivez la lettre A majuscule. » (7 exercices), puis correction.",
+"Livret, page 5, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme, puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"- Rituel Lecture – écriture",
+"Cahier, activité 2.",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- A a comme ardoise",
+"- I i comme immeuble",
+"- O o comme olive",
+"- B b comme banane",
+"- D d comme dindon",
+"- E e comme melon",
+"- É é comme école",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S2": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : jupe – fleur – vélo – livre – gomme – moto – cartable – nez",
+"Identifier, nommer, lire et écrire les lettres : j – f – v – l – c – m – n – g"
+],
+"tools": "Diaporama, livret (pages 4 et 6), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute",
+"- Chanson action : Bonjour les amis",
+"- Jupe – fleur – vélo – livre – gomme – moto – cartable – nez. Jeu"
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 4."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les lettres j, f, v, l, c, m, n et g"
+],
+[
+"- Rituel de lecture : chanson de l’alphabet",
+"- Présentation des lettres : j, f, v, l, c, m, n, g",
+"- Rituel Lecture – écriture",
+"- Rebrassage : La chasse aux lettres",
+"- Jeu Jeu du duel",
+"- Rebrassage : Dictée de lettres",
+"Sur l’ardoise : « Écrivez la lettre J majuscule. » (9 exercices), puis correction.",
+"Livret, page 6, activités 1, 2 et 3 : « Observez bien chaque mot et entourez les lettres comme dans l’exemple. », travail en binôme, puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"- Rituel Lecture – écriture",
+"Cahier, activités 2 et 4.",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- J j comme jupe",
+"- F f comme fleur",
+"- V v comme vélo",
+"- L l comme livre",
+"- C c comme cartable",
+"- M m comme moto",
+"- N n comme nez",
+"- G g comme gomme",
+"# J’écris",
+"- Je suis le sens du tracé, puis je m’entraîne sur l’ardoise."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S3": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : robe – stylo – trousse – usine – quatre – karaté – pomme – homme",
+"Identifier, nommer, lire et écrire les lettres : r, s, t, u, k, q, p, h"
+],
+"tools": "Diaporama, livret (page 7), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je passe au tableau",
+"- Chanson action : Bonjour les amis",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 7."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les lettres r, s, t, u, k, q, p et h"
+],
+[
+"- Rituel de lecture : chanson de l’alphabet",
+"- Présentation des lettres : r, s, t, u, k, q, p, h",
+"- Rituel Lecture – écriture",
+"- Rebrassage : La chasse aux lettres",
+"- Jeu Jeu du duel",
+"- Rebrassage : Dictée de lettres",
+"Sur l’ardoise : « Écrivez la lettre R majuscule. » (9 exercices), puis correction.",
+"Livret, page 7, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme, puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"- Rituel Lecture – écriture",
+"Cahier, activité 2.",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- R r comme robe",
+"- S s comme stylo",
+"- T t comme trousse",
+"- U u comme usine",
+"- K k comme karaté",
+"- Q q comme quatre",
+"- P p comme pomme",
+"- H h comme homme",
+"# Attention",
+"- La lettre h ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S4": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : chat – ours -",
+"Identifier, nommer, lire et écrire les graphèmes : ch – ou-"
+],
+"tools": "Diaporama, livret (pages 4 et 8), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Passer au tableau",
+"- Chanson action : Bonjour mes amis",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : chat – ours",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. »",
+"Livret, page 4."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les graphèmes ch et ou"
+],
+[
+"- Rituel de lecture : chanson de l’alphabet",
+"- Présentation des lettres : les graphèmes : ch – ou",
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret : La chasse aux graphèmes",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez “ch”. »",
+"Sur l’ardoise : « Écrivez “ou”. »",
+"Livret, page 8, activité 3 : « Observez bien chaque mot et entourez les lettres comme dans l’exemple. », travail en binôme, puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"- Rituel Lecture – écriture",
+"Cahier, activités 1 et 3.",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Lettre et mot repère",
+"- ch comme chat",
+"- ou comme ours",
+"# Attention",
+"- c + h = ch : un seul son",
+"- o + u = ou : un seul son"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S5": {
+"goal": [
+"réviser les lettres et le vocabulaire étudiés lors du palier 1 reconnaître, nommer et lire correctement les lettres étudiées lors du palier 1 valider les acquis du palier 1"
+],
+"tools": "Diaporama, livret (page 8), cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Le comportement : Réactivation",
+"- Chanson action : Bonjour mes amis",
+"Écouter la chanson « bonjour les amis »."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"- Jeu du duel",
+"Répéter ensemble : « Qui veut passez pour dire les mots ? »",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les lettres",
+"Le test de validation"
+],
+[
+"- Rebrassage de la lecture",
+"- Rituel de lecture : chanson de l’alphabet",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"- Activités du livret : Lecture en binôme",
+"- Activités du livret : Je relie",
+"Livret, page 8 : travail en binôme.",
+"Cahier, activité 3 : « Recopiez sur vos cahiers les mots de l’activité 3. »"
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les lettres",
+"- Rituel Lecture – écriture",
+"Cahier, activités 1 et 3.",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Activité 2 : Je vais relier la 1ère lettre avec le mot qui contient cette lettre. Regardez comment je fais. J’entend s dans salade."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Une lettre a un nom et un son.",
+"- Elle s’écrit en majuscule et en minuscule.",
+"# Pour réussir",
+"- Je regarde la lettre, je dis le son, puis je l’écris.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S6": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : lit – forêt – lapin – fille – rouge – sortir",
+"Identifier, lire et écrire des syllabes construites avec les lettres « f, l, » ; lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (page 10), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Entrée et sortie de classe",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez les lettres. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : lit – forêt – lapin – fille – rouge – sortir",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec f et l"
+],
+[
+"- Lecture des syllabes : f l a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : une – est – les",
+"- Écriture de syllabes, de mots et de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez …» (4 exercices), puis correction.",
+"Livret, page 10, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 10 Nous allons faire le 1er exemple ensemble.",
+"Complétez les autres mots par la syllabe qui manque.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- f + a = fa",
+"- l + a = la",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S7": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : valise – jus – vache – rouge – sortir – mouton – moule – entrer",
+"Identifier, nommer, lire et écrire des syllabes construites avec les lettres « j, v, m » ; lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 12), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Entrée et sortie de classe",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez les lettres. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : valise – jus – lire – loup – lavabo-mouton",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec j, v et m"
+],
+[
+"- Lecture des syllabes : m v j a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : Une un des les Et est c’est elle",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “le vélo”. » (4 exercices), puis correction.",
+"Livret, page 12, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 12 Nous allons faire le 1er exemple ensemble.",
+"Complétez les autres mots par la syllabe qui manque.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- j + a = ja",
+"- v + a = va",
+"- m + a = ma",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S8": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : zèbre – nid – pyjama – regarder – fort – jardin-",
+"Identifier, lire et écrire des syllabes construites avec les lettres « z » « n », « r » ; lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 13), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Lecture en binôme",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : zèbre – nid – pyjama – regarder – fort – jardin-",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec z, n et r"
+],
+[
+"- Lecture des syllabes : r-z-n a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : Un – et – c’est – des – elle",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “animal”. » (3 exercices), puis correction.",
+"Livret, page 13, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 13 Nous allons faire le 1er exemple ensemble.",
+"Complétez les autres mots par la syllabe qui manque.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- z + a = za",
+"- n + a = na",
+"- r + a = ra",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S9": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : arbre – vache – souris – assis – cheval – rapide",
+"Identifier, lire et écrire les lettres des syllabes construites avec s – ch-b – d, lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 14), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Lecture en binôme",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : arbre – vache – souris – assis – cheval – rapide",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec s, ch, b et d"
+],
+[
+"- Lecture des syllabes : s – ch-b – d a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : sous – sur – dans",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “animal”. », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 14, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 14 Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui"
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- b + a = ba",
+"- d + a = da",
+"- s : « s » (sale, soleil)",
+"- c + h = ch : un seul son (chat, vache)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S10": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : taxi kiwi savon se laver kilo café",
+"Identifier, nommer, lire et écrire les lettres des syllabes construites avec p – qu – t – k – x, lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 15), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Lecture en binôme",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : taxi kiwi savon se laver kilo café",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec p, qu, t, k et x"
+],
+[
+"- Lecture des syllabes : p – qu – k – t-x a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : sous sur dans au pour elle voici avec",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “Le taxi est parti”. », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 15, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 14 Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui"
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- p + a = pa",
+"- t + a = ta",
+"- qu : « k » (quatre)",
+"- k : « k » (karaté, kilo)",
+"- x : « ks » (taxi)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S11": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : figue – caméra – girafe – citron – garage – guitare",
+"Identifier, lire et écrire des syllabes construites avec c – g, lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 16), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Lecture en binôme",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : figue – caméra – girafe – citron – garage – guitare",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec c et g"
+],
+[
+"- Lecture des syllabes : c g a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : Comme – sur_ est",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “La girafe est grande.” », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 16, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 16 Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui"
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- c + a, o, u : « k » (cage, école)",
+"- c + e, i : « s » (cerise, citron)",
+"- g + a, o, u : « g » (gomme, garage)",
+"- g + e, i : « j » (rouge, girafe)",
+"- gu + e, i : « g » (guitare)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S12": {
+"goal": [
+"Réviser les mots du vocabulaire du palier",
+"Réviser les mots simples",
+"Passation du test de validation du palier 2"
+],
+"tools": "Diaporama, livret (page 17), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Écoute",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les mots simples",
+"Le test de validation"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 17, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Je lis de gauche à droite.",
+"- Consonne + voyelle = une syllabe : l + a = la.",
+"- La lettre muette à la fin du mot ne se prononce pas.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S13": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : sel – persil – carotte – pomme – marmite – verser",
+"Identifier, lire et écrire des syllabes avancées et des mots avancés contenant cvc – double c"
+],
+"tools": "Diaporama, livret (page 19), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Révision du vocabulaire/ Dictée flash figue – caméra – girafe – garage",
+"Sur l’ardoise : « Écrivez le mot. » (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : sel – chef – persil – carotte – pomme – marmite",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 19."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec une syllabe fermée ou une double consonne"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Dans – est – un – il",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez “la nappe est propre.”. »",
+"Cahier, page 20, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Exécution du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 20. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# La syllabe fermée",
+"- Consonne + voyelle + consonne : m + u + r = mur",
+"# La double consonne",
+"- Deux consonnes identiques : je lis un seul son (balle, pomme).",
+"- Je lis les syllabes, puis le mot entier."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S14": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : légumes – sucre – prune – fromage – brocoli – découper",
+"Identifier, lire et écrire des syllabes et des mots avancés avec br – dr – pr – cr"
+],
+"tools": "Diaporama, livret (page 19), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Révision du Vocabulaire/ Dictée flash sel – carotte – pomme",
+"Sur l’ardoise : « Écrivez le mot…» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 19."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec br, dr, pr et cr"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Chez – que – qui – à côté",
+"- Lecture des phrases",
+"Sur l’ardoise : « Écrivez “Elle prépare un couscous.”. »",
+"Cahier, page 21, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Exécution du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 20. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Deux consonnes ensemble",
+"- Je lis les deux consonnes sans m’arrêter, puis la voyelle.",
+"- b + r + a = bra",
+"- d + r + a = dra",
+"- p + r + a = pra",
+"- c + r + a = cra",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S15": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : placard – glace – froid – fruits – casserole – réfrigérateur",
+"Identifier, lire et écrire des syllabes et des mots avancés avec pl – gl – fl"
+],
+"tools": "Diaporama, livret (page 19), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Révision du vocabulaire brocoli – prune – préparer",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 19."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec pl, gl et fl"
+],
+[
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Peu – près – beaucoup",
+"- Lecture de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez “Le four est près du placard.”. »",
+"Cahier, page 22, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"- Jeu : Panier des syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 20. Nous allons faire le 1er exemple ensemble."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Deux consonnes ensemble",
+"- Je lis les deux consonnes sans m’arrêter, puis la voyelle.",
+"- p + l + a = pla",
+"- g + l + a = gla",
+"- f + l + a = fla",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S16": {
+"goal": [
+"Réviser les mots du vocabulaire du palier",
+"Réviser les mots avancés"
+],
+"tools": "Diaporama, livret (page 23), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Écoute",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot. », puis correction.",
+"Sur l’ardoise : « Écrivez le mot ‘’sucre’’. », puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les mots avancés"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture des mots avancés Déroulement",
+"- Rebrassage de la lecture : les phrases avec M.A",
+"- Rebrassage de la lecture des phrases Déroulement",
+"- Rebrassage : Dictée",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez le mot. », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 23, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les mots »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Deux consonnes se lisent ensemble : b + r + a = bra.",
+"- Je lis les syllabes, puis le mot entier."
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S17": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : drapeau – saucisse – jaune – puits – chauffeur – boire",
+"Identifier, lire et écrire Les syllabes et les mots avec les graphèmes complexes : au – eau – oi – ui"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"- Écoute",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec au, eau, oi et ui"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Il y a – en – dans – est – beaucoup",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 26, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 26. Nous allons voir le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- au : « o » (saucisse)",
+"- eau : « o » (drapeau)",
+"- oi : « oua » (boire)",
+"- ui : « ui » (puits)"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S18": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : facteur – vieux - - agneau – coiffeur – pharmacie – maître-nageur",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : eu – ieu – ph – gn"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Révision du Vocabulaire/ Dictée flash la voiture – le drapeau – boire",
+"Sur l’ardoise : « Écrivez le mot …» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec eu, ieu, ph et gn"
+],
+[
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : il y a – beaucoup – à côté en – ces",
+"- Lecture de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez …»",
+"Sur l’ardoise : « Écrivez “La pharmacie est près de chez-moi.”. »",
+"Cahier, page 27, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 27. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- eu : « eu » (facteur)",
+"- ieu : « yeu » (vieux)",
+"- ph : « f » (pharmacie)",
+"- gn : « gn » comme dans montagne"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S19": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : piéton – poulet – boucher – fermier – sifflet – cabinet",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : é – ié – ez – er – et – ier"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"- Écoute",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec é, ié, ez, er, « et » et ier"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : dans lui pour il y a ces en beaucoup à côté",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …»",
+"Sur l’ardoise : « Écrivez “Le facteur distribue le courrier.”. »",
+"Cahier, page 28, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 28. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- é : « é » (piéton)",
+"- ié : « yé » (piéton)",
+"- ez : « é » (ouvrez)",
+"- er : « é » à la fin du mot (boucher)",
+"- et : « è » ou « é » à la fin du mot (poulet)",
+"- ier : « yé » (fermier)"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S20": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : Étagère – fenêtre – vétérinaire – fourchette infirmière – baguette",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : è – ê – ai – ei – ette – esse"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Lecture en binôme",
+"- Révision du Vocabulaire/ Dictée flash Un poulet – un boucher – un fermier",
+"Sur l’ardoise : « Écrivez le mot…» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec è, ê, ai, ei, ette et esse"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture des mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : il y a – beaucoup – à côté en – ces",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 29, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 29. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- è : « è » (étagère)",
+"- ê : « è » (fenêtre)",
+"- ai : « è » (vétérinaire)",
+"- ei : « è » (seize)",
+"- ette : « ète » (fourchette)",
+"- esse : « èce »"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S21": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : tomber – avion – pigeon – pompier – citron – mouton",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes contenant : on – om – ion"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : l’utilisation du matériel",
+"- Dictée flash le boucher-beaucoup – une baguette – la fenêtre",
+"Sur l’ardoise : « Écrivez le mot …» (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec on, om et ion"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Chez – avec – ont – sont",
+"- Lecture des phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 31, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 31. Nous allons voir le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- on : « on » (pigeon)",
+"- om : « on » devant b et p (tomber)",
+"- ion : « yon » (avion)"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S22": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : chanteur – ambulance – trembler – boulanger – dentiste – viande – manger-",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : an – en – am – em – ian"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : l’utilisation du matériel",
+"- Révision du Vocabulaire/ Dictée flash Pigeon – avion – mouton",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec an, en, am, em et ian"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des graphèmes complexes : an – en – am em – ian",
+"- Lecture des mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Cet/cette – je – tu – lundi",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction.",
+"Cahier, page 32, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 32. Nous allons voir le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- an : « an » (chanteur)",
+"- en : « an » (dentiste)",
+"- am : « an » devant b et p (ambulance)",
+"- em : « an » devant b et p (trembler)",
+"- ian : « yan » (viande)"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S23": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : cinq – grimper – main – peintre – magicien – mécanicien – médecin – lapin",
+"Identifier, lire et écrire des syllabes et des mots avec graphèmes complexes contenant : in – im – ain – ein"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écris dans mon cahier",
+"- Dictée flash Ambulance – viande – dentiste – lundi",
+"Sur l’ardoise : « Écrivez le mot “Ambulance”. » (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec in, im, ain et ein"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : lundi – avec – ont – sont",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 29, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 33. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes, les mots. et le paragraphe. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- in : « in » (cinq)",
+"- im : « in » devant b et p (grimper)",
+"- ain : « in » (main)",
+"- ein : « in » (peintre)"
+]
+]
+},
+"REM_FR_N5_P1_PAR1_S24": {
+"goal": [
+"Réviser les mots du vocabulaire du palier",
+"Réviser les mots avec graphèmes complexes",
+"Passation du test de validation du palier 4"
+],
+"tools": "Diaporama, livret (page 35), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot. » (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les graphèmes complexes",
+"Le test de validation"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 35, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Un graphème complexe, c’est plusieurs lettres pour un son.",
+"- Je cherche le graphème, je dis le son, puis je lis le mot.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S1": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : valise – jus – lavabo – vache – lire – sortir",
+"Identifier, nommer, lire et écrire des syllabes construites avec les lettres « f-l – j – v – m » ; lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10, 11 et 12), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez les lettres. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : valise – jus – lavabo – vache – lire – sortir",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec f, l, j, v et m"
+],
+[
+"- Lecture des syllabes : f l j v m a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : une – un – c’est – des – le",
+"- Lecture des phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez …» (4 exercices), puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 11 Nous allons faire le 1er exemple ensemble.",
+"Complétez les autres mots par la syllabe qui manque.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui.",
+"Faites l’exercice 4 pages 12 Nous allons faire le 1er exemple ensemble."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- f + a = fa",
+"- l + a = la",
+"- j + a = ja",
+"- v + a = va",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S2": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : zèbre – nid – pyjama – regarder – fort – jardin-",
+"Identifier, nommer, lire et écrire des syllabes construites avec les lettres « z » « n », « r » ; lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 13), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écoute",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : zèbre – nid – pyjama – regarder – fort – jardin-",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec z, n et r"
+],
+[
+"- Lecture des syllabes : r-z-n a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : Un – et – c’est – des – elle",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “animal”. » (3 exercices), puis correction.",
+"Livret, page 13, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 13 Nous allons faire le 1er exemple ensemble.",
+"Complétez les autres mots par la syllabe qui manque.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- z + a = za",
+"- n + a = na",
+"- r + a = ra",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S3": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : arbre – vache – souris – assis – cheval – rapide",
+"Identifier, nommer, lire et écrire les lettres des syllabes construites avec s – ch-b – d, lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 14), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Entrée et sortie de classe",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : arbre – vache – souris – assis – cheval – rapide",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec s, ch, b et d"
+],
+[
+"- Lecture des syllabes : s – ch-b – d a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : sous – sur – dans",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “animal”. », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 14, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 14 Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui"
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- b + a = ba",
+"- d + a = da",
+"- s : « s » (sale, soleil)",
+"- c + h = ch : un seul son (chat, vache)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S4": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : taxi kiwi savon se laver kilo café",
+"Identifier, nommer, lire et écrire les lettres des syllabes construites avec p – qu – t – k – x, lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 15), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Entrée et sortie de classe",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : taxi kiwi savon se laver kilo café",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec p, qu, t, k et x"
+],
+[
+"- Lecture des syllabes : p – qu – k – t-x a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : sous sur dans au pour elle voici avec",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “Le taxi est parti”. », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 15, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 14 Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui"
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- p + a = pa",
+"- t + a = ta",
+"- qu : « k » (quatre)",
+"- k : « k » (karaté, kilo)",
+"- x : « ks » (taxi)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S5": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : figue – caméra – girafe – citron – garage – guitare",
+"Identifier, nommer, lire et écrire des syllabes construites avec c – g, lire des pseudo-mots et des mots contenant ces syllabes"
+],
+"tools": "Diaporama, livret (pages 10 et 16), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- L’utilisation du matériel",
+"- Dictée flash",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : figue – caméra – girafe – citron – garage – guitare",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 10 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les syllabes et les mots avec c et g"
+],
+[
+"- Lecture des syllabes : c g a / o/u/i / e/é/ou",
+"- Lecture des pseudo-mots et des mots",
+"- Rebrassage : Jeu du duel",
+"- Mots outils : Comme – sur_ est",
+"- Lecture de phrases",
+"- Écriture de syllabes, de mots et de phrases",
+"Sur l’ardoise : « Écrivez “La girafe est grande.” », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 16, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 16 Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui"
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Je forme une syllabe",
+"- c + a, o, u : « k » (cage, école)",
+"- c + e, i : « s » (cerise, citron)",
+"- g + a, o, u : « g » (gomme, garage)",
+"- g + e, i : « j » (rouge, girafe)",
+"- gu + e, i : « g » (guitare)",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S6": {
+"goal": [
+"Réviser les mots du vocabulaire du palier",
+"Réviser les mots simples",
+"Passation du test de validation du palier 2"
+],
+"tools": "Diaporama, livret (page 17), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Écoute",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot. », puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les mots simples",
+"Le test de validation"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 17, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les syllabes »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Je lis de gauche à droite.",
+"- Consonne + voyelle = une syllabe : l + a = la.",
+"- La lettre muette à la fin du mot ne se prononce pas.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S7": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : sel – persil – carotte – pomme – marmite – verser",
+"Identifier, nommer, lire et écrire des syllabes avancées et des mots avancés contenant cvc – double c"
+],
+"tools": "Diaporama, livret (page 19), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je passe au tableau",
+"- Révision du vocabulaire/ Dictée flash figue – caméra – girafe – garage",
+"Sur l’ardoise : « Écrivez le mot. » (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"- Présentation des mots : sel – chef – persil – carotte – pomme – marmite",
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 19."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec une syllabe fermée ou une double consonne"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Dans – est – un – il",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez “la nappe est propre.”. »",
+"Cahier, page 20, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Exécution du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 20. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# La syllabe fermée",
+"- Consonne + voyelle + consonne : m + u + r = mur",
+"# La double consonne",
+"- Deux consonnes identiques : je lis un seul son (balle, pomme).",
+"- Je lis les syllabes, puis le mot entier."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S8": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : légumes – sucre – prune – fromage – brocoli – découper",
+"Identifier, nommer, lire et écrire des syllabes et mots avancés avec br – dr – pr – cr"
+],
+"tools": "Diaporama, livret (page 19), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je passe au tableau",
+"- Révision du Vocabulaire/ Dictée flash sel – carotte – pomme",
+"Sur l’ardoise : « Écrivez le mot…» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 19."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec br, dr, pr et cr"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Chez – que – qui – à côté",
+"- Lecture des phrases",
+"Sur l’ardoise : « Écrivez “Elle prépare un couscous.”. »",
+"Cahier, page 21, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Exécution du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 20. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Deux consonnes ensemble",
+"- Je lis les deux consonnes sans m’arrêter, puis la voyelle.",
+"- b + r + a = bra",
+"- d + r + a = dra",
+"- p + r + a = pra",
+"- c + r + a = cra",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S9": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : placard – glace – froid – fruits – casserole – réfrigérateur",
+"Identifier, nommer, lire et écrire des syllabes et mots avancés avec pl – gl – fl"
+],
+"tools": "Diaporama, livret (page 19), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je passe au tableau",
+"- Révision du vocabulaire brocoli – prune – préparer",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 19."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec pl, gl et fl"
+],
+[
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Peu – près – beaucoup",
+"- Lecture de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez “Le four est près du placard.”. »",
+"Cahier, page 22, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"- Jeu : Panier des syllabes",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 4 page 20. Nous allons faire le 1er exemple ensemble."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Deux consonnes ensemble",
+"- Je lis les deux consonnes sans m’arrêter, puis la voyelle.",
+"- p + l + a = pla",
+"- g + l + a = gla",
+"- f + l + a = fla",
+"# La lettre muette",
+"- À la fin du mot, elle ne se prononce pas."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S10": {
+"goal": [
+"Réviser les mots du vocabulaire du palier",
+"Réviser les mots avancés"
+],
+"tools": "Diaporama, livret (page 23), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Écoute",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot. », puis correction.",
+"Sur l’ardoise : « Écrivez le mot ‘’sucre’’. », puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les mots avancés"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture des mots avancés Déroulement",
+"- Rebrassage de la lecture : les phrases avec M.A",
+"- Rebrassage de la lecture des phrases Déroulement",
+"- Rebrassage : Dictée",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez le mot. », puis correction.",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 23, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Jouer au jeu « Sauter sur les mots »."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Deux consonnes se lisent ensemble : b + r + a = bra.",
+"- Je lis les syllabes, puis le mot entier."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S11": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : drapeau – saucisse – jaune – puits – chauffeur – boire",
+"Identifier, lire et écrire Les syllabes et les mots avec les graphèmes complexes : au – eau – oi – ui"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"- Écoute",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec au, eau, oi et ui"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Il y a – en – dans – est – beaucoup",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 26, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 26. Nous allons voir le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- au : « o » (saucisse)",
+"- eau : « o » (drapeau)",
+"- oi : « oua » (boire)",
+"- ui : « ui » (puits)"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S12": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : facteur – vieux - - agneau – coiffeur – pharmacie – maître-nageur",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : eu – ieu – ph – gn"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Je lis seul",
+"- Révision du Vocabulaire/ Dictée flash la voiture – le drapeau – boire",
+"Sur l’ardoise : « Écrivez le mot …» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec eu, ieu, ph et gn"
+],
+[
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : il y a – beaucoup – à côté en – ces",
+"- Lecture de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez …»",
+"Sur l’ardoise : « Écrivez “La pharmacie est près de chez-moi.”. »",
+"Cahier, page 27, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 27. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- eu : « eu » (facteur)",
+"- ieu : « yeu » (vieux)",
+"- ph : « f » (pharmacie)",
+"- gn : « gn » comme dans montagne"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S13": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : piéton – poulet – boucher – fermier – sifflet – cabinet",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : é – ié – ez – er – et – ier"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"- Écoute",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec é, ié, ez, er, « et » et ier"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : dans lui pour il y a ces en beaucoup à côté",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …»",
+"Sur l’ardoise : « Écrivez “Le facteur distribue le courrier.”. »",
+"Cahier, page 28, activité 5 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 28. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- é : « é » (piéton)",
+"- ié : « yé » (piéton)",
+"- ez : « é » (ouvrez)",
+"- er : « é » à la fin du mot (boucher)",
+"- et : « è » ou « é » à la fin du mot (poulet)",
+"- ier : « yé » (fermier)"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S14": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : Étagère – fenêtre – vétérinaire – fourchette infirmière – baguette",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : è – ê – ai – ei – ette – esse"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : Lecture en binôme",
+"- Révision du Vocabulaire/ Dictée flash Un poulet – un boucher – un fermier",
+"Sur l’ardoise : « Écrivez le mot…» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec è, ê, ai, ei, ette et esse"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture des mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : il y a – beaucoup – à côté en – ces",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 29, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 29. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- è : « è » (étagère)",
+"- ê : « è » (fenêtre)",
+"- ai : « è » (vétérinaire)",
+"- ei : « è » (seize)",
+"- ette : « ète » (fourchette)",
+"- esse : « èce »"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S15": {
+"goal": [
+"Réviser les mots du vocabulaire des premières séances du palier 4",
+"Réviser des mots avec graphèmes complexes",
+"Passation du test de suivi du palier 4"
+],
+"tools": "Diaporama, livret (page 30), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Écoute",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot…» (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les graphèmes complexes",
+"Le test de validation"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 30, activités 1, 2, 3 et 4 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Un graphème complexe, c’est plusieurs lettres pour un son.",
+"- Je cherche le graphème, je dis le son, puis je lis le mot.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S16": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : tomber – avion – pigeon – pompier – citron – mouton",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes contenant : on – om – ion"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : l’utilisation du matériel",
+"- Dictée flash le boucher-beaucoup – une baguette – la fenêtre",
+"Sur l’ardoise : « Écrivez le mot …» (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec on, om et ion"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Chez – avec – ont – sont",
+"- Lecture des phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 31, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 31. Nous allons voir le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- on : « on » (pigeon)",
+"- om : « on » devant b et p (tomber)",
+"- ion : « yon » (avion)"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S17": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : chanteur – ambulance – trembler – boulanger – dentiste – viande – manger-",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes : an – en – am – em – ian"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : l’utilisation du matériel",
+"- Révision du Vocabulaire/ Dictée flash Pigeon – avion – mouton",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec an, en, am, em et ian"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture des graphèmes complexes : an – en – am em – ian",
+"- Lecture des mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : Cet/cette – je – tu – lundi",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez le mot. » (3 exercices), puis correction.",
+"Cahier, page 32, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 32. Nous allons voir le 1er exemple ensemble.",
+"Lisez les syllabes et les mots. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- an : « an » (chanteur)",
+"- en : « an » (dentiste)",
+"- am : « an » devant b et p (ambulance)",
+"- em : « an » devant b et p (trembler)",
+"- ian : « yan » (viande)"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S18": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : cinq – grimper – main – peintre – magicien – mécanicien – médecin – lapin",
+"Identifier, lire et écrire des syllabes et des mots avec graphèmes complexes contenant : in – im – ain – ein"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers, chanson.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écris dans mon cahier",
+"- Dictée flash Ambulance – viande – dentiste – lundi",
+"Sur l’ardoise : « Écrivez le mot “Ambulance”. » (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec in, im, ain et ein"
+],
+[
+"- Rituel de transition : la chanson",
+"- Lecture de syllabes",
+"- Lecture de mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : lundi – avec – ont – sont",
+"- Lecture de phrases",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 29, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 5 page 33. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes, les mots. et le paragraphe. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- in : « in » (cinq)",
+"- im : « in » devant b et p (grimper)",
+"- ain : « in » (main)",
+"- ein : « in » (peintre)"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S19": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : Famille – portail – réveil – fauteuil – fenouil – tailleur – abeille – feuille",
+"Identifier, lire et écrire des syllabes et des mots avec les graphèmes complexes contenant : ille – ail – eil – euil – ouil"
+],
+"tools": "Diaporama, livret (page 25), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour : J’écris dans mon cahier",
+"- Dictée flash main – grimper – médecin – lapin",
+"Sur l’ardoise : « Écrivez le mot …» (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire. » (2 exercices).",
+"Livret, page 25."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire les mots avec ille, ail, eil, euil et ouil"
+],
+[
+"- Lecture de syllabes",
+"- Lecture des mots",
+"- Rebrassage Jeu du duel",
+"- Mots outils : lundi – avec – ont – sont",
+"- Lecture de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez …» (2 exercices).",
+"Cahier, page 34, activité 4 : « Lisez et recopiez sur vos cahiers. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’exercice 6 page 34. Nous allons faire le 1er exemple ensemble.",
+"Lisez les syllabes, les mots. et le paragraphe. Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# Le graphème et son son",
+"- ille : « iye » (famille)",
+"- ail : « aye » (portail)",
+"- eil : « èye » (réveil)",
+"- euil : « euye » (fauteuil)",
+"- ouil : « ouye » (fenouil)"
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S20": {
+"goal": [
+"Réviser les mots du vocabulaire du palier",
+"Réviser les mots avec graphèmes complexes",
+"Passation du test de validation du palier 4"
+],
+"tools": "Diaporama, livret (page 35), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"Sur l’ardoise : « Écrivez le mot. » (4 exercices), puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les graphèmes complexes",
+"Le test de validation"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"Sur l’ardoise : « Écrivez …»",
+"Livret, page 35, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Jeu : Sauter sur les mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Un graphème complexe, c’est plusieurs lettres pour un son.",
+"- Je cherche le graphème, je dis le son, puis je lis le mot.",
+"# Le jour du test",
+"- J’écoute bien la consigne.",
+"- Je relis avant de rendre mon travail."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S21": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : Homme – magasin – orchestre – vendeuse – chemise – veste",
+"Lire et écrire des phrases avec les difficultés particulières : s=z ; ch=k ; h"
+],
+"tools": "Diaporama, livret (page 37), ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"Exercice sur l’ardoise, puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : un magasin – un orchestre – un homme » (2 exercices).",
+"Livret, page 37 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire des phrases avec s = z ; ch = k ; h muet"
+],
+[
+"- Présentation des difficultés particulières h ch=k s=z",
+"- Lecture de mots contenant les difficultés particulières : s=z ; ch=k ; h",
+"- Mots outils : hier – aujourd’hui – demain",
+"- Lecture de phrases",
+"- Dictée de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez la phrase. », puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Panier des mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’activité 5 page 38 Nous devons remettre en ordre les mots pour trouver la bonne phrase comme d’habitude."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# s entre deux voyelles",
+"- Entre deux voyelles, elle fait « z ».",
+"# ch",
+"- Dans certains mots, il fait « k ».",
+"# h",
+"- La lettre h ne fait aucun son."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S22": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : exposition – étoile – affiche – mur – accrocher – dessiner-",
+"Lire et écrire des phrases avec les difficultés particulières : liaison – enchaînement"
+],
+"tools": "Diaporama, livret (page 37), ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"Exercice sur l’ardoise, puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : Un mur – une affiche – un dessin » (2 exercices).",
+"Livret, page 37 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire des phrases avec la liaison ; l’enchaînement"
+],
+[
+"- Présentation des difficultés particulières liaison – enchaînement",
+"- Mots outils : devant – derrière – à côté",
+"- Lecture de phrases",
+"- Dictée de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez la phrase. »"
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Panier des mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’activité 5 page 39 Nous devons remettre en ordre les mots pour trouver la bonne phrase comme d’habitude.",
+"Lisez les mots, les phrases et le paragraphe Recopiez dans vos cahiers les mots du vocabulaire vus aujourd’hui."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# La liaison",
+"- Le mot finit par une consonne muette et le mot suivant commence par une voyelle : on entend la consonne.",
+"- « les étoiles » se lit « lézétoiles ».",
+"# L’enchaînement",
+"- Le mot finit par une consonne que l’on entend : on la lit avec la voyelle du mot suivant.",
+"- « cet élève » se lit « cè-télève »."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S23": {
+"goal": [
+"Comprendre et produire les mots du vocabulaire : ordinateur – ascenseur – addition – communication – recherche – invention – femme – poêle",
+"Lire et écrire des phrases avec les difficultés particulières : t=s e=/a/ ent= e"
+],
+"tools": "Diaporama, livret (page 37), ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"Exercice sur l’ardoise, puis correction."
+]
+],
+[
+"Vocabulaire",
+30,
+[
+"J’apprends et je mémorise les mots"
+],
+[
+"Présenter chaque mot avec son image : nommer, traduire, faire répéter.",
+"- Mémorisation : Je montre, tu dis",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu Trouver les mots qui manquent",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire » (2 exercices).",
+"Livret, page 37 : « Écrivez les mots du vocabulaire que nous avons vus. », puis correction."
+]
+],
+[
+"Lecture et écriture",
+80,
+[
+"Lire et écrire des phrases avec t = s ; e = a ; ent muet"
+],
+[
+"- Présentation des difficultés particulières t=s e=/a/ ent= e",
+"- Mots outils : Hier – aujourd’hui – demain – avant – à côté – après – derrière-",
+"- Lecture de phrases",
+"- Dictée de phrases",
+"- Activités du livret : Lecture en binôme",
+"Sur l’ardoise : « Écrivez la phrase. », puis correction."
+]
+],
+[
+"Clôture",
+10,
+[],
+[
+"- Jeu : Panier des mots",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Faites l’activité 5 page 40 Nous devons remettre en ordre les mots pour trouver la bonne phrase comme d’habitude.",
+"Faites l’activité 5 page 41 Nous devons remettre en ordre les mots pour trouver la bonne phrase comme d’habitude."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"# t devant i",
+"- Dans tion, tiel, tial, tience, t fait « s ».",
+"# e qui se lit « a »",
+"- Dans « femme » et « évidemment », e fait « a ».",
+"# ent à la fin du verbe",
+"- « ils arrivent » se lit comme « il arrive »."
+]
+]
+},
+"REM_FR_N5_P1_PAR2_S24": {
+"goal": [
+"Réviser les mots du vocabulaire du palier 5",
+"Réviser les phrases avec difficultés particulières"
+],
+"tools": "Diaporama, livret (page 43), ardoises.",
+"steps": [
+[
+"Rituel",
+0,
+[],
+[
+"- Afficher l’image",
+"- Encodage individuel",
+"- Vérification et correction",
+"Exercice sur l’ardoise, puis correction."
+]
+],
+[
+"Vocabulaire",
+0,
+[
+"Je revois les mots des séances précédentes"
+],
+[
+"- Rebrassage du Vocabulaire",
+"« Qui veut passer au tableau ? »"
+]
+],
+[
+"Lecture et écriture",
+0,
+[
+"Je relis les phrases"
+],
+[
+"- Rebrassage de la lecture",
+"- Rebrassage de la lecture Déroulement",
+"- Activités du livret",
+"Livret, page 43, activités 1, 2 et 3 : « Lisez à votre voisin à voix basse. », travail en binôme."
+]
+],
+[
+"Clôture",
+0,
+[],
+[
+"- Présentation du panier",
+"- Mise en œuvre du jeu",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"À retenir",
+[
+"- Ma voix est audible.",
+"- Ma lecture est fluide.",
+"- Je lis tous les mots correctement."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S1": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation des mots",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je dis : jeune – beau – mince – lisse » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : J’ai du talent 2",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu",
+"Sur l’ardoise : « Écrivez votre réponse sur les ardoises. »",
+"Cahier : « Observez l’image et complétez la description avec les mots proposés. », puis correction."
+]
+],
+[
+"Production écrite",
+80,
+[
+"Je lis un portrait et je trouve le personnage"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- gros ≠ mince",
+"- beau ≠ laid",
+"- bouclé ≠ lisse",
+"- jeune ≠ vieux",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S2": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation des mots",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je dis : jeune – beau – mince – lisse » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : J’ai du talent 2",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Mon portrait physique : mon visage et mes cheveux"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- inquiète ≠ rassurée",
+"- forte ≠ faible",
+"- important ≠ banal",
+"- accepter ≠ refuser",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S3": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le masculin et le féminin"
+],
+[
+"- Présentation des mots",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : seule – fier – nouvelle – écolière. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : J’ai du talent 2",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Mon corps et mes vêtements"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Du masculin au féminin",
+"- écolier → écolière",
+"- fier → fière",
+"- seul → seule",
+"- nouveau → nouvelle",
+"# Dans une phrase",
+"- Il est fier de sa réussite.",
+"- Il est nouveau en classe."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S4": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation des mots",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : rencontrer – prouver – partager – oser. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : J’ai du talent 2",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Mon caractère et mes qualités"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- oser ≠ hésiter",
+"- partager ≠ garder",
+"- rencontrer ≠ éviter",
+"- prouver ≠ nier",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S5": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation des mots",
+"- Mémorisation : Je dis, tu montres",
+"- Transformation",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : rencontrer – prouver – partager – oser. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : J’ai du talent 2",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Le portrait d’un personnage du texte, en 6 phrases"
+],
+[
+"- Jeu : Qui est ce ?",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- se souvenir ≠ oublier",
+"- montrer ≠ cacher",
+"- arriver ≠ partir",
+"- connaître ≠ ignorer",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S6": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Je revois les mots"
+],
+[
+"- Rebrassage"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : J’ai du talent 2",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"Cahier : travail en binôme."
+]
+],
+[
+"Production écrite",
+80,
+[
+"Le portrait d’une personne que j’admire, en 8 à 10 phrases"
+],
+[
+"- Jeu : Qui est ce ?",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"« Formez des groupes de 3 à 4 élèves. »"
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Il ? son cahier à la maison."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Je revois les mots des séances précédentes",
+"- J’écoute le mot et je dis son contraire.",
+"- J’utilise chaque mot dans une phrase."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S7": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : rassembler – féliciter – se moquer – disparaître. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : Je crois en moi",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Un problème que je remarque dans mon école"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- la peine ≠ la joie",
+"- améliorer ≠ abîmer",
+"- rire ≠ pleurer",
+"- ensemble ≠ séparément",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S8": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises, cahiers.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : annoncer – féliciter – surprendre – applaudir. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : Je crois en moi",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu",
+"Cahier : travail individuel."
+]
+],
+[
+"Production écrite",
+80,
+[
+"Mon idée pour aider les élèves de mon école"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Lecture silencieuse."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- applaudir ≠ se moquer",
+"- déclarer ≠ se taire",
+"- féliciter ≠ punir",
+"- étonné ≠ indifférent",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S9": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : responsable – attentif – aider – silencieuse. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : Je crois en moi",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Corriger et améliorer le discours d’Ahmed, candidat délégué"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- responsable ≠ irresponsable",
+"- attentif ≠ distrait",
+"- aider ≠ abandonner",
+"- silencieuse ≠ bavarde",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S10": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son synonyme"
+],
+[
+"- Présentation du vocabulaire",
+"- Présentation de vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : choisir – faire passer – le représentant – la …»"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : Je crois en moi",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Un discours pour la journée de solidarité"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le même sens",
+"- élire = choisir",
+"- transmettre = faire passer",
+"- le porte-parole = le représentant",
+"- l’engagement = la promesse",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le mot de même sens."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S11": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation de vocabulaire",
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : facile – se reposer – récolter – la paresse. » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : Je crois en moi",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Mes tâches et mes devoirs d’élève"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Comme Jalal, tu sais que rien ne vient tout seul. Écris tes tâches et tes devoirs d’élève : ce que tu fais chaque jour à l’école et à la maison, et pourquoi ce travail est…",
+"Chaque jour, à l’école, je … (écoute, travaille, participe). À la maison, je fais … (mes devoirs, mes exercices, mes lectures). Je travaille surtout … (le matin, l’après)",
+"Un peu Moyen Beaucoup J’ai écrit 5 à 8 phrases. J’ai écrit mes phrases au présent. J’ai dit mes tâches à l’école. J’ai dit mes tâches à la maison."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- dur ≠ facile",
+"- semer ≠ récolter",
+"- travailler ≠ se reposer",
+"- l’effort ≠ la paresse",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S12": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée flash",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Rebrassage",
+"- Jeu du duel",
+"Questions à l’oral : « Vous allez passer au tableau pour jouer à deux. »"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : Je crois en moi",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Je suis un élève responsable"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Tu veux être un(e) élève responsable. Écris ce que tu fais en classe et à la maison : ton travail, ton attention pendant la leçon et l’aide que tu apportes à tes camarades.",
+"Mes tournures de phrase Je suis un élève responsable… Chaque jour, en classe, je… À la maison, je… aussi… J’aide mes camarades quand… Ce travail est important parce que…"
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- responsable ≠ irresponsable",
+"- attentif ≠ distrait",
+"- aider ≠ abandonner",
+"- féliciter ≠ punir",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S13": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : certain – fâché – marmonner – croiser » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Je prépare ma valise pour la campagne"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- fâché ≠ content",
+"- certain ≠ incertain",
+"- croiser ≠ décroiser",
+"- marmonner ≠ crier",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S14": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : perdre patience – éclater de rire – se pencher - …» (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"J’ai perdu un objet, puis je l’ai retrouvé"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- perdre patience ≠ garder patience",
+"- se pencher ≠ se redresser",
+"- éclater de rire ≠ pleurer",
+"- froid ≠ chaud",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S15": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : calme – ranger – déchargé – rentrer » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Mon après-midi chez mes grands-parents"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Un peu Moyen Beaucoup J’ai écrit entre 5 et 8 phrases, au passé composé. J’ai raconté mon retour à la maison. J’ai raconté le goûter et le rangement."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- calme ≠ agité",
+"- déchargé ≠ chargé",
+"- ranger ≠ mettre en désordre",
+"- rentrer ≠ sortir",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S16": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : hésiter – calmement – se dépêcher – la vérité » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit"
+]
+],
+[
+"Production écrite",
+80,
+[
+"J’ai oublié d’arroser le jardin et je dis la vérité"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal.",
+"Lecture silencieuse."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- hésiter ≠ se décider",
+"- se dépêcher ≠ prendre son temps",
+"- calmement ≠ nerveusement",
+"- la vérité ≠ le mensonge",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S17": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Antony Mots"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Le récit de mes vacances, en 8 à 10 phrases"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Mamie sort dans la cour pour chercher des œufs. Elle voit leur vache dans le jardin : elle mange les salades ! Mamie court vers elle : « Qu’est-ce que tu fais là ? »",
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- calme ≠ agité",
+"- déchargé ≠ chargé",
+"- hésiter ≠ se décider",
+"- la vérité ≠ le mensonge",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S18": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée préparée"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Antony Mots",
+"« Observez attentivement les mots proposés à droite : pour chacun d’eux, vous devrez repérer …»"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"J’améliore le récit de mes vacances"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- fâché ≠ content",
+"- certain ≠ incertain",
+"- se pencher ≠ se redresser",
+"- froid ≠ chaud",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S19": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : déçu – soupirer – hausser – agacé » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Le début d’une lettre à mes grands-parents"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- agacé ≠ calme",
+"- déçu ≠ satisfait",
+"- hausser ≠ baisser",
+"- soupirer ≠ sourire",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S20": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : s’approcher – visible – étonné – long » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Le corps de ma lettre"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Relis ta lettre et recopie-la au propre. Lis aussi le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- étonné ≠ tranquille",
+"- bizarre ≠ normal",
+"- s’approcher ≠ s’éloigner",
+"- visible ≠ invisible",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S21": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : stupéfait – se lever – ravi – jeter » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Ce que j’aime chez Papi et Mamie"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- stupéfait ≠ indifférent",
+"- ravi ≠ déçu",
+"- se lever ≠ s’asseoir",
+"- jeter ≠ garder",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S22": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama, ardoises.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Présentation du vocabulaire",
+"- Mémorisation : Je dis, tu montres",
+"- Jeu du duel",
+"Sur l’ardoise : « Écrivez le numéro du mot que je vais dire : renverser – s’écrier – tendre – prendre » (2 exercices)."
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"Ma lettre complète à mes grands-parents"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- tendre ≠ retirer",
+"- prendre ≠ poser",
+"- renverser ≠ relever",
+"- s’écrier ≠ chuchoter",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S23": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée à erreur",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Le mot et son contraire"
+],
+[
+"- Rebrassage",
+"- Antony Mots",
+"Questions à l’oral : « Pour chaque mot à droite, trouvez son contraire parmi les mots colorés. »"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Production écrite",
+80,
+[
+"La deuxième version de ma lettre"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Le mot et son contraire",
+"- long ≠ court",
+"- visible ≠ invisible",
+"- étonné ≠ tranquille",
+"- s’approcher ≠ s’éloigner",
+"# Je m’entraîne",
+"- J’écoute la phrase, puis je fais une phrase avec le contraire."
+]
+]
+},
+"REM_FR_N5_P1_PAR3_S24": {
+"goal": [
+"Comprendre et produire les mots",
+"Lire avec fluidité et comprendre le texte"
+],
+"tools": "Diaporama.",
+"steps": [
+[
+"Rituel",
+10,
+[],
+[
+"- Le comportement du jour Dictée préparée",
+"- Règles d’or en classe",
+"- Dictée à erreur"
+]
+],
+[
+"Vocabulaire",
+10,
+[
+"Je revois les mots"
+],
+[
+"- Rebrassage",
+"- Antony Mots",
+"Questions à l’oral : « Pour chaque mot à droite, trouvez son contraire parmi les mots colorés. »"
+]
+],
+[
+"Lecture et compréhension",
+30,
+[
+"Lire avec fluidité, puis répondre aux questions"
+],
+[
+"- Rituel de lecture : virelangue",
+"- Préparation à la fluidité",
+"- Compréhension du texte",
+"- Production de l’écrit",
+"- Jeu du panier Jeu"
+]
+],
+[
+"Projet",
+80,
+[
+"Le spectacle : « Les lunettes disparues »"
+],
+[
+"- Jeu de panier",
+"L’enseignant(e) note ses observations dans le cahier-journal."
+]
+],
+[
+"À la maison",
+0,
+[],
+[
+"Lis le texte et réponds aux questions de compréhension."
+]
+]
+],
+"hub": [
+"Mes mots",
+[
+"# Je revois les mots des séances précédentes",
+"- J’écoute le mot et je dis son contraire.",
+"- J’utilise chaque mot dans une phrase."
+]
+]
+}
+}

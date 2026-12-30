@@ -77,6 +77,7 @@ for p in posts:
 <title>{e(p['title'])} — {e(NAME)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{e(SITE + 'p/' + p['id'] + '.html')}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="{e(NAME)}">
 <meta property="og:title" content="{e(p['title'])}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(SITE + img)}">
@@ -151,3 +152,4 @@ function ok(){{b.textContent='تم النسخ ✓';b.classList.add('ok');setTime
 if(navigator.clipboard)navigator.clipboard.writeText(t.value).then(ok,function(){{t.select();document.execCommand('copy');ok()}});else{{t.select();document.execCommand('copy');ok()}}}})</script></body></html>
 ''')
 print('share texts:', len(order), '→ share-texts.html, share-texts.md, s/texts.json')
+subprocess.run([os.sys.executable, os.path.join(ROOT, 'tools', 'build-posts.py')], check=True)   # the real pages in p/ use these pictures
