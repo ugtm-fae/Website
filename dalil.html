@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 58f0c9732964: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html c5bd2f22d888: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -14,7 +14,7 @@
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil',ajr:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa)-/.test(h))return 'dalil';
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil',ajr:'dalil',tarqia:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa)-/.test(h))return 'dalil';
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=e0b8e75a50">
+<link rel="stylesheet" href="assets/site/site.css?v=61dba8de6b">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -250,6 +250,7 @@ D.addEventListener('click',function(ev){
           <button type="button" role="tab" id="tabTen" data-g="career" aria-selected="false" aria-controls="pTen"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span class="gtt"><b><span class="ar">الترسيم</span><span class="fr">Titularisation</span></b><small><span class="ar">مدة التمرين ولجنة الترسيم وحساب المعدل</span><span class="fr">Stage, commission et calcul de la moyenne</span></small></span></button>
           <button type="button" role="tab" id="tabHar" data-g="career" aria-selected="false" aria-controls="pHar"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></svg></span><span class="gtt"><b><span class="ar">نقط الحركة الانتقالية</span><span class="fr">Points de mutation</span></b><small><span class="ar">حاسبة النقط حسب المذكرة 030X26 لسنة 2026</span><span class="fr">Calcul des points selon la note 030X26 de 2026</span></small></span></button>
           <button type="button" role="tab" id="tabPay" data-g="career" aria-selected="false" aria-controls="pPay"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/></svg></span><span class="gtt"><b><span class="ar">الأجرة الصافية</span><span class="fr">Salaire net</span></b><small><span class="ar">احسبها بندا بندا من النصوص الرسمية</span><span class="fr">Calcul ligne par ligne, d’après les textes</span></small></span></button>
+          <button type="button" role="tab" id="tabProm" data-g="career" aria-selected="false" aria-controls="pProm"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16l4-4 3 3 5-6"/><path d="M14 9h4v4"/></svg></span><span class="gtt"><b><span class="ar">حساب الترقي</span><span class="fr">Calcul de l’avancement</span></b><small><span class="ar">الرتبة الموالية، الامتحان المهني، الاختيار</span><span class="fr">Prochain échelon, examen, choix</span></small></span></button>
           <button type="button" role="tab" id="tabExam" data-g="career" aria-selected="false" aria-controls="pExam"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v5"/></svg></span><span class="gtt"><b><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></b><small><span class="ar">بطاقات التوصيف والمراجع ومواضيع الدورات السابقة</span><span class="fr">Fiches descriptives, textes et anciens sujets</span></small></span></button>
           <button type="button" role="tab" id="tabRet" data-g="career" aria-selected="false" aria-controls="pRet"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M12 7v5l3.5 2"/></svg></span><span class="gtt"><b><span class="ar">التقاعد</span><span class="fr">Retraite</span></b><small><span class="ar">سن التقاعد وحساب المعاش وحقوق الأسرة</span><span class="fr">Âge, calcul de la pension et droits de la famille</span></small></span></button>
           <button type="button" role="tab" id="tabLinks" data-g="places" aria-selected="false" aria-controls="pLinks"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span class="gtt"><b><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></b><small><span class="ar">المواقع والمنصات الرسمية التي يحتاجها الأستاذ</span><span class="fr">Sites et plateformes officiels utiles</span></small></span></button>
@@ -857,6 +858,32 @@ D.addEventListener('click',function(ev){
         </details>
         <p class="g-note"><span class="ar">هذا الدليل تبسيط للنصوص الرسمية المذكورة ولا يعوّضها. لاحظت خطأ أو تغييرا في النصوص؟ راسلنا.</span><span class="fr">Ce guide simplifie les textes officiels cités et ne les remplace pas. Une erreur ou un texte modifié ? Écrivez-nous.</span></p>
       </div>
+      <div id="pProm" role="tabpanel" aria-labelledby="tabProm" hidden>
+        <p class="g-intro"><span class="ar">احسب متى تنتقل إلى الرتبة الموالية، ومتى يمكنك اجتياز امتحان الكفاءة المهنية أو التقييد في جدول الترقي بالاختيار، حسب النظام الأساسي الخاص بموظفي الوزارة المكلفة بالتربية الوطنية (المرسوم 2.24.140، المادتان 49 و50).</span><span class="fr">Calculez la date de votre prochain échelon, et quand vous pouvez passer l’examen d’aptitude professionnelle ou être inscrit au tableau d’avancement au choix, selon le statut particulier des fonctionnaires de l’Éducation nationale (décret 2.24.140, articles 49 et 50).</span></p>
+        <form class="f tq-f" id="tqForm" novalidate onsubmit="return false">
+          <div class="fld full"><span class="lbl-s"><span class="ar">الإطار</span><span class="fr">Cadre</span></span>
+            <div class="seg">
+              <input type="radio" name="tqg" id="tqg1" value="g13" checked><label for="tqg1"><span class="ar">الابتدائي، الإعدادي، مختص، مساعد تربوي</span><span class="fr">Primaire, collège, spécialiste, assistant</span></label>
+              <input type="radio" name="tqg" id="tqg2" value="gex"><label for="tqg2"><span class="ar">باقي الأطر (مثل التأهيلي)</span><span class="fr">Autres cadres (ex. qualifiant)</span></label>
+            </div>
+          </div>
+          <div class="fld"><label for="tqd"><span class="ar">الدرجة الحالية</span><span class="fr">Grade actuel</span></label>
+            <select id="tqd"><option value="1">الدرجة الأولى · 1er grade</option><option value="2" selected>الدرجة الثانية · 2e grade</option><option value="3">الدرجة الثالثة · 3e grade</option><option value="4">الدرجة الرابعة · 4e grade</option><option value="5">الدرجة الخامسة · 5e grade</option><option value="x">الدرجة الممتازة · Grade hors classe</option></select></div>
+          <div class="fld"><label for="tqe"><span class="ar">الرتبة الحالية</span><span class="fr">Échelon actuel</span></label>
+            <select id="tqe"></select></div>
+          <div class="fld"><label for="tqde"><span class="ar">تاريخ الرتبة الحالية</span><span class="fr">Date de l’échelon</span></label><input type="date" id="tqde" required></div>
+          <div class="fld"><label for="tqdg"><span class="ar">تاريخ الدرجة الحالية</span><span class="fr">Date du grade</span></label><input type="date" id="tqdg"></div>
+          <div class="fld full"><span class="lbl-s"><span class="ar">نسق الترقي (حسب تقييم الأداء)</span><span class="fr">Rythme (selon l’évaluation)</span></span>
+            <div class="seg">
+              <input type="radio" name="tqr" id="tqr1" value="0" checked><label for="tqr1"><span class="ar">سريع</span><span class="fr">Rapide</span></label>
+              <input type="radio" name="tqr" id="tqr2" value="1"><label for="tqr2"><span class="ar">متوسط</span><span class="fr">Moyen</span></label>
+              <input type="radio" name="tqr" id="tqr3" value="2"><label for="tqr3"><span class="ar">بطيء</span><span class="fr">Lent</span></label>
+            </div>
+          </div>
+          <div class="full tq-out" id="tqOut" aria-live="polite"></div>
+        </form>
+        <p class="g-note"><span class="ar">حساب تقديري مبني على نص المرسوم 2.24.140 كما نُشر في الجريدة الرسمية عدد 7277 (26 فبراير 2024). وضعيتك الرسمية وقرارات ترقيتك تجدها في منصة «تبليغ» (notifrh.men.gov.ma). سؤال حول ملفك؟ راسل المكتب.</span><span class="fr">Estimation fondée sur le décret 2.24.140 publié au Bulletin officiel n° 7277 (26 février 2024). Votre situation officielle et vos arrêtés sont sur la plateforme NotifRH (notifrh.men.gov.ma). Une question sur votre dossier ? Écrivez au bureau.</span></p>
+      </div>
       <div id="pExam" role="tabpanel" aria-labelledby="tabExam" hidden>
         <p class="g-intro"><span class="ar">فضاء للتحضير لامتحانات الكفاءة المهنية والترقية، بتأطير من الكاتب الإقليمي د. محمد كنوني، وبمساعدة زملاء أساتذة عند الحاجة.</span><span class="fr">Un espace pour préparer les examens d'aptitude professionnelle et de promotion, encadré par le secrétaire provincial, le Dr Mohamed Guennouni, avec l'appui de collègues professeurs si besoin.</span></p>
         <div class="ex-key"><h3><span class="ar">باختصار: من يجتاز الامتحان؟</span><span class="fr">En bref : qui passe l’examen ?</span></h3><ul><li><span class="ar">الترقي من الدرجة الثانية إلى الدرجة الأولى يتم إما بعد النجاح في امتحان الكفاءة المهنية، في حدود 14% سنويا من المترشحين الذين قضوا 6 سنوات على الأقل في الدرجة، أو بالاختيار في حدود 22% لمن قضى 10 سنوات على الأقل (المادة 50 من النظام الأساسي).</span><span class="fr">La promotion du 2e au 1er grade se fait soit après réussite à l’examen d’aptitude professionnelle, dans la limite de 14 % par an des candidats ayant au moins 6 ans dans le grade, soit au choix dans la limite de 22 % pour ceux qui ont au moins 10 ans (article 50 du statut).</span></li><li><span class="ar">الأقدمية (6 سنوات) تُحسب إلى غاية 31 دجنبر من سنة الامتحان، ومن نجح قبل استكمالها لا يُعيَّن إلا بعد استيفائها (المادة 51).</span><span class="fr">L’ancienneté (6 ans) est comptée jusqu’au 31 décembre de l’année de l’examen ; un lauréat qui ne l’a pas encore n’est nommé qu’une fois qu’il l’atteint (article 51).</span></li><li><span class="ar">دورة 2026: أُجريت الاختبارات الكتابية يوم السبت 19 دجنبر 2026، بعد إرجائها من 5 دجنبر. لأطر التدريس اختباران، مدة كل منهما 3 ساعات بمعامل 1: دراسة وضعية أو وضعيات مهنية، ثم علوم التربية وديداكتيك مادة التخصص (المذكرة 115X26). وتحدد بطاقات التوصيف أسئلة من نوع الاختيار من متعدد (QCM).</span><span class="fr">Session 2026 : les épreuves écrites ont eu lieu le samedi 19 décembre 2026, après report du 5 décembre. Le personnel enseignant passe deux épreuves de 3 heures chacune, coefficient 1 : étude de situation(s) professionnelle(s), puis sciences de l’éducation et didactique de la discipline (note 115X26). Les fiches descriptives prévoient des questions à choix multiples (QCM).</span></li><li><span class="ar">كل اختبار يُنقط من 0 إلى 20، وكل نقطة تقل عن 5 من 20 إقصائية. وتضاف نقطة مهنية من 0 إلى 20 بمعامل يعادل 30% من مجموع نقط الامتحان (المذكرة 115X26، تطبيقا للمادة 3 من المرسوم 2.04.403).</span><span class="fr">Chaque épreuve est notée de 0 à 20, et toute note inférieure à 5/20 est éliminatoire. S’y ajoute une note professionnelle de 0 à 20, affectée d’un coefficient égal à 30 % du total des notes de l’examen (note 115X26, en application de l’article 3 du décret 2.04.403).</span></li><li><span class="ar">النقطة المهنية تقيّم خمسة عناصر: إنجاز الأعمال المرتبطة بالوظيفة، والمردودية، والسلوك المهني، والقدرة على التنظيم، والبحث والابتكار. ويُنجز تقييم الأداء المهني للمترشحين، من طرف المديريات الإقليمية والرؤساء المباشرين والمفتشين، في أجل أقصاه 15 يناير 2027.</span><span class="fr">La note professionnelle évalue cinq éléments : l’exécution des tâches liées à la fonction, le rendement, le comportement professionnel, la capacité d’organisation, et la recherche et l’innovation. L’évaluation est faite par les directions provinciales, les supérieurs hiérarchiques directs et les inspecteurs, au plus tard le 15 janvier 2027.</span></li></ul></div>
@@ -1007,7 +1034,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=46ada959a7"></script>
+<script src="assets/site/site-2.js?v=b1d4e95c0a"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
@@ -1017,7 +1044,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 </script>
 <script src="assets/site/site-3.js?v=189c3f986e"></script>
-<script src="assets/site/site-4.js?v=1eaaf5649a"></script>
+<script src="assets/site/site-4.js?v=09e22d20ac"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();

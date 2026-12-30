@@ -741,6 +741,86 @@
     var res=PAST.filter(function(d){return d.y===ppY&&d.g===ppG});
     ppList.innerHTML=res.length?res.map(function(d){return '<button type="button" class="exi" data-arcfile="'+esc(d.file)+'" data-title="'+esc(d.file.split('/').pop().replace(/\.pdf$/,''))+'"><b>'+esc(ar?d.ar:d.fr)+'</b><small>PDF · '+d.n+(ar?(d.n>2&&d.n<11?' صفحات':' صفحة'):' p.')+(d.part?(ar?' · نسخة ناقصة':' · copie incomplète'):'')+'</small></button>'}).join(''):'<p class="pp-none">'+(ar?'لم تُتداول مواضيع هذا السلك بعد. ستُضاف هنا حين تتوفر نسخة كاملة.':'Pas encore diffusés pour ce cycle. Ils seront ajoutés dès qu’une copie complète circule.')+'</p>'}
   if(ppYr){ppYr.addEventListener('click',function(e){var b=e.target.closest('[data-py]');if(b){ppY=+b.dataset.py;renderPast()}});ppLv.addEventListener('click',function(e){var b=e.target.closest('[data-pg]');if(b){ppG=b.dataset.pg;renderPast()}});}
+  /* ----- 1c. Promotion calculator (#tarqia, tab «حساب الترقي»): decree 2.24.140, art. 49 (échelon rhythms) and 50 (grade promotion).
+     Rhythms = years from échelon n to n+1 (index 0 = 1→2) for fast / medium / slow. Échelons 10→11→12→13: every 2 years
+     (1st grade of primary/college teachers, specialists, assistants). Other cadres, 1st grade: exceptional échelon by choice
+     after 2 years at échelon 10 (10%). Hors classe: every 3 years. ----- */
+  (function(){var f=document.getElementById('tqForm');if(!f)return;
+    var R=[[1,1,2,2,2,2,2,2,2],[1,1.5,2.5,2.5,2.5,3,3,3,3],[1,2,3,3.5,3.5,4,4,4,4]];
+    var GN={'1':['الأولى','1er grade'],'2':['الثانية','2e grade'],'3':['الثالثة','3e grade'],'4':['الرابعة','4e grade'],'5':['الخامسة','5e grade'],'x':['الممتازة','hors classe']};
+    var NEXTG={'5':'4','4':'3','3':'2','2':'1'};
+    var $=function(id){return document.getElementById(id)},eSel=$('tqe'),out=$('tqOut');
+    function B(ar,fr){return '<span class="ar">'+ar+'</span><span class="fr">'+fr+'</span>'}
+    function L(a,b){return root.lang==='ar'?a:b}
+    function val(n){var r=f.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
+    function maxE(){var g=$('tqd').value;return g==='x'?6:(g==='1'&&val('tqg')==='g13'?13:10)}
+    function fillG(){var o=$('tqd').options;for(var i=0;i<o.length;i++){var n=GN[o[i].value];o[i].textContent=L('الدرجة '+n[0],n[1].charAt(0).toUpperCase()+n[1].slice(1))}}
+    function fillE(){var m=maxE(),cur=+eSel.value||1,h='';for(var i=1;i<=m;i++)h+='<option value="'+i+'">'+i+'</option>';
+      if($('tqd').value==='1'&&val('tqg')==='gex')h+='<option value="ex">'+L('الاستثنائية','exceptionnel')+'</option>';
+      eSel.innerHTML=h;eSel.value=Math.min(cur,m)}
+    function addY(d,y){var x=new Date(d.getTime()),mo=Math.round(y*12),day=x.getDate();x.setDate(1);x.setMonth(x.getMonth()+mo);
+      var last=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();x.setDate(Math.min(day,last));return x}
+    function fmt(d){return ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear()}
+    function yrs(y){var ar={1:'سنة',1.5:'سنة ونصف',2:'سنتان',2.5:'سنتان ونصف',3:'3 سنوات',3.5:'3 سنوات ونصف',4:'4 سنوات'}[y],fr=(y+'').replace('.',',')+(y<2?' an':' ans');return B(ar,fr)}
+    function step(g,e,r){ /* years from échelon e to e+1, or 0 if none */
+      if(g==='x')return 3; if(e<10)return R[r][e-1]; if(g==='1'&&val('tqg')==='g13'&&e<13)return 2; return 0}
+    function calc(){
+      var g=$('tqd').value,e=eSel.value,r=+val('tqr'),de=$('tqde').value,dg=$('tqdg').value,now=new Date(),h='';
+      if(!de){out.innerHTML='<p class="tq-warn">'+B('أدخل تاريخ الحصول على رتبتك الحالية (تجده في قرار الترقية أو في منصة «تبليغ»).','Saisissez la date d’effet de votre échelon actuel (sur votre arrêté ou dans NotifRH).')+'</p>';return}
+      var d=new Date(de+'T00:00:00');
+      if(g==='2'&&e==='1')h+='<div class="tq-card"><h4>'+B('إن كنت أستاذا متمرنا','Si vous êtes stagiaire')+'</h4><p class="tq-p">'+B('يوظَّف أطر التدريس في الدرجة الثانية، ويعيَّنون في الرتبة الأولى منها كمتمرنين، ولا يرسَّمون إلا بعد قضاء سنة كاملة من التمرين، قابلة للتمديد مرة واحدة (المرسوم 2.24.140، المادتان 38 و47). أدخل تاريخ تعيينك تاريخا للرتبة الحالية.','Les cadres d’enseignement sont recrutés au 2e grade et nommés stagiaires au 1er échelon ; ils ne sont titularisés qu’après une année complète de stage, renouvelable une fois (décret 2.24.140, art. 38 et 47). Saisissez votre date de nomination comme date d’échelon.')+'</p><p class="tq-warn">'+B('التاريخ المعروض للرتبة الثانية يفترض ترسيمك في أجله. لم نجد نصا صريحا يحدد أثر تمديد التمرين على هذا التاريخ: إن مُدِّد تمرينك فاستفسر لدى المكتب.','La date affichée pour le 2e échelon suppose une titularisation dans les délais. Aucun texte explicite trouvé sur l’effet d’une prolongation du stage : dans ce cas, renseignez-vous auprès du bureau.')+'</p></div>';
+      if(e==='ex'){h+='<div class="tq-card">'+B('أنت في الرتبة الاستثنائية، وهي آخر رتبة في الدرجة الأولى لهذا الإطار.','Vous êtes à l’échelon exceptionnel, le dernier du 1er grade pour ce cadre.')+'</div>'}
+      else{e=+e;var list=[],cur=e,dd=d,n=0,firstFuture=null;
+        while(n<6){var y=step(g,cur,r);if(!y)break;dd=addY(dd,y);cur++;n++;list.push([cur,dd,y]);if(!firstFuture&&dd>now)firstFuture=[cur,dd]}
+        if(list.length){
+          var nx=list[0];
+          h+='<div class="tq-card"><h4>'+B('الرتبة الموالية','Prochain échelon')+'</h4><div class="tq-big">'+B('الرتبة '+nx[0]+' في '+fmt(nx[1]),'Échelon '+nx[0]+' le '+fmt(nx[1]))+'</div>'+
+            '<p class="tq-p">'+B('بعد ','Après ')+yrs(nx[2])+B(' في الرتبة '+e+(g==='x'?' (الدرجة الممتازة: كل 3 سنوات).':(e>=10?' (من الرتبة 10 فما فوق: كل سنتين).':'.')),' à l’échelon '+e+(g==='x'?' (hors classe : tous les 3 ans).':(e>=10?' (à partir de l’échelon 10 : tous les 2 ans).':'.')))+'</p>'+
+            (nx[1]<=now?'<p class="tq-warn">'+B('هذا التاريخ مضى: إن لم تتوصل بقرار الترقية، تحقق من منصة «تبليغ» أو راسل المكتب.','Cette date est passée : sans arrêté reçu, vérifiez NotifRH ou écrivez au bureau.')+'</p>':'');
+          /* compact (user 2026-12-21 «takes too much space»): next échelons as chips and the 3 rhythms as one line, in the same card */
+          if(list.length>1){h+='<div class="tq-sub">'+B('الرتب القادمة بنفس النسق (الرتبة · التاريخ)','Échelons suivants, même rythme (échelon · date)')+'</div><div class="tq-chips">';
+            list.slice(1).forEach(function(x){h+='<span class="tq-chip'+(x[1]<=now?' past':'')+'">'+x[0]+' · <b>'+fmt(x[1])+'</b></span>'});h+='</div>'}
+          if(g!=='x'&&e<10&&!(R[0][e-1]===R[1][e-1]&&R[1][e-1]===R[2][e-1])){var RN=[B('سريع','Rapide'),B('متوسط','Moyen'),B('بطيء','Lent')];h+='<div class="tq-sub">'+B('الرتبة '+(e+1)+' حسب النسق','Échelon '+(e+1)+' selon le rythme')+'</div><div class="tq-chips">';
+            for(var k=0;k<3;k++)h+='<span class="tq-chip'+(k===r?' on':'')+'">'+RN[k]+' · <b>'+fmt(addY(d,R[k][e-1]))+'</b></span>';h+='</div>'}
+          h+='</div>';
+        }else{h+='<div class="tq-card">'+B('هذه آخر رتبة في درجتك.','C’est le dernier échelon de votre grade.')+'</div>'}
+        if(g==='1'&&val('tqg')==='gex'){var at10=e>=10?d:null;if(!at10){var c=e,x=d;while(c<10){x=addY(x,R[r][c-1]);c++}at10=x}
+          h+='<div class="tq-card"><h4>'+B('الرتبة الاستثنائية','Échelon exceptionnel')+'</h4><p class="tq-p">'+B('بالاختيار، بعد التقييد في جدول الترقي، بعد قضاء سنتين على الأقل في الرتبة 10 (في حدود 10% من المناصب المقيدة في الميزانية من الدرجة). أقرب تاريخ ممكن: <b>'+fmt(addY(at10,2))+'</b>.','Au choix, après inscription au tableau d’avancement, après au moins 2 ans à l’échelon 10 (dans la limite de 10 % des postes budgétaires du grade). Date la plus proche possible : <b>'+fmt(addY(at10,2))+'</b>.')+'</p></div>'}
+      }
+      /* official monthly allowances, art. 59 (amounts from 1 January 2025) */
+      var A=(function(){var ee=e==='ex'?99:+e,hi=ee>=6;
+        if(g==='5')return [hi?4702:4605,305,0];if(g==='4')return [hi?5084:5052,305,0];if(g==='3')return [hi?5315:5276,305,0];
+        if(g==='2')return [hi?5928:5741,1000,hi?700:0];
+        if(g==='1'){if(!hi)return [7475,1000,950];if(val('tqg')==='g13'&&ee>=11)return [9475,1000,3600];return [9060,1000,3600]}
+        return [ee>=3?12677:10758,1000,5500]})();
+      var nf=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')};
+      h+='<details class="tq-card tq-det"><summary>'+B('تعويضاتك الشهرية','Vos indemnités mensuelles')+'<b>'+nf(A[0]+A[1]+A[2])+' DH</b></summary><ul class="tq-tl">'+
+        '<li>'+B('التعويض عن التعليم (أو عن التدرج الإداري)','Indemnité d’enseignement (ou de cursus administratif)')+'<b>'+nf(A[0])+' DH</b></li>'+
+        '<li>'+B('التعويض عن الأعباء','Indemnité de charges')+'<b>'+nf(A[1])+' DH</b></li>'+
+        (A[2]?'<li>'+B('التعويض عن التأطير','Indemnité d’encadrement')+'<b>'+nf(A[2])+' DH</b></li>':'')+
+        '<li><strong>'+B('المجموع','Total')+'</strong><b>'+nf(A[0]+A[1]+A[2])+' DH</b></li></ul>'+
+        '<p class="tq-warn">'+B('مبالغ خام قبل الاقتطاعات، حسب جدول المادة 59 من المرسوم 2.24.140 (ابتداء من فاتح يناير 2025). لا تشمل الراتب الأساسي ولا تعويض الإقامة ولا التعويضات العائلية.','Montants bruts avant retenues, selon le tableau de l’article 59 du décret 2.24.140 (depuis le 1er janvier 2025). Hors traitement de base, indemnité de résidence et allocations familiales.')+'</p></details>';
+      /* grade promotion */
+      if(g!=='x'){var gd=dg?new Date(dg+'T00:00:00'):null,ng=NEXTG[g];
+        h+='<details class="tq-card tq-det"><summary>'+B('الترقي إلى الدرجة '+(ng?GN[ng][0]:'الممتازة'),'Passage au '+(ng?GN[ng][1]:'grade hors classe'))+'</summary>';
+        if(!gd)h+='<p class="tq-warn">'+B('أدخل تاريخ الحصول على درجتك الحالية لحساب هذه التواريخ.','Saisissez la date d’effet de votre grade actuel pour calculer ces dates.')+'</p>';
+        else if(ng){var y6=gd.getFullYear()+6,d10=addY(gd,10);
+          h+='<p class="tq-p">'+B('1. <b>امتحان الكفاءة المهنية</b> (في حدود 14% سنويا): يُفتح لمن له 6 سنوات في الدرجة إلى غاية 31 دجنبر من سنة الامتحان، أي ابتداء من <b>دورة '+y6+'</b>.','1. <b>Examen d’aptitude professionnelle</b> (14 % par an) : ouvert dès 6 ans dans le grade au 31 décembre de l’année de l’examen, soit à partir de la <b>session '+y6+'</b>.')+'</p>'+
+             '<p class="tq-p">'+B('2. <b>بالاختيار</b> بعد التقييد في جدول الترقي (في حدود 22%): عند استكمال 10 سنوات في الدرجة، أي ابتداء من <b>'+fmt(d10)+'</b>.','2. <b>Au choix</b>, après inscription au tableau d’avancement (22 %) : à 10 ans dans le grade, soit à partir du <b>'+fmt(d10)+'</b>.')+'</p>'+
+             '<p class="tq-p">'+B('3. <b>بالاختيار وبدون حصيص</b>: لمن لم تتم ترقيته بعد تقييده للمرة الرابعة في جدول الترقي بالاختيار.','3. <b>Au choix sans quota</b> : pour qui n’a pas été promu après sa 4e inscription au tableau d’avancement au choix.')+'</p>'+
+             '<p class="tq-warn">'+B('بعد الترقي تُرتَّب في الدرجة الجديدة بالرتبة التي تقل مباشرة عن رتبتك الحالية، مع الاحتفاظ بأقدميتك فيها في حدود مدة النسق السريع (المادة 52).','Après la promotion, vous êtes classé dans le nouveau grade à l’échelon immédiatement inférieur à votre échelon actuel, en gardant votre ancienneté dans la limite de la durée du rythme rapide (article 52).')+'</p>'}
+        else{var d5=addY(gd,5),d7=null;if(e!=='ex'){if(e>=7)d7=d;else{var c2=e,x2=d;while(c2<7){x2=addY(x2,R[r][c2-1]);c2++}d7=x2}}var dx=d7&&d7>d5?d7:d5;
+          h+='<p class="tq-p">'+B('1. <b>بالاختيار</b> بعد التقييد في جدول الترقي (في حدود 36%): لمن هو في الرتبة 7 على الأقل وله 5 سنوات في الدرجة. أقرب تاريخ لاستيفاء الشرطين: <b>'+fmt(dx)+'</b>.','1. <b>Au choix</b>, après inscription au tableau d’avancement (36 %) : au moins à l’échelon 7 et 5 ans dans le grade. Les deux conditions sont remplies au plus tôt le <b>'+fmt(dx)+'</b>.')+'</p>'+
+             '<p class="tq-p">'+B('2. <b>بالاختيار وبدون حصيص</b>: لمن لم تتم ترقيته بعد تقييده للمرة الرابعة في جدول الترقي.','2. <b>Au choix sans quota</b> : pour qui n’a pas été promu après sa 4e inscription au tableau d’avancement.')+'</p>'}
+        h+='</details>'}
+      out.innerHTML=h}
+    $('tqd').addEventListener('change',function(){fillE();calc()});
+    f.querySelectorAll('input[name="tqg"]').forEach(function(x){x.addEventListener('change',function(){fillE();calc()})});
+    f.addEventListener('input',calc);f.addEventListener('change',calc);
+    fillG();fillE();calc();onLang(function(){fillG();var v=eSel.value;fillE();eSel.value=v;calc()});
+    function tqHash(){if(location.hash==='#tarqia'){var b=$('tabProm');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+    setTimeout(tqHash,80);window.addEventListener('hashchange',tqHash);
+  })();
   /* ===== Teacher guide: رزنامة الأستاذ (teachers' calendar, #rouznama). ONLY dates from an official text named in src (CALSRC).
      k: h holiday · x assessment/exam · a staff deadline · s school-year milestone. g: cycles concerned ('' = everyone). pre:1 = "before" this date.
      Items whose end date has passed hide by themselves. Religious holidays stay in CALHJ (Hijri only) until Morocco announces the dates. ===== */
@@ -1659,7 +1739,7 @@
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:r.height>innerHeight-140?'start':'nearest'})},D);}
     });
   });
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabStrike','pStrike'],['tabCal','pCal'],['tabTen','pTen'],['tabHar','pHar'],['tabExam','pExam'],['tabRet','pRet'],['tabPay','pPay'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabStrike','pStrike'],['tabCal','pCal'],['tabTen','pTen'],['tabHar','pHar'],['tabProm','pProm'],['tabExam','pExam'],['tabRet','pRet'],['tabPay','pPay'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
   (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;
