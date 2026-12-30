@@ -84,9 +84,9 @@ body{width:1080px;min-height:1920px;display:flex;flex-direction:column;--s:1.3}
 .hd{grid-template-columns:150px 1fr 120px}.logo img{width:130px;height:130px}.logo div{font-size:16px}
 .org .a{font-size:24px}.org .b{font-size:50px}.org .c{font-size:28px}
 .strokes{gap:16px;padding-inline-start:6px}.strokes i{height:8px;max-width:110px}
-.rib{height:100px;margin-top:18px}.rib .tail{top:18px;height:78px;width:48px}.rib h1{font-size:58px}
+.rib{height:100px;margin-top:18px}.rib .tail{top:18px;height:78px;width:48px}.rib h1{font-size:58px;transform:translateY(-7px)}
 .date{font-size:calc(22px*var(--s));margin:22px 10px 8px 0}.sub{font-size:calc(26px*var(--s))}.note{font-size:calc(17px*var(--s))}
-.intro{font-size:calc(23px*var(--s))}.box li{font-size:calc(22px*var(--s))}.pill{font-size:calc(22px*var(--s))}
+.intro{font-size:calc(23px*var(--s))}.box li{font-size:calc(22px*var(--s))}.pill{font-size:calc(22px*var(--s));margin-top:20px}
 .row p{font-size:calc(22px*var(--s))}.row .n{width:calc(46px*var(--s));height:calc(46px*var(--s));font-size:calc(22px*var(--s))}
 .close{gap:20px;margin:26px 0 30px}.close p{font-size:calc(23px*var(--s))}.sign{font-size:calc(20px*var(--s))}.sign b{font-size:calc(28px*var(--s))}.seal{width:130px;height:130px}
 .ft{padding:0 30px 50px}.ft .band{font-size:25px;padding:16px 14px 44px}.ft .crowd{width:1080px;height:92px}
