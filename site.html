@@ -96,7 +96,8 @@ a{color:inherit}
 html[lang="fr"] .eyebrow{text-transform:uppercase;letter-spacing:.14em}
 .eyebrow::before{content:"";width:22px;height:10px;background:conic-gradient(from 45deg,var(--gold) 25%,transparent 0 50%,var(--gold) 0 75%,transparent 0);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
 .sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:2rem}
-.sec-head h2{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-top:.4rem}
+.lv-grp>details,.mf-list>details{scroll-margin-top:4.5rem}
+.sec-head h2,.sec-head h1{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-top:.4rem}
 .sec-head p{color:var(--ink-soft);max-width:52ch}
 section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;border:0;border-radius:999px;padding:.75rem 1.4rem;font:600 .95rem var(--ff-body);cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
@@ -376,8 +377,8 @@ html[lang="fr"] .doc{transform:rotate(1.2deg)}
 .doc .ref{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--ink-soft);margin-block:.9rem .5rem;font-variant-numeric:tabular-nums;border-bottom:1px dashed var(--line);padding-bottom:.5rem}
 .doc h3{font-size:1.12rem;margin-bottom:.5rem}
 .doc p{font-size:.93rem;color:var(--ink-soft)}
-.doc .seal{position:absolute;inset-inline-end:18px;bottom:16px;width:64px;height:64px;border-radius:50%;border:2px solid var(--red);color:var(--red);display:grid;place-items:center;font-size:.6rem;font-weight:700;text-align:center;line-height:1.2;opacity:.75;transform:rotate(-14deg)}
-.doc .more{display:inline-block;margin-top:1rem;font-weight:600;color:var(--green-zel);text-decoration:none}
+.doc .seal{position:absolute;inset-inline-end:18px;bottom:12px;width:54px;height:54px;border-radius:50%;border:2px solid var(--red);color:var(--red);display:grid;place-items:center;font-size:.52rem;font-weight:700;text-align:center;line-height:1.2;opacity:.75;transform:rotate(-14deg)}
+.doc .more{display:inline-block;margin-top:1.75rem;font-weight:600;color:var(--green-zel);text-decoration:none}
 
 /* quick access */
 .quick{margin-top:-2.2rem;position:relative;z-index:2;padding-block:0}
@@ -2098,26 +2099,26 @@ D.addEventListener('click',function(ev){
 
         <div class="lv-grp">
         <h3 class="lv-g"><span class="ar">الرخص الإدارية</span><span class="fr">Congés administratifs</span></h3>
-        <details class="lv"><summary><b><span class="ar">الرخصة السنوية (عطلة الصيف)</span><span class="fr">Congé annuel (vacances d’été)</span></b><span class="lv-chips"><i><span class="ar">عطلة نهاية السنة الدراسية</span><span class="fr">vacances de fin d’année</span></i></span></summary>
+        <details class="lv" id="rukhsa-sanawiya"><summary><b><span class="ar">الرخصة السنوية (عطلة الصيف)</span><span class="fr">Congé annuel (vacances d’été)</span></b><span class="lv-chips"><i><span class="ar">عطلة نهاية السنة الدراسية</span><span class="fr">vacances de fin d’année</span></i></span></summary>
           <ul><li><span class="ar">يستفيد الأستاذ(ة) من رخصته السنوية خلال عطلة نهاية السنة الدراسية التي يحدد الوزير تاريخها بقرار، لا خلال السنة الدراسية، ويمكن لأطر التدريس أن تتجاوز فيها شهرا.</span><span class="fr">L’enseignant(e) prend son congé annuel pendant les vacances de fin d’année scolaire fixées par arrêté du ministre, et non pendant l’année ; les enseignants peuvent y dépasser un mois.</span></li>
           <li><span class="ar">المكلفون بمهام إدارية (في المؤسسات أو المديريات أو الأكاديميات) لهم شهر واحد خلال هذه العطلة.</span><span class="fr">Les personnels chargés de tâches administratives (établissements, directions, AREF) ont un mois pendant ces vacances.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: المادة 71 من المرسوم 2.24.140 (القاعدة العامة لباقي الموظفين: 22 يوم عمل، الفصل 40 من النظام الأساسي العام)</span><span class="fr">Texte : art. 71 du décret 2.24.140 (règle générale des autres fonctionnaires : 22 jours ouvrables, art. 40 du statut général)</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة استثنائية لأسباب عائلية أو خطيرة</span><span class="fr">Permission d’absence (raisons familiales ou graves)</span></b><span class="lv-chips"><i><span class="ar">حتى 10 أيام</span><span class="fr">jusqu’à 10 jours</span></i><i class="lv-pay"><span class="ar">بكامل الأجرة</span><span class="fr">plein traitement</span></i></span></summary>
+        <details class="lv" id="rukhsa-istithnaiya"><summary><b><span class="ar">رخصة استثنائية لأسباب عائلية أو خطيرة</span><span class="fr">Permission d’absence (raisons familiales ou graves)</span></b><span class="lv-chips"><i><span class="ar">حتى 10 أيام</span><span class="fr">jusqu’à 10 jours</span></i><i class="lv-pay"><span class="ar">بكامل الأجرة</span><span class="fr">plein traitement</span></i></span></summary>
           <ul><li><span class="ar">يجوز منحها لمن يدلي بمبررات عائلية أو بأسباب خطيرة واستثنائية، في حدود عشرة أيام، ولا تُحسب من الرخصة السنوية.</span><span class="fr">Peut être accordée sur justification de raisons familiales ou de motifs graves et exceptionnels, dans la limite de 10 jours, sans être déduite du congé annuel.</span></li>
           <li><span class="ar">منحها بيد الإدارة (النص يقول «يجوز»)، وعليك أن تدلي بما يبرر السبب.</span><span class="fr">Elle reste à l’appréciation de l’administration (le texte dit « peuvent ») ; vous devez fournir un justificatif.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 41 (البند 3) من النظام الأساسي العام</span><span class="fr">Texte : art. 41 (3°) du statut général</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة أداء فريضة الحج</span><span class="fr">Congé pour le pèlerinage</span></b><span class="lv-chips"><i><span class="ar">مرة واحدة</span><span class="fr">une seule fois</span></i><i class="lv-pay"><span class="ar">بكامل الأجرة</span><span class="fr">plein traitement</span></i></span></summary>
+        <details class="lv" id="rukhsa-hajj"><summary><b><span class="ar">رخصة أداء فريضة الحج</span><span class="fr">Congé pour le pèlerinage</span></b><span class="lv-chips"><i><span class="ar">مرة واحدة</span><span class="fr">une seule fois</span></i><i class="lv-pay"><span class="ar">بكامل الأجرة</span><span class="fr">plein traitement</span></i></span></summary>
           <ul><li><span class="ar">تُمنح مرة واحدة في الحياة الإدارية، بكامل الأجرة.</span><span class="fr">Accordée une seule fois dans la carrière, à plein traitement.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 41 (البند 4) من النظام الأساسي العام</span><span class="fr">Texte : art. 41 (4°) du statut général</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة المؤتمرات النقابية والمجالس المنتخبة</span><span class="fr">Congrès syndicaux et mandats électifs</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">بكامل الأجرة</span><span class="fr">plein traitement</span></i></span></summary>
+        <details class="lv" id="rukhsa-mutamarat"><summary><b><span class="ar">رخصة المؤتمرات النقابية والمجالس المنتخبة</span><span class="fr">Congrès syndicaux et mandats électifs</span></b><span class="lv-chips"><i class="lv-pay"><span class="ar">بكامل الأجرة</span><span class="fr">plein traitement</span></i></span></summary>
           <ul><li><span class="ar">لممثلي نقابات الموظفين المنتدبين بصفة قانونية أو الأعضاء المنتخبين في أجهزتها المسيرة، بمناسبة المؤتمرات النقابية المهنية والاتحادية والدولية.</span><span class="fr">Pour les représentants syndicaux dûment mandatés ou les membres élus des organes directeurs, lors des congrès syndicaux, fédéraux et internationaux.</span></li>
           <li><span class="ar">للمنتخبين في المجالس طيلة دوراتها، إذا كانت نيابتهم لا تسمح بوضعهم في الإلحاق.</span><span class="fr">Pour les élus, pendant la durée des sessions des assemblées, si le mandat ne permet pas un détachement.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 41 (البندان 1 و2) من النظام الأساسي العام</span><span class="fr">Texte : art. 41 (1° et 2°) du statut général</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة بدون أجر</span><span class="fr">Congé sans solde</span></b><span class="lv-chips"><i><span class="ar">شهر واحد كل سنتين</span><span class="fr">1 mois tous les 2 ans</span></i><i class="lv-nopay"><span class="ar">بدون أجر</span><span class="fr">non payé</span></i></span></summary>
+        <details class="lv" id="rukhsa-bidun-ajr"><summary><b><span class="ar">رخصة بدون أجر</span><span class="fr">Congé sans solde</span></b><span class="lv-chips"><i><span class="ar">شهر واحد كل سنتين</span><span class="fr">1 mois tous les 2 ans</span></i><i class="lv-nopay"><span class="ar">بدون أجر</span><span class="fr">non payé</span></i></span></summary>
           <ul><li><span class="ar">بطلب منك وبعد موافقة رئيس الإدارة، مرة واحدة كل سنتين، لا تتعدى شهرا واحدا غير قابل للتجزئة.</span><span class="fr">Sur demande et après accord du chef d’administration, une fois tous les deux ans, dans la limite d’un mois non divisible.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 مكرر من النظام الأساسي العام</span><span class="fr">Texte : art. 46 bis du statut général</span></p>
         </details>
@@ -2125,7 +2126,7 @@ D.addEventListener('click',function(ev){
 
         <div class="lv-grp">
         <h3 class="lv-g"><span class="ar">الرخص لأسباب صحية</span><span class="fr">Congés pour raisons de santé</span></h3>
-        <details class="lv"><summary><b><span class="ar">رخصة المرض قصيرة الأمد</span><span class="fr">Congé de maladie de courte durée</span></b><span class="lv-chips"><i><span class="ar">حتى 6 أشهر في 12 شهرا</span><span class="fr">jusqu’à 6 mois sur 12</span></i><i class="lv-pay"><span class="ar">3 أشهر كاملة ثم النصف</span><span class="fr">3 mois plein, puis moitié</span></i></span></summary>
+        <details class="lv" id="rukhsa-marad-qasir"><summary><b><span class="ar">رخصة المرض قصيرة الأمد</span><span class="fr">Congé de maladie de courte durée</span></b><span class="lv-chips"><i><span class="ar">حتى 6 أشهر في 12 شهرا</span><span class="fr">jusqu’à 6 mois sur 12</span></i><i class="lv-pay"><span class="ar">3 أشهر كاملة ثم النصف</span><span class="fr">3 mois plein, puis moitié</span></i></span></summary>
           <ul><li><span class="ar">لا تتعدى 6 أشهر في كل 12 شهرا متتابعة: الأجرة كاملة خلال الأشهر الثلاثة الأولى، ثم نصفها خلال الأشهر الثلاثة التالية.</span><span class="fr">Au plus 6 mois par période de 12 mois consécutifs : salaire entier les 3 premiers mois, puis moitié les 3 mois suivants.</span></li>
           <li><span class="ar">يمنحها رئيس الإدارة مباشرة بناء على الشهادة الطبية للطبيب المعالج، التي تحدد مدة الرخصة.</span><span class="fr">Accordée directement par le chef d’administration sur la base du certificat du médecin traitant indiquant la durée.</span></li>
           <li><span class="ar">تحتفظ بالتعويضات العائلية كاملة في كل الرخص الصحية. والتمديد يتم بنفس طريقة الرخصة الأولى.</span><span class="fr">Les allocations familiales restent entières dans tous les congés de santé. La prolongation suit la même procédure.</span></li>
@@ -2133,19 +2134,19 @@ D.addEventListener('click',function(ev){
           <li><span class="ar">بعد رخصة أو رخص مرض لا تقل عن 3 أشهر متتالية: تستأنف عملك بمجرد تقديم شهادة الشفاء.</span><span class="fr">Après 3 mois consécutifs ou plus de congé : reprise sur présentation d’un certificat de guérison.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصلان 39 و43 من النظام الأساسي العام · المرسوم 2.99.1219 (المواد 1 و2 و20 و22 و25)</span><span class="fr">Texte : art. 39 et 43 du statut général · décret 2.99.1219 (art. 1, 2, 20, 22 et 25)</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة المرض متوسطة الأمد</span><span class="fr">Congé de maladie de moyenne durée</span></b><span class="lv-chips"><i><span class="ar">حتى 3 سنوات</span><span class="fr">jusqu’à 3 ans</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
+        <details class="lv" id="rukhsa-marad-mutawassit"><summary><b><span class="ar">رخصة المرض متوسطة الأمد</span><span class="fr">Congé de maladie de moyenne durée</span></b><span class="lv-chips"><i><span class="ar">حتى 3 سنوات</span><span class="fr">jusqu’à 3 ans</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
           <ul><li><span class="ar">لأمراض محددة في قائمة رسمية تستلزم علاجا طويلا وتسبب عجزا ثبتت خطورته، منها: أمراض العيون المتطورة مع خطر العمى، أمراض الدم الوخيمة غير السرطانية، القصور التنفسي المزمن الوخيم، القصور الكلوي الذي يستلزم التصفية، الروماتيزمات المزمنة المعيقة، السل، الجلطة الدماغية والصرع غير المستقر والتصلب اللويحي، احتشاء عضل القلب والقصور القلبي الشديد، تشمع الكبد وداء كرون.</span><span class="fr">Pour des maladies figurant sur une liste officielle, nécessitant des soins prolongés et invalidantes, dont : affections oculaires évolutives avec risque de cécité, hémopathies graves non cancéreuses, insuffisance respiratoire chronique grave, insuffisance rénale nécessitant une dialyse, rhumatismes chroniques invalidants, tuberculose, AVC, épilepsie instable, sclérose en plaques, infarctus, insuffisance cardiaque grave, cirrhose, maladie de Crohn.</span></li>
           <li><span class="ar"><b>الأجرة كاملة طوال المدة</b> منذ القانون 46.24 (غشت 2024)، وكانت تُخفَّض إلى النصف في السنة الثالثة.</span><span class="fr"><b>Salaire entier pendant toute la durée</b> depuis la loi 46.24 (août 2024) ; il était réduit de moitié la 3e année.</span></li>
           <li><span class="ar">الشهادة الطبية (في نفس أجل اليومين) يجب أن تنص صراحة على أن حالتك تستدعي هذه الرخصة. تعرض الإدارة ملفك على المجلس الصحي داخل 10 أيام، ويبت فيه داخل 30 يوما. تُمنح على فترات من 3 أو 6 أشهر.</span><span class="fr">Le certificat (même délai de 2 jours) doit indiquer expressément que votre état justifie ce congé. L’administration saisit le conseil de santé sous 10 jours, qui statue sous 30 jours. Accordé par périodes de 3 ou 6 mois.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 43 مكرر من النظام الأساسي العام (القانون 46.24) · المرسوم 2.22.470 (القائمة الكاملة) · المرسوم 2.99.1219 (المواد 6 إلى 9)</span><span class="fr">Texte : art. 43 bis du statut général (loi 46.24) · décret 2.22.470 (liste complète) · décret 2.99.1219 (art. 6 à 9)</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة المرض طويلة الأمد</span><span class="fr">Congé de maladie de longue durée</span></b><span class="lv-chips"><i><span class="ar">حتى 5 سنوات</span><span class="fr">jusqu’à 5 ans</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
+        <details class="lv" id="rukhsa-marad-tawil"><summary><b><span class="ar">رخصة المرض طويلة الأمد</span><span class="fr">Congé de maladie de longue durée</span></b><span class="lv-chips"><i><span class="ar">حتى 5 سنوات</span><span class="fr">jusqu’à 5 ans</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
           <ul><li><span class="ar">للأمراض التالية فقط: الإصابات السرطانية، الجذام، داء فقدان المناعة المكتسب، شلل الأطراف الأربعة، زرع عضو حيوي، الذهان المزمن، الاضطرابات الخطيرة في الشخصية، الاضطرابات العصبية المعرفية أو الإدراكية.</span><span class="fr">Uniquement pour : affections cancéreuses, lèpre, sida, tétraplégie, transplantation d’un organe vital, psychoses chroniques, troubles graves de la personnalité, troubles neurocognitifs.</span></li>
           <li><span class="ar"><b>الأجرة كاملة طوال المدة</b> منذ القانون 46.24 (غشت 2024)، وكانت تُخفَّض إلى النصف في السنتين الأخيرتين.</span><span class="fr"><b>Salaire entier pendant toute la durée</b> depuis la loi 46.24 (août 2024) ; il était réduit de moitié les deux dernières années.</span></li>
           <li><span class="ar">نفس المسطرة: شهادة طبية صريحة، ثم موافقة المجلس الصحي.</span><span class="fr">Même procédure : certificat explicite, puis avis du conseil de santé.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 44 من النظام الأساسي العام (القانون 46.24) · المرسوم 2.99.1219</span><span class="fr">Texte : art. 44 du statut général (loi 46.24) · décret 2.99.1219</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">مرض أو حادثة بسبب العمل</span><span class="fr">Maladie ou accident de service</span></b><span class="lv-chips"><i><span class="ar">حتى الشفاء</span><span class="fr">jusqu’à la guérison</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
+        <details class="lv" id="rukhsa-hadith"><summary><b><span class="ar">مرض أو حادثة بسبب العمل</span><span class="fr">Maladie ou accident de service</span></b><span class="lv-chips"><i><span class="ar">حتى الشفاء</span><span class="fr">jusqu’à la guérison</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
           <ul><li><span class="ar">إذا وقع المرض أو الحادثة أثناء العمل أو بمناسبته: الأجرة كاملة إلى أن تستأنف عملك أو يثبت عجزك النهائي، مع استرجاع مصاريف العلاج من الإدارة.</span><span class="fr">Si la maladie ou l’accident survient pendant ou à l’occasion du service : salaire entier jusqu’à la reprise ou l’inaptitude définitive, et remboursement des frais médicaux par l’administration.</span></li>
           <li><span class="ar">ملف الحادثة الذي تقدمه أنت أو ذووك: تصريح بظروف الحادثة، محضر الشرطة أو الدرك عند الاقتضاء، شهادة الشهود عند الاقتضاء، شهادة طبية أولية تبين الإصابات، شهادة التمديد إن اقتضى الحال، ثم شهادة الشفاء بعجز أو بدونه.</span><span class="fr">Dossier à remettre par vous ou vos proches : déclaration des circonstances, procès-verbal de police ou gendarmerie le cas échéant, témoignages le cas échéant, certificat médical initial, certificat de prolongation si besoin, puis certificat de guérison avec ou sans incapacité.</span></li>
           <li><span class="ar">في انتظار البت في حالتك، تُمنح رخصة مرض قصيرة الأمد ثم تُسوّى وضعيتك النهائية.</span><span class="fr">En attendant qu’il soit statué sur votre cas, un congé de courte durée est accordé, puis la situation est régularisée.</span></li></ul>
@@ -2155,21 +2156,21 @@ D.addEventListener('click',function(ev){
 
         <div class="lv-grp">
         <h3 class="lv-g"><span class="ar">الولادة والأبوة والكفالة والرضاعة</span><span class="fr">Maternité, paternité, kafala et allaitement</span></h3>
-        <details class="lv"><summary><b><span class="ar">رخصة الولادة</span><span class="fr">Congé de maternité</span></b><span class="lv-chips"><i><span class="ar">14 أسبوعا</span><span class="fr">14 semaines</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
+        <details class="lv" id="rukhsa-wilada"><summary><b><span class="ar">رخصة الولادة</span><span class="fr">Congé de maternité</span></b><span class="lv-chips"><i><span class="ar">14 أسبوعا</span><span class="fr">14 semaines</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
           <ul><li><span class="ar">14 أسبوعا تتقاضين خلالها أجرتك كاملة.</span><span class="fr">14 semaines à salaire entier.</span></li>
           <li><span class="ar">نفس الرخصة في حالة وضع مولود ميت أو إجهاض طبيعي ابتداء من الشهر السابع. وإن وضعتِ أثناء رخصة مرض تُحسب أجرتك على أساس رخصة الولادة.</span><span class="fr">Même congé en cas d’enfant mort-né ou de fausse couche à partir du 7e mois. Si l’accouchement survient pendant un congé de maladie, le salaire est calculé comme en congé de maternité.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 من النظام الأساسي العام · المرسوم 2.99.1219 (المادتان 18 و27)</span><span class="fr">Texte : art. 46 du statut général · décret 2.99.1219 (art. 18 et 27)</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">ساعة الرضاعة</span><span class="fr">Repos d’allaitement</span></b><span class="lv-chips"><i><span class="ar">ساعة يوميا حتى 24 شهرا</span><span class="fr">1 h/jour jusqu’à 24 mois</span></i></span></summary>
+        <details class="lv" id="rukhsa-radaa"><summary><b><span class="ar">ساعة الرضاعة</span><span class="fr">Repos d’allaitement</span></b><span class="lv-chips"><i><span class="ar">ساعة يوميا حتى 24 شهرا</span><span class="fr">1 h/jour jusqu’à 24 mois</span></i></span></summary>
           <ul><li><span class="ar">ساعة واحدة في اليوم، ابتداء من نهاية رخصة الولادة أو الكفالة إلى أن يبلغ الطفل 24 شهرا.</span><span class="fr">Une heure par jour, de la fin du congé de maternité ou de kafala jusqu’aux 24 mois de l’enfant.</span></li>
           <li><span class="ar">تحدد الإدارة توقيتها بناء على رغبتك، دون الإخلال بحسن سير المرفق.</span><span class="fr">L’administration en fixe l’horaire selon votre souhait, sans perturber le service.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 من النظام الأساسي العام (القانون 30.22)</span><span class="fr">Texte : art. 46 du statut général (loi 30.22)</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة الأبوة</span><span class="fr">Congé de paternité</span></b><span class="lv-chips"><i><span class="ar">15 يوما متصلة</span><span class="fr">15 jours continus</span></i><i class="lv-pay"><span class="ar">مؤدى عنها</span><span class="fr">payé</span></i></span></summary>
+        <details class="lv" id="rukhsa-obowa"><summary><b><span class="ar">رخصة الأبوة</span><span class="fr">Congé de paternité</span></b><span class="lv-chips"><i><span class="ar">15 يوما متصلة</span><span class="fr">15 jours continus</span></i><i class="lv-pay"><span class="ar">مؤدى عنها</span><span class="fr">payé</span></i></span></summary>
           <ul><li><span class="ar">15 يوما متصلة ومؤدى عنها، ابتداء من تاريخ ولادة الطفل.</span><span class="fr">15 jours continus et rémunérés à compter de la naissance.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 من النظام الأساسي العام (القانون 30.22)</span><span class="fr">Texte : art. 46 du statut général (loi 30.22)</span></p>
         </details>
-        <details class="lv"><summary><b><span class="ar">رخصة الكفالة</span><span class="fr">Congé de kafala</span></b><span class="lv-chips"><i><span class="ar">14 أسبوعا أو 15 يوما</span><span class="fr">14 semaines ou 15 jours</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
+        <details class="lv" id="rukhsa-kafala"><summary><b><span class="ar">رخصة الكفالة</span><span class="fr">Congé de kafala</span></b><span class="lv-chips"><i><span class="ar">14 أسبوعا أو 15 يوما</span><span class="fr">14 semaines ou 15 jours</span></i><i class="lv-pay"><span class="ar">الأجرة كاملة</span><span class="fr">salaire entier</span></i></span></summary>
           <ul><li><span class="ar">لكفالة طفل يقل عمره عن 24 شهرا، طبقا للقانون: 14 أسبوعا للموظفة و15 يوما متصلة للموظف، ابتداء من تاريخ تنفيذ الأمر بإسناد الكفالة.</span><span class="fr">Pour la kafala d’un enfant de moins de 24 mois : 14 semaines pour la fonctionnaire, 15 jours continus pour le fonctionnaire, à compter de l’exécution de l’ordonnance de kafala.</span></li></ul>
           <p class="lv-ref"><span class="ar">السند: الفصل 46 من النظام الأساسي العام (القانون 30.22)</span><span class="fr">Texte : art. 46 du statut général (loi 30.22)</span></p>
         </details>
@@ -3120,8 +3121,8 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
   /* direct link to this tab: #liens */
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
-  /* direct link to the leave guide: #rukhas */
-  function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+  /* direct link to the leave guide: #rukhas, and #rukhsa-<key> opens that leave */
+  function lvHash(){var h=location.hash.slice(1);if(h==='rukhas'||/^rukhsa-/.test(h)){var b=document.getElementById('tabLeave');if(b){b.click();var d=h==='rukhas'?null:document.getElementById(h);if(d)d.open=true;setTimeout(function(){(d||document.getElementById('guide')).scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
   /* «ماذا أفعل إذا…؟» (tabWhat): #madha opens the tab, #madha-<key> also opens that situation */
   function mfHash(){var h=decodeURIComponent(location.hash.slice(1));if(h!=='madha'&&!/^madha-/.test(h))return;var b=document.getElementById('tabWhat');if(!b)return;b.click();
@@ -3958,7 +3959,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
     var shown=1e9,leadBox=document.getElementById('nwLead');
     function render(){var f=fr();
       var html=NEWS.slice(0,shown).map(function(x,i){var pts=T(x,'pts')||[];
-        return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+((x.th||x.img)?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'"><img loading="lazy" src="'+e2(x.th||x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
+        return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+((x.th||x.img)?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'" aria-label="'+e2(f?x.fr:x.ar)+'"><img loading="lazy" src="'+e2(x.th||x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
           +'<div class="nw-top"><span class="nw-tag">'+e2(x.tag[f?1:0])+'</span><span class="nw-d">'+fd(x.d)+'</span></div>'
           +'<h3>'+e2(f?x.fr:x.ar)+'</h3><p>'+e2(f?x.sfr:x.sar)+'</p>'
           +(pts.length?'<ul class="nw-pts">'+pts.slice(0,i===0?4:3).map(function(p){return '<li>'+e2(p[0])+'</li>'}).join('')+(pts.length>(i===0?4:3)?'<li class="nw-more">+'+(pts.length-(i===0?4:3))+'</li>':'')+'</ul>':'')
@@ -4836,7 +4837,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   var norm=X.norm;
   /* contexts: [key, ar label, fr label] */
-  var CTX={docs:['الوثائق الإدارية','Documents administratifs'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],links:['روابط مفيدة','Liens utiles'],
+  var CTX={docs:['الوثائق الإدارية','Documents administratifs'],cal:['رزنامة الأستاذ','Calendrier de l\'enseignant'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],links:['روابط مفيدة','Liens utiles'],
     stm:['البلاغات والبيانات','Communiqués'],act:['الأنشطة','Activités'],svc:['الانخراط والخدمات','Adhésion et services'],art:['المقالات','Articles'],site:['أقسام الموقع','Rubriques du site']};
   var TABCTX={tabWhat:'leave',tabCal:'cal',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabExam:'exam',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
   var SECCTX={news:'act',statements:'stm',archive:'stm',services:'svc',articles:'art'};
@@ -4875,7 +4876,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('svc','بطاقة المنخرط الرقمية','Carte d\'adhérent numérique','بعد أداء الواجب بالمكتب','Après paiement au bureau','بطاقة رقم المنخرط carte numero',function(){goTab('tabJoin')});
     S('svc','شكاية سرية','Réclamation confidentielle','لا يطّلع عليها إلا المكتب','Vue uniquement par le bureau','شكاية شكوى تظلم سرية plainte reclamation',function(){goTab('tabGriev',null,'form')});
     S('svc','استشارة قانونية','Consultation juridique','عرض ملفك الإداري على المكتب','Votre dossier administratif','استشارة قانون قانونية محامي ملف consultation juridique',function(){goTab('tabLegal',null,'form')});
-    S('svc','تواصل مع المكتب','Contacter le bureau','واتساب، فيسبوك أو استمارة','WhatsApp, Facebook ou formulaire','تواصل اتصال واتساب فيسبوك بريد contact whatsapp facebook email',function(){goTab('tabContact',null,'form')});
+    S('svc','تواصل مع المكتب','Contacter le bureau','واتساب، فيسبوك أو استمارة','WhatsApp, Facebook ou formulaire','تواصل اتصال عنوان مقر هاتف واتساب فيسبوك بريد contact whatsapp facebook email',function(){goTab('tabContact',null,'form')});
     S('leave','ماذا أفعل إذا…؟','Que faire si… ?','مواقف في العمل وما تنص عليه النصوص','Situations au travail et ce que disent les textes','ماذا افعل اذا حالة موقف مشكل حقوق حماية que faire si situation droits',function(){goTab('tabWhat')});
     S('leave','إذا مرضت ولم تستطع الحضور إلى العمل','Si vous êtes malade et ne pouvez pas venir travailler','الشهادة الطبية في يومين','Certificat médical en 2 jours','مرض مريض شهادة طبية غياب maladie certificat absence',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-sick');if(d)d.open=true},'madha-sick')});
     S('leave','إذا تعرضت لحادثة أثناء العمل أو بمناسبته','Si vous avez eu un accident pendant ou à l’occasion du service','الأجرة كاملة حتى الشفاء','Salaire entier jusqu’à la guérison','حادثة شغل عمل اصابة accident travail service blessure',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-acc');if(d)d.open=true},'madha-acc')});
@@ -4885,7 +4886,22 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('leave','إذا توصلت بإنذار لاستئناف عملك','Si vous recevez une mise en demeure de reprendre le travail','7 أيام فقط','7 jours seulement','انذار ترك الوظيفة انقطاع غياب عزل abandon poste mise en demeure revocation',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-absence');if(d)d.open=true},'madha-absence')});
     S('leave','إذا صدرت في حقك عقوبة تأديبية وتريد محوها','Si vous voulez effacer une sanction disciplinaire','بعد 5 أو 10 سنوات','Après 5 ou 10 ans','محو عقوبة ملف تشجيع تنويه effacement sanction dossier',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-erase');if(d)d.open=true},'madha-erase')});
     S('leave','دليل الرخص','Guide des congés','السنوية، المرضية، الولادة، الأبوة، الحج…','Annuel, maladie, maternité, paternité, pèlerinage…','رخصة رخص الرخص عطلة اجازة مرض مرضية شهادة طبية ولادة امومة ابوة كفالة رضاعة حج استثنائية بدون اجر حادثة شغل conge conges maladie maternite paternite allaitement pelerinage',function(){goTab('tabLeave')});
-    S('cal','رزنامة الأستاذ','Calendrier de l\'enseignant','العطل والامتحانات والآجال \u20662026-2027\u2069','Vacances, examens et échéances 2026-2027','رزنامة مواعيد العطل عطلة البينية منتصف السنة امتحان موحد جهوي وطني بكالوريا مجالس الاقسام محاضر الخروج نهاية الدراسة تقويم calendrier vacances examens bac dates',function(){goTab('tabCal')});
+    /* every leave on its own (opens its card in the guide) */
+    [['sanawiya','الرخصة السنوية (عطلة الصيف)','Congé annuel (vacances d’été)','عطلة نهاية السنة الدراسية','Vacances de fin d’année','اجازة سنوية conge annuel'],
+     ['istithnaiya','رخصة استثنائية لأسباب عائلية أو خطيرة','Permission d’absence (raisons familiales ou graves)','حتى 10 أيام، بكامل الأجرة','Jusqu’à 10 jours, plein traitement','وفاة زواج غياب absence exceptionnelle'],
+     ['hajj','رخصة أداء فريضة الحج','Congé pour le pèlerinage','مرة واحدة، بكامل الأجرة','Une seule fois, plein traitement','حج hajj pelerinage'],
+     ['mutamarat','رخصة المؤتمرات النقابية والمجالس المنتخبة','Congrès syndicaux et mandats électifs','','','نقابة مؤتمر منتخب جماعة syndicat elu'],
+     ['bidun-ajr','رخصة بدون أجر','Congé sans solde','شهر واحد كل سنتين','1 mois tous les 2 ans','بدون اجرة sans solde'],
+     ['marad-qasir','رخصة المرض قصيرة الأمد','Congé de maladie de courte durée','حتى 6 أشهر في 12 شهرا','Jusqu’à 6 mois sur 12','مرضية شهادة طبية maladie certificat'],
+     ['marad-mutawassit','رخصة المرض متوسطة الأمد','Congé de maladie de moyenne durée','حتى 3 سنوات','Jusqu’à 3 ans','مرضية maladie'],
+     ['marad-tawil','رخصة المرض طويلة الأمد','Congé de maladie de longue durée','حتى 5 سنوات','Jusqu’à 5 ans','مرضية maladie'],
+     ['hadith','مرض أو حادثة بسبب العمل','Maladie ou accident de service','حتى الشفاء','Jusqu’à la guérison','رخصة حادثة شغل accident travail'],
+     ['wilada','رخصة الولادة','Congé de maternité','14 أسبوعا','14 semaines','امومة حمل وضع maternite grossesse'],
+     ['radaa','ساعة الرضاعة','Repos d’allaitement','ساعة يوميا حتى 24 شهرا','1 h/jour jusqu’à 24 mois','رخصة ارضاع allaitement'],
+     ['obowa','رخصة الأبوة','Congé de paternité','15 يوما متصلة','15 jours continus','اب مولود paternite'],
+     ['kafala','رخصة الكفالة','Congé de kafala','14 أسبوعا أو 15 يوما','14 semaines ou 15 jours','كفيل طفل مكفول kafala']
+    ].forEach(function(v){var id='rukhsa-'+v[0];S('leave',v[1],v[2],v[3],v[4],v[5],function(){if(!document.getElementById('tabLeave')&&away(id))return;goTab('tabLeave',function(){var d=document.getElementById(id);if(d)d.open=true},id)})});
+    S('cal','رزنامة الأستاذ','Calendrier de l\'enseignant','العطل والامتحانات والآجال \u20662026-2027\u2069','Vacances, examens et échéances 2026-2027','رزنامة مواعيد العطل المدرسية عطلة البينية منتصف السنة امتحان موحد جهوي وطني بكالوريا باكالوريا باك مجالس الاقسام محاضر الخروج نهاية الدراسة تقويم calendrier vacances examens bac dates',function(){goTab('tabCal')});
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
     if(X.CUR.length)S('cur','المقررات الدراسية','Programmes scolaires','حسب السلك والمادة','Par cycle et matière','مقررات دروس منهاج رياضيات فرنسية عربية programmes cours',function(){goTab('tabCur')});
@@ -4900,7 +4916,23 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('site','استطلاع رأي المنخرطين','Sondage des adhérents','صوّت وشاهد النتائج','Votez et voyez les résultats','استطلاع تصويت راي sondage vote',function(){jump(document.getElementById('poll-sec'),'poll-sec')});
     S('art','المقالات','Articles','اكتب مقالك وأرسله للمراجعة','Proposez un article','مقالات مقال كتابة نشر article',function(){jump(document.getElementById('articles'),'articles')});
     S('act','ألبوم الصور','Album photos','صور اللقاءات والوقفات','Photos des rencontres','صور البوم album photos',function(){jump(document.querySelector('#news .strip')||document.getElementById('news'),'news')});
-    I.forEach(function(x){x.n=norm(x.k);x.nt=norm(x.ar+' '+x.fr)});return I}
+    I.forEach(function(x){x.n=words(x.k);x.nt=words(x.ar+' '+x.fr)});return I}
+  /* ---- matching: whole-word starts, without «ال», «(ة)» or endings, plus words teachers use for the same thing ---- */
+  function fold(t){return norm(t).replace(/\((?:ه|ات|ين|e|es|ne|trice)\)/g,'').replace(/[^0-9a-z\u0621-\u064a]+/g,' ').trim()}
+  function bare(w){return w.replace(/^(?:[وبفك]ال|لل|ال)(?=..)/,'')}
+  function words(t){var o={},r=' ';fold(t).split(' ').forEach(function(w){[w,bare(w),w.length>4&&w[0]==='و'?bare(w.slice(1)):''].forEach(function(v){if(v&&!o['_'+v]){o['_'+v]=1;r+=v+' '}})});return r}
+  function stem(w){w=bare(w);var c=/[a-z]/.test(w)?w.replace(/s$/,''):w.replace(/(?:يه|ات|ين|ون|ه|ي)$/,'');return c.length>=(/ه$/.test(w)&&!/يه$/.test(w)?4:3)?c:w}
+  var STOP=/^(?:في|من|على|علي|عن|الي|او|ما|هل|كيف|de|la|le|les|du|des|d|l|et|en|un|une|pour)$/;
+  var SYN=['راتب اجره اجور شهريه مرتب salaire paie traitement','رخصه رخص اجازه conge','انتقال انتقاليه تنقيل mutation mouvement','تقاعد معاش معاشات retraite pension','شكايه شكوي تظلم reclamation plainte','ترقيه ترقيات ترقي promotion avancement','عطله عطل vacances','ضريبه ir impot','اقتطاع اقتطاعات خصم retenue'].map(function(g){return g.split(' ').map(stem)});
+  function alts(w){var t=stem(w),a=[bare(w),t];SYN.forEach(function(g){if(g.indexOf(t)>=0)g.forEach(function(v){if(a.indexOf(v)<0)a.push(v)})});return a}
+  function hit(h,t){return h.indexOf(' '+t+' ')>=0?2:t.length>2&&h.indexOf(' '+t)>=0?1:0}
+  /* score of one typed word in one entry: title before text, exact before beginning, typed word before a synonym */
+  function score(x,a){var b=0;a.forEach(function(t,i){var n=hit(x.nt,t),k=hit(x.n,t),v=n?4+n*2:k*2;if(v&&i)v-=Math.min(i,2)*.7;if(v>b)b=v});return b}
+  function find(I,q){var ts=fold(q).split(' ').filter(Boolean),c=ts.filter(function(t){return !STOP.test(t)});ts=(c.length?c:ts).map(alts);
+    var all=[],some=[];I.forEach(function(x,i){var n=0,v=0;ts.forEach(function(a){var z=score(x,a);if(z){n++;v+=z}});if(!n)return;
+      if(x.sec)v+=1;if(x.c==='sch')v-=2.5;(n===ts.length?all:some).push({x:x,n:n,v:v,i:i})});
+    var near=!all.length,r=near?some:all,m=0;if(near){r.forEach(function(h){if(h.n>m)m=h.n});r=r.filter(function(h){return h.n===m})}
+    r.sort(function(a,b){return b.v-a.v||a.i-b.i});return {hits:r.map(function(h){return h.x}),near:near&&r.length>0}}
   /* ---- actions ---- */
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
@@ -4918,17 +4950,17 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     var attrs=x.file?' data-preview="'+esc(x.file)+'" data-title="'+esc(x.ar)+'" data-fname="'+esc(x.file.split('/').pop())+'"':x.arc?' data-arcfile="'+esc(x.arc)+'" data-title="'+esc(x.title)+'"':'';
     if(x.url)return '<li><a class="srch-r" href="'+esc(x.url)+'" target="_blank" rel="noopener" data-i="'+i+'"><span class="srch-ic" aria-hidden="true">↗</span><span class="srch-t"><b>'+hl(a,toks)+'</b>'+(s?'<small>'+hl(s,toks)+'</small>':'')+'</span></a></li>';
     return '<li><button type="button" class="srch-r" data-i="'+i+'"'+attrs+'><span class="srch-ic" aria-hidden="true">'+ic+'</span><span class="srch-t"><b>'+hl(a,toks)+'</b>'+(s?'<small>'+hl(s,toks)+'</small>':'')+'</span></button></li>'}
-  function run(){var q=norm(inp.value.trim()),toks=q.split(/\s+/).filter(Boolean),I=IDX||(IDX=build());
+  function run(){var q=norm(inp.value.trim()),toks=fold(q).split(' ').filter(Boolean),I=IDX||(IDX=build());
     var raw=inp.value.trim().split(/\s+/).filter(Boolean);
     if(!toks.length){out.innerHTML='<p class="srch-hint">'+(scope?L('اكتب كلمة للبحث في «'+CTX[scope][0]+'» أولا، ثم في باقي الموقع.','Tapez un mot : résultats de « '+CTX[scope][1]+' » d\'abord, puis du reste du site.'):L('اكتب كلمة للبحث في الموقع كله: وثيقة، بلاغ، مؤسسة، نشاط…','Tapez un mot : document, communiqué, établissement, activité…'))+'</p>';last=[];return}
-    var hits=I.filter(function(x){return toks.every(function(t){return x.n.indexOf(t)>=0})});
-    hits.sort(function(a,b){var sa=toks.every(function(t){return a.nt.indexOf(t)>=0})?0:1,sb=toks.every(function(t){return b.nt.indexOf(t)>=0})?0:1;return sa-sb||(a.sec?1:0)-(b.sec?1:0)});
+    var F=find(I,inp.value),hits=F.hits;
     last=hits;var html='',inS=scope?hits.filter(function(x){return x.c===scope}):[],rest=scope?hits.filter(function(x){return x.c!==scope}):hits;
     if(scope){html+='<h4 class="srch-g">'+L('في هذا القسم: ','Dans cette rubrique : ')+esc(L(CTX[scope][0],CTX[scope][1]))+' <span>'+inS.length+'</span></h4>';
       html+=inS.length?'<ul>'+inS.slice(0,40).map(function(x){return row(x,hits.indexOf(x),raw)}).join('')+'</ul>':'<p class="srch-none">'+L('لا نتائج في هذا القسم.','Aucun résultat dans cette rubrique.')+'</p>'}
     if(rest.length){var groups={};rest.forEach(function(x){(groups[x.c]=groups[x.c]||[]).push(x)});
       html+='<h4 class="srch-g">'+(scope?L('في باقي الموقع','Ailleurs sur le site'):L('النتائج','Résultats'))+' <span>'+rest.length+'</span></h4>';
       Object.keys(groups).forEach(function(c){var g=groups[c];html+='<p class="srch-sub">'+esc(L(CTX[c][0],CTX[c][1]))+'</p><ul>'+g.slice(0,scope?6:12).map(function(x){return row(x,hits.indexOf(x),raw)}).join('')+'</ul>'+(g.length>(scope?6:12)?'<p class="srch-more">+'+(g.length-(scope?6:12))+'</p>':'')})}
+    if(F.near)html='<p class="srch-hint">'+L('لا نتيجة تضم كل الكلمات. هذه أقرب النتائج:','Aucun résultat avec tous les mots. Résultats les plus proches :')+'</p>'+html;
     if(!hits.length)html='<p class="srch-none">'+L('لا توجد نتائج. جرّب كلمة أخرى أو اكتب للمكتب عبر واتساب.','Aucun résultat. Essayez un autre mot ou écrivez au bureau sur WhatsApp.')+'</p>';
     out.innerHTML=html}
   function paintScope(){scopeEl.innerHTML=here0?'<button type="button" data-sc="'+here0+'" aria-pressed="'+(scope===here0)+'">'+esc(L(CTX[here0][0],CTX[here0][1]))+'</button><button type="button" data-sc="" aria-pressed="'+(!scope)+'">'+L('كل الموقع','Tout le site')+'</button>':'';scopeEl.hidden=!here0}

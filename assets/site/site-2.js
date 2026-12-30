@@ -427,8 +427,8 @@
   /* direct link to this tab: #liens */
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
-  /* direct link to the leave guide: #rukhas */
-  function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+  /* direct link to the leave guide: #rukhas, and #rukhsa-<key> opens that leave */
+  function lvHash(){var h=location.hash.slice(1);if(h==='rukhas'||/^rukhsa-/.test(h)){var b=document.getElementById('tabLeave');if(b){b.click();var d=h==='rukhas'?null:document.getElementById(h);if(d)d.open=true;setTimeout(function(){(d||document.getElementById('guide')).scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
   /* «ماذا أفعل إذا…؟» (tabWhat): #madha opens the tab, #madha-<key> also opens that situation */
   function mfHash(){var h=decodeURIComponent(location.hash.slice(1));if(h!=='madha'&&!/^madha-/.test(h))return;var b=document.getElementById('tabWhat');if(!b)return;b.click();
@@ -1265,7 +1265,7 @@
     var shown=1e9,leadBox=document.getElementById('nwLead');
     function render(){var f=fr();
       var html=NEWS.slice(0,shown).map(function(x,i){var pts=T(x,'pts')||[];
-        return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+((x.th||x.img)?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'"><img loading="lazy" src="'+e2(x.th||x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
+        return '<article class="nwc'+(i===0?' nw-lead':'')+'" id="akh-'+e2(x.id)+'">'+((x.th||x.img)?'<button type="button" class="nw-img'+(x.video?' nw-v':'')+'" data-akh="'+e2(x.id)+'" aria-label="'+e2(f?x.fr:x.ar)+'"><img loading="lazy" src="'+e2(x.th||x.img)+'" alt="">'+(x.video?'<span class="nw-play" aria-hidden="true"></span><span class="nw-vl">'+(f?'Vidéo':'فيديو')+'</span>':'')+'</button>':'')
           +'<div class="nw-top"><span class="nw-tag">'+e2(x.tag[f?1:0])+'</span><span class="nw-d">'+fd(x.d)+'</span></div>'
           +'<h3>'+e2(f?x.fr:x.ar)+'</h3><p>'+e2(f?x.sfr:x.sar)+'</p>'
           +(pts.length?'<ul class="nw-pts">'+pts.slice(0,i===0?4:3).map(function(p){return '<li>'+e2(p[0])+'</li>'}).join('')+(pts.length>(i===0?4:3)?'<li class="nw-more">+'+(pts.length-(i===0?4:3))+'</li>':'')+'</ul>':'')

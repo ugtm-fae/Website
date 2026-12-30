@@ -53,7 +53,8 @@ a{color:inherit}
 html[lang="fr"] .eyebrow{text-transform:uppercase;letter-spacing:.14em}
 .eyebrow::before{content:"";width:22px;height:10px;background:conic-gradient(from 45deg,var(--gold) 25%,transparent 0 50%,var(--gold) 0 75%,transparent 0);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
 .sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:2rem}
-.sec-head h2{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-top:.4rem}
+.lv-grp>details,.mf-list>details{scroll-margin-top:4.5rem}
+.sec-head h2,.sec-head h1{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-top:.4rem}
 .sec-head p{color:var(--ink-soft);max-width:52ch}
 section{padding-block:clamp(3.5rem,7vw,5.5rem)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;border:0;border-radius:999px;padding:.75rem 1.4rem;font:600 .95rem var(--ff-body);cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
@@ -333,8 +334,8 @@ html[lang="fr"] .doc{transform:rotate(1.2deg)}
 .doc .ref{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--ink-soft);margin-block:.9rem .5rem;font-variant-numeric:tabular-nums;border-bottom:1px dashed var(--line);padding-bottom:.5rem}
 .doc h3{font-size:1.12rem;margin-bottom:.5rem}
 .doc p{font-size:.93rem;color:var(--ink-soft)}
-.doc .seal{position:absolute;inset-inline-end:18px;bottom:16px;width:64px;height:64px;border-radius:50%;border:2px solid var(--red);color:var(--red);display:grid;place-items:center;font-size:.6rem;font-weight:700;text-align:center;line-height:1.2;opacity:.75;transform:rotate(-14deg)}
-.doc .more{display:inline-block;margin-top:1rem;font-weight:600;color:var(--green-zel);text-decoration:none}
+.doc .seal{position:absolute;inset-inline-end:18px;bottom:12px;width:54px;height:54px;border-radius:50%;border:2px solid var(--red);color:var(--red);display:grid;place-items:center;font-size:.52rem;font-weight:700;text-align:center;line-height:1.2;opacity:.75;transform:rotate(-14deg)}
+.doc .more{display:inline-block;margin-top:1.75rem;font-weight:600;color:var(--green-zel);text-decoration:none}
 
 /* quick access */
 .quick{margin-top:-2.2rem;position:relative;z-index:2;padding-block:0}
