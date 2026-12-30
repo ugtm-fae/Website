@@ -427,6 +427,84 @@
   /* direct link to this tab: #liens */
   function ulHash(){if(location.hash==='#liens'){var b=document.getElementById('tabLinks');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(ulHash,80);window.addEventListener('hashchange',ulHash);
+  /* ===== Teacher guide: career calculators (tenure average #tarsim, retirement date and rate #taqaud, transfer points #haraka).
+     Rules: decision 1074.24 art. 5 · law 72.14 art. 1, law 011.71 art. 4, 5, 6, 9, 12 (consolidated to 11 Dec 2025) · ministerial note 030X26 (11 March 2026) §3. Nothing is stored or sent ===== */
+  (function(){
+    function $(i){return document.getElementById(i)}
+    function B(a,f){return '<span class="ar">'+a+'</span><span class="fr">'+f+'</span>'}
+    function P(c,a,f){return '<p class="'+c+'">'+B(a,f)+'</p>'}
+    function D(d){return '<bdi dir="ltr">'+('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear()+'</bdi>'}
+    function N(x,l){return '<bdi dir="ltr">'+(Math.round(x*100)/100+'').replace('.',',')+(l||'')+'</bdi>'}
+    function yrs(n,f){return f?N(n)+(n<2?' an':' ans'):(n===1?'سنة واحدة':n===2?'سنتين':N(n)+(n%1===0&&n>=3&&n<=10?' سنوات':' سنة'))}
+    /* --- tenure average --- */
+    if($('tenCalc'))(function(){
+      function val(id){var v=$(id).value;if(v==='')return null;v=+v;return v>=0&&v<=20?v:NaN}
+      function run(){var l=val('tcL'),p=val('tcP'),a=val('tcA'),o=$('tcOut');
+        if([l,p,a].some(function(x){return x!==x})){o.innerHTML=P('gc-w1','كل نقطة تكون بين 0 و20.','Chaque note est comprise entre 0 et 20.');return}
+        if(l===null||p===null||a===null){o.innerHTML='';return}
+        var m=l*.5+p*.3+a*.2,h='<div class="gc-big"><b>'+N(m)+'</b><small>'+B('من 20','sur 20')+'</small></div>',ok=true;
+        if(l<10){ok=false;h+=P('gc-w1','نقطة الدرس أقل من 10: تستفيد من استدراك في تقديم الدرس ومناقشته، لمرة واحدة وأخيرة.','Note de la leçon inférieure à 10 : vous avez droit à un rattrapage de cette épreuve, une seule et dernière fois.')}
+        if(l<5||p<5||a<5){ok=false;h+=P('gc-w1','إحدى النقط أقل من 5: نقطة إقصائية.','L’une des notes est inférieure à 5 : note éliminatoire.')}
+        if(m<10){ok=false;h+=P('gc-w1','المعدل أقل من 10: لا يستوفي شرط اقتراح الترسيم.','Moyenne inférieure à 10 : la condition de proposition n’est pas remplie.')}
+        if(ok)h+=P('gc-ok','المعدل يستوفي شرط اقتراح الترسيم.','La moyenne remplit la condition de proposition de titularisation.');
+        o.innerHTML=h}
+      ['tcL','tcP','tcA'].forEach(function(i){$(i).addEventListener('input',run)})})();
+    /* --- retirement --- */
+    if($('retCalc'))(function(){
+      function dt(id){var m=/^(\d{4})-(\d\d)-(\d\d)$/.exec($(id).value);return m&&+m[1]>1900?new Date(+m[1],m[2]-1,+m[3]):null}
+      function add(d,y){var r=new Date(d.getFullYear()+y,d.getMonth(),d.getDate());if(r.getMonth()!==d.getMonth())r=new Date(d.getFullYear()+y,d.getMonth()+1,0);return r}
+      function mon(a,b){if(b<=a)return 0;var n=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();return n+(b.getDate()-a.getDate())/30}
+      function run(){var o=$('rcOut'),early=$('rcM2').checked,b=dt('rcB'),s=dt('rcS'),d=dt('rcD'),h='';$('rcEarly').hidden=!early;
+        if(!b){o.innerHTML='';return}
+        if(b.getFullYear()<1962){o.innerHTML=P('gc-w1','الحاسبة تخص من وُلد ابتداء من سنة 1962.','Le calcul concerne les personnes nées à partir de 1962.');return}
+        var lim=add(b,63);
+        h='<div class="gc-big"><small>'+B('حد السن (63 سنة)','Limite d’âge (63 ans)')+'</small><b>'+D(lim)+'</b></div>'+P('gc-i','يمكن تمديده إلى متم السنة الدراسية بقرار.','Elle peut être prolongée jusqu’à la fin de l’année scolaire, par décision.');
+        if(!s){o.innerHTML=h;return}
+        var a18=add(b,18);if(s<a18)s=a18;
+        var end=lim;
+        if(early){if(!d||!($('rcG1').checked||$('rcG2').checked)){o.innerHTML=h+P('gc-i','أدخل الصفة وتاريخ المغادرة لحساب النسبة.','Indiquez votre situation et la date de départ pour obtenir le taux.');return}
+          if(d>=lim){o.innerHTML=h+P('gc-w1','تاريخ المغادرة يوافق حد السن أو يتجاوزه: اختر «عند بلوغ حد السن».','La date de départ atteint ou dépasse la limite d’âge : choisissez « À la limite d’âge ».');return}end=d}
+        var tot=mon(s,end);if(tot<=0){o.innerHTML=h+P('gc-w1','تاريخ بداية الخدمة يجب أن يسبق تاريخ المغادرة.','Le début des services doit précéder le départ.');return}
+        /* art. 9: a part of six months counts as six months from three months up, otherwise not at all */
+        var sem=Math.floor(tot/6),r=tot-sem*6;var Y=(sem+(r>=3?1:0))/2,c=new Date(2017,0,1),pre=Math.min(Y,mon(s,end<c?end:c)/12),post=Y-pre;
+        var aca=s.getTime()===new Date(2021,7,2).getTime(),hi=!early||Y>=41,pct=pre*(hi?2.5:2)+post*(hi?2:1.5);
+        h+='<div class="gc-big"><small>'+B('النسبة من الأجر المرجعي','Taux appliqué au salaire de référence')+'</small><b>≈ '+N(Math.round(pct*10)/10,'%')+'</b></div>';
+        h+=P('gc-i','مدة الخدمة المحتسبة: '+yrs(Y,0)+' ('+N(Math.round(pre*10)/10)+' قبل 2017، و'+N(Math.round(post*10)/10)+' ابتداء من 2017).','Services pris en compte : '+yrs(Y,1)+' ('+N(Math.round(pre*10)/10)+' avant 2017 et '+N(Math.round(post*10)/10)+' à partir de 2017).');
+        if(pct>=90)h+=P('gc-i','المعاش بعد خصم الضريبة على الدخل لا يمكن أن يتجاوز آخر أجرة نظامية صافية من هذه الضريبة.','La pension, impôt déduit, ne peut dépasser la dernière rémunération statutaire nette de cet impôt.');
+        if(aca)h+=P('gc-i','هذه نسبة معاش CMR وحده. يضاف إليه معاش RCAR عن المدة السابقة، وتُجمع المدتان لاستيفاء شروط الاستحقاق.','Ce taux ne concerne que la pension CMR. S’y ajoute celle du RCAR pour la période antérieure ; les deux périodes s’additionnent pour l’ouverture du droit.');
+        if(early){var min=$('rcG1').checked?18:24,eff=tot/12;
+          if(eff>=30)h+=P('gc-ok','30 سنة أو أكثر من الخدمة الفعلية: لا يُطلب الإذن ولا تُطبَّق نسبة 15%.','30 ans ou plus de services effectifs : ni autorisation ni limite de 15 %.');
+          else if(eff>=min)h+=P('gc-ok','شرط '+min+' سنة من الخدمة الفعلية مستوفى، ويبقى الإذن ونسبة 15% مطلوبين.','La condition de '+min+' ans de services effectifs est remplie ; l’autorisation et la limite de 15 % s’appliquent.');
+          else h+=P('gc-w1','شرط '+min+' سنة من الخدمة الفعلية غير مستوفى في هذا التاريخ'+(aca?' باحتساب مدة CMR وحدها.':'.'),'La condition de '+min+' ans de services effectifs n’est pas remplie à cette date'+(aca?', en comptant la seule période CMR.':'.'))}
+        o.innerHTML=h}
+      $('retCalc').addEventListener('input',run);$('retCalc').addEventListener('change',run);
+      $('rcAca').addEventListener('click',function(){$('rcS').value='2021-08-02';run()})})();
+    /* --- transfer points (note 030X26). The note does not say whether two bonus cases add up: both totals are shown --- */
+    if($('harCalc'))(function(){
+      function n(id){var v=Math.floor(+$(id).value||0);return v<0?0:v>45?45:v}
+      function run(){var s=n('hcS'),d=n('hcD'),a=n('hcA'),g=n('hcG'),k=n('hcK'),dis=n('hcH'),j=$('hcJ').checked,o=$('hcOut');
+        var ps=[].slice.call(document.querySelectorAll('#hcP input:checked')).map(function(x){return +x.dataset.p});
+        $('hcK').disabled=!j;if(!j)k=0;
+        if(!(s||d||a||g||k||dis||j||ps.length)){o.innerHTML='';return}
+        var rows=[],w='';function row(p,A,F){if(p)rows.push('<li><span>'+B(A,F)+'</span><b>'+p+'</b></li>')}
+        var gp=Math.min(g,5)+Math.max(0,g-5)*2,st=s*2+d*2+a*2+gp,ch=k+dis*4,mx=ps.length?Math.max.apply(null,ps):0,sum=ps.reduce(function(x,y){return x+y},0);
+        row(s*2,'المؤسسة','Établissement');row(d*2,'المديرية الإقليمية','Direction provinciale');row(a*2,'الأكاديمية','Académie');row(gp,'المجموعة المدرسية','Groupe scolaire');row(k,'الأبناء (الالتحاق بالزوج)','Enfants (rapprochement)');row(dis*4,'أبناء في وضعية إعاقة','Enfants en situation de handicap');
+        if(ps.length)rows.push('<li><span>'+B('نقط الامتياز','Bonification')+'</span><b>'+(ps.length>1?'<bdi dir="ltr">'+mx+' / '+sum+'</bdi>':mx)+'</b></li>');
+        var lo=st+ch+mx,hi=st+ch+sum;
+        if(ps.length>1)w+=P('gc-w1','اخترت أكثر من حالة امتياز. المذكرة لا توضح هل تُجمع: '+lo+' نقطة باحتساب أعلى امتياز فقط، و'+hi+' نقطة إذا جُمعت.','Vous avez coché plusieurs bonifications. La note ne précise pas si elles se cumulent : '+lo+' points avec la plus élevée seulement, '+hi+' si elles s’additionnent.');
+        if(j)w+=P('gc-ok','طلب الالتحاق بالزوج(ة) تُمنح له الأولوية، زيادة على النقط.','La demande de rapprochement de conjoint est prioritaire, en plus des points.');
+        if(s>=12)w+=P('gc-ok','12 سنة أو أكثر في المنصب الحالي: تُمنح الأولوية.','12 ans ou plus dans le poste actuel : priorité accordée.');
+        if(j&&ps.length&&document.querySelector('#hcP input[value=m15]:checked'))w+=P('gc-w1','امتياز 15 نقطة للمتزوج(ة) يخص من لا يستوفي شروط طلب الالتحاق بالزوج(ة)، فلا يجتمع مع هذا الطلب.','La bonification de 15 points des enseignants mariés vise ceux qui ne remplissent pas les conditions du rapprochement : elle ne va pas avec cette demande.');
+        if(s>d)w+=P('gc-w1','تحقق: سنوات المؤسسة أكثر من سنوات المديرية.','À vérifier : plus d’années dans l’établissement que dans la direction.');
+        if(d>a&&a<24)w+=P('gc-w1','تحقق: سنوات المديرية أكثر من سنوات الأكاديمية.','À vérifier : plus d’années dans la direction que dans l’académie.');
+        if(s&&s<2)w+=P('gc-w1','المشاركة في الحركة الوطنية تشترط سنتين دراسيتين في المنصب الحالي.','Le mouvement national exige deux années scolaires dans le poste actuel.');
+        o.innerHTML='<div class="gc-big"><small>'+B('مجموع نقطك','Votre total')+'</small><b>'+(hi>lo?'<bdi dir="ltr">'+lo+' – '+hi+'</bdi>':lo)+'</b><small>'+B('نقطة','points')+'</small></div><ul class="gc-rows">'+rows.join('')+'</ul>'+w}
+      $('harCalc').addEventListener('input',run);$('harCalc').addEventListener('change',run);run()})();
+    /* direct links: #tarsim, #taqaud, #haraka */
+    var H={tarsim:'tabTen',taqaud:'tabRet',haraka:'tabHar'};
+    function go(){var b=$(H[location.hash.slice(1)]);if(b){b.click();setTimeout(function(){$('guide').scrollIntoView({block:'start'})},60)}}
+    setTimeout(go,80);window.addEventListener('hashchange',go);
+  })();
   /* direct link to the leave guide: #rukhas */
   function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
@@ -1452,7 +1530,7 @@
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
   /* leave guide tiles (and «ماذا أفعل إذا…؟» cards, his request 2026-12-26): an opening tile grows to full width, the others step aside (FLIP) */
-  [['pLeave','.lv-grp details.lv'],['pWhat','.mf-list details.mf']].forEach(function(Q){var P=document.getElementById(Q[0]);if(!P||!P.animate)return;
+  [['pLeave','.lv-grp details.lv'],['pTen','.lv-grp details.lv'],['pHar','.lv-grp details.lv'],['pRet','.lv-grp details.lv'],['pWhat','.mf-list details.mf']].forEach(function(Q){var P=document.getElementById(Q[0]);if(!P||!P.animate)return;
     P.addEventListener('click',function(e){var sm=e.target.closest(Q[1]+'>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll(':scope>details'));
       var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
@@ -1468,7 +1546,7 @@
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:r.height>innerHeight-140?'start':'nearest'})},D);}
     });
   });
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabCal','pCal'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabCal','pCal'],['tabTen','pTen'],['tabHar','pHar'],['tabExam','pExam'],['tabRet','pRet'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
   (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;

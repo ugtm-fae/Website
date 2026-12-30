@@ -1378,6 +1378,36 @@ html[dir=rtl] .mf-b h4::after{background:linear-gradient(270deg,var(--gold),tran
 .lv-key ol>li::before{content:counter(k);display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--gold);color:#3a2300;font-weight:800;margin-inline-end:.4rem}
 @media(min-width:760px){.lv-key ol{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
 details.lv-src a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
+/* career calculators in the teacher's guide (#tenCalc, #retCalc, #harCalc) */
+.gc-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.2rem 1.1rem;margin:1.2rem 0}
+.gc-box h3{font-size:1.02rem;margin:0 0 .3rem}
+.gc-f{display:grid;grid-template-columns:1fr 1fr;gap:.85rem 1rem;align-items:start}
+.gc-3{grid-template-columns:repeat(3,1fr)}
+.gc-w{grid-column:1/-1}.gc-f h3.gc-w:not(:first-child){margin-top:.7rem;border-top:1px solid var(--line);padding-top:.9rem}
+.gc-l{font-size:.85rem;font-weight:600}
+.gc-box .fld small{font-size:.74rem;color:var(--ink-soft);line-height:1.5}
+.gc-box .fld input{min-width:0;box-sizing:border-box}.gc-box .seg{position:relative}.gc-box .seg input{width:1px;height:1px;padding:0}.gc-box .fld input:disabled{opacity:.45}
+:root[data-theme=dark] .gc-box input[type=date]{color-scheme:dark}
+.gc-chip{font:inherit;font-size:.82rem;font-weight:600;text-align:start;border:1px dashed var(--gold);background:transparent;color:var(--ink);border-radius:10px;padding:.55rem .8rem;cursor:pointer;justify-self:start}
+.gc-cks{display:grid;gap:.45rem}
+.gc-ck{display:flex;gap:.6rem;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-size:.85rem;line-height:1.6;cursor:pointer;background:var(--paper)}
+.gc-ck input{margin-top:.32rem;flex:none;width:1.05rem;height:1.05rem;accent-color:var(--gold)}
+.gc-ck>span{flex:1}.gc-ck>b{white-space:nowrap;direction:ltr;color:var(--green-deep)}
+:root[data-theme=dark] .gc-ck>b{color:var(--gold)}
+.gc-out:not(:empty){margin-top:1rem;background:var(--paper-2);border-radius:12px;padding:.9rem 1rem}
+.gc-big{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;margin-bottom:.35rem}
+.gc-big b{font-size:1.55rem;line-height:1.3;color:var(--green-deep)}:root[data-theme=dark] .gc-big b{color:var(--gold)}
+.gc-big small{font-size:.85rem;color:var(--ink-soft)}
+.gc-rows{list-style:none;margin:.3rem 0 .6rem;padding:0;font-size:.86rem}
+.gc-rows li{display:flex;justify-content:space-between;gap:1rem;padding:.3rem 0;border-bottom:1px solid var(--line)}
+.gc-i,.gc-ok,.gc-w1{font-size:.85rem;line-height:1.7;margin:.3rem 0}
+.gc-ok::before{content:"✓ ";font-weight:800}
+.gc-w1{border-inline-start:3px solid var(--gold);padding-inline-start:.6rem}
+.gc-n{font-size:.76rem;color:var(--ink-soft);line-height:1.6;margin:.8rem 0 0}
+.gc-warn{font-size:.86rem;line-height:1.7;border-inline-start:4px solid var(--gold);background:var(--paper-2);border-radius:8px;padding:.65rem .9rem;margin:0 0 1rem}
+details.lv ul a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}:root[data-theme=dark] details.lv ul a{color:var(--gold)}
+@media(max-width:640px){.gc-3{grid-template-columns:1fr}.gc-box{padding:.85rem .85rem 1rem}}
+@media(max-width:400px){.gc-f{grid-template-columns:1fr}}
 .lv-help{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;justify-content:space-between;background:var(--paper-2);border-radius:var(--r);padding:.9rem 1.1rem;margin:1.2rem 0 .6rem}
 .lv-help p{margin:0;font-size:.9rem;flex:1 1 16rem}
 
