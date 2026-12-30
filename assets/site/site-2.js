@@ -764,23 +764,25 @@
     function B(ar,fr){return '<span class="ar">'+ar+'</span><span class="fr">'+fr+'</span>'}
     function L(a,b){return root.lang==='ar'?a:b}
     function val(n){var r=f.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
-    function maxE(){var g=$('tqd').value;return g==='x'?6:(g==='1'&&val('tqg')==='g13'?13:10)}
+    /* art. 49 and 66: exceptional échelon in the 2nd grade (all cadres, index 564) and in the 1st grade of the other cadres (index 704) */
+    function hasEx(g){return g==='2'||(g==='1'&&val('tqg')==='gex')}
+    function maxE(){var g=$('tqd').value;return g==='x'?8:(g==='1'&&val('tqg')==='g13'?13:10)}
     function fillG(){var o=$('tqd').options;for(var i=0;i<o.length;i++){var n=GN[o[i].value];o[i].textContent=L('الدرجة '+n[0],n[1].charAt(0).toUpperCase()+n[1].slice(1))}}
     function fillE(){var m=maxE(),cur=+eSel.value||1,h='';for(var i=1;i<=m;i++)h+='<option value="'+i+'">'+i+'</option>';
-      if($('tqd').value==='1'&&val('tqg')==='gex')h+='<option value="ex">'+L('الاستثنائية','exceptionnel')+'</option>';
+      if(hasEx($('tqd').value))h+='<option value="ex">'+L('الاستثنائية','exceptionnel')+'</option>';
       eSel.innerHTML=h;eSel.value=Math.min(cur,m)}
     function addY(d,y){var x=new Date(d.getTime()),mo=Math.round(y*12),day=x.getDate();x.setDate(1);x.setMonth(x.getMonth()+mo);
       var last=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();x.setDate(Math.min(day,last));return x}
     function fmt(d){return ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear()}
-    function yrs(y){var ar={1:'سنة',1.5:'سنة ونصف',2:'سنتان',2.5:'سنتان ونصف',3:'3 سنوات',3.5:'3 سنوات ونصف',4:'4 سنوات'}[y],fr=(y+'').replace('.',',')+(y<2?' an':' ans');return B(ar,fr)}
+    function yrs(y){var ar={1:'سنة',1.5:'سنة ونصف',2:'سنتين',2.5:'سنتين ونصف',3:'3 سنوات',3.5:'3 سنوات ونصف',4:'4 سنوات'}[y],fr=(y+'').replace('.',',')+(y<2?' an':' ans');return B(ar,fr)}
     function step(g,e,r){ /* years from échelon e to e+1, or 0 if none */
-      if(g==='x')return 3; if(e<10)return R[r][e-1]; if(g==='1'&&val('tqg')==='g13'&&e<13)return 2; return 0}
+      if(g==='x')return e<8?3:0; if(e<10)return R[r][e-1]; if(g==='1'&&val('tqg')==='g13'&&e<13)return 2; return 0}
     function calc(){
       var g=$('tqd').value,e=eSel.value,r=+val('tqr'),de=$('tqde').value,dg=$('tqdg').value,now=new Date(),h='';
       if(!de){out.innerHTML='<p class="tq-warn">'+B('أدخل تاريخ الحصول على رتبتك الحالية (تجده في قرار الترقية أو في منصة «تبليغ»).','Saisissez la date d’effet de votre échelon actuel (sur votre arrêté ou dans NotifRH).')+'</p>';return}
       var d=new Date(de+'T00:00:00');
       if(g==='2'&&e==='1')h+='<div class="tq-card"><h4>'+B('إن كنت أستاذا متمرنا','Si vous êtes stagiaire')+'</h4><p class="tq-p">'+B('يوظَّف أطر التدريس في الدرجة الثانية، ويعيَّنون في الرتبة الأولى منها كمتمرنين، ولا يرسَّمون إلا بعد قضاء سنة كاملة من التمرين، قابلة للتمديد مرة واحدة (المرسوم 2.24.140، المادتان 38 و47). أدخل تاريخ تعيينك تاريخا للرتبة الحالية.','Les cadres d’enseignement sont recrutés au 2e grade et nommés stagiaires au 1er échelon ; ils ne sont titularisés qu’après une année complète de stage, renouvelable une fois (décret 2.24.140, art. 38 et 47). Saisissez votre date de nomination comme date d’échelon.')+'</p><p class="tq-warn">'+B('التاريخ المعروض للرتبة الثانية يفترض ترسيمك في أجله. لم نجد نصا صريحا يحدد أثر تمديد التمرين على هذا التاريخ: إن مُدِّد تمرينك فاستفسر لدى المكتب.','La date affichée pour le 2e échelon suppose une titularisation dans les délais. Aucun texte explicite trouvé sur l’effet d’une prolongation du stage : dans ce cas, renseignez-vous auprès du bureau.')+'</p></div>';
-      if(e==='ex'){h+='<div class="tq-card">'+B('أنت في الرتبة الاستثنائية، وهي آخر رتبة في الدرجة الأولى لهذا الإطار.','Vous êtes à l’échelon exceptionnel, le dernier du 1er grade pour ce cadre.')+'</div>'}
+      if(e==='ex'){h+='<div class="tq-card">'+B('أنت في الرتبة الاستثنائية، وهي آخر رتبة في درجتك.','Vous êtes à l’échelon exceptionnel, le dernier de votre grade.')+'</div>'}
       else{e=+e;var list=[],cur=e,dd=d,n=0,firstFuture=null;
         while(n<6){var y=step(g,cur,r);if(!y)break;dd=addY(dd,y);cur++;n++;list.push([cur,dd,y]);if(!firstFuture&&dd>now)firstFuture=[cur,dd]}
         if(list.length){
@@ -794,8 +796,8 @@
           if(g!=='x'&&e<10&&!(R[0][e-1]===R[1][e-1]&&R[1][e-1]===R[2][e-1])){var RN=[B('سريع','Rapide'),B('متوسط','Moyen'),B('بطيء','Lent')];h+='<div class="tq-sub">'+B('الرتبة '+(e+1)+' حسب النسق','Échelon '+(e+1)+' selon le rythme')+'</div><div class="tq-chips">';
             for(var k=0;k<3;k++)h+='<span class="tq-chip'+(k===r?' on':'')+'">'+RN[k]+' · <b>'+fmt(addY(d,R[k][e-1]))+'</b></span>';h+='</div>'}
           h+='</div>';
-        }else{h+='<div class="tq-card">'+B('هذه آخر رتبة في درجتك.','C’est le dernier échelon de votre grade.')+'</div>'}
-        if(g==='1'&&val('tqg')==='gex'){var at10=e>=10?d:null;if(!at10){var c=e,x=d;while(c<10){x=addY(x,R[r][c-1]);c++}at10=x}
+        }else if(!hasEx(g)){h+='<div class="tq-card">'+B('هذه آخر رتبة في درجتك.','C’est le dernier échelon de votre grade.')+'</div>'}
+        if(hasEx(g)&&(g==='1'||e>=8)){var at10=e>=10?d:null;if(!at10){var c=e,x=d;while(c<10){x=addY(x,R[r][c-1]);c++}at10=x}
           h+='<div class="tq-card"><h4>'+B('الرتبة الاستثنائية','Échelon exceptionnel')+'</h4><p class="tq-p">'+B('بالاختيار، بعد التقييد في جدول الترقي، بعد قضاء سنتين على الأقل في الرتبة 10 (في حدود 10% من المناصب المقيدة في الميزانية من الدرجة). أقرب تاريخ ممكن: <b>'+fmt(addY(at10,2))+'</b>.','Au choix, après inscription au tableau d’avancement, après au moins 2 ans à l’échelon 10 (dans la limite de 10 % des postes budgétaires du grade). Date la plus proche possible : <b>'+fmt(addY(at10,2))+'</b>.')+'</p></div>'}
       }
       /* official monthly allowances, art. 59 (amounts from 1 January 2025) */
