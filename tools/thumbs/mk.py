@@ -24,7 +24,7 @@ for it in sp['items']:
     ph = it['photo']
     ph = os.path.join(HERE, 'photos', ph) if '/' not in ph else os.path.join(ROOT, ph)
     big, small = it['hook']
-    fs = 50 if len(big) <= 9 else (42 if len(big) <= 13 else 36)
+    fs = it.get('fs') or (50 if len(big) <= 9 else (42 if len(big) <= 13 else 36))
     doc = f'''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;700;800;900&display=block" rel="stylesheet">
 <style>
