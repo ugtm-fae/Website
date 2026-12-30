@@ -1,0 +1,3384 @@
+{
+ "subject": "Français",
+ "lang": "fr",
+ "level": "3",
+ "lessons": [
+  {
+   "src": "NE_FR_N3_P2_SEM1_S1",
+   "stage": "2",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : le nom, le prénom, s’appeler, le lieu…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 8",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Le nom | Le prénom | S’appeler | Le lieu | La date | Douze ans | La naissance | L’année | L’âge | Neuf ans | Dix ans | Onze ans"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une date | un âge | un nom",
+      "# Des phrases",
+      "- Karim a neuf ans.",
+      "# Je décris la scène",
+      "? Quel est le nom complet de ce garçon ?",
+      "? Quel âge a-t-il ?",
+      "? Quel est son lieu de naissance ?",
+      "? Quelle est sa date de naissance ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM1_S2",
+   "stage": "2",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander le nom de quelqu’un et dire son nom",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander le nom de quelqu’un et dire son nom",
+      "2. Point de langue",
+      "- Utiliser le verbe « s’appeler » au présent (je-tu – il-elle)",
+      "3. Lecture",
+      "- Lecture de graphème (eau)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Comment tu t’appelles ?",
+      "# Je réponds",
+      "> Je m’appelle …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Tu t’appelles Salim.",
+      "- Il y a une fille. Elle s’appelle Karima.",
+      "# Lecture",
+      "= eau | une gomme | un bureau | jaune | un tableau"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM1_S3",
+   "stage": "2",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander l’âge de quelqu’un et dire son âge",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander l’âge de quelqu’un – dire son âge",
+      "2. Point de langue",
+      "- Conjugaison du verbe avoir au présent",
+      "3. Lecture",
+      "- Lecture de graphème (oi)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Tu as quel âge ?",
+      "# Je réponds",
+      "> J’ai neuf ans.",
+      "> J’ai dix ans.",
+      "> J’ai … ans."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- C’est Lina. Elle a neuf ans.",
+      "- Je m’appelle Karim. J’ai dix ans.",
+      "# Lecture",
+      "= oi | ardoise | armoire | devoirs"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM1_S4",
+   "stage": "2",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Comment tu t’appelles ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12",
+      "# À la maison",
+      "- Lisez et recopiez les phrases de l’activité 3 de la page 10."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? J’ai dix ans. Et toi, tu as quel âge ?",
+      "> Moi, j’ai neuf ans.",
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Il a sept ans.",
+      "- Elle a neuf ans.",
+      "- Mon ami a onze ans.",
+      "- Notre ami a douze ans.",
+      "# Écriture",
+      "= sept | huit | neuf"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM1_S5",
+   "stage": "2",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se présenter",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour se présenter",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 10",
+      "# À la maison",
+      "- Réalisez l’activité 5 de la page 12."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi en disant ton nom et ton âge.",
+      "> Bonjour, je m’appelle …",
+      "> J’ai … ans."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Quel âge a le garçon ?",
+      "> Il a neuf ans.",
+      "# Écriture",
+      "- Je m’appelle Nada.",
+      "- J’ai neuf ans.",
+      "- Je m’appelle Salim.",
+      "- J’ai dix ans."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM1_S6",
+   "stage": "2",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le chat de l’école »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Le chat de l’école"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du chat de l’école.",
+      "- Demandez à un membre de votre famille de vous lire l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Quel est le nom de famille de la fille ?",
+      "? Quel âge a Leïla ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu as quel âge ?",
+      "? Quel est ta date de naissance ?",
+      "? Quel est ton lieu de naissance ?",
+      "# Je lis, j’écris",
+      "- Salim a douze ans.",
+      "- Hiba a dix ans.",
+      "- Tu as onze ans."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Où est le chat ?",
+      "> Le chat est devant l’école.",
+      "? Quel est le nom de l’école ?",
+      "> Le nom de l’école est Ibn Khaldoun.",
+      "? Lina a quel âge ?",
+      "> Lina a huit ans.",
+      "? Amine a quel âge ?",
+      "> Amine a neuf ans.",
+      "? Que sort le chat du cartable ?",
+      "? Comment s’appelle le chat ?",
+      "> Il s’appelle Moustache.",
+      "? Moustache a quel âge ?",
+      "> Il a trois ans."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM2_S1",
+   "stage": "2",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : une école, une classe, un niveau, un élève…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 13",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Une école | Une classe | Un niveau | Un élève | La première année | La deuxième année | La troisième année | La quatrième année | La cinquième année | La sixième année"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= un niveau | une classe | un élève | une école",
+      "# Je décris la scène",
+      "? Il y a combien d’élèves ?",
+      "? Cette fille est en quelle classe ?",
+      "? Ce garçon est en quelle classe ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM2_S2",
+   "stage": "2",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire sa classe",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire sa classe",
+      "2. Point de langue",
+      "- Utiliser le verbe « être » au présent",
+      "3. Lecture",
+      "- Lire les graphèmes on et om"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Tu es en quelle classe ?",
+      "# Je réponds",
+      "> Je suis en …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= Je suis | Tu es | Il est | Elle est | Nous sommes | Vous êtes | Ils sont | Elles sont",
+      "- Je suis en troisième année.",
+      "- Elle est en cinquième année.",
+      "- Nous sommes en première année.",
+      "# Lecture",
+      "= on om | un garçon | une leçon | une pompe | une bombe"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM2_S3",
+   "stage": "2",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire son école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire son école",
+      "2. Point de langue",
+      "- Utiliser les mots « à » et « en »",
+      "3. Lecture",
+      "- Lire les graphèmes an, en, am et em"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Tu es dans quelle école ?",
+      "# Je réponds",
+      "> Je suis à l’école Al Massira.",
+      "> Je suis à l’école Ibn Sina.",
+      "> Je suis à l’école …",
+      "> Je suis …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- À en",
+      "- Je suis en troisième année.",
+      "- Je suis à l’école Al Massira.",
+      "- Samir est à l’école Al Massira.",
+      "- Tu es en deuxième année.",
+      "# Lecture",
+      "= an | am | en | em | manger | une cantine | les rangs | un enfant"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM2_S4",
+   "stage": "2",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Tu es à quelle école ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole : « Tu es en quelle classe ? Tu es dans quelle école ? »",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17",
+      "# À la maison",
+      "- Lisez et recopiez les phrases de l’activité 3 de la page 15."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es à quelle école ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Il est en troisième année.",
+      "- Elle est à l’école Ibn Sina.",
+      "- Tu es en quatrième année.",
+      "- C’est une élève de l’école Al Massira.",
+      "# Écriture",
+      "= troisième | quatrième | cinquième"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM2_S5",
+   "stage": "2",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de sa classe et de son école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de sa classe et de son école",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 15",
+      "# À la maison",
+      "- Réalisez l’activité 4 de la page 17."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi en disant ton nom, ton âge, ta classe et ton école.",
+      "> Bonjour, je m’appelle …",
+      "> J’ai … ans.",
+      "> Je suis en … année.",
+      "> Je suis à l’école …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Lina est en quelle classe ?",
+      "> Elle est en quatrième année.",
+      "# Écriture",
+      "- Je suis en troisième année.",
+      "- Je suis à l’école Assalam.",
+      "- Karim est en quatrième année.",
+      "- Salma est à l’école AL Alam."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM2_S6",
+   "stage": "2",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le chat de l’école »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Le chat de l’école"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du chat de l’école.",
+      "- Demandez à un membre de votre famille de vous lire l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Brahim est en quelle classe ?",
+      "? Mohammed est en quelle classe ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Montre-moi ton ami(e) dans la classe et dis son nom ?",
+      "? Comment s’appelle ton maître ou ta maîtresse ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es à quelle école ?",
+      "# Je lis, j’écris",
+      "- Brahim a 10 ans.",
+      "- Il est en quatrième année.",
+      "- Il est à l’école Assalam.",
+      "- Son frère Mohammed est dans la même école.",
+      "- Il est en deuxième année."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que fait Moustache dans la cour ?",
+      "> Moustache dort.",
+      "? Que fait Lina pour le réveiller ?",
+      "> Elle crie : « réveille toi Moustache ! »",
+      "? Que fait Moustache quand il se réveille ?",
+      "> Il court vers l’arbre.",
+      "? Où habite Moustache ?",
+      "> Il habite dans l’arbre.",
+      "? Qu’écrit Moustache aux enfants ?",
+      "> Viens chez moi !"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM3_S1",
+   "stage": "2",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : habiter, la ville, le pays, la nationalité…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 18",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Habiter | La ville | Le pays | La nationalité | Rabat | Paris | Dakar | Delhi | Marocain | Français | Sénégalais | Indien"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= la ville | le pays | la nationalité | un pays | une ville",
+      "# Je décris la scène",
+      "? Quelle est la nationalité de cette fille ?",
+      "? Quelle est la nationalité de ce garçon ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM3_S2",
+   "stage": "2",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire où on habite",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire où on habite",
+      "2. Point de langue",
+      "- Utiliser le verbe « habiter » au présent",
+      "3. Lecture",
+      "- Lire les graphèmes « bl » - « cl » - « fl » - « gl » - « pl »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Tu habites où ?",
+      "# Je réponds",
+      "> J’habite à Casablanca.",
+      "> J’habite à Ouarzazate.",
+      "> J’habite à Rabat.",
+      "> J’habite à Tanger.",
+      "> J’habite à …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- J’habite à Marrakech.",
+      "- Elles habitent à Tanger.",
+      "# Lecture",
+      "= bl | cl | fl | gl | pl | du blé | une plume | une clé | une flute | une glace"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM3_S3",
+   "stage": "2",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire sa nationalité",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire sa nationalité",
+      "2. Point de langue",
+      "- Utiliser les adjectifs de nationalité",
+      "3. Lecture",
+      "- Lecture des graphèmes (br – cr – fr – gr – pr – dr – tr)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Quelle est ta nationalité ?",
+      "# Je réponds",
+      "> Je suis marocain.",
+      "> Je suis marocaine.",
+      "> Je suis sénégalaise.",
+      "> Je suis français.",
+      "> Je suis …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Sarah est marocaine.",
+      "- Abdou est sénégalais.",
+      "- Maria est française.",
+      "# Lecture",
+      "= br | cr | fr | gr | pr | dr | tr | une trousse | une cravate | une frite | un drapeau | trou"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM3_S4",
+   "stage": "2",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Quelle est ta nationalité ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole : « Tu habites où ? » « Tu es de quelle nationalité ? »",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activité 3",
+      "# À la maison",
+      "- Lisez les phrases."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es à quelle école ?",
+      "? Tu habites où ?",
+      "? Quelle est ta nationalité ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Yanis est français. Il habite à Paris.",
+      "- Ravi est indien. Il habite à Delhi.",
+      "- Vous habitez à Rabat. Vous êtes marocains.",
+      "- Aminata habite à Dakar. Elle est sénégalaise.",
+      "- Mehdi est français. Il habite à Paris.",
+      "# Écriture",
+      "= Rabat | Casablanca"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM3_S5",
+   "stage": "2",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se présenter",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour se présenter",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 20",
+      "# À la maison",
+      "- Faites l’activité 5 de la page 22."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi en disant ton nom, ton âge, ta classe, ton école, ta ville et ta nationalité.",
+      "> Bonjour, je m’appelle …",
+      "> J’ai … ans.",
+      "> Je suis en … année à l’école …",
+      "> J’habite à …",
+      "> Je suis …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Quelle est la nationalité de Youssef ?",
+      "> Il est marocain.",
+      "# Écriture",
+      "- Adam est marocain.",
+      "- Manal habite à Rabat.",
+      "- Karim est marocain.",
+      "- Nada habite à Fès.",
+      "- Siham habite à Rabat."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM3_S6",
+   "stage": "2",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le chat de l’école »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : le chat de l’école"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du chat de l’école.",
+      "- Demandez à un membre de votre famille de vous lire l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Lina habite où ?",
+      "? Quelle est la nationalité de Lina ?",
+      "? Comment tu t’appelles ?",
+      "? Montre-moi ton ami(e) dans la classe et dis son nom ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es à quelle école ?",
+      "? Tu habites où ?",
+      "? Quelle est ta nationalité ?",
+      "# Je lis, j’écris",
+      "- Lina Maaroufi est marocaine.",
+      "- Elle habite à Meknès.",
+      "- Elle a dix ans, elle est en troisième année à l’école El Qods.",
+      "- Hiba habite à Rabat.",
+      "- Samba habite à Dakar."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que demande Lina à Moustache ?",
+      "? Lina demande : Tu es en quelle classe ?",
+      "? Comment Moustache répond à la question ?",
+      "> Il miaule trois fois.",
+      "? Moustache est en quelle classe ?",
+      "> Moustache est en troisième année.",
+      "? Que demande moustache à la fille ?",
+      "> Moustache demande : « Tu es en quelle classe ? »",
+      "? Que répond Lina ?",
+      "> Moi aussi, je suis en troisième année."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM4_S1",
+   "stage": "2",
+   "week": "4",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : un garçon, une fille, des yeux, des cheveux…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 23",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Un garçon | Une fille | Des yeux | Des cheveux | Petit | Grand | Mince | Gros | Brun | Blond | Bleu | Marron"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= la fille | le garçon | un garçon | une fille",
+      "# Je décris la scène",
+      "? Quelle est la couleur des cheveux de cette fille ?",
+      "? Il est grand ou petit ?",
+      "? Ce garçon est gros ou mince ?",
+      "? Quelle est la couleur des yeux du garçon ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM4_S2",
+   "stage": "2",
+   "week": "4",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire comment on est physiquement",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire comment on est physiquement",
+      "2. Point de langue",
+      "- Utiliser les adjectifs de description physique",
+      "3. Lecture",
+      "- Lire les sons « er » - « et » - « ez » - « es »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Tu es comment ?",
+      "# Je réponds",
+      "> Je suis grand.",
+      "> Je suis petit.",
+      "> Je suis mince.",
+      "> Je suis blond.",
+      "> Je suis …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- L’accord des adjectifs qualificatifs",
+      "- Salima est grande.",
+      "- Anis est petit.",
+      "# Lecture",
+      "= er | ez | es | préférer | bonnet | aimez | lacet"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM4_S3",
+   "stage": "2",
+   "week": "4",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire la couleur de ses yeux et de ses cheveux",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire la couleur de ses yeux et de ses cheveux",
+      "2. Point de langue",
+      "- Utiliser le verbe avoir au présent",
+      "3. Lecture",
+      "- Lire les graphèmes ai et ei"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Quelle est la couleur de tes yeux et de tes cheveux ?",
+      "? Quelle est la couleur de tes yeux et des tes cheveux ?",
+      "# Je réponds",
+      "> J’ai les cheveux bruns et les yeux marron.",
+      "> J’ai les cheveux noirs et les yeux noirs.",
+      "> J’ai des cheveux blonds et des yeux bleus.",
+      "> Mes cheveux sont noirs et mes yeux sont verts.",
+      "> J’ai les cheveux … et les yeux …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= J’ai | Tu as | Il a | Elle a | Nous avons | Vous avez | Ils ont | Elles ont",
+      "- J’ai les yeux bleus.",
+      "- Ils ont les cheveux noirs.",
+      "# Lecture",
+      "= ai ei | fontaine | mais | reine | maitresse | neige | laine"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM4_S4",
+   "stage": "2",
+   "week": "4",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Tu es comment ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Lecture de phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 3",
+      "# À la maison",
+      "- Lisez le texte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Tu habite où ?",
+      "? Quelle est ta nationalité ?",
+      "? Tu es comment ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Anissa a des yeux noirs.",
+      "- Kamal est grand et mince.",
+      "- Adam est petit. Il a des yeux bleus.",
+      "- Lina a des yeux marron et des cheveux blonds.",
+      "# Écriture",
+      "= Grand | Brun | Mince | Cheveux | Grande"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM4_S5",
+   "stage": "2",
+   "week": "4",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour se décrire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour se décrire",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 25 : activité 3",
+      "# À la maison",
+      "- Lisez le texte de la page 26 et réalisez l’activité 5 de la page 27."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi en disant ton nom, ta classe, ta ville, ta nationalité et la couleur de tes yeux et de tes cheveux.",
+      "> Bonjour, je m’appelle …",
+      "> Je suis en … année à l’école …",
+      "> J’habite à … Je suis … et …",
+      "> J’ai les cheveux … et les yeux …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Comment est Sofia ?",
+      "> Elle est petite et blonde.",
+      "# Écriture",
+      "- Sami est grand et mince.",
+      "- Lina a les yeux noirs.",
+      "- Karima est grande.",
+      "- Sami a des yeux marron."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM4_S6",
+   "stage": "2",
+   "week": "4",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le chat de l’école »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire et comprendre des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Le chat de l’école"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire du chat de l’école.",
+      "- Demandez à un membre de votre famille de vous lire l’histoire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? De quelle couleur sont les cheveux de Hiba ?",
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Quelle est ta nationalité ?",
+      "? De quelle couleur sont tes cheveux ?",
+      "? De quelle couleur sont tes yeux ?",
+      "? Tu es grand ou tu es petit ?",
+      "# Je lis, j’écris",
+      "- Elle a onze ans.",
+      "- Elle est petite et mince.",
+      "- Elle a des cheveux noirs et des yeux marron.",
+      "- Khalid a les yeux marron.",
+      "- Maria a les cheveux blonds."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Quelle question pose Lina ?",
+      "? Lina demande : Il est comment Moustache ?",
+      "? Quelle question pose Sara ?",
+      "? Sara demande : Quelle est la couleur de ses yeux et de ses cheveux ?",
+      "? Quelle est la couleur des yeux et des poils de Moustache ?",
+      "> Moustache a les yeux noirs et les poils gris.",
+      "> Fin de l’histoire."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM5_S1",
+   "stage": "2",
+   "week": "5",
+   "session": "1",
+   "lab": "Séance 1 · Révision de la période",
+   "title": "Révision du vocabulaire de la période",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Faire des phrases avec des mots de vocabulaire",
+      "- Travail sur livret",
+      "- Rappel des mots de vocabulaire",
+      "- Jeux de vocabulaire"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 28"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= S’appeler | Le nom | Le prénom | Douze ans | La date | Le lieu | La naissance | L’année | L’âge | Neuf ans | Dix ans | Onze ans | L’école | L’élève | La classe | Le niveau | La première année | La deuxième année | La troisième année | La cinquième année | La quatrième année | La sixième année | Le pays | La ville | Habiter | La nationalité | Rabat | Paris | Delhi | Dakar | Marocain | Français | Sénégalais | Indien | Le garçon | La fille | Des yeux | Des cheveux | Petit | Grand | Mince | Gros | Brun | Blond | Bleu | Marron | Bruns | Bleus"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je fais des phrases",
+     "m": [
+      "- Le garçon est petit et mince.",
+      "- La fille a des cheveux bruns.",
+      "- L’élève est en troisième année.",
+      "- J’habite à Rabat.",
+      "- La fille s’appelle Lina.",
+      "- Le garçon est français.",
+      "- J’ai douze ans et je suis en sixième année.",
+      "- Nous avons les yeux bleus.",
+      "- Mon prénom c’est Majd et mon nom c’est Alami."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM5_S2",
+   "stage": "2",
+   "week": "5",
+   "session": "2",
+   "lab": "Séance 2 · Révision de la période",
+   "title": "Questions en rafales et prise de parole",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Prise de parole",
+      "- Questions en rafale"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 29"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Questions en rafales",
+     "m": [
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Tu habites où ?",
+      "? Quelle est ta nationalité ?",
+      "? Tu es comment ?",
+      "? De quelle couleur sont tes cheveux ?",
+      "? De quelle couleur sont tes yeux ?",
+      "? Tu es grand ou tu es petit ?",
+      "? Tu es brun ou tu es blond ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi et décris-toi physiquement.",
+      "> Je m’appelle … [prénom]. J’ai … [âge].",
+      "> Je suis en … [niveau] à l’école … [école].",
+      "> J’habite à … [ville]. Je suis … [nationalité].",
+      "> J’ai les cheveux … [couleur] et les yeux … [couleur]."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM5_S3",
+   "stage": "2",
+   "week": "5",
+   "session": "3",
+   "lab": "Séance 3 · Révision de la période",
+   "title": "Révision de la lecture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Lecture de mots",
+      "- Lecture et compréhension de phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Relisez les phrases de l’activité 1."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je lis",
+     "m": [
+      "= une gomme | jaune | un bureau | un tableau | armoire | devoirs | moi | ardoise | un garçon | une pompe | une leçon | une bombe | les rangs | un enfant | manger | une cantine | du blé | une glace | une clé | une plume | une flute | une frite | une trousse | une cravate | un drapeau | préférer | aimez | bonnet | nez | lacet",
+      "- Mon ami Karim a huit ans.",
+      "- Nous habitons à Rabat.",
+      "- Il est en deuxième année.",
+      "- Elle est brune et mince.",
+      "- Il a les yeux bleus.",
+      "- Je suis marocain. Je suis grand."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je comprends",
+     "m": [
+      "? Quel âge a Dounia ?",
+      "> Elle a neuf ans.",
+      "? Où habite Karima ?",
+      "> Elle habite à Agadir.",
+      "? En quelle classe est Sami ?",
+      "> Il est en troisième année."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM5_S4",
+   "stage": "2",
+   "week": "5",
+   "session": "4",
+   "lab": "Séance 4 · Révision de la période",
+   "title": "Points de langue et écriture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Écriture de mots et de phrases",
+      "- Points de langue"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 32 : activités 1 et 3"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Points de langue",
+     "m": [
+      "- Salma est marocaine.",
+      "- Mamadou est sénégalais.",
+      "- Samira est petite.",
+      "- Elle est en cinquième année.",
+      "- Mon ami est à l’école Al Massira.",
+      "- Karim est blond.",
+      "- Brahim est marocain.",
+      "- Salim est petit et mince.",
+      "- Hind est petite et mince.",
+      "- Je m’appelle Jalila.",
+      "- J’habite à Salé.",
+      "- Je suis en troisième année.",
+      "- J’ai douze ans."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= S’appeler | Le nom | Le prénom | Douze ans | La date | Le lieu | La naissance | L’année | L’âge | Neuf ans | Dix ans | Onze ans | L’école | L’élève | La classe | Le niveau | La première année | La deuxième année | La troisième année | La cinquième année | La quatrième année | La sixième année | Le pays | La ville"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM6_S4",
+   "stage": "2",
+   "week": "6",
+   "session": "4",
+   "lab": "Séance 4 · Défis en groupe",
+   "title": "La carte du club",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Découverte de la situation (5 min)",
+      "2. Défi 1 : La carte de Brahim (15 min)",
+      "3. Défi 2 : La carte d’un camarade (15 min)",
+      "4. Défi 3 : Notre club (10 min)",
+      "5. Présentation et correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Notre mission",
+     "m": [
+      "- L’école ouvre un club de lecture. Brahim ne sait pas remplir sa carte de membre.",
+      "- Faites la carte de Brahim, puis celle d’un camarade, avec « je ».",
+      "# Les rôles",
+      "= chef de groupe | lecteur | gardien du temps | porte-parole"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les trois défis",
+     "m": [
+      "# Défi 1 : La carte de Brahim",
+      "- Lire le texte « Brahim et son frère »",
+      "- Écrire sa carte à sa place : il a → j’ai, il est → je suis",
+      "# Défi 2 : La carte d’un camarade",
+      "- Poser les questions : nom, âge, classe, ville",
+      "- Écrire ses réponses avec « je »",
+      "# Défi 3 : Notre club",
+      "- Trouver un nom et dessiner un logo",
+      "- Écrire : Je suis … J’ai les yeux …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je parle et je vérifie",
+     "m": [
+      "# La carte de Brahim",
+      "> Je m’appelle Brahim.",
+      "> J’ai dix ans.",
+      "> Je suis en quatrième année.",
+      "> Je suis à l’école Assalam.",
+      "# C’est réussi si…",
+      "- La carte de Brahim est juste.",
+      "- Les cartes sont écrites avec « je ».",
+      "- La carte du camarade a 4 réponses.",
+      "- Le club a un nom et un logo.",
+      "- Le portrait a un dessin et une phrase."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM6_S5",
+   "stage": "2",
+   "week": "6",
+   "session": "5",
+   "lab": "Séance 5 · Défis en groupe",
+   "title": "Leïla et Brahim",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Découverte de la situation (5 min)",
+      "2. Défi 1 : Je compare deux textes (15 min)",
+      "3. Défi 2 : Et moi ? (15 min)",
+      "4. Défi 3 : Les « ? » de Leïla (10 min)",
+      "5. Présentation et correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Notre mission",
+     "m": [
+      "- Leïla et Brahim veulent entrer au club de l’école. La maitresse a leurs deux textes.",
+      "- Faites les deux cartes et comparez-les.",
+      "# Les rôles",
+      "= chef de groupe | lecteur | gardien du temps | porte-parole"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les trois défis",
+     "m": [
+      "# Défi 1 : Je compare deux textes",
+      "- Écrire les deux cartes avec « je »",
+      "- Écrire « ? » si le texte ne dit rien",
+      "# Défi 2 : Et moi ?",
+      "- Se comparer à Leïla et à Brahim",
+      "- Écrire deux phrases du groupe",
+      "# Défi 3 : Les « ? » de Leïla",
+      "- Inventer sa classe et son école"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je parle et je vérifie",
+     "m": [
+      "# Pareil ou différent ?",
+      "- Pareil : les deux ont dix ans.",
+      "- Leïla dit son nom de famille.",
+      "- Brahim dit sa classe et son école.",
+      "# Je me compare",
+      "> Moi aussi, j’ai dix ans, comme Brahim.",
+      "> Moi, je suis en troisième année.",
+      "# C’est réussi si…",
+      "- On a trouvé ce qui est pareil.",
+      "- On a mis « ? » quand le texte ne dit rien.",
+      "- Il y a « moi aussi » ou « moi, je ».",
+      "- « À » et « en » sont bien utilisés."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P2_SEM6_S6",
+   "stage": "2",
+   "week": "6",
+   "session": "6",
+   "lab": "Séance 6 · Défis en groupe",
+   "title": "Le mur de la classe",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Découverte de la situation (5 min)",
+      "2. Défi 1 : Je cherche les phrases (15 min)",
+      "3. Défi 2 : Ma carte (15 min)",
+      "4. Défi 3 : Mon portrait (10 min)",
+      "5. Présentation et correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Notre mission",
+     "m": [
+      "- La classe prépare un grand mur : « Qui sommes-nous ? ».",
+      "- Chacun fait sa carte d’identité. Le groupe aide et vérifie, puis chacun se présente.",
+      "# Les rôles",
+      "= chef de groupe | lecteur | gardien du temps | porte-parole",
+      "# À la maison",
+      "- Montrez votre carte d’identité à vos parents et expliquez-la."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les trois défis",
+     "m": [
+      "# Défi 1 : Je cherche les phrases",
+      "- Ouvrir le livret, pages 10 à 27",
+      "- Trouver les débuts de phrases pour se présenter",
+      "# Défi 2 : Ma carte",
+      "- Écrire une phrase vraie sur chaque ligne",
+      "- Faire vérifier la majuscule et le point",
+      "# Défi 3 : Mon portrait",
+      "- Dessiner son portrait et signer sa carte",
+      "- Se présenter au groupe"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je parle et je vérifie",
+     "m": [
+      "# La carte de Nada",
+      "> Je m’appelle Nada. J’ai neuf ans.",
+      "> Je suis en troisième année, à l’école Assalam.",
+      "> J’habite à Rabat. Je suis marocaine.",
+      "> Je suis petite. J’ai les yeux noirs.",
+      "# C’est réussi si…",
+      "- Chaque case a une phrase vraie.",
+      "- Chaque phrase a une majuscule et un point.",
+      "- J’ai un portrait et une signature.",
+      "- Je me suis présenté(e) au groupe."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM1_S1",
+   "stage": "3",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : le cartable, la trousse, la règle, le crayon…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 34",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Le cartable | La trousse | La règle | Le crayon | Le stylo | La gomme | Une ardoise | Un tableau | Une fenêtre | Un bureau | Une chaise | Une table"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= le cartable | la trousse | un cartable | une trousse",
+      "# Des phrases",
+      "- Dans la trousse, il y a une règle et des crayons.",
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? Qu’est-ce qu’il y a dans la classe ?",
+      "? Où sont la trousse et le cartable ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM1_S2",
+   "stage": "3",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire ce qu’il y a dans sa classe",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce qu’il y a dans sa classe",
+      "2. Point de langue",
+      "- Utiliser les possessifs",
+      "3. Lecture",
+      "- Lecture du graphème (eau)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "# Je réponds",
+      "> Dans ma classe il y a un tableau.",
+      "> Dans ma classe il y a des tables et des chaises.",
+      "> Dans ma classe il y a un bureau.",
+      "> Dans ma classe il y a des fenêtres.",
+      "> Dans ma classe, il y a …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Les possessifs",
+      "- C’est mon stylo",
+      "- C’est ton stylo",
+      "- C’est son stylo",
+      "- Cette chaise est à moi.",
+      "- C’est ma chaise.",
+      "- Ce bureau est à lui.",
+      "- C’est son bureau.",
+      "# Lecture",
+      "= oise | aison | aise | maison | fusée | chaise | oiseau | rose | vase"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM1_S3",
+   "stage": "3",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire si un objet nous appartient",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire si un objet nous appartient",
+      "2. Point de langue",
+      "- Utiliser la négation",
+      "3. Lecture",
+      "- Lecture de graphème (oi)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Est-ce que c’est ta chaise ?",
+      "? Est-ce que c’est ton crayon ?",
+      "# Je réponds",
+      "> Oui, c’est ma chaise.",
+      "> Non, ce n’est pas mon crayon.",
+      "> Oui, c’est mon cartable.",
+      "> Non, ce n’est pas ma trousse.",
+      "> Oui, c’est …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- La négation",
+      "- Oui, c’est mon cartable.",
+      "- Non, ce n’est pas ma trousse.",
+      "# Lecture",
+      "= eu œu | bleu | sœur | deux | cheveu | cœur | neuf | heures | fleu"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM1_S4",
+   "stage": "3",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Qu’est-ce qu’il y a dans ta trousse ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38",
+      "# À la maison",
+      "- Lisez les mots de l’activité 2 et les phrases de l’activité 3 de la page36."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Est-ce que c’est ta chaise ?",
+      "? Est-ce que c’est ta trousse ?",
+      "? Qu’est-ce qu’il y a dans ta trousse ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= Il est | Les affaires",
+      "- Dans ma classe, il y a une armoire.",
+      "- Sur le bureau, il y a une trousse.",
+      "- Les élèves ont des cartables.",
+      "- Dans mon cartable, il y a des affaires.",
+      "# Écriture",
+      "= La trousse | La chaise | La gomme | Règle"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM1_S5",
+   "stage": "3",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour dire ce qu’il y a dans sa classe et ce qui nous appartient",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour dire ce qu’il y a dans sa classe et ce qui nous appartient",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 4",
+      "# À la maison",
+      "- Réalisez l’activité 5 de la page 38 et lisez et recopiez les phrases de l’activité 3 de la page 36 sur votre cahier."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi. Puis parle des affaires qu’il y a dans ta classe et des objets qui t’appartiennent.",
+      "> Bonjour, je m’appelle …",
+      "> Je suis en … année à l’école …",
+      "> Dans ma classe, il y a …",
+      "> Dans mon cartable, il y a …",
+      "> Dans ma trousse, il y a …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Qu’est-ce qu’il y a dans la trousse de Farid ?",
+      "> Dans sa trousse, il y a une règle.",
+      "# Écriture",
+      "- Dans mon cartable, il y a des livres.",
+      "- C’est ma trousse et ma règle.",
+      "- Dans ma classe, il y a des tables.",
+      "- C’est son livre."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM1_S6",
+   "stage": "3",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Lina et le petit voyageur des étoiles »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Lina et le petit voyageur des étoiles"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire de « Lina et le petit voyageur des étoiles »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce qu’il y a dans la classe de Salim ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Est-ce que c’est ta chaise ?",
+      "? Qu’est-ce qu’il y a dans ton cartable ?",
+      "? Est-ce que c’est ta trousse ?",
+      "? Qu’est-ce qu’il y a dans ta trousse ?",
+      "? Est-ce que c’est ton stylo ?",
+      "# Je lis, j’écris",
+      "- Dans la classe de Salim, il y a un tableau et une armoire.",
+      "- Dans la classe, il y a une fenêtre.",
+      "- Ce n’est pas mon stylo."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que porte le petit voyageur ?",
+      "> Le petit voyageur porte un cartable brillant.",
+      "? Quelle question pose le petit voyageur ?",
+      "> Il demande : « Et qu’est-ce qu’il y a dans ta classe ? »",
+      "? Qu’est-ce que le petit voyageur a dans son cartable ?",
+      "> Dans son cartable, il a une tablette."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM2_S1",
+   "stage": "3",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : la maitresse, la salle de classe, la cantine, la cour de récréation…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 39",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= La maitresse | La salle de classe | La cantine | La cour de récréation | La bibliothèque | Le couloir | Les rangs | Jouer | Lire | Écrire | Courir | Manger"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= le couloir | la cantine | un couloir | une cantine",
+      "# Des phrases",
+      "- Les élèves jouent dans la cour de récréation.",
+      "- Les élèves mangent à la cantine.",
+      "# Je décris la scène",
+      "? Où sont la maitresse et les élèves ?",
+      "? Qu’est-ce que Karim est en train de faire ?",
+      "? Qu’est-ce que Samira est en train de faire ?",
+      "? Qu’est-ce que Réda est en train de faire ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM2_S2",
+   "stage": "3",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire où sont des personnes",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire où sont des personnes",
+      "2. Point de langue",
+      "- Utiliser le présent progressif",
+      "3. Lecture",
+      "- Lecture des graphèmes (qu = q)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Où sont les élèves ?",
+      "? Où est la maitresse ?",
+      "# Je réponds",
+      "> Les élèves sont dans la cour.",
+      "> La maitresse est dans la classe.",
+      "> … sont …",
+      "> … est …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Le présent progressif",
+      "- Est en train de parler",
+      "- Sont en train de parler",
+      "- Sommes en train de dessiner",
+      "- La maitresse est en train de parler.",
+      "- Les élèves sont en train de dessiner.",
+      "# Lecture",
+      "= qu q | quou | quoi | quer | quet | quatre | pourquoi | pique-nique | cinq | mosquée"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM2_S3",
+   "stage": "3",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire ce que font des personnes",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce que font des personnes",
+      "2. Point de langue",
+      "- Utiliser « à » et « dans »",
+      "3. Lecture",
+      "- Lecture des graphèmes (ph – h)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Que font les élèves dans la cour ?",
+      "? Que fait la maitresse dans la salle de classe ?",
+      "# Je réponds",
+      "> La maitresse est en train d’expliquer une leçon.",
+      "> Les élèves sont en train de jouer dans la cour.",
+      "> Les élèves sont en train de manger à la cantine.",
+      "> La maitresse est en train de parler.",
+      "> Les élèves sont en train de …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- À dans",
+      "- Les élèves sont à la cantine.",
+      "- La maitresse est dans la salle de classe.",
+      "# Lecture",
+      "= ph | éléphant | hôpital | pharmacie | homme | photo | hibou | histoire"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM2_S4",
+   "stage": "3",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Que fait la maitresse ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43",
+      "# À la maison",
+      "- Lisez les mots de l’activité 2 et les phrases de l’activité 3 de la page 41."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Où sont les élèves ?",
+      "? Où est la maitresse ?",
+      "? Que font les élèves ?",
+      "? Que fait la maitresse ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= son école",
+      "- Les élèves sont en train d’écrire.",
+      "- Sami joue avec ses copains.",
+      "- Lina et Karim sont dans la cour de récréation.",
+      "- La maitresse est en train de lire une histoire.",
+      "# Écriture",
+      "= Le couloir | Lire | Écrire"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM2_S5",
+   "stage": "3",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour dire où sont des personnes et ce qu’elles sont en train de faire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour dire où sont des personnes et ce qu’elles sont en train de faire",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43 : activité 4",
+      "- Page 41",
+      "# À la maison",
+      "- Réalisez l’activité 5 de la page 43."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi. Puis parle des personnes en disant où elles sont et ce qu’elles sont en tain de faire.",
+      "> Bonjour, je m’appelle … J’ai … ans. Je suis en … année à l’école … Dans mon école, il y a … Les élèves sont [Lieu] … Ils sont en train de … La maitresse est [Lieu] … Elle est en train de …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Que font les élèves ?",
+      "> Les élèves sont en train d’écrire.",
+      "# Écriture",
+      "- Les élèves mangent à la cantine.",
+      "- Nous sommes en train de jouer.",
+      "- Les élèves sont dans la classe.",
+      "- Le maitre est en train de parler.",
+      "- Samira est dans le couloir."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM2_S6",
+   "stage": "3",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Lina et le petit voyageur des étoiles »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Lina et le petit voyageur des étoiles"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire de « Lina et le petit voyageur des étoiles »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que Nadia et Mehdi sont en train de faire ?",
+      "? Où sont Nadia et Mehdi ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Est-ce que c’est ta chaise ?",
+      "? Où est la maitresse ?",
+      "? Où sont les élèves ?",
+      "? Que font les élèves ?",
+      "# Je lis, j’écris",
+      "- Nadia et Mehdi sont en train de courir dans la cour de récréation.",
+      "- Les élèves sont dans la salle de classe.",
+      "- Lina est en train de manger.",
+      "- Samia est en train de lire."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Où est-ce que Lina conduit le petit voyageur ?",
+      "> Lina conduit le petit voyageur à la cantine.",
+      "? Où est-ce qu’ils vont ensuite ?",
+      "> Ils vont dans le couloir et dans la salle de classe.",
+      "? Que demande le petit voyageur ?",
+      "> Le petit voyageur demande : « Où sont les élèves ? ».",
+      "? Que répond Lina ?",
+      "> Lina répond : « Ils sont à la cantine »."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM3_S1",
+   "stage": "3",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : jeter, travailler, se disputer, écouter…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 44",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Jeter | Travailler | Se disputer | Écouter | Sauter | Crier | Lever le doigt | Aimer | Les jeux | L’écriture | La lecture | La peinture"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= la peinture | la lecture | une lecture | un dessin",
+      "# Des phrases",
+      "- Les élèves écoutent la maitresse.",
+      "- Les élève écoutent la maitresse.",
+      "- La fille lève le doigt pour parler.",
+      "- Les élèves sont en train de faire de la peinture.",
+      "# Je décris la scène",
+      "? Où sont les élèves ?",
+      "? Qu’est-ce que Sami aime faire ?",
+      "? Qu’est-ce que Karim est en train de faire ?",
+      "? Qu’est-ce que Salma est en train de faire ?",
+      "? Qu’est-ce que Réda est en train de faire ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM3_S2",
+   "stage": "3",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire ce qu’on aime faire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce qu’on aime faire",
+      "2. Point de langue",
+      "- Utiliser le verbe « aimer » au présent",
+      "3. Lecture",
+      "- Lecture du graphème (gn)"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "? Qu’est-ce que tu aimes faire à la maison ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= J’aime | Tu aimes | Il aime | Elle aime | Nous aimons | Vous aimez | Ils aiment | Elles aiment",
+      "- Il aime la lecture.",
+      "- Elles aiment l’écriture.",
+      "# Lecture",
+      "= gn | gnon | gnoi | gner | gnet | peigne | champignon | agneau | montagne | beignet | mignon",
+      "- À l’école, j’aime faire de la peinture.",
+      "- À la maison, j’aime faire de la lecture.",
+      "- À l’école, j’aime faire de l’écriture.",
+      "- À la maison, j’aime faire des jeux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM3_S3",
+   "stage": "3",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire ce qu’il faut faire et ne pas faire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce qu’il faut faire et ne pas faire",
+      "2. Point de langue",
+      "- Utiliser « il faut » et « il ne faut pas »",
+      "3. Lecture",
+      "- Lecture du son « ain »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce qu’il faut faire à l’école ?",
+      "? Qu’est-ce qu’il faut faire dans la salle de classe ?",
+      "# Je réponds",
+      "> Il faut écouter la maitresse.",
+      "> Il ne faut pas courir dans la classe.",
+      "> Il faut lever le doigt avant de répondre.",
+      "> Il ne faut pas crier dans la classe.",
+      "> À l’école, il faut …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Il faut ≠ Il ne faut pas",
+      "- Il ne faut pas",
+      "= Il faut",
+      "- Il faut lever le doigt pour parler.",
+      "- Il ne faut pas courir dans la classe.",
+      "# Lecture",
+      "= ain | pain | poussin | timbre | chemin | peinture | lapin | tein | faim | cein | rain | pein"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM3_S4",
+   "stage": "3",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Qu’est-ce qu’il faut faire dans la salle de classe ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots correctement"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48",
+      "# À la maison",
+      "- Lisez les mots de l’activité 2 page 46 et les phrases de l’activité 3."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Comment tu t’appelles ?",
+      "? Tu as quel âge ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "? Qu’est-ce qu’il faut faire à l’école ?",
+      "? Qu’est-ce qu’il faut faire dans la salle de classe ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= Les élèves | Est | en | Train | Sont | à | la | Cantine | Vous aimez | Les enfants",
+      "# Écriture",
+      "= Courir",
+      "- Lina aime faire de l’écriture.",
+      "- Il faut écouter la maitresse.",
+      "- Les élèves aiment les jeux.",
+      "- Il ne faut pas crier dans la classe."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM3_S5",
+   "stage": "3",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de ce qu’on aime et de ce qu’il faut faire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de ce qu’on aime et de ce qu’il faut faire",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48 : activité 4",
+      "# À la maison",
+      "- Réalisez l’activité 5 de la page 48 et relisez et recopiez les phrases de la page 46."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi. Puis parle de ce que tu aimes faire, de ce qu’il faut faire et ne pas faire à l’école.",
+      "> Bonjour, je m’appelle … J’ai … ans.",
+      "> Je suis en … année à l’école …",
+      "> J’aime … [activité] et j’aime … [activité].",
+      "> À l’école, il faut …",
+      "> En classe, il ne faut pas …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Qu’est-ce que Brahim aime faire à l’école ?",
+      "> Brahim aime l’écriture.",
+      "# Écriture",
+      "- Vous aimez la lecture.",
+      "- Il ne faut pas crier à l’école.",
+      "- Les élèves aiment le coloriage.",
+      "- Il faut écouter la maitresse.",
+      "- Kamal aime l’écriture."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM3_S6",
+   "stage": "3",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Lina et le petit voyageur des étoiles »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Lina et le petit voyageur des étoiles"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire de « Lina et le petit voyageur des étoiles »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que Karim aime faire à l’école ?",
+      "? Qu’est-ce que Nada aime faire ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Que fait la maitresse ?",
+      "? Où sont les élèves ?",
+      "? Que font les élèves ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "? Qu’est-ce qu’il faut faire à l’école ?",
+      "? Qu’est-ce qu’il ne faut pas faire à l’école ?",
+      "# Je lis, j’écris",
+      "- À l’école, Karim aime lire et écrire.",
+      "- Lina aime chanter avec ses copines, et Nada aime jouer à la récréation.",
+      "- Sami aime la lecture.",
+      "- Il ne faut pas crier dans les couloirs.",
+      "- Il faut lever le doigt avant de parler."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Les élèves arrivent où ?",
+      "> Les élèves arrivent en classe.",
+      "? Que font les élèves ?",
+      "> Certains élèves lisent, d’autres écrivent.",
+      "? Que demande le petit voyageur ?",
+      "> Il demande : « Qu’est-ce qu’ils ont sur la table ? »",
+      "? Que répond Lina ?",
+      "> Lina répond : « Ils ont des cahiers et des livres ».",
+      "? Qu’est-ce que Lina aime faire à l’école ?",
+      "> Lina aime la lecture, l’écriture, courir et sauter dans la cour."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM4_S1",
+   "stage": "3",
+   "week": "4",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : le matin, l’après-midi, avant, après…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 49",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Le matin | L’après-midi | Avant | Après | Emploi du temps | Préférer | L’éducation physique | Les maths | L’amazigh | L’arabe | Le français | Les sciences"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= la conjugaison | le français | un français | une conjugaison",
+      "# Des phrases",
+      "- Nabil préfère les mathématiques.",
+      "- Les élèves sont en train de faire des sciences.",
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? Qu’est-ce qu’il y a lundi matin ?",
+      "? Qu’est-ce qu’il y a lundi matin après le français ?",
+      "? Qu’est-ce qu’il y a lundi après-midi ?",
+      "? Qu’est-ce qu’il y lundi après-midi après l’arabe ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM4_S2",
+   "stage": "3",
+   "week": "4",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler et poser des questions sur son emploi du temps",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler et poser des questions sur son emploi du temps",
+      "2. Point de langue",
+      "- Utiliser le verbe « préférer » au présent",
+      "3. Lecture",
+      "- Lecture des graphèmes « ian – ion – ien – ieu – ier »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Quand est-ce que tu as français ?",
+      "? Quand est-ce que tu as arabe ?",
+      "# Je réponds",
+      "> J’ai français après les maths.",
+      "> J’ai arabe avant les sciences.",
+      "> J’ai éducation physique après l’amazigh.",
+      "> J’ai maths avant l’arabe.",
+      "> J’ai français …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= Je préfère | Tu préfères | Il préfère | Elle préfère | Nous préférons | Vous préférez | Ils préfèrent | Elles préfèrent",
+      "- Salim préfère l’éducation physique.",
+      "- Ils préfèrent les maths.",
+      "# Lecture",
+      "= ian | ion | ien | ieu | ier | nier | mion | vieu | tien | cien | vian | lier | pion | chien | camion | lieu"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM4_S3",
+   "stage": "3",
+   "week": "4",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire quelle est sa matière préférée",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire quelle est sa matière préférée",
+      "2. Point de langue",
+      "- Utiliser « et » et « mais »",
+      "3. Lecture",
+      "- Lecture des graphèmes « elle – erre – esse – ette »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Quelle est ta matière préférée ?",
+      "? Quel est ton sport préféré ?",
+      "# Je réponds",
+      "> J’aime l’arabe mais je préfère les maths.",
+      "> J’aime le karaté mais je préfère le football.",
+      "> J’aime le français mais je préfère les sciences.",
+      "> J’aime la gymnastique mais je préfère le tennis.",
+      "> J’aime mais je préfère."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Et – mais",
+      "- Mounir aime l’amazigh et l’arabe.",
+      "- Nadia aime les sciences mais elle préfère les maths.",
+      "# Lecture",
+      "= elle | erre | esse | ette | nelle | resse | terre | nette | cesse | quette | pelle | nerre | coccinelle | maîtresse | tonnerre | casquette"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM4_S4",
+   "stage": "3",
+   "week": "4",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Quelle est ta matière préférée ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Lire des phrases",
+      "3. Écriture",
+      "- Écrire des mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53",
+      "# À la maison",
+      "- Lisez les mots de l’activité 2 page 51 et les phrases de l’activité 3."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Qu’est-ce qu’il y a dans ta trousse ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "? Quand est-ce que tu as français ?",
+      "? Quelle est ta matière préférée ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= Mon emploi | Elles | Aiment | Cet après-midi | Ils aiment | Ses amis | Mon amie",
+      "- Le matin, j’ai sciences et arabe.",
+      "- L’après-midi, j’ai maths et français.",
+      "- Samira préfère l’éducation physique.",
+      "- La matière préférée de Karim est l’amazigh.",
+      "# Écriture",
+      "= Les sciences | Les maths | Le français | L’amazigh"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM4_S5",
+   "stage": "3",
+   "week": "4",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de son emploi du temps à l’école et de ses matières préférées",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de son emploi du temps à l’école et de ses matières préférées",
+      "2. Lecture",
+      "- Comprendre des phrases",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53 : activité 4",
+      "# À la maison",
+      "- Réalisez l’activité 5 de la page 53 et recopiez les phrases de la page 51."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Présente-toi. Puis parle de ton emploi du temps à l’école et de tes matières préférées.",
+      "> À l’école, j’aime [matière] … mais je préfère [matière] …",
+      "> J’ai [matière] … avant [matière] …",
+      "> J’ai [matière] … après [matière] …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Quelle est la matière préférée de Nabil ?",
+      "> Nabil préfère l’éducation physique.",
+      "# Écriture",
+      "- Elles préfèrent le français.",
+      "- Il a arabe l’après-midi.",
+      "- Lina a amazigh le matin.",
+      "- Samira préfère l’arabe.",
+      "- Majid a maths le matin."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM4_S6",
+   "stage": "3",
+   "week": "4",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Lina et le petit voyageur des étoiles »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire des phrases",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : Lina et le petit voyageur des étoiles"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites un dessin sur l’histoire de Lina et le petit voyageur des étoiles."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Karima a quelle matière le matin ?",
+      "? Quelle est la matière préférée de Lina ?",
+      "? Tu es en quelle classe ?",
+      "? Tu es dans quelle école ?",
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Que fait la maitresse ?",
+      "? Où sont les élèves ?",
+      "? Que font les élèves ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "? Qu’est-ce qu’il faut faire à l’école ?",
+      "? Qu’est-ce qu’il ne faut pas faire à l’école ?",
+      "? Quelle est ta matière préférée ?",
+      "? Quelle matière tu as le matin ?",
+      "? Quand est-ce que tu as français ?",
+      "# Je lis, j’écris",
+      "- Karima a français le matin et arabe l’après-midi.",
+      "- Lina aime les sciences mais elle préfère les maths.",
+      "- Les élèves préfèrent les maths.",
+      "- J’aime le français mais je préfère les sciences."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Qu’est-ce que Lina montre au petit voyageur ?",
+      "> Lina montre l’emploi du temps au petit voyageur.",
+      "? Lina a quelles matières le matin ?",
+      "> Le matin, Lina a les maths, le français et l’arabe.",
+      "? Lina a quelle matière l’après-midi ?",
+      "> L’après-midi, Lina a l’éducation physique.",
+      "? Quelle est la matière préférée du petit voyageur ?",
+      "> La matière préférée du petit voyageur est le français."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM5_S1",
+   "stage": "3",
+   "week": "5",
+   "session": "1",
+   "lab": "Séance 1 · Révision de la période",
+   "title": "Révision du vocabulaire de la période",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Faire des phrases avec des mots de vocabulaire",
+      "- Travail sur livret",
+      "- Rappel des mots de vocabulaire",
+      "- Jeux de vocabulaire"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 54",
+      "# À la maison",
+      "- Faites l’activité 1 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= Le cartable | La trousse | La règle | Le crayon | Le stylo | La gomme | Une ardoise | Le tableau | La fenêtre | Le bureau | La chaise | Une table | La maitresse | La salle de classe | La cantine | La cour de récréation | La bibliothèque | Le couloir | Les rangs | Jouer | Lire | Écrire | Courir | Manger | Jeter | Travailler | Se disputer | Écouter | Sauter | Crier | Lever le doigt | Aimer | Les jeux | L’écriture | La lecture | La peinture"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je fais des phrases",
+     "m": [
+      "- Le stylo et la gomme sont dans la trousse.",
+      "- La règle et le crayon sont sur le bureau.",
+      "- La maitresse est en train de lire dans la salle de classe.",
+      "- Les élèves jouent dans la cour de récréation.",
+      "- Il ne faut pas crier et se disputer.",
+      "- J’aime la peinture et la lecture.",
+      "- Dans la salle de classe, il y a un bureau et un tableau.",
+      "- Dans la bibliothèque, il ne faut pas sauter."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM5_S2",
+   "stage": "3",
+   "week": "5",
+   "session": "2",
+   "lab": "Séance 2 · Révision de la période",
+   "title": "Questions en rafales et prise de parole",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Prise de parole",
+      "- Questions en rafale"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 55",
+      "# À la maison",
+      "- Lisez et recopiez les présentations de Salma et Amine."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Questions en rafales",
+     "m": [
+      "? Tu es en quelle classe ?",
+      "? Qu’est-ce qu’il y a dans ta classe ?",
+      "? Est-ce que c’est ta chaise ?",
+      "? Qu’est-ce qu’il y a dans ta trousse ?",
+      "? Est-ce que c’est ton cartable ?",
+      "? Où est la maitresse ?",
+      "? Où sont les élèves ?",
+      "? Que font les élèves ?",
+      "? Qu’est-ce que tu aimes faire à l’école ?",
+      "? Qu’est-ce qu’il faut faire à l’école ?",
+      "? Qu’est-ce qu’il ne faut pas faire dans la salle de classe ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ta classe, de ton école, de ce que tu aimes faire à l’école, de ce qu’il faut faire et de ce qu’il ne faut pas faire à l’école.",
+      "> Je suis en … année, à l’école … Dans ma classe, il y a … Dans mon cartable, il y a … Dans ma trousse, il y a … Les élèves sont … [Lieu]. Ils sont en train de … J’aime (matière) … À l’école, il faut … Dans la salle de classe, il ne faut pas …"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM5_S3",
+   "stage": "3",
+   "week": "5",
+   "session": "3",
+   "lab": "Séance 3 · Révision de la période",
+   "title": "Révision de la lecture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Lecture et compréhension de phrases",
+      "- Lecture et compréhension de mots"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Lisez les phrases de l’activité 1."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je lis",
+     "m": [
+      "= maison | oiseau | fusée | chaise | rose | vase | pique-nique | cinq | mosquée | coq | quatre | pourquoi | éléphant | hôpital | pharmacie | montagne | mignon | peigne | champignon | agneau | beignet | chemin | peinture | lapin | pain | poussin | timbre | triangle | collier | chien",
+      "- Il ne faut pas sauter dans la salle de classe.",
+      "- À l’école, j’aime l’écriture.",
+      "- Il ne faut pas crier dans la bibliothèque."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je comprends",
+     "m": [
+      "? Qu’est-ce que Jamila aime faire à l’école ?",
+      "> Jamila aime lire.",
+      "? Où est Salim ?",
+      "> Salim est à la cantine."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N3_P3_SEM5_S4",
+   "stage": "3",
+   "week": "5",
+   "session": "4",
+   "lab": "Séance 4 · Révision de la période",
+   "title": "Points de langue et écriture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Écriture de phrases",
+      "- Écriture de mots",
+      "- Points de langue"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Faites ces exercices de la page 58."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Points de langue",
+     "m": [
+      "- C’est mon cartable.",
+      "- C’est sa trousse.",
+      "- Non, ce n’est pas ma chaise.",
+      "- Oui, c’est mon stylo.",
+      "- Tu es en train de lire.",
+      "- Le maitre est en train d’écrire.",
+      "- Les élèves sont dans la cour de récréation.",
+      "- La fille est à la cantine.",
+      "- Vous aimez la lecture.",
+      "- Il ne faut pas courir dans le couloir.",
+      "- Lina aime la peinture.",
+      "- C’est son cartable.",
+      "- C’est ma règle.",
+      "- Dans ma classe, il y a une fenêtre.",
+      "- Ils sont dans la bibliothèque.",
+      "- Karim est en train de courir.",
+      "- Nada aime la lecture.",
+      "- Il ne faut pas se disputer."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= Le cartable | La trousse | La règle | Le crayon | Le stylo | La gomme | Une ardoise | Le tableau | La fenêtre | Le bureau | La chaise | Une table | La maitresse | La salle de classe | La cantine | La cour de récréation | La bibliothèque | Le couloir | Les rangs | Jouer | Lire | Écrire | Courir | Manger"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3345 @@
+{
+ "subject": "Français",
+ "lang": "fr",
+ "level": "4",
+ "lessons": [
+  {
+   "src": "NE_FR_N4_P2_SEM1_S1",
+   "stage": "2",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : intéressant, écrire, une opération, difficile…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 8",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Intéressant | Écrire | Une opération | Difficile | Lire | La solution | Mesurer | Un problème | Résoudre | Facile | Calculer | Une langue"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= une opération | un problème | un livre | une langue",
+      "# Des phrases",
+      "- Ce livre est intéressant.",
+      "- Ce livre n’est pas intéressant.",
+      "- Majd est en train de résoudre un problème de mathématiques.",
+      "# Je décris la scène",
+      "? Il y a combien de filles et combien de garçons en classe ?",
+      "? Que fait cette fille ?",
+      "? Que fait ce garçon ?",
+      "? Est-ce que ce garçon est en train de lire ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM1_S2",
+   "stage": "2",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler des matières scolaires",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler des matières scolaires",
+      "2. Point de langue",
+      "- Utiliser le verbe « apprendre » au présent",
+      "3. Lecture",
+      "- Mots avec difficultés : « s » qui se lit « z »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12 : activité 1",
+      "- Page 10",
+      "# À la maison",
+      "- Relisez les mots et les phrases."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu apprends à l’école ?",
+      "# Je réponds",
+      "> À l’école, j’apprends les mathématiques.",
+      "> À l’école, j’apprends le français.",
+      "> À l’école, j’apprends à lire.",
+      "> À l’école, j’apprends à écrire.",
+      "> À l’école j’apprends …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- J’apprends le français.",
+      "- Nous apprenons à faire des additions.",
+      "- Ils apprennent la langue arabe.",
+      "# Lecture",
+      "= musique | rose | résultat | s’amuse | les élèves",
+      "- Ils écoutent de la musique.",
+      "- Ils aiment s’amuser le samedi.",
+      "- Elles essaient de trouver le résultat.",
+      "- Ils aiment s’amuser.",
+      "- Elles essaient toujours de trouver le résultat."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM1_S3",
+   "stage": "2",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Parler des activités scolaires",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler des activités scolaires",
+      "2. Point de langue",
+      "- Remplacer des noms par le-la-les-l’",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 10 : activité 4",
+      "- Page 12 : activité 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu fais en mathématiques ?",
+      "? Qu’est-ce que tu fais en arabe ?",
+      "? Qu’est-ce que tu fais en français ?",
+      "# Je réponds",
+      "> En mathématiques, je fais des opérations.",
+      "> En arabe, je fais de la lecture.",
+      "> En français, je fais de l’écriture.",
+      "> En mathématiques, je résous des problèmes.",
+      "> En arabe, je lis des histoires.",
+      "> En français, j’écris des phrases.",
+      "> En …, je …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- La fille lit le texte.",
+      "- La fille le lit.",
+      "- Le maître lit une histoire.",
+      "- Le maître la lit.",
+      "- Les enfants mangent les gâteaux.",
+      "- Les enfants les mangent.",
+      "# Lecture",
+      "? Qu’est-ce qu’il apprend à l’école ?",
+      "> Il apprend les mathématiques."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM1_S4",
+   "stage": "2",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : parler des matières scolaires et parler des activités scolaires",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue comprenant les actes de parole « qu’est-ce que tu fais à l’école ? », « qu’est-ce que tu fais en mathématiques ? »",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 11",
+      "# À la maison",
+      "- Mettre en ordre ces mots pour écrire une phrase correcte (activité 3 de la page 12)."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Qu’est-ce que tu apprends à l’école ? Qu’est-ce que tu fais en … [matière] ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= Toujours | Parfois | L’école, c’est génial !",
+      "- À l’école, Amine apprend les leçons présentées par ses maîtres et ses maîtresses.",
+      "- En maths, il compte, il mesure, il compare et il cherche les solutions. Parfois, c’est difficile, mais il essaie toujours de trouver le résultat !",
+      "- Amine apprend aussi à parler le français parce qu’il veut discuter avec les gens et lire des livres dans cette langue.",
+      "- Et puis, tous les camarades et leur maître écoutent de la musique et chantent parce qu’ils aiment s’amuser aussi.",
+      "# Écriture",
+      "- La fille apprend les maths.",
+      "- Nous apprenons l’arabe.",
+      "- Les enfants apprennent le français."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM1_S5",
+   "stage": "2",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler des matières et des activités à l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler des matières et des activités à l’école",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12 : activité 4",
+      "# À la maison",
+      "- Relisez le texte de la page 11 et répondez aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des matières et des activités à l’école.",
+      "> À l’école j’apprends … [matière].",
+      "> En français, je … [activité].",
+      "> En maths, je … [activité].",
+      "> En arabe, je … [activité]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Que fait Amine en maths ?",
+      "> En maths, il compte, il mesure, il compare et il cherche les solutions.",
+      "? Pourquoi Amine apprend-il l’arabe ?",
+      "> Amine apprend l’arabe parce qu’il adore lire, écouter de nouveaux contes et découvrir de nouvelles histoires.",
+      "? Que font les élèves avec leur maitre ?",
+      "> Ils écoutent de la musique et ils chantent.",
+      "# Écriture",
+      "- À l’école, j’apprends l’arabe.",
+      "- À l’école, j’apprends le français.",
+      "- En français, je fais de la lecture.",
+      "- En arabe, je fais de l’écriture."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM1_S6",
+   "stage": "2",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le cahier magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire du cahier magique"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 5",
+      "# À la maison",
+      "- Lisez l’histoire « Le cahier magique »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Que fait Sami en maths ?",
+      "? Que lit Sami en français ?",
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton prénom ?",
+      "? Quel est ton nom ?",
+      "? Tu as quel âge ?",
+      "? Qu’est-ce que tu apprends à l’école ?",
+      "? Qu’est-ce que tu fais en français ?",
+      "? Qu’est-ce que tu fais en arabe ?",
+      "? Qu’est-ce que tu fais en maths ?",
+      "# Je lis, j’écris",
+      "- Sami fait des opérations en maths.",
+      "- Sami lit des livres en français.",
+      "- Les élèves apprennent l’arabe.",
+      "- En français, je fais je l’écriture.",
+      "- À l’école, j’apprends l’arabe."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Comment s’appelle le maitre ?",
+      "> Le maitre s’appelle Karim.",
+      "? Que remarquent les élèves sur le bureau ?",
+      "> Ils remarquent un vieux cahier bleu.",
+      "? Qu’est-ce qui se passe quand Lina s’approche du cahier ?",
+      "> Des lettres apparaissent.",
+      "? Quelle est la question écrite sur le cahier ?",
+      "? Qu’est-ce que tu apprends à l’école ?",
+      "? Qu’écrit Amine ?",
+      "> Amine écrit : j’apprends à lire et à écrire.",
+      "? Qu’écrit Lina ?",
+      "> Lina écrit : j’apprends à compter.",
+      "? Qu’écrit Yasmine ?",
+      "> Yasmine écrit : j’apprends à dessiner et à chanter.",
+      "? Que dit le maitre ?",
+      "> Il dit : « on apprend beaucoup de choses à l’école ».",
+      "? Que fait le cahier magique à la fin ?",
+      "> A la fin, le cahier magique se referme.",
+      "> Le cahier magique se referme."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM2_S1",
+   "stage": "2",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : la directrice, le maitre, le gardien, le cuisinier…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 13",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= La directrice | Le maitre | Le gardien | Le cuisinier | La bibliothécaire | Une nouvelle leçon | S’occuper | Accueillir | Expliquer | Ouvrir | Prêter | Cuisiner"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= un maitre | une directrice",
+      "# Des phrases",
+      "- La directrice accueille les élèves.",
+      "# Je décris la scène",
+      "? Où sont ces personnes ?",
+      "? Qui est cette personne ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM2_S2",
+   "stage": "2",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler des métiers de l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler des métiers de l’école",
+      "2. Point de langue",
+      "- Utiliser le verbe « accueillir » au présent",
+      "3. Lecture",
+      "- Mots avec difficultés : le son « ueil »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activité 1",
+      "- Page 15",
+      "# À la maison",
+      "- Relisez les mots et les phrases sur le livret."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Que fait la directrice à l’école ?",
+      "? Que fait le gardien à l’école ?",
+      "? Que fait le maître à l’école ?",
+      "? Que fait le directeur à l’école ?",
+      "? Que fait la maîtresse à l’école ?",
+      "? Que fait … à l’école ?",
+      "# Je réponds",
+      "> À l’école, la directrice accueille les élèves.",
+      "> À l’école, le gardien ouvre la porte.",
+      "> À l’école, la maîtresse explique la leçon.",
+      "> À l’école, la bibliothécaire prête des livres.",
+      "> À l’école, le cuisinier prépare le repas.",
+      "> À l’école, …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- J’accueille Nous accueillons",
+      "- Tu accueilles Vous accueillez",
+      "- Il accueille Ils accueillent",
+      "- Elle accueille Elles accueillent",
+      "- J’accueille des amis.",
+      "- La directrice accueille les maitresses.",
+      "- Ils accueillent les élèves.",
+      "# Lecture",
+      "= ueil | accueil | recueil | cueillir | accueillir",
+      "- Ils écoutent le maitre.",
+      "- Les maitres nous accueillent.",
+      "- Elles nous prêtent des albums."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM2_S3",
+   "stage": "2",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Que fait la bibliothécaire ? La bibliothécaire nous prête des livres",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Que fait la bibliothécaire ? La bibliothécaire nous prête des livres",
+      "2. Point de langue",
+      "- Remplacer des mots par me-te-lui-nous-vous-leur",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 17 : activité 2",
+      "- Page 15 : activités 2 et 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Que fait la bibliothécaire à l’école ?",
+      "? Que fait le maitre à l’école ?",
+      "? Que fait … à l’école ?",
+      "# Je réponds",
+      "> La bibliothécaire nous prête des livres.",
+      "> Le maitre nous explique la leçon.",
+      "> Le gardien nous ouvre la porte.",
+      "> Le cuisinier nous fait à manger.",
+      "> … nous …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Me te lui nous vous leur",
+      "- Le maitre explique la leçon à ses élèves.",
+      "- Le maitre leur explique la leçon.",
+      "- La directrice parle à la maitresse.",
+      "- La directrice lui parle.",
+      "- La bibliothécaire donne un livre à moi.",
+      "- La bibliothécaire me donne un livre.",
+      "# Lecture",
+      "? Que fait la directrice ?",
+      "> La directrice parle aux élèves."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM2_S4",
+   "stage": "2",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « À l’école, on s’occupe bien de nous »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole « Que fait la directrice ? Que fait la bibliothécaire ? »",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 16",
+      "# À la maison",
+      "- Mettre en ordre ces mots pour écrire une phrase correcte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Qu’est-ce que tu apprends à l’école ? Qu’est-ce que tu fais en … [matière] ?",
+      "? Que fait … [personne] ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « À l’école, on s’occupe bien de nous »",
+      "= Beaucoup tout",
+      "# Écriture",
+      "- Le directeur accueille les enfants.",
+      "- La maîtresse nous apprend le français.",
+      "- Le maître nous explique la leçon.",
+      "- Le gardien nous ouvre la porte.",
+      "- La bibliothécaire nous donne des livres."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM2_S5",
+   "stage": "2",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler des métiers de l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler des métiers de l’école",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Relisez le texte de la page 16 et répondez aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des matières, des activités et dis ce que font les personnes qui travaillent à l’école.",
+      "> À l’école j’apprends … [matière].",
+      "> En français, je … [activité].",
+      "> En maths, je … [activité].",
+      "> En arabe, je … [activité].",
+      "> À l’école, … [personne] …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « À l’école, on s’occupe bien de nous ! »",
+      "? Que font les maitres et les maitresses ?",
+      "> Les maitres et les maitresses nous accueillent en classe.",
+      "? Que fait la bibliothécaire ?",
+      "> La bibliothécaire nous prête des livres. Elle nous aide aussi à choisir de belles histoires à lire.",
+      "? Que fait le cuisinier ?",
+      "> Le cuisinier prépare le repas de midi.",
+      "# Écriture",
+      "- Le maitre nous explique la leçon.",
+      "- Le gardien nous ouvre la porte.",
+      "- Le directeur s’occupe des élèves."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM2_S6",
+   "stage": "2",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le cahier magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire du cahier magique"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 7",
+      "# À la maison",
+      "- Lisez l’histoire « Le cahier magique »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Que fait le gardien à l’école ?",
+      "? Que fait la bibliothécaire ?",
+      "? Qui ouvre la porte de l’école le matin ?",
+      "? Que fait le maitre à l’école ?",
+      "? Qui cuisine les repas ?",
+      "? Que fait le directeur ?",
+      "? Qui explique les leçons ?",
+      "? Qui prête les livres ?",
+      "# Je lis, j’écris",
+      "- Le gardien ouvre la porte.",
+      "- La maitresse explique la leçon.",
+      "- Le maître explique la leçon."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Quel est le titre de l’épisode 2 ?",
+      "? Où est le cahier magique ?",
+      "> Le cahier magique est sur le bureau.",
+      "? Que répond Lina à cette question ?",
+      "> Le maitre explique la leçon.",
+      "? Que répond Yasmine à cette question ?",
+      "> Le maitre explique la leçon de français et de mathématiques.",
+      "> C’est monsieur Samir, le gardien de l’école.",
+      "? À votre avis, quelles questions posera le livre la semaine prochaine ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM3_S1",
+   "stage": "2",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : le règlement de la classe, le devoir, lever le doigt, s’excuser…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 18",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Le règlement de la classe | Le devoir | Lever le doigt | S’excuser | Respecter | Écouter | Se moquer | Se disputer | Courir | Crier | Polie | Impolie"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Je décris la scène",
+      "? Qu’est-ce que c’est ?",
+      "? Que font ces garçons ?",
+      "? Ils sont polis ou impolis ?",
+      "? Que fait ce garçon ?",
+      "? Il est poli ou impoli ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM3_S2",
+   "stage": "2",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Demander et dire ce qu’on doit faire à l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce qu’on doit faire à l’école",
+      "2. Point de langue",
+      "- Utiliser le verbe « devoir » au présent",
+      "- La lettre « t » qui se prononce « s »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activité 1",
+      "- Page 20",
+      "# À la maison",
+      "- Relisez les mots et les phrases."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu dois faire à l’école ?",
+      "? Qu’est-ce que tu dois faire en classe ?",
+      "? Qu’est-ce que tu dois faire dans la cour ?",
+      "? Qu’est-ce que tu dois faire au parc de jeux ?",
+      "# Je réponds",
+      "> À l’école, je dois respecter le règlement.",
+      "> À l’école, je dois lever le doigt.",
+      "> À l’école, je dois écouter la maitresse.",
+      "> À l’école, je dois …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- T qui se prononce s",
+      "= attention | récréation | opération | solution",
+      "- Je dois écouter le maitre.",
+      "- Nous devons respecter le règlement de l’école.",
+      "- On écoute le maitre.",
+      "- Elles écoutent la maitresse.",
+      "- Les élèves ont fait leurs devoirs.",
+      "- On attend son tour pour parler."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM3_S3",
+   "stage": "2",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire ce qu’on ne doit pas faire en classe",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce qu’on ne doit pas faire en classe",
+      "2. Point de langue",
+      "- Utiliser les mots « et » et « mais »",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 20 : activité 4",
+      "- Page 22"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que je ne dois pas faire en classe ?",
+      "? Qu’est-ce que je ne dois pas faire à l’école ?",
+      "? Qu’est-ce que je ne dois pas faire dans la cour ?",
+      "# Je réponds",
+      "> En classe, je ne dois pas courir.",
+      "> En classe, je ne dois pas me disputer avec mes camarades.",
+      "> En classe, je ne dois pas crier.",
+      "> Dans la cour, je ne dois pas me moquer de mes camarades.",
+      "> … je ne dois pas …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Et mais",
+      "- En classe, tu dois écouter mais tu ne dois pas courir.",
+      "- L’élève écrit sur son cahier et lit les phrases."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM3_S4",
+   "stage": "2",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Le règlement de l’école »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole « qu’est-ce que tu dois faire à l’école ? » « Qu’est-ce que je ne dois pas faire à l’école ? »",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 21",
+      "# À la maison",
+      "- Mettre en ordre ces mots pour écrire une phrase correcte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Qu’est-ce que tu apprends à l’école ? Qu’est-ce que tu fais en … [matière] ?",
+      "? Que fait … [personne] ?",
+      "? Qu’est-ce que tu dois faire à l’école ?",
+      "? Qu’est-ce que tu ne dois pas faire à l’école ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Le règlement de l’école »",
+      "= jamais | ensemble",
+      "- À la récréation, on joue ensemble et on ne pousse pas. Si un camarade tombe, on l’aide à se relever. On ne se moque jamais de ses camarades.",
+      "# Écriture",
+      "- Les élèves doivent lever le doigt.",
+      "- Vous ne devez pas vous disputez.",
+      "- Les élèves doivent écouter le maitre.",
+      "- Tu ne dois pas crier."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM3_S5",
+   "stage": "2",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler des règles de l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler des règles de l’école",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 22 : activité 4",
+      "# À la maison",
+      "- Relire le texte de la page 21 et répondre aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des matières, des activités, de ce que font les personnes qui travaillent à l’école et de ce je dois faire ou ne pas faire à l’école.",
+      "> À l’école j’apprends … [matière].",
+      "> En … [matière], je … [activité].",
+      "> À l’école, … [personne] …",
+      "> À l’école, je dois …",
+      "> Et je ne dois pas …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Le règlement de l’école »",
+      "? Qu’est-ce qu’on a le droit de faire à l’école ?",
+      "> On a le droit de parler, poser des questions et de jouer.",
+      "? Qu’est-ce qu’on doit faire pour parler ?",
+      "> On lève toujours le doigt pour parler.",
+      "? Qu’est-ce qu’on ne doit pas faire à la récréation ?",
+      "# Écriture",
+      "- Je ne dois pas crier en classe.",
+      "- Tu ne dois pas courir en classe.",
+      "- Je dois écouter ma maitresse.",
+      "- Je dois faire mes devoirs.",
+      "- Tu dois écouter la maitresse."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM3_S6",
+   "stage": "2",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le cahier magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : le cahier magique"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 9",
+      "# À la maison",
+      "- Lisez l’histoire « Le cahier magique »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que je dois respecter à l’école ?",
+      "? Qu’est-ce que je dois faire avant de parler ?",
+      "? Que fait le directeur ?",
+      "? Qui explique les leçons ?",
+      "? Que fait le gardien ?",
+      "? Qu’est-ce que tu dois faire à l’école ?",
+      "? Qu’est-ce que tu ne dois pas faire en classe ?",
+      "# Je lis, j’écris",
+      "- En classe, je ne dois pas couper la parole à mes camarades. Je dois lever le doigt pour parler.",
+      "- Je dois faire mes exercices en classe et mes devoirs à la maison.",
+      "- Vous devez écouter la maitresse.",
+      "- Tu ne dois pas te disputer.",
+      "- Je ne dois pas crier en classe."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que demande le cahier magique aux enfants ?",
+      "? Le cahier magique demande : qu’est-ce que je dois faire à l’école ?",
+      "? Qu’est-ce que je dois faire à l’école ?",
+      "? Que répond Lina à la question du cahier magique ?",
+      "> Je dois écouter la maitresse.",
+      "? Qu’ajoute Yasmine ?",
+      "> Je dois lever la main avant de parler.",
+      "? Quelle est la deuxième question du cahier magique ?",
+      "> Comment je dois me comporter avec mes camarades.",
+      "? Que répond Amine ?",
+      "> Je dois être poli et respecter mes camarades.",
+      "? Quelle est la dernière question du cahier magique ?",
+      "? Et qu’est-ce que je ne dois pas faire à l’école ?",
+      "? Que répond Sara ?",
+      "> Je ne dois pas courir dans les couloirs.",
+      "> Je ne dois pas crier.",
+      "? Qu’ajoute Lina ?",
+      "> Ni me battre avec mes camarades."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM4_S1",
+   "stage": "2",
+   "week": "4",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : visiter, un musée, un tableau, une œuvre d’art…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 23",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Visiter | Un musée | Un tableau | Une œuvre d’art | Une sculpture | Un atelier | La peinture | Le peintre | Un artiste | Le guide | Une sortie | Un pique-nique"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Masculin ou féminin ?",
+      "= le musée | le tableau | un musée | une œuvre d’art",
+      "# Je décris la scène",
+      "? Où sont les élèves ?",
+      "? Qu’est-ce que c’est ?",
+      "? Que font les élèves ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM4_S2",
+   "stage": "2",
+   "week": "4",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler d’une prochaine sortie scolaire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler d’une prochaine sortie scolaire",
+      "2. Point de langue",
+      "- Utiliser le verbe « découvrir » au futur",
+      "- Le son « eille »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 1",
+      "- Page 25",
+      "# À la maison",
+      "- Relisez les mots et les phrases."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? On va où pour la prochaine sortie scolaire ?",
+      "# Je réponds",
+      "> On va au musée Mohamed VI d’art moderne.",
+      "> On va au musée Dar El Bacha."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= soleil | réveil | bouteille | abeille | eil | eille | Je découvrirai | Tu découvriras | Il découvrira | Elle découvrira | Nous découvrirons | Vous découvrirez | Ils découvriront | Elles découvriront",
+      "- Je découvrirai le musée.",
+      "- Tu découvriras des tableaux.",
+      "- Vous découvrirez des sculptures.",
+      "- On découvrira des ateliers.",
+      "- On a pris des bouteilles d’eau.",
+      "- Au musée, les élèves écoutent le guide."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM4_S3",
+   "stage": "2",
+   "week": "4",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire ce qu’on va faire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire ce qu’on va faire",
+      "2. Point de langue",
+      "- Utiliser le mot « On »",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 25 : activité 4",
+      "- Page 27 : activité 2",
+      "- Page 22"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je réponds",
+      "> Au musée, on découvrira des tableaux d’art.",
+      "> Au musée, on découvrira un atelier de peinture.",
+      "> Au musée, on découvrira des œuvres d’art.",
+      "> Au musée, on découvrira des sculptures.",
+      "> On découvrira …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- On découvrira des tableaux.",
+      "- Les gens découvriront des tableaux.",
+      "- On a cassé la fenêtre.",
+      "- Quelqu’un a cassé la fenêtre.",
+      "- Découvrirons des choses dans un musée.",
+      "- Visitent les musées."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM4_S4",
+   "stage": "2",
+   "week": "4",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : parler d’une prochaine sortie scolaire et demander et dire ce qu’on va faire",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 26",
+      "# À la maison",
+      "- Mettre en ordre ces mots pour écrire deux phrases correctes."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? On va où pour la prochaine sortie scolaire ?",
+      "> On va au musée Mohamed VI d’art moderne.",
+      "> On va au musée Dar El Bacha.",
+      "> Au musée, on découvrira des tableaux d’art.",
+      "> Au musée, on découvrira un atelier de peinture.",
+      "> Au musée, on découvrira des œuvres d’art."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= devant | avec",
+      "- À midi, nous ferons un pique-nique dans le jardin, à côté du musée. J’aime beaucoup les sorties scolaires parce qu’elles sont amusantes et intéressantes.",
+      "# Écriture",
+      "- On va au musée.",
+      "- Les élèves découvriront des tableaux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM4_S5",
+   "stage": "2",
+   "week": "4",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler des activités de l’école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler des activités de l’école",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 27 : activité 4",
+      "# À la maison",
+      "- Relire le texte de la page 26 et répondre aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle des activités de l’école en disant ce que tu fais en français, ce que tu fais en maths, ce que tu dois faire à l’école et ce que tu vas faire pour la prochaine sortie scolaire."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Qu’est-ce que les élèves vont visiter ?",
+      "> Le musée Mohamed VI d’art moderne.",
+      "? Qu’est-ce que les élèves vont découvrir au musée ?",
+      "> De belles œuvres de peinture.",
+      "? Où est-ce que les élèves vont faire un pique-nique ?",
+      "> Dans le jardin, à côté du musée.",
+      "# Écriture",
+      "- Les élèves découvrent des sculptures.",
+      "- On découvrira des tableaux.",
+      "- Je découvrirai un atelier de peinture."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM4_S6",
+   "stage": "2",
+   "week": "4",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le cahier magique »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Histoire : le cahier magique"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 12",
+      "# À la maison",
+      "- Lisez l’histoire « Le cahier magique »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce que les élèves vont visiter ?",
+      "? Qu’est-ce que va faire le guide ?",
+      "? Qu’est-ce que tu apprends en français ?",
+      "? Qu’est-ce que tu fais en mathématiques ?",
+      "? Qu’est-ce que fait le gardien à l’école ?",
+      "? Qu’est-ce que tu veux faire pour la prochaine sortie scolaire ?",
+      "? Qu’est-ce que tu va découvrir au musée ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Quelle est la question qui apparaît dans le cahier magique ?",
+      "? La question est : On va où pour la prochaine sortie scolaire ?",
+      "? On va où pour la prochaine sortie scolaire ?",
+      "? Où veut aller Amine ?",
+      "> Amine veut aller au musée Mohamed VI d’art moderne à Rabat.",
+      "? Quelle est la question que Lina lit sur le cahier magique ?",
+      "? Qu’écrit Yasmine sur le cahier magique ?",
+      "> Yasmine écrit : Au musée, on découvrira des tableaux d’arts.",
+      "? Comment étaient les peintures affichées au cahier ?",
+      "> Les peintures affichées au cahier étaient colorées et magnifiques.",
+      "? Que veut voir Adam au musée ?",
+      "> Adam veut voir des tableaux d’artistes marocains.",
+      "? Quel est le petit dessin qui apparaît sur le cahier magique ?",
+      "> Le petit dessin qui apparaît sur le cahier magique est celui d’un bus.",
+      "? De quoi rêvent les enfants à la fin de l’histoire ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM5_S1",
+   "stage": "2",
+   "week": "5",
+   "session": "1",
+   "lab": "Séance 1 · Révision de la période",
+   "title": "Révision du vocabulaire de la période",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Faire des phrases avec des mots de vocabulaire",
+      "- Travail sur livret",
+      "- Rappel des mots de vocabulaire",
+      "- Jeux de vocabulaire"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 28"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= Le devoir | Lever le doigt | S’excuser | Respecter | Écouter | Se moquer | Se disputer | Courir | Crier | Polie | Impolie | Visiter | Un musée | Un tableau | Une œuvre d’art | Une sculpture | Un atelier | La peinture | Le peintre | Un artiste | Un guide | Un pique-nique | Une sortie | Le maitre | Expliquer | Une nouvelle leçon | Une opération | Facile | Le cuisinier | Cuisiner"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je fais des phrases",
+     "m": [
+      "- Le maitre explique une nouvelle leçon.",
+      "- L’opération est très facile.",
+      "- Le peintre dessine un tableau.",
+      "- Les élèves vont visiter le musée.",
+      "- Le cuisinier cuisine des plats.",
+      "- Je ne dois pas crier et courir dans la classe."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM5_S2",
+   "stage": "2",
+   "week": "5",
+   "session": "2",
+   "lab": "Séance 2 · Révision de la période",
+   "title": "Questions en rafales et prise de parole",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Prise de parole",
+      "- Questions en rafale"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 29"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Questions en rafales",
+     "m": [
+      "? Comment ça va ?",
+      "? Comment tu t’appelles ?",
+      "? Quel est ton nom ?",
+      "? Quel est ton prénom ?",
+      "? Qu’est-ce que tu apprends à l’école ?",
+      "? Qu’est-ce que tu fais en maths ?",
+      "? Que fait la directrice à l’école ?",
+      "? Que fait le gardien à l’école ?",
+      "? Qu’est-ce que tu dois faire à l’école ?",
+      "? Qu’est-ce que tu ne dois pas faire en classe ?",
+      "? On va où la prochaine sortie ?",
+      "? Qu’est-ce que tu vas faire au musée ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ce que tu fais en français, ce que tu fais en maths, ce que tu dois faire à l’école et de la sortie scolaire."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM5_S3",
+   "stage": "2",
+   "week": "5",
+   "session": "3",
+   "lab": "Séance 3 · Révision de la période",
+   "title": "Révision de la lecture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Lecture et compréhension de texte",
+      "- Lecture de mots",
+      "- Lecture et compréhension de phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 31",
+      "# À la maison",
+      "- Relisez et faites l’activité 5."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je lis",
+     "m": [
+      "= musique | rose | résultat | s’amuse | accueil | recueil | cueillir | accueillir | attention | opération | solution | soleil | appareil | abeille | bouteille",
+      "- Les petits insectes sont dans le jardin.",
+      "- Les poussins sortent des œufs.",
+      "- Je connais leur histoire.",
+      "- Ne faites pas tomber les petits !"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je comprends",
+     "m": [
+      "? Que fait la directrice à l’école ?",
+      "> Elle accueille les élèves.",
+      "? Qu’est-ce qu’on doit faire en classe ?",
+      "> On doit lever le doigt.",
+      "? Que vont faire les élèves au musée ?",
+      "> Ils découvriront des tableaux.",
+      "? Où vont les élèves pour la sortie scolaire ?",
+      "> Au musée Mohamed VI à Rabat.",
+      "? Que font les élèves au musée ?",
+      "> On a découvert de beaux tableaux et écouté les explications du guide.",
+      "? Que font les élèves après la visite du musée ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM5_S4",
+   "stage": "2",
+   "week": "5",
+   "session": "4",
+   "lab": "Séance 4 · Révision de la période",
+   "title": "Points de langue et écriture",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "- Écrire des phrases",
+      "- Points de langue"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 32 : activité 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Points de langue",
+     "m": [
+      "- Nous découvrirons le musée.",
+      "- Tu apprends le français.",
+      "- Elles accueillent les élèves.",
+      "- On apprend l’Amazighe.",
+      "- Elle doit lever le doigt.",
+      "- On a le droit de jouer mais on ne doit pas crier.",
+      "- Il explique des leçons à ses élèves.",
+      "- Il leur explique des leçons.",
+      "- La maitresse parle à ton ami et à toi.",
+      "- La maitresse vous parle.",
+      "- Kamal raconte son histoire.",
+      "- Kamal la raconte.",
+      "- Majda apprend les sciences.",
+      "- Majda les apprend.",
+      "- Nous apprenons les maths.",
+      "- Il découvrira des sculptures.",
+      "- Vous ne devez pas courir.",
+      "- Le cuisinier prépare un repas.",
+      "- Fais des phrases avec les mots.",
+      "- Dans le musée, nous découvrirons des tableaux."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Les mots de la période",
+     "m": [
+      "= Le devoir | Lever le doigt | S’excuser | Respecter | Écouter | Se moquer | Se disputer | Courir | Crier | Polie | Impolie | Visiter | Un musée | Un tableau | Une œuvre d’art | Une sculpture | Un atelier | La peinture | Le peintre | Un artiste | Un guide | Un pique-nique | Une sortie | Le maitre"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM6_S4",
+   "stage": "2",
+   "week": "6",
+   "session": "4",
+   "lab": "Séance 4 · Défis en groupe",
+   "title": "Bienvenue, Ilyas !",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Découverte de la situation (5 min)",
+      "2. Défi 1 : Je lis et je trouve (15 min)",
+      "3. Défi 2 : Chez nous (15 min)",
+      "4. Défi 3 : Un mot pour Ilyas (10 min)",
+      "5. Présentation et correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Notre mission",
+     "m": [
+      "- Ilyas, le cousin de Majd, arrive dans notre école. Il ne connait personne.",
+      "- Faites pour lui le schéma d’une journée à l’école.",
+      "# Les rôles",
+      "= chef de groupe | lecteur | gardien du temps | porte-parole"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les trois défis",
+     "m": [
+      "# Défi 1 : Je lis et je trouve",
+      "- Lire « À l’école, on s’occupe bien de nous » (livret, page 16)",
+      "- Remplir les 4 cases : qui ? que fait-il ?",
+      "# Défi 2 : Chez nous",
+      "- Ajouter une vraie personne de notre école",
+      "- Écrire ce qu’elle fait",
+      "# Défi 3 : Un mot pour Ilyas",
+      "- Trouver un titre et dessiner des symboles",
+      "- Écrire deux phrases avec « te » ou « t’ »"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je parle et je vérifie",
+     "m": [
+      "# Le schéma de la journée",
+      "- Le matin : les maitres et les maitresses nous accueillent.",
+      "- Dans la journée : le directeur aide les élèves, la bibliothécaire nous prête des livres.",
+      "- À la récréation : les maitres nous surveillent.",
+      "- À midi : le cuisinier prépare le repas.",
+      "# J’écris à Ilyas",
+      "> Le maitre t’explique la leçon.",
+      "# C’est réussi si…",
+      "- Les 4 cases sont dans l’ordre de la journée.",
+      "- Chaque case dit qui et ce qu’il fait.",
+      "- Il y a une personne de notre école.",
+      "- Il y a deux phrases avec « te » ou « t’ »."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM6_S5",
+   "stage": "2",
+   "week": "6",
+   "session": "5",
+   "lab": "Séance 5 · Défis en groupe",
+   "title": "Merci à ceux qui s’occupent de nous !",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Découverte de la situation (5 min)",
+      "2. Défi 1 : Je compare deux textes (15 min)",
+      "3. Défi 2 : Et dans notre école ? (15 min)",
+      "4. Défi 3 : Une carte merci (10 min)",
+      "5. Présentation et correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Notre mission",
+     "m": [
+      "- Le journal de l’école veut un seul schéma : qui travaille à l’école, et à quel moment ?",
+      "- Comparez les deux textes et faites un schéma de la journée à deux couleurs.",
+      "# Les rôles",
+      "= chef de groupe | lecteur | gardien du temps | porte-parole"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les trois défis",
+     "m": [
+      "# Défi 1 : Je compare deux textes",
+      "- Texte A : livret, page 16. Texte B : « Les personnes de l’école »",
+      "- Écrire « rien » si un texte ne dit rien",
+      "# Défi 2 : Et dans notre école ?",
+      "- Ajouter notre école avec une 3e couleur",
+      "- Écrire deux phrases avec « nous » ou « leur »",
+      "# Défi 3 : Une carte merci",
+      "- Écrire deux ou trois phrases avec « vous »"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je parle et je vérifie",
+     "m": [
+      "# Je compare",
+      "- Dans les deux textes : les maitres et la bibliothécaire.",
+      "- Seulement dans A : le directeur et le cuisinier.",
+      "- Seulement dans B : le gardien.",
+      "# J’écris",
+      "> Chez nous, le gardien nous ouvre la porte.",
+      "> Merci, Madame la bibliothécaire ! Vous nous prêtez de beaux livres.",
+      "# C’est réussi si…",
+      "- Le schéma a deux couleurs pour les deux textes.",
+      "- On a trouvé ce qui est pareil et ce qui change.",
+      "- La 3e couleur parle de notre école."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P2_SEM6_S6",
+   "stage": "2",
+   "week": "6",
+   "session": "6",
+   "lab": "Séance 6 · Défis en groupe",
+   "title": "Une journée dans notre école",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Découverte de la situation (5 min)",
+      "2. Défi 1 : Je cherche des idées (15 min)",
+      "3. Défi 2 : Mon schéma (15 min)",
+      "4. Défi 3 : Ma touche à moi (10 min)",
+      "5. Présentation et correction"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Notre mission",
+     "m": [
+      "- La classe prépare un grand livre : « Une journée dans notre école ».",
+      "- Chacun fait le schéma de sa journée. Le groupe aide et vérifie.",
+      "# Les rôles",
+      "= chef de groupe | lecteur | gardien du temps | porte-parole"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les trois défis",
+     "m": [
+      "# Défi 1 : Je cherche des idées",
+      "- Ouvrir le livret, pages 11, 16 et 21",
+      "- Trouver une matière, une personne et une règle",
+      "# Défi 2 : Mon schéma",
+      "- Faire 4 cases : le matin, en classe, à la récréation, à midi",
+      "- Écrire une phrase vraie dans chaque case",
+      "# Défi 3 : Ma touche à moi",
+      "- Ajouter une 5e case : « Mon moment préféré »",
+      "- Écrire : J’aime … parce que …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je parle et je vérifie",
+     "m": [
+      "# Exemples",
+      "> Le matin, la maitresse nous accueille.",
+      "> En français, j’écris des phrases.",
+      "> À midi, je mange à la maison.",
+      "# Mon moment préféré",
+      "> J’aime la lecture parce que j’adore les histoires.",
+      "> J’aime la récréation parce que je joue avec mes amis.",
+      "# C’est réussi si…",
+      "- Mon schéma a 4 cases dans l’ordre de la journée.",
+      "- Chaque case a une phrase vraie.",
+      "- Il y a une matière, une personne et une règle."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM1_S1",
+   "stage": "3",
+   "week": "1",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : lisse, sévère, drôle, long…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 34",
+      "# À la maison",
+      "- Faites les activités 1 et 2 sur le livret.",
+      "- Écrire les mots du vocabulaire."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Lisse | Sévère | Drôle | Long | Court | Délicieux | Ensemble | Gentil | Bouclé | Gros | Maigre | Grand"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Des phrases",
+      "- Long est le contraire de court.",
+      "- Samra a des cheveux bouclés.",
+      "- Gros est le contraire de maigre.",
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? Où sont-ils ?",
+      "? Comment est Sami ?",
+      "? Comment sont les cheveux de Mona ?",
+      "? Comment est Amine ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM1_S2",
+   "stage": "3",
+   "week": "1",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Parler de mon frère et de ma sœur",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Parler de mon frère et de ma sœur",
+      "2. Point de langue",
+      "- Utiliser le verbe « faire » au présent",
+      "- Œu et eu"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 1",
+      "- Page 36 : activité 1"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Est-ce que tu as une sœur ?",
+      "? Est-ce que tu as un frère ?",
+      "? Est-ce que tu as une cousine ?",
+      "? Est-ce que tu as un ami ?",
+      "# Je réponds",
+      "> Oui, j’ai un frère. Il s’appelle Samir.",
+      "> Oui, j’ai une sœur. Elle s’appelle Sara.",
+      "> Oui, j’ai un ami. Il s’appelle Karim.",
+      "> Non, je n’ai pas de cousine.",
+      "> Oui, j’ai …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Œu eu",
+      "= œuf | feu | bœuf | peur",
+      "- Je fais mes devoirs à la maison.",
+      "- Nous faisons de beaux dessins.",
+      "- Ma sœur prépare une délicieuse tartine au beurre.",
+      "- Le feu brûle depuis une heure.",
+      "- Je fais un vœu en fermant les yeux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM1_S3",
+   "stage": "3",
+   "week": "1",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Demander et dire comment est ma sœur ou mon frère",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Demander et dire comment est ma sœur ou mon frère",
+      "2. Point de langue",
+      "- Le genre des adjectifs qualificatifs",
+      "3. Lecture",
+      "- Lire et comprendre des phrases",
+      "4. Écrit"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 2",
+      "- Page 36 : activités 2 et 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Il est comment ton frère ?",
+      "? Elle est comment ta sœur ?",
+      "? Il est comment ton ami ?",
+      "? Il est comment ton cousin ?",
+      "? Elle est comment ta maitresse ?",
+      "# Je réponds",
+      "> Elle est maigre. Elle est très gentille.",
+      "> Il est grand. Il a des cheveux courts et bouclés.",
+      "> Elle est grande. Elle est très drôle.",
+      "> Il est gros. Il a des cheveux longs et lisses.",
+      "> … est … … a …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Amine est grand.",
+      "- Nada est grande.",
+      "- Amine est actif.",
+      "- Nada est active.",
+      "- Amine est gros.",
+      "- Nada est grosse."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM1_S4",
+   "stage": "3",
+   "week": "1",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Ma grande sœur »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole : « Est-ce que tu as une sœur ? » « Comment est ta sœur ? »",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 37",
+      "# À la maison",
+      "- Page 38, vous allez mettre en ordre ces mots pour écrire une phrase correcte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "> À bientôt Majd !",
+      "? Est-ce que tu as un frère ?",
+      "? Il est comment ton frère ?",
+      "? Est-ce que tu as une sœur ?",
+      "? Elle est comment ta sœur ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Ma grande sœur »",
+      "= très quand",
+      "- Avec ma grande sœur, je fais plein de choses : on joue et on fait des jus et des crêpes délicieuses. Quand nous sortons, Sara me tient la main.",
+      "# Écriture",
+      "- Sara a un frère.",
+      "- Il est très drôle.",
+      "- Karim a deux sœurs.",
+      "- Elles sont très gentilles."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM1_S5",
+   "stage": "3",
+   "week": "1",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de son frère ou de sa sœur",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de son frère ou de sa sœur",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 38 : activité 4",
+      "# À la maison",
+      "- Relire le texte de la page 37 et répondre aux questions."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ton frère ou de ta sœur. Dis le nom de ton frère et de ta sœur, comment est ton frère ou ta sœur.",
+      "> J’ai … qui s’appelle … … est … [description].",
+      "> Il/elle a les cheveux … [description].",
+      "> Il/elle est … [description]."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Ma grande sœur »",
+      "? Comment sont les cheveux de Sara ?",
+      "> Sara a des cheveux longs et bouclés.",
+      "? Que fait Sami avec sa sœur Sara ?",
+      "> On joue et on fait des jus et des crêpes délicieuses.",
+      "? Pourquoi Sami dit que sa sœur Sara est un peu sévère ?",
+      "> Elle ne le laisse pas toujours faire ce qu’il veut.",
+      "# Écriture",
+      "- Karim a une sœur. Elle est grande et très gentille.",
+      "- Kamal a une sœur.",
+      "- Mon frère est grand et maigre.",
+      "- Ma sœur a des cheveux longs."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM1_S6",
+   "stage": "3",
+   "week": "1",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le visiteur du jardin »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Le visiteur du jardin"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez trois phrases que vous avez entendues dans le premier épisode de l’histoire « Le visiteur du jardin »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Comment sont les cheveux de Walid ?",
+      "? Que fait Lina avec son grand frère ?",
+      "? Comment tu t’appelles ?",
+      "? Quel âge as-tu ?",
+      "? Tu as un frère ou une sœur ?",
+      "? Comment est ton frère ou ta sœur ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que fait Yasmine ?",
+      "> Yasmine invite son amie Nora à la maison.",
+      "? Que dit Hamza, le frère de Nora, à Yasmine ?",
+      "> Il dit à Yasmine : « tu as des frères et des sœurs ? »",
+      "? Est-ce que Yasmine a des frères et des sœurs ?",
+      "> Oui, Yasmine a un frère et une sœur.",
+      "? Comment est la sœur de Yasmine ?",
+      "> La sœur de Yasmine a les cheveux longs et lisses.",
+      "? Comment est le petit frère de Yasmine ?",
+      "> Le petit frère de Yasmine est drôle et il a les cheveux bouclés.",
+      "? Que voient les enfants devant la porte du garage ?",
+      "> Les enfants voient des petites traces par terre.",
+      "? Est-ce que les enfants ont trouvé l’animal recherché ?",
+      "> Non, les enfants n’ont pas trouvé l’animal recherché."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM2_S1",
+   "stage": "3",
+   "week": "2",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : à l’intérieur, à l’extérieur, devant, derrière…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 39 : activités 1 et 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= À l’intérieur | À l’extérieur | Devant | Derrière | Au-dessus | Au-dessous | Le jardin | Un potager | Un arbre fruitier | Planter | Arroser | Une terrasse"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Je décris la scène",
+      "? Que fait Karim ?",
+      "? Que fait Salma ?",
+      "? Où se trouve le jardin ?",
+      "? Comment est le potager ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM2_S2",
+   "stage": "3",
+   "week": "2",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Qu’est-ce que tu as fait avec ton grand-père ?",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Qu’est-ce que tu as fait avec ton grand-père ?",
+      "2. Point de langue",
+      "- Utiliser les verbes du 1er groupe au passé composé",
+      "3. Lecture",
+      "- Difficulté de lecture « an et em »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43 : activité 1",
+      "- Page 41"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce que tu as fait avec ton grand-père ?",
+      "? Qu’est-ce que tu as fait avec ta grand-mère ?",
+      "? Qu’est-ce que tu as fait avec ton frère ?",
+      "? Qu’est-ce que tu as fait avec ta sœur ?",
+      "? Qu’est-ce que tu as fait avec … ?",
+      "# Je réponds",
+      "> J’ai planté des légumes avec mon grand-père.",
+      "> J’ai arrosé des arbres fruitiers avec ma grand-mère.",
+      "> J’ai joué avec mon frère.",
+      "> J’ai regardé la télévision avec ma sœur.",
+      "> J’ai …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Les verbes du 1er groupe au passé composé",
+      "- J’ai planté des fleurs.",
+      "- Nous avons placé le vase devant la maison.",
+      "- Elles ont joué au ballon.",
+      "- Nous avons passé une belle journée.",
+      "- Vous avez planté des légumes.",
+      "- Ils ont posé un banc.",
+      "# Lecture",
+      "= an em | planter | tempête | banc | content | vacances",
+      "- Nous avons planté des arbres fruitiers.",
+      "- Vous avez passé vos vacances à la campagne.",
+      "- Nous étions très contents.",
+      "- Le banc est sous un arbre."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM2_S3",
+   "stage": "3",
+   "week": "2",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Où se trouve le potager ?",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Où se trouve le potager ?",
+      "2. Point de langue",
+      "- Les indicateurs de lieu et leurs contraires : À l’intérieur, à l’extérieur, au-dessus, au-dessous, devant, derrière",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43 : activité 2",
+      "- Page 41 : activités 2 et 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Où se trouve le potager ?",
+      "? Où se trouvent les arbres fruitiers ?",
+      "? Où se trouve le jardin ?",
+      "? Où se trouve la terrasse ?",
+      "# Je réponds",
+      "> Le potager est devant la maison.",
+      "> Les arbres fruitiers sont derrière la maison.",
+      "> Le jardin est à côté de la maison.",
+      "> Le banc est au-dessous de l’arbre.",
+      "> … est …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- À l’intérieur À l’extérieur",
+      "= Au-dessus | Au-dessous | Devant | Derrière",
+      "- Le jardin est à l’extérieur de la maison.",
+      "- Le potager est devant la maison.",
+      "- Le potager est à l’extérieur de la maison.",
+      "- Le banc est au-dessous de l’arbre.",
+      "- Le jardin est derrière la maison.",
+      "# Lecture",
+      "? Que fait Manal avec sa grand-mère ?",
+      "> Manal plante des légumes."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM2_S4",
+   "stage": "3",
+   "week": "2",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « La maison de mes grands-parents »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 42",
+      "# À la maison",
+      "- Dans la page 43, mettre en ordre ces mots pour écrire une phrase correcte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "? Tu as un frère ? Comment est ton frère ?",
+      "? Tu as une sœur ? Comment est ta sœur ?",
+      "? Qu’est-ce que tu as fait avec tes grands-parents ?",
+      "? Où se trouve le potager ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « La maison de mes grands-parents »",
+      "= devant | derrière",
+      "- Devant la maison, il y a un joli jardin et des arbres fruitiers.",
+      "- Au-dessous des arbres, grand-père a placé un banc. Sur la terrasse, grand-mère a mis des pots de fleurs.",
+      "# Écriture",
+      "- Samir a arrosé des fleurs.",
+      "- Sara a planté des légumes."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM2_S5",
+   "stage": "3",
+   "week": "2",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de mon frère ou de ma sœur et de ce que j’ai fait avec mes grands-parents à la campagne",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de mon frère ou de ma sœur et de ce que j’ai fait avec mes grands-parents à la campagne",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 43 : activité 4",
+      "- Page 42"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ton frère ou de ta sœur et de ce que tu as fait avec tes grands-parents.",
+      "> J’ai un … [frère ou sœur].",
+      "> Il s’appelle … Il est …",
+      "> J’ai … avec … … se trouve …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « La maison de mes grands-parents »",
+      "? Où habitent les grands parents de Salma ?",
+      "> Ils habitent dans une maison à la campagne, près de la ville de Fès.",
+      "? Où se trouve le jardin ?",
+      "> Le jardin est devant la maison.",
+      "? Qu’est-ce que le grand-père a planté dans le potager ?",
+      "> Il a planté des légumes.",
+      "# Écriture",
+      "- Karim a planté un arbre fruitier.",
+      "- La fille a planté des légumes.",
+      "- Le garçon a arrosé les arbres.",
+      "- Le potager est devant la maison."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM2_S6",
+   "stage": "3",
+   "week": "2",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le visiteur du jardin »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Le visiteur du jardin"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez trois phrases que vous avez entendues dans le deuxième épisode de l’histoire « Le visiteur du jardin »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qu’est-ce qu’il y a devant la maison ?",
+      "? Qu’est-ce que les enfants ont fait le matin ?",
+      "? Comment tu t’appelles ?",
+      "? Quel âge as-tu ?",
+      "? Tu as un frère ou une sœur ?",
+      "? Comment est ton frère ?",
+      "? Comment est ta sœur ?",
+      "? Tu as des grands-parents ?",
+      "? Qu’est-ce que tu as fait avec ton grand-père ?"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que fait le papa dans le jardin ?",
+      "> Le papa arrose le potager.",
+      "? Où se trouve le potager ?",
+      "> Le potager se trouve derrière la maison.",
+      "? Que voit Samir dans le potager ?",
+      "> Samir voit des traces de pas, un petit trou dans la terre et une plume.",
+      "? Que pense Yasmine ?",
+      "> Yasmine pense que l’animal dort dans l’arbre fruitier.",
+      "? Qu’entendent Yasmine et Samir dans le potager ?",
+      "> Samir et Yasmine entendent un petit bruit.",
+      "? Est-ce que les enfants ont vu l’animal ?",
+      "> Non, l’animal disparait dans le jardin.",
+      "? Que chuchote Samir à propos de ce visiteur ?",
+      "> Samir chuchote que ce visiteur est mystérieux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM3_S1",
+   "stage": "3",
+   "week": "3",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : le repas, le tagine, le couscous, une salade…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 44 : activités 1 et 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Le repas | Le tagine | Le couscous | Une salade | Le sandwich | Le dessert | Un déjeuner | Préparer | Mettre la table | Éplucher | Se laver les mains | Se brosser les dents"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? Qu’est-ce qu’elle est en train de faire ?",
+      "? Que fait son frère ?",
+      "? Qu’est-ce qu’il y a sur la table ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM3_S2",
+   "stage": "3",
+   "week": "3",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Qu’est-ce qu’on mangera aujourd’hui ?",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Qu’est-ce qu’on mangera aujourd’hui ?",
+      "2. Point de langue",
+      "- Utiliser le verbe manger au futur",
+      "3. Lecture",
+      "- Difficulté de lecture : les mots en « ent »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48 : activité 1",
+      "- Page 46"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce qu’on mangera aujourd’hui ?",
+      "? Qu’est-ce qu’on mangera ce soir ?",
+      "? Qu’est-ce qu’on mangera demain ?",
+      "? Qu’est-ce qu’on mangera cet après-midi ?",
+      "# Je réponds",
+      "> Demain, on mangera un sandwich.",
+      "> Cet après-midi, on mangera une pizza.",
+      "> Ce soir, on mangera …",
+      "> Demain, on mangera …",
+      "> …, on mangera …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Le verbe manger au futur",
+      "= Je mangerai | Tu mangeras | Il mangera | Elle mangera | Nous mangerons | Vous mangerez | Ils mangeront | Elles mangeront",
+      "- Tu mangeras un couscous.",
+      "- Vous mangerez un tagine.",
+      "# Lecture",
+      "= Ent | Ils mangent | Elles jouent | Ils préparent",
+      "- Les enfants mettent les plats sur la table.",
+      "- Les voisins préparent le couscous.",
+      "- Grand-mère découpe la viande avec un couteau.",
+      "- On boit du thé et on mange des gâteaux."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM3_S3",
+   "stage": "3",
+   "week": "3",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Qu’est-ce qu’on fait avant les repas ?",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Qu’est-ce qu’on fait avant les repas ?",
+      "2. Point de langue",
+      "- Avant, après",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48 : activité 2",
+      "- Page 46 : activités 2 et 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qu’est-ce qu’on fait avant le repas ?",
+      "? Qu’est-ce qu’on fait après le repas ?",
+      "? Qu’est-ce qu’on fait avant de dormir ?",
+      "? Qu’est-ce qu’on fait après l’école ?",
+      "? Qu’est-ce qu’on fait … le repas ?",
+      "# Je réponds",
+      "> Avant le repas, on se lave les mains.",
+      "> Après le repas, on se brosse les dents.",
+      "> Avant de dormir, on met le pyjama.",
+      "> Après l’école, on va à la maison.",
+      "> Avant le repas, on …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "= Avant | Après",
+      "- On se lave les mains avant le repas.",
+      "- On se brosse les dents après le déjeuner.",
+      "- Avant le repas, ils mettent la table.",
+      "- On prépare le repas avant midi.",
+      "- Avant de dormir, on se brosse les dents.",
+      "- Après le dîner, elle va se coucher.",
+      "# Lecture",
+      "? Qu’est-ce que Farid mangera aujourd’hui ?",
+      "> Farid mangera un tagine."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM3_S4",
+   "stage": "3",
+   "week": "3",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue et texte : « Un repas en famille »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 47",
+      "# À la maison",
+      "- Dans la page 48, mettre en ordre ces mots pour écrire une phrase correcte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "> Bonjour !",
+      "> Salut !",
+      "? Qu’est-ce que tu as fait avec ta grand-mère ?",
+      "> Avec ma grand-mère, j’ai arrosé des arbres fruitiers.",
+      "? Où se trouvent les arbres fruitiers ?",
+      "> Les arbres fruitiers sont derrière la maison.",
+      "? Qu’est-ce qu’on mangera aujourd’hui ?",
+      "> À bientôt Majd !",
+      "? Qu’est-ce qu’on fait avant le repas ?",
+      "> Avant le repas, on se lave les mains.",
+      "? Et qu’est-ce qu’on fait après le repas ?",
+      "> Après le repas, on se brosse les dents.",
+      "> Au revoir !",
+      "> À bientôt !"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Un repas en famille »",
+      "= Avant | Après",
+      "# Écriture",
+      "= un tagine | un gâteau | grand-mère",
+      "- Lina prépare une salade.",
+      "- Sara mange un couscous."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM3_S5",
+   "stage": "3",
+   "week": "3",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de ce qu’on va manger et de ce qu’on fait avant et après le repas",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de ce qu’on va manger et de ce qu’on fait avant et après le repas",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 48 : activité 4",
+      "- Page 47"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ce que tu as fait avec tes grands-parents, de ce que tu mangeras et de ce que tu fais avant et après chaque repas ou autre chose."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "- Texte : « Un repas en famille »",
+      "? Pourquoi la famille de Hamza se réunit chez sa grand-mère ?",
+      "> La famille de Hamza se réunit chez sa grand-mère pour déjeuner ensemble.",
+      "? Qu’est-ce que la famille mangera au déjeuner ?",
+      "> Du pain, des salades, un tajine de viande aux légumes et des frites et des fruits frais.",
+      "? Que fait la famille après le repas ?",
+      "> Après le repas, ils prennent du thé à la menthe …",
+      "# Écriture",
+      "- Elle prépare un tagine.",
+      "- Sami se lave les mains avant le repas.",
+      "- Karima se brosse les dents après le repas.",
+      "- Ma grand-mère prépare un couscous.",
+      "- Tu prépares une salade."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM3_S6",
+   "stage": "3",
+   "week": "3",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le visiteur du jardin »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Le visiteur du jardin"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez trois phrases que vous avez entendues dans le troisième épisode de l’histoire « Le visiteur du jardin »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Où se réunit la famille de Lina ?",
+      "? Comment tu t’appelles ?",
+      "? Quel âge as-tu ?",
+      "? Tu as un frère ou une sœur ?",
+      "? Comment est ton frère ?",
+      "? Tu as des grands-parents ?",
+      "? Qu’est-ce que tu aimes manger ?",
+      "? Qu’est-ce que tu dois faire avant le repas ?",
+      "? Qu’est-ce que tu dois faire après le repas ?",
+      "# Je lis, j’écris",
+      "- Elle a préparé un gâteau.",
+      "- Maman épluche les légumes."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que demande la maman à Yasmine et Samir ?",
+      "? Qu’est-ce qu’on mangera aujourd’hui ?",
+      "? Que veut manger Samir ?",
+      "> Samir veut manger un tagine, du couscous, une grande salade et des sandwichs.",
+      "? Que font Yasmine et Samir avant de manger ?",
+      "> Yasmine se lave les mains et Samir se brosse les dents.",
+      "? Que font Samir et Yasmine ensuite ?",
+      "> Yasmine et Samir aident leur maman à mettre la table dans la terrasse.",
+      "? Pourquoi Samir s’arrête-t-il ?",
+      "> Samir s’arrête parce qu’un morceau de pain est tombé sous la table.",
+      "? Que voit Yasmine sous la table à côté du morceau de pain ?",
+      "> Yasmine voit des petites traces.",
+      "? Pourquoi Samir sourit ?",
+      "> Samir sourit parce que le visiteur du jardin était là."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM4_S1",
+   "stage": "3",
+   "week": "4",
+   "session": "1",
+   "lab": "Séance 1 · Vocabulaire",
+   "title": "Vocabulaire : célébrer, partager, venir, la fête de l’Aïd…",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Présentation du vocabulaire",
+      "2. Exploitation du vocabulaire",
+      "3. Activités de vocabulaire sur livret"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 49 : activités 1 et 2"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Les mots",
+     "m": [
+      "= Célébrer | Partager | Venir | La fête de l’Aïd | Des habits | Neuf | Content | Des gâteaux marocains | L’oncle | La tante | Le cousin | La cousine"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Je m’exprime",
+     "m": [
+      "# Je décris la scène",
+      "? Qui est-ce ?",
+      "? C’est quelle fête ?",
+      "? Où se trouve Karim ?",
+      "? Avec qui se trouve Karim ?",
+      "? Où sont-ils assis ?",
+      "? Pourquoi sont-ils venus chez le grand-père ?",
+      "? Qu’est-ce qu’ils portent ?",
+      "? Que mangent-ils ?",
+      "? Comment sont-ils ?"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM4_S2",
+   "stage": "3",
+   "week": "4",
+   "session": "2",
+   "lab": "Séance 2 · Acte de parole",
+   "title": "Qui va venir à la fête ?",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Qui va venir à la fête ?",
+      "2. Point de langue",
+      "- Utiliser les verbes au futur proche",
+      "3. Lecture",
+      "- Mots avec difficultés : lire des mots avec le son « é »"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53 : activité 1",
+      "- Page 51"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Qui va venir à la fête ?",
+      "? Qui va venir à l’anniversaire ?",
+      "? Qui va venir à la maison ?",
+      "# Je réponds",
+      "> Mes cousins et mes cousines vont venir à la fête.",
+      "> Mes oncles et mes tantes vont venir à la fête.",
+      "> Mes voisins et mes voisines vont venir à la fête.",
+      "> Mes copains et mes copines vont venir à la fête.",
+      "> … va venir à la fête."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Le futur proche",
+      "- Avoir au présent",
+      "- L’infinitif du verbe conjugué",
+      "- Va manger",
+      "= allons | acheter | allez | porter | vais | venir | vont | jouer",
+      "- Tu vas manger un couscous.",
+      "# Lecture",
+      "= é | célébrer | chez | Le marché"
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM4_S3",
+   "stage": "3",
+   "week": "4",
+   "session": "3",
+   "lab": "Séance 3 · Acte de parole",
+   "title": "Comment sont les cousins ?",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Acte de parole",
+      "- Comment sont les cousins ?",
+      "2. Point de langue",
+      "- Le pluriel des adjectifs qualificatifs",
+      "3. Lecture",
+      "- Lire et comprendre des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53 : activité 2",
+      "- Page 51 : activités 2 et 4"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je parle",
+     "m": [
+      "# Je demande",
+      "? Comment sont tes cousins ?",
+      "? Comment sont tes cousines ?",
+      "? Comment sont tes oncles ?",
+      "? Comment sont tes tantes ?",
+      "? Comment est … ?",
+      "# Je réponds",
+      "> Mes cousins sont très contents.",
+      "> Mes cousines sont très belles.",
+      "> Mes oncles sont heureux.",
+      "> Mes tantes sont très gentilles.",
+      "> … est …"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Point de langue",
+      "- Le pluriel des adjectifs",
+      "- Le nombre",
+      "- Le garçon est content.",
+      "- Il est beau.",
+      "- Il est neuf.",
+      "- La fille est contente.",
+      "- Elle est belle.",
+      "- Elle est neuve.",
+      "# Lecture",
+      "? Qui va venir à la fête chez Nada ?",
+      "> La tante et les cousins de Nada vont venir à la fête."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM4_S4",
+   "stage": "3",
+   "week": "4",
+   "session": "4",
+   "lab": "Séance 4 · Dialogue",
+   "title": "Dialogue : « Qui va venir à la fête ? »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Dialogue",
+      "- Dialogue reprenant les actes de parole enseignés",
+      "2. Lecture",
+      "- Texte : Fluidité",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 52",
+      "# À la maison",
+      "- Dans la page 53, mettre en ordre ces mots pour écrire une phrase correcte."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je joue le dialogue",
+     "m": [
+      "> Bonjour !",
+      "> Salut !",
+      "? Est-ce que tu as un frère ?",
+      "> Oui, j’ai un frère, il s’appelle Samir.",
+      "? Il est comment ton frère ?",
+      "> Il est grand. Il a des cheveux courts et bouclés.",
+      "> À bientôt Majd !",
+      "? Qu’est-ce que tu as fait avec ton grand-père ?",
+      "> Avec mon grand-père, j’ai planté des légumes.",
+      "? Où se trouve le potager ?",
+      "> Le potager est devant la maison.",
+      "? Qu’est-ce qu’on mangera aujourd’hui ?",
+      "? Qu’est-ce qu’on fait avant le repas ?",
+      "> Avant le repas, on se lave les mains.",
+      "? Qu’est-ce qu’on fait après le repas ?",
+      "> Après le repas, on se brosse les dents.",
+      "? Qui va venir aujourd’hui ?",
+      "> Mes cousins et mes cousines vont venir à la fête.",
+      "? Comment sont tes cousins ?",
+      "> Mes cousins sont très contents.",
+      "> À bientôt !",
+      "> Au revoir !"
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "= Ensuite pour",
+      "# Écriture",
+      "= Contents | Les enfants | Mon oncle",
+      "- Mes cousines sont contentes.",
+      "- Ma tante va venir à la fête."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM4_S5",
+   "stage": "3",
+   "week": "4",
+   "session": "5",
+   "lab": "Séance 5 · Prise de parole",
+   "title": "Prendre la parole pour parler de la famille, de ce qu’on mange et de la fête",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Prise de parole",
+      "- Prendre la parole pour parler de la famille, de ce qu’on mange et de la fête",
+      "2. Lecture",
+      "- Comprendre un texte",
+      "3. Écriture",
+      "- Écrire des phrases"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# Pages et activités",
+      "- Page 53 : activité 4",
+      "- Page 52"
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je prends la parole",
+     "m": [
+      "- Parle de ton frère ou ta sœur, de ce que tu as fait avec tes grands-parents, de ce que tu mangeras, de ce que tu fais avant et après chaque repas et de la fête."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "À retenir",
+     "m": [
+      "# Lecture",
+      "? Où va la famille de Rim le jour de l’Aïd ?",
+      "> Chez mes grands-parents, du côté de mon père.",
+      "? Qu’est-ce qu’il y a sur la table ?",
+      "> Sur la table, il y a des gâteaux, des galettes au miel, du thé et du jus.",
+      "? Pourquoi les cousines courent-elles vers Rim ?",
+      "> Pour me montrer leurs jolies robes.",
+      "? Pourquoi les cousines courent vers Rim ?",
+      "# Écriture",
+      "- Mes cousines vont venir à la fête.",
+      "- Mes oncles sont contents.",
+      "- Les cousins de Sami sont très gentils.",
+      "- Mes cousines vont venir à la fête de l’Aïd.",
+      "- Mon oncle va venir à la fête."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  },
+  {
+   "src": "NE_FR_N4_P3_SEM4_S6",
+   "stage": "3",
+   "week": "4",
+   "session": "6",
+   "lab": "Séance 6 · Révision",
+   "title": "Révision et histoire : « Le visiteur du jardin »",
+   "boxes": [
+    {
+     "h": "Plan de la séance",
+     "m": [
+      "1. Révision",
+      "- Vocabulaire",
+      "- Lire un texte",
+      "- Écrire des mots et des phrases",
+      "- Répondre à des questions en rafales",
+      "2. Lecture offerte",
+      "- Le visiteur du jardin"
+     ],
+     "c": "#7A1145"
+    },
+    {
+     "h": "Dans le livret et à la maison",
+     "m": [
+      "# À la maison",
+      "- Écrivez trois phrases que vous avez entendues dans le troisième épisode de l’histoire « Le visiteur du jardin »."
+     ],
+     "c": "#1F5F8B"
+    },
+    {
+     "h": "Je révise",
+     "m": [
+      "# Questions en rafales",
+      "? Qui va venir chez Sara ?",
+      "? Comment sont les cousins de Sara ?",
+      "? Comment tu t’appelles ?",
+      "? Quel âge as-tu ?",
+      "? Tu as un frère ou une sœur ?",
+      "? Comment est ton frère ?",
+      "? Tu as des grands-parents ?",
+      "? Qu’est-ce que tu aimes manger ?",
+      "? Qu’est-ce que tu dois faire avant le repas ?",
+      "? Qu’est-ce que tu dois faire après le repas ?",
+      "? Qui va venir à la fête ?",
+      "? Que portent tes cousins à la fête ?",
+      "? Comment sont tes cousins ?",
+      "# Je lis, j’écris",
+      "- Mes cousins vont venir chez moi.",
+      "- Ma tante est belle."
+     ],
+     "c": "#B7791F"
+    },
+    {
+     "h": "Lecture offerte",
+     "m": [
+      "? Que porte la famille le jour de l’Aïd ?",
+      "> Des habits neufs, des chaussures propres et met un parfum léger.",
+      "? Que pose la maman sur la table ?",
+      "> La maman pose des gâteaux marocains sur la table.",
+      "? Qui va venir à la fête ?",
+      "> La tante de Samir, son oncle, son cousin et sa cousine.",
+      "? Que voient les enfants dans le jardin ?",
+      "> Ils voient de nouvelles traces plus claires.",
+      "? Où avance Yassmine doucement ?",
+      "> Yasmine avance doucement vers un gros pot de fleurs.",
+      "? Que trouve Yasmine derrière le pot de fleurs ?",
+      "> Elle trouve un petit hérisson.",
+      "? Que dit Samir ?",
+      "> Il est gentil. Il vient juste chercher un peu de nourriture.",
+      "? Que dit la maman ?",
+      "? Comment Samir va appeler le hérisson et pourquoi ?",
+      "> Il va l’appeler Picot parce qu’il pique."
+     ],
+     "c": "#2E7D3A"
+    }
+   ]
+  }
+ ]
+}

@@ -947,21 +947,49 @@
 
   /* ===== Teacher guide: المقررات الدراسية (curricula). Add items to CUR: cy = l (lycée) | c (collège) | p (primaire, مدارس الريادة). Each PDF also needs page images + a PDF_PAGES entry. ===== */
   var CURCY=[['p','الابتدائي (مدارس الريادة)','Primaire (écoles pionnières)'],['c','الثانوي الإعدادي','Collège'],['l','الثانوي التأهيلي','Lycée']];
-  var CUR=[
-    /* 2026-12-21: the 34 primary PDFs «مع الخرائط الذهنية» were removed (not official). Add only official explicit-teaching lessons. Files stay in docs/ so old links work. */
-  ];
+  var CUR=[];
+  /* pioneer lessons: written by tools/mental-card/pack.py (data in assets/pio/); do not edit by hand */
+  var PIO_SETS={"ar-n1-2":[46,"e7e019"],"ar-n1":[55,"319df0"],"ar-n2":[55,"ac4096"],"ar-n3-4":[43,"7c32d9"],"ar-n3":[48,"2e1806"],"ar-n4":[56,"dddeac"],"ar-n5-6":[41,"804ed6"],"ar-n5":[55,"3a4dc3"],"ar-n6":[55,"6e7d24"],"es-n1":[12,"3062c4"],"es-n2":[13,"5e1f7d"],"es-n3":[13,"228bbc"],"es-n4":[12,"36a160"],"es-n5":[13,"264cb8"],"es-n6":[13,"40708d"],"fr-n1-2":[49,"612cb4"],"fr-n1":[55,"013465"],"fr-n2":[55,"378dcd"],"fr-n3-4":[49,"41a6e3"],"fr-n3":[59,"a1f539"],"fr-n4":[55,"276bd6"],"fr-n5-6":[43,"88e3bc"],"fr-n5":[59,"0f4fde"],"fr-n6":[49,"8e12a3"],"math-n1-2":[42,"1f6a19"],"math-n1":[54,"b67a52"],"math-n2":[52,"e9b412"],"math-n3-4":[37,"07b4d9"],"math-n3":[54,"60991a"],"math-n4":[43,"5c59df"],"math-n5-6":[48,"3c4228"],"math-n5":[53,"413f0d"],"math-n6":[39,"f672c2"],"sup-ar-n1":[24,"7901ba"],"sup-ar-n2":[48,"26e4a9"],"sup-ar-n3":[72,"8a9382"],"sup-ar-n4":[72,"c801c0"],"sup-ar-n5":[72,"4b7793"],"sup-ar-n6":[72,"207aec"],"sup-es-n1":[1,"dbf192"],"sup-es-n2":[1,"bc7294"],"sup-es-n3":[1,"d7663c"],"sup-es-n4":[1,"9928da"],"sup-es-n5":[1,"8246ca"],"sup-es-n6":[1,"97e4b5"],"sup-fr-n1":[24,"7e12cb"],"sup-fr-n2":[24,"4af4cf"],"sup-fr-n3":[72,"73dacc"],"sup-fr-n4":[72,"b916b6"],"sup-fr-n5":[72,"0ed00d"],"sup-fr-n6":[72,"d08b44"],"sup-ma-n1":[24,"fb146f"],"sup-ma-n2":[24,"4912db"],"sup-ma-n3":[72,"d88e0c"],"sup-ma-n4":[71,"661b55"],"sup-ma-n5":[72,"b82208"],"sup-ma-n6":[72,"3076a1"]};
   /* subjects (sub-tabs inside each cycle): a subject appears as soon as one item uses it (sub:['اسم المادة','Nom']); ones listed in CURSUB show first, in this order, even before they have lessons ("قريبًا") */
   var CURSUB={p:[['اللغة العربية','Arabe'],['اللغة الفرنسية','Français'],['الرياضيات','Mathématiques'],['النشاط العلمي','Éveil scientifique']],c:[],l:[]};
-  var curCy='p',curSub={},curCyEl=document.getElementById('curCy'),curSubEl=document.getElementById('curSub'),curList=document.getElementById('curList');
+  var curCy='p',curSub={},curLv='',curMd='s',curLvEl=document.getElementById('curLv'),curCyEl=document.getElementById('curCy'),curSubEl=document.getElementById('curSub'),curMdEl=document.getElementById('curMd'),curList=document.getElementById('curList');
   function subsOf(cy){var out=(CURSUB[cy]||[]).slice(),seen={};out.forEach(function(s){seen[s[0]]=1});
     CUR.forEach(function(x){if(x.cy===cy&&x.sub&&!seen[x.sub[0]]){seen[x.sub[0]]=1;out.push(x.sub)}});return out}
-  function renderCur(){if(!curList)return;var l=root.lang,ar=l==='ar';
-    curCyEl.innerHTML=CURCY.map(function(c){var n=CUR.filter(function(x){return x.cy===c[0]}).length;return '<button type="button" class="chip" data-cy="'+c[0]+'" aria-pressed="'+(c[0]===curCy)+'">'+(ar?c[1]:c[2])+(n?' ('+n+')':'')+'</button>'}).join('');
-    var subs=subsOf(curCy);
-    if(!curSub[curCy]){var f=subs.filter(function(s){return CUR.some(function(x){return x.cy===curCy&&x.sub&&x.sub[0]===s[0]})})[0]||subs[0];curSub[curCy]=f?f[0]:''}
+  /* pioneer lessons (primary): subject > lessons/support > level > week or path; each lesson = mental card page (bitaqa.html) + official PowerPoint on Drive */
+  var PIOC={'اللغة العربية':['ar','ar'],'اللغة الفرنسية':['fr','fr'],'الرياضيات':['math','ma'],'النشاط العلمي':['es','es']},PIOL=['1','2','3','4','5','6','1+2','3+4','5+6'],pioData={},pioWant='';
+  function pioKey(sub,md,lv){var c=PIOC[sub];return c?(md==='d'?'sup-'+c[1]:c[0])+'-n'+lv.replace('+','-'):''}
+  function pioCount(sub,md){return PIOL.reduce(function(n,v){var s=PIO_SETS[pioKey(sub,md,v)];return n+(s?s[0]:0)},0)}
+  function pioRows(k,ar){var D=pioData[k],g='',st=0,h='',open=true,sup=k.indexOf('sup')===0;
+    D.l.forEach(function(x){var id=x.g.join('-');
+      if(id!==g){if(g)h+='</ul></details>';g=id;
+        if(!sup&&x.g[0]!==st){st=x.g[0];h+='<h3 class="pio-st">'+(ar?'المرحلة ':'Période ')+st+'</h3>'}
+        var n=D.l.filter(function(y){return y.g.join('-')===id}).length;
+        h+='<details class="pio-w"'+(open?' open':'')+'><summary><b>'+(sup?(ar?'المسار ':'Parcours ')+x.g[0]:(ar?'الأسبوع ':'Semaine ')+x.g[1])+'</b><small>'+(ar?(n===1?'درس واحد':n===2?'درسان':n<11?n+' دروس':n+' درسا'):n+(n>1?' leçons':' leçon'))+'</small></summary><ul>';open=false}
+      var day=sup&&!/-es-/.test(k);
+      h+='<li><span class="pio-n">'+(ar?(day?'اليوم ':'الحصة '):(day?'Jour ':'Séance '))+x.n+'</span><b dir="'+(D.fr?'ltr':'rtl')+'" lang="'+(D.fr?'fr':'ar')+'">'+esc(x.t)+'</b><span class="pio-a"><a class="pio-m" href="bitaqa.html#'+k+'/'+x.i+'">'+(ar?'البطاقة الذهنية':'Carte mentale')+'</a>'+(x.p?'<a href="https://drive.google.com/file/d/'+x.p+'/view" target="_blank" rel="noopener">PowerPoint</a>':'')+(x.f?'<a href="https://drive.google.com/file/d/'+x.f+'/view" target="_blank" rel="noopener">'+(ar?'ملحق PDF':'Annexe PDF')+'</a>':'')+'</span></li>'});
+    return h+(g?'</ul></details>':'')}
+  function renderPio(ar){var sub=curSub.p,has=function(v){return !!PIO_SETS[pioKey(sub,curMd,v)]};
+    if(!has(curLv))curLv=PIOL.filter(has)[0]||'';
+    curMdEl.innerHTML=[['s','الدروس','Leçons'],['d','دروس الدعم','Soutien']].filter(function(m){return pioCount(sub,m[0])}).map(function(m){return '<button type="button" class="chip" data-md="'+m[0]+'" aria-pressed="'+(m[0]===curMd)+'">'+(ar?m[1]:m[2])+' ('+pioCount(sub,m[0])+')</button>'}).join('');
+    curLvEl.innerHTML=PIOL.filter(has).map(function(v){return '<button type="button" class="chip" data-lv="'+v+'" aria-pressed="'+(v===curLv)+'">'+(ar?'المستوى ':'Niveau ')+'<bdi>'+v+'</bdi></button>'}).join('');
+    var k=pioKey(sub,curMd,curLv),note='<p class="pio-note">'+(ar?'البطاقات الذهنية من إعداد المكتب الإقليمي انطلاقا من عروض الدروس، وليست وثائق رسمية للوزارة.':'Cartes mentales préparées par le bureau provincial à partir des présentations des leçons ; documents non officiels.')+'</p>';
+    pioWant=k;try{sessionStorage.setItem('fae-pio',JSON.stringify([sub,curMd,curLv]))}catch(e){}
+    if(pioData[k]){curList.innerHTML=note+pioRows(k,ar);return}
+    curList.innerHTML=note+'<p class="pio-note">'+(ar?'جارٍ تحميل الدروس…':'Chargement des leçons…')+'</p>';
+    fetch('assets/pio/'+k+'.json?v='+PIO_SETS[k][1]).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){pioData[k]=d;if(pioWant===k)curList.innerHTML=note+pioRows(k,root.lang==='ar')})
+      .catch(function(){if(pioWant===k)curList.innerHTML=note+'<p class="pio-note">'+(root.lang==='ar'?'تعذّر تحميل الدروس. تحقق من الاتصال بالإنترنت، ثم اختر المستوى مرة أخرى.':'Chargement impossible. Vérifiez votre connexion, puis choisissez de nouveau le niveau.')+'</p>'})}
+  function renderCur(){if(!curList)return;var l=root.lang,ar=l==='ar',pn=Object.keys(PIO_SETS).length;
+    var cyc=CURCY.filter(function(c){return (c[0]==='p'&&pn)||CUR.some(function(x){return x.cy===c[0]})});
+    curCyEl.hidden=cyc.length<2;
+    curCyEl.innerHTML=cyc.map(function(c){return '<button type="button" class="chip" data-cy="'+c[0]+'" aria-pressed="'+(c[0]===curCy)+'">'+(ar?c[1]:c[2])+'</button>'}).join('');
+    var subs=subsOf(curCy),pio=curCy==='p'&&pn>0;
+    var cnt=function(s){return pio?pioCount(s[0],'s')+pioCount(s[0],'d'):CUR.filter(function(x){return x.cy===curCy&&x.sub&&x.sub[0]===s[0]}).length};
+    subs=subs.filter(cnt);
+    if(!curSub[curCy])curSub[curCy]=subs[0]?subs[0][0]:'';
     curSubEl.hidden=!subs.length;
-    curSubEl.innerHTML=subs.map(function(s){var n=CUR.filter(function(x){return x.cy===curCy&&x.sub&&x.sub[0]===s[0]}).length;
-      return '<button type="button" class="chip'+(n?'':' soon')+'" data-sub="'+esc(s[0])+'" aria-pressed="'+(s[0]===curSub[curCy])+'">'+esc(ar?s[0]:s[1])+(n?' ('+n+')':' · '+(ar?'قريبًا':'bientôt'))+'</button>'}).join('');
+    curSubEl.innerHTML=subs.map(function(s){return '<button type="button" class="chip" data-sub="'+esc(s[0])+'" aria-pressed="'+(s[0]===curSub[curCy])+'">'+esc(ar?s[0]:s[1])+' ('+cnt(s)+')</button>'}).join('');
+    curLvEl.hidden=curMdEl.hidden=!pio;curList.classList.toggle('pio',pio);
+    if(pio){renderPio(ar);return}
     var res=CUR.filter(function(x){return x.cy===curCy&&(!subs.length||(x.sub&&x.sub[0]===curSub[curCy]))});
     curList.innerHTML=res.length?res.map(function(d){var fn=d.file.split('/').pop(),th='docs/pages/'+fn.replace(/\.pdf$/,'')+' - صفحة 1.jpg',sz=d.kb>=1024?(d.kb/1024).toFixed(1)+' MB':d.kb+' KB';
       return '<article class="dc"><img class="thumb" loading="lazy" src="'+encodeURI(th)+'" alt="" data-preview="'+d.file+'" data-title="'+esc(d[l])+'" data-fname="'+fn+'"><div class="top"><span class="org">'+(ar?d.sub[0]:d.sub[1])+'</span><span class="fmt">PDF</span></div><h3>'+esc(d[l])+'</h3><p>'+esc(ar?d.dar:d.dfr)+'</p><div class="ft"><span class="size">PDF · '+sz+'</span><span class="btns"><button class="pv" type="button" data-preview="'+d.file+'" data-title="'+esc(d[l])+'" data-fname="'+fn+'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>'+(ar?'معاينة':'Aperçu')+'</button><a class="dl" href="'+d.file+'" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>'+(ar?'تحميل':'Télécharger')+'</a></span></div></article>'}).join('')
@@ -969,6 +997,9 @@
   }
   if(curCyEl){curCyEl.addEventListener('click',function(e){var b=e.target.closest('[data-cy]');if(b&&b.dataset.cy!==curCy){curCy=b.dataset.cy;swapAnim(curList,0,renderCur)}});
     curSubEl.addEventListener('click',function(e){var b=e.target.closest('[data-sub]');if(b&&b.dataset.sub!==curSub[curCy]){curSub[curCy]=b.dataset.sub;swapAnim(curList,0,renderCur)}});
+    curLvEl.addEventListener('click',function(e){var b=e.target.closest('[data-lv]');if(b&&b.dataset.lv!==curLv){curLv=b.dataset.lv;swapAnim(curList,0,renderCur)}});
+    curMdEl.addEventListener('click',function(e){var b=e.target.closest('[data-md]');if(b&&b.dataset.md!==curMd){curMd=b.dataset.md;swapAnim(curList,0,renderCur)}});
+    try{var ps=JSON.parse(sessionStorage.getItem('fae-pio'));if(ps&&PIOC[ps[0]]){curSub.p=ps[0];curMd=ps[1];curLv=ps[2]}}catch(e){}
     document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',renderCur)});renderCur()}
 
   /* ===== Document viewer (in-page) + direct download ===== */
@@ -1757,7 +1788,7 @@
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
   (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;
     var tabs=[].slice.call(tl.querySelectorAll('[role=tab]')),gb=[].slice.call(G.querySelectorAll('.gdb'));
-    if(!CUR.length){var c=document.getElementById('tabCur');if(c)c.dataset.off='1'}
+    if(!CUR.length&&!Object.keys(PIO_SETS).length){var c=document.getElementById('tabCur');if(c)c.dataset.off='1'}
     function live(g){return tabs.filter(function(t){return t.dataset.g===g&&!t.dataset.off})}
     gb.forEach(function(b){if(!live(b.dataset.g).length)b.hidden=true});
     function sync(){var on=tabs.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0];if(!on)return;
@@ -2108,5 +2139,5 @@
   window.addEventListener('scroll',function(){if(Date.now()-navLock<1200||PGX&&PGX!=='home')return;var y=window.scrollY+140,cur=null;allSecs.forEach(function(s){if(s.offsetTop<=y)cur=s});var cid=cur?(ALIAS[cur.id]||cur.id):'top';var idx=-1;links.forEach(function(a,i){if(a.getAttribute('href')==='#'+cid)idx=i});
     if(!PGX&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)idx=links.length-1;
     links.forEach(function(a,i){a.classList.toggle('on',i===idx)})},{passive:true});
-  window.FAE_IDX={EXAM:EXAM,PAST:PAST,ULINKS:ULINKS,ULCAT:ULCAT,DOCSG:DOCSG,ORGS:ORGS,CUR:CUR,CURCY:CURCY,SCH:SCH,COMMUNES:COMMUNES,NOTES:NOTES,norm:norm};
+  window.FAE_IDX={EXAM:EXAM,PAST:PAST,ULINKS:ULINKS,ULCAT:ULCAT,DOCSG:DOCSG,ORGS:ORGS,CUR:CUR,PIO:Object.keys(PIO_SETS).length,CURCY:CURCY,SCH:SCH,COMMUNES:COMMUNES,NOTES:NOTES,norm:norm};
 })();
