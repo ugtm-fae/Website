@@ -8,9 +8,9 @@
   function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   var norm=X.norm;
   /* contexts: [key, ar label, fr label] */
-  var CTX={prom:['حساب الترقي','Calcul de l’avancement'],docs:['الوثائق الإدارية','Documents administratifs'],cal:['رزنامة الأستاذ','Calendrier de l\'enseignant'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],career:['المسار المهني','Carrière'],links:['روابط مفيدة','Liens utiles'],
+  var CTX={pay:['الأجرة الصافية','Salaire net'],prom:['حساب الترقي','Calcul de l’avancement'],docs:['الوثائق الإدارية','Documents administratifs'],cal:['رزنامة الأستاذ','Calendrier de l\'enseignant'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],career:['المسار المهني','Carrière'],links:['روابط مفيدة','Liens utiles'],
     stm:['البلاغات والبيانات','Communiqués'],act:['الأنشطة','Activités'],svc:['الانخراط والخدمات','Adhésion et services'],art:['المقالات','Articles'],site:['أقسام الموقع','Rubriques du site']};
-  var TABCTX={tabWhat:'leave',tabCal:'cal',tabProm:'prom',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabStrike:'leave',tabExam:'exam',tabTen:'career',tabHar:'career',tabRet:'career',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
+  var TABCTX={tabWhat:'leave',tabCal:'cal',tabProm:'prom',tabPay:'pay',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabStrike:'leave',tabExam:'exam',tabTen:'career',tabHar:'career',tabRet:'career',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
   var SECCTX={news:'act',statements:'stm',archive:'stm',services:'svc',articles:'art'};
   /* where the visitor is now: the section under the upper part of the screen, and its open tab */
   function here(){var secs=[].slice.call(document.querySelectorAll('main>section[id]')),cur=null,lim=innerHeight*.45;
