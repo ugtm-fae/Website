@@ -192,12 +192,13 @@ def dossier(pid):
             f'<p class="pg-all"><a href="../akhbar.html#malaffat">كل الملفات التي نتابعها</a></p></section>\n')
 
 # ---- staff-room poster: one A4 page per news item / statement, opened by p/<id>.html#poster ----
+PSTBTN = '<!--pstP-->'  # replaced below: download link, or a print button if the PDF could not be made
 def poster(p):
     if p['ld'] == 'Article' and p['nav'] != 'balaghat.html' or p['id'] in NOINDEX: return ''
     lead, its = p['pst']
     n = len(its)
     li = ''.join('<li>' + (f'<b>{e(a)}</b>' if a else '') + (f'<span>{e(b)}</span>' if b else '') + '</li>' for a, b in its)
-    return (f'<div class="pst" id="pst" hidden data-u="{SITE}p/{p["id"]}.html"><div class="pst-bar"><button type="button" class="btn btn-gold btn-sm" id="pstP">اطبع أو احفظ PDF</button><button type="button" class="btn btn-line btn-sm" id="pstX">رجوع إلى المنشور</button></div>'
+    return (f'<div class="pst" id="pst" hidden data-u="{SITE}p/{p["id"]}.html"><div class="pst-bar">{PSTBTN}<a class="btn btn-line btn-sm" id="pstX" href="../{p["nav"]}#{p["id"] if p["nav"] == "akhbar.html" else "doc-" + p["id"]}">رجوع إلى المنشور</a></div>'
             f'<div class="pst-a"><div class="pst-hd"><img src="../assets/emblem.png" width="80" height="84" alt=""><div><b>{ORG}</b><span>{OFFICE}</span></div><small>{e(p["kind"])}<br>{day(p["d"])}</small></div>'
             f'<div class="pst-t">{e(p["t"])}</div><div class="pst-b">' + ''.join(f'<p>{e(x)}</p>' for x in lead) + (f'<ol{" class=one" if n < 2 else ""}>{li}</ol>' if its else '') + '</div>'
             f'<div class="pst-ft"><div class="pst-q"></div><div><b>امسح الرمز بهاتفك لقراءة {"ال" + p["kind"]} كاملا</b><span dir="ltr">ugtm-fae-taounate.org</span></div></div></div></div>')
@@ -241,15 +242,16 @@ SCRIPT = '''<script>(function(){var R=document.documentElement,b=document.getEle
 var s=document.getElementById('pgSh');if(s)s.onclick=function(){var d={title:document.title,url:s.dataset.u};if(navigator.share)navigator.share(d).catch(function(){});else navigator.clipboard.writeText(d.url).then(function(){s.lastChild.textContent='نُسخ الرابط ✓';setTimeout(function(){s.lastChild.textContent='مشاركة'},1800)})};
 var ds=document.getElementById('dos');if(ds&&Date.now()-new Date(ds.dataset.up+'T12:00:00').getTime()>21*864e5)ds.remove();
 /* staff-room poster (#poster): white A4 page with a QR code; the text shrinks, then drops to headings, until it fits */
-var P=document.getElementById('pst');if(P){var A=P.querySelector('.pst-a'),B=P.querySelector('.pst-b'),done;
+var P=document.getElementById('pst');if(P){var H=location.hash==='#poster',A=P.querySelector('.pst-a'),B=P.querySelector('.pst-b'),done;
 function fit(){var hd=!!B.querySelector('li b'),M=hd?['','nl','ti','nl ti']:['','nl'];for(var m=0;m<M.length;m++){B.className='pst-b '+M[m];for(var z=25;z>=(m<M.length-1?16:11);z-=.5){A.style.setProperty('--z',z+'px');if(B.scrollHeight<=B.clientHeight+1)return}}}
 function size(){A.style.zoom=Math.min(1,(R.clientWidth-20)/794)}
 function show(){var on=location.hash==='#poster';P.hidden=!on;R.classList.toggle('pst-on',on);if(!on)return;scrollTo(0,0);A.style.zoom=1;
 Promise.all([window.qrcode||new Promise(function(ok,no){var q=document.createElement('script');q.src='../assets/vendor/qrcode-1.4.4.js';q.onload=ok;q.onerror=no;document.head.appendChild(q)}).then(function(){var c=qrcode(0,'M');c.addData(P.dataset.u);c.make();P.querySelector('.pst-q').innerHTML=c.createSvgTag({cellSize:4,margin:0,scalable:true})}).catch(function(){}),
 document.fonts.load('700 20px "Noto Kufi Arabic"','ملصق'),document.fonts.load('500 20px "IBM Plex Sans Arabic"','ملصق')]).catch(function(){}).then(function(){fit();return document.fonts.ready}).then(function(){A.style.zoom=1;fit();size();P.dataset.ok=1})}
 show();window.addEventListener('hashchange',show);window.addEventListener('resize',function(){if(!P.hidden)size()});
-document.getElementById('pstX').onclick=function(){history.replaceState(null,'',location.pathname);show()};
-document.getElementById('pstP').onclick=function(){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'ملصق/'+document.body.dataset.post,title:document.title,event:true});window.print()}}
+/* back: to the post on the site (its real section); opened from this very page, just close the poster */
+document.getElementById('pstX').onclick=function(e){if(!H){e.preventDefault();history.replaceState(null,'',location.pathname);show()}};
+document.getElementById('pstP').onclick=function(){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'ملصق/'+document.body.dataset.post,title:document.title,event:true});if(this.tagName==='BUTTON')window.print()}}
 window.addEventListener('load',function(){setTimeout(function(){var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');
 g.onload=function(){var id=document.body.dataset.post;if(id&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'مشاهدة/'+id,title:document.title,event:true})};document.head.appendChild(g)},300)})})()</script>'''
 def page(fn, title, desc, main, nav, image='og-image.png', ld=None, post='', kind='article', extra=''):
@@ -282,12 +284,36 @@ def page(fn, title, desc, main, nav, image='og-image.png', ld=None, post='', kin
 {SCRIPT}
 </body></html>
 '''
-PRINT = '<a class="vmore-pr" href="#poster"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>ملصق لقاعة الأساتذة</span><span>اطبع</span></a>'
+PRINT = '<a class="vmore-pr" href="#poster"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M4 20h16"/></svg>ملصق لقاعة الأساتذة</span><span>تحميل</span></a>'
 def short(s, n=155):
     s = re.sub(r'\s+', ' ', s).strip()
     return s if len(s) <= n else s[:n].rsplit(' ', 1)[0].rstrip('،؛:.') + '…'
 
-os.makedirs(os.path.join(ROOT, 'p'), exist_ok=True)
+os.makedirs(os.path.join(ROOT, 'p', 'pdf'), exist_ok=True)
+def poster_pdfs():
+    """p/pdf/<id>.pdf, one per poster: made by tools/poster-pdf.js (Chromium), only when the poster changed (p/pdf/made.json keeps its fingerprint)"""
+    import hashlib, subprocess
+    J = os.path.join(ROOT, 'p', 'pdf', 'made.json')
+    made = json.load(open(J)) if os.path.exists(J) else {}
+    look = ''.join(l for l in rd('assets/post.css').splitlines() if 'pst' in l)
+    want = {p['id']: hashlib.sha1((poster(p) + look).encode()).hexdigest()[:8] for p in posts if poster(p)}
+    ok = lambda i: made.get(i) == want[i] and os.path.exists(os.path.join(ROOT, 'p', 'pdf', i + '.pdf'))
+    todo = [i for i in want if not ok(i)]
+    if todo:
+        try:
+            out = subprocess.run(['node', os.path.join(ROOT, 'tools', 'poster-pdf.js'), *todo], capture_output=True, text=True, timeout=240).stdout.split()
+        except Exception: out = []
+        made.update({i: want[i] for i in out if i in want})
+        with open(J, 'w') as f: json.dump({i: made[i] for i in sorted(made) if i in want}, f, indent=0)
+        bad = [i for i in todo if not ok(i)]
+        print(f'posters: {len(todo) - len(bad)} PDF made' + (f' · NOT made (needs Chromium, page keeps a print button): {", ".join(bad)}' if bad else ''))
+    for p in posts:
+        if p['id'] not in want: continue
+        f = f'p/{p["id"]}.html'
+        name = 'ملصق - ' + re.sub(r'[\\/:*?"<>|]+', ' ', p['t']).strip() + '.pdf'
+        b = (f'<a class="btn btn-gold btn-sm" id="pstP" href="pdf/{p["id"]}.pdf?v={want[p["id"]]}" download="{e(name)}">تحميل PDF</a>' if ok(p['id'])
+             else '<button type="button" class="btn btn-gold btn-sm" id="pstP">اطبع أو احفظ PDF</button>')
+        wr(f, rd(f).replace(PSTBTN, b))
 SHARE = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>'
 SEC = {'akhbar.html': 'أخبار التعليم', 'balaghat.html': 'البلاغات والبيانات', 'maqalat.html': 'مقالات', 'anshita.html': 'الأنشطة'}
 ORGLD = {'@type': 'Organization', 'name': BRAND, 'url': SITE, 'logo': {'@type': 'ImageObject', 'url': SITE + 'icon-512.png'}}
@@ -300,6 +326,7 @@ for p in posts:
     main = (f'<div class="pg-top"><a href="../{p["nav"]}">{SEC[p["nav"]]}</a><button type="button" class="btn btn-gold btn-sm" id="pgSh" data-u="{url}">{SHARE}<span>مشاركة</span></button></div>\n{p["body"]}\n{dossier(p["id"])}'
             f'<section class="vmore"><h3>اقرأ أيضا</h3><div class="vmore-l">{"".join(map(card, also(p)))}</div>{WA}{PRINT if poster(p) else ""}<p class="pg-all"><a href="./">كل المنشورات</a></p></section>')
     wr(f'p/{p["id"]}.html', page(p['id'] + '.html', p['t'], short(p['s']), main, p['nav'], im, ld, p['id'], extra=poster(p)))
+poster_pdfs()
 wr('p/index.html', page('index.html', 'كل المنشورات', 'كل بلاغات وأخبار ومقالات وأنشطة المكتب الإقليمي للجامعة الحرة للتعليم بتاونات، الأحدث أولا.',
    f'<section class="vmore"><h1>كل المنشورات</h1><div class="vmore-l">{"".join(map(card, posts))}</div>{WA}</section>', 'p/', kind='website'))
 
@@ -307,5 +334,5 @@ sm = rd('sitemap.xml'); A, B = '  <!-- posts: written by tools/build-posts.py --
 sm = re.sub(re.escape(A) + '.*?' + re.escape(B), '', sm, flags=re.S)
 rows = f'  <url><loc>{SITE}p/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>\n' + ''.join(f'  <url><loc>{SITE}p/{p["id"]}.html</loc><lastmod>{p["d"]}</lastmod><priority>0.7</priority></url>\n' for p in posts if p['id'] not in NOINDEX)
 wr('sitemap.xml', sm.replace('</urlset>', A + rows + B + '</urlset>'))
-old = [f for f in os.listdir(os.path.join(ROOT, 'p')) if f != 'index.html' and f[:-5] not in BY]
+old = [f for f in os.listdir(os.path.join(ROOT, 'p')) if f.endswith('.html') and f != 'index.html' and f[:-5] not in BY]
 print(f'p/: {len(posts)} post pages + index' + (f' · no longer in site.html (make them redirects): {", ".join(old)}' if old else ''))
