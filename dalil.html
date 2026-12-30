@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 18b56ccb76d1: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 58f0c9732964: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -14,7 +14,7 @@
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa)-/.test(h))return 'dalil';
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil',ajr:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa)-/.test(h))return 'dalil';
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=d0f947405a">
+<link rel="stylesheet" href="assets/site/site.css?v=e0b8e75a50">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -237,7 +237,7 @@ D.addEventListener('click',function(ev){
       <div class="gdg" id="gdGroups" role="group">
         <button type="button" class="gdb" data-g="docs" aria-pressed="true"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><b><span class="ar">وثائقي</span><span class="fr">Mes documents</span></b><small><span class="ar">استمارات CNOPS والمؤسسة والتعاضدية والتقاعد</span><span class="fr">Formulaires CNOPS, Fondation, MGEN et CMR</span></small></button>
         <button type="button" class="gdb" data-g="rights" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span><b><span class="ar">حقوقي</span><span class="fr">Mes droits</span></b><small><span class="ar">ماذا أفعل إذا…؟ والرخص وقانون الإضراب، بالسند القانوني</span><span class="fr">Que faire si… ?, congés et loi sur la grève, avec les textes</span></small></button>
-        <button type="button" class="gdb" data-g="career" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4v-6H3zM10 20h4V9h-4zM17 20h4V4h-4z"/></svg></span><b><span class="ar">مساري المهني</span><span class="fr">Ma carrière</span></b><small><span class="ar">الرزنامة والترسيم والحركة الانتقالية والامتحان المهني والتقاعد</span><span class="fr">Calendrier, titularisation, mutation, examen et retraite</span></small></button>
+        <button type="button" class="gdb" data-g="career" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4v-6H3zM10 20h4V9h-4zM17 20h4V4h-4z"/></svg></span><b><span class="ar">مساري المهني</span><span class="fr">Ma carrière</span></b><small><span class="ar">الرزنامة والترسيم والترقي والأجرة والحركة الانتقالية والامتحان المهني والتقاعد</span><span class="fr">Calendrier, titularisation, promotion, salaire, mutation, examen et retraite</span></small></button>
         <button type="button" class="gdb" data-g="places" aria-pressed="false"><span class="gdi" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v9h14v-9M10 19v-5h4v5"/></svg></span><b><span class="ar">المؤسسات والروابط</span><span class="fr">Écoles et liens</span></b><small><span class="ar">مؤسسات إقليم تاونات والمواقع الرسمية المفيدة</span><span class="fr">Écoles de la province de Taounate et sites officiels utiles</span></small></button>
       </div>
       <div class="tabs gd-tabs" role="tablist" hidden>
@@ -249,6 +249,7 @@ D.addEventListener('click',function(ev){
           <button type="button" role="tab" id="tabCal" data-g="career" aria-selected="false" aria-controls="pCal"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4z"/><path d="M4 10h16M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></svg></span><span class="gtt"><b><span class="ar">رزنامة الأستاذ</span><span class="fr">Calendrier</span></b><small><span class="ar">العطل والامتحانات والآجال الإدارية للموسم</span><span class="fr">Vacances, examens et échéances de l’année</span></small></span></button>
           <button type="button" role="tab" id="tabTen" data-g="career" aria-selected="false" aria-controls="pTen"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span class="gtt"><b><span class="ar">الترسيم</span><span class="fr">Titularisation</span></b><small><span class="ar">مدة التمرين ولجنة الترسيم وحساب المعدل</span><span class="fr">Stage, commission et calcul de la moyenne</span></small></span></button>
           <button type="button" role="tab" id="tabHar" data-g="career" aria-selected="false" aria-controls="pHar"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></svg></span><span class="gtt"><b><span class="ar">نقط الحركة الانتقالية</span><span class="fr">Points de mutation</span></b><small><span class="ar">حاسبة النقط حسب المذكرة 030X26 لسنة 2026</span><span class="fr">Calcul des points selon la note 030X26 de 2026</span></small></span></button>
+          <button type="button" role="tab" id="tabPay" data-g="career" aria-selected="false" aria-controls="pPay"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/></svg></span><span class="gtt"><b><span class="ar">الأجرة الصافية</span><span class="fr">Salaire net</span></b><small><span class="ar">احسبها بندا بندا من النصوص الرسمية</span><span class="fr">Calcul ligne par ligne, d’après les textes</span></small></span></button>
           <button type="button" role="tab" id="tabExam" data-g="career" aria-selected="false" aria-controls="pExam"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v5"/></svg></span><span class="gtt"><b><span class="ar">الامتحان المهني</span><span class="fr">Examen professionnel</span></b><small><span class="ar">بطاقات التوصيف والمراجع ومواضيع الدورات السابقة</span><span class="fr">Fiches descriptives, textes et anciens sujets</span></small></span></button>
           <button type="button" role="tab" id="tabRet" data-g="career" aria-selected="false" aria-controls="pRet"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M12 7v5l3.5 2"/></svg></span><span class="gtt"><b><span class="ar">التقاعد</span><span class="fr">Retraite</span></b><small><span class="ar">سن التقاعد وحساب المعاش وحقوق الأسرة</span><span class="fr">Âge, calcul de la pension et droits de la famille</span></small></span></button>
           <button type="button" role="tab" id="tabLinks" data-g="places" aria-selected="false" aria-controls="pLinks"><span class="gti" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span class="gtt"><b><span class="ar">روابط مفيدة</span><span class="fr">Liens utiles</span></b><small><span class="ar">المواقع والمنصات الرسمية التي يحتاجها الأستاذ</span><span class="fr">Sites et plateformes officiels utiles</span></small></span></button>
@@ -866,6 +867,54 @@ D.addEventListener('click',function(ev){
           <div class="ex-c"><h3><span class="ar">🎓 حصص تحضيرية</span><span class="fr">🎓 Séances de préparation</span></h3><p><span class="ar">حصص جماعية لفائدة المنخرطين قبل كل دورة. سجّل اسمك لتتوصل بالبرنامج.</span><span class="fr">Séances collectives pour les adhérents avant chaque session. Inscrivez-vous pour recevoir le programme.</span></p><a class="btn btn-ink btn-sm" id="examWa" href="https://wa.me/212657446478" target="_blank" rel="noopener"><span class="ar">التسجيل عبر واتساب</span><span class="fr">S'inscrire via WhatsApp</span></a></div>
         </div>
       </div>
+      <div id="pPay" role="tabpanel" aria-labelledby="tabPay" hidden>
+        <p class="g-intro"><span class="ar">احسب أجرتك الشهرية الصافية ابتداء من يناير 2027، أو لشهر دجنبر 2026 لمقارنتها مع ورقة أدائك، بندا بندا، من النصوص الرسمية وحدها: سلم الأرقام الاستدلالية، والتعويضات، واقتطاعات التقاعد والتأمين عن المرض، والضريبة على الدخل حسب قانون المالية للسنة المختارة.</span><span class="fr">Calculez votre salaire mensuel net à partir de janvier 2027, ou celui de décembre 2026 pour le comparer à votre bulletin, ligne par ligne, d’après les seuls textes officiels : grille indiciaire, indemnités, retenues retraite et assurance maladie, et impôt sur le revenu selon la loi de finances de l’année choisie.</span></p>
+        <form class="f aj-f" id="ajForm" novalidate onsubmit="return false">
+          <div class="fld full"><span class="lbl-s"><span class="ar">الشهر</span><span class="fr">Mois</span></span>
+            <div class="seg">
+              <input type="radio" name="ajy" id="ajy1" value="27" checked><label for="ajy1"><span class="ar">ابتداء من يناير 2027</span><span class="fr">À partir de janvier 2027</span></label>
+              <input type="radio" name="ajy" id="ajy2" value="26"><label for="ajy2"><span class="ar">دجنبر 2026 (للمقارنة مع ورقة الأداء)</span><span class="fr">Décembre 2026 (à comparer au bulletin)</span></label>
+            </div>
+          </div>
+          <div class="fld full"><span class="lbl-s"><span class="ar">الإطار</span><span class="fr">Cadre</span></span>
+            <div class="seg">
+              <input type="radio" name="ajc" id="ajc1" value="p" checked><label for="ajc1"><span class="ar">أستاذ الابتدائي أو الإعدادي</span><span class="fr">Enseignant du primaire ou du collège</span></label>
+              <input type="radio" name="ajc" id="ajc2" value="l"><label for="ajc2"><span class="ar">أستاذ الثانوي التأهيلي</span><span class="fr">Enseignant du secondaire qualifiant</span></label>
+            </div>
+          </div>
+          <div class="fld full" id="ajLyW" hidden><span class="lbl-s"><span class="ar">مقر العمل</span><span class="fr">Lieu de travail</span></span>
+            <div class="seg">
+              <input type="radio" name="ajw" id="ajw1" value="1" checked><label for="ajw1"><span class="ar">ثانوية تأهيلية</span><span class="fr">Lycée qualifiant</span></label>
+              <input type="radio" name="ajw" id="ajw2" value="0"><label for="ajw2"><span class="ar">ثانوية إعدادية</span><span class="fr">Collège</span></label>
+            </div>
+          </div>
+          <div class="fld"><label for="ajd"><span class="ar">الدرجة</span><span class="fr">Grade</span></label>
+            <select id="ajd"><option value="x">الممتازة · HC</option><option value="1">الأولى · 1er</option><option value="2" selected>الثانية · 2e</option></select></div>
+          <div class="fld"><label for="aje"><span class="ar">الرتبة</span><span class="fr">Échelon</span></label><select id="aje"></select></div>
+          <div class="fld"><label for="ajz"><span class="ar">منطقة التعويض عن الإقامة</span><span class="fr">Zone de l’indemnité de résidence</span></label>
+            <select id="ajz"><option value="B" selected>ب · تاونات</option><option value="A">أ · A</option><option value="C">ج · C</option></select></div>
+          <div class="fld"><label for="ajk"><span class="ar">عدد الأطفال المستفيدين</span><span class="fr">Enfants à charge</span></label>
+            <select id="ajk"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+          <div class="fld full aj-chk">
+            <label><input type="checkbox" id="ajs"> <span class="ar">الزوج(ة) في كفالتي (بلا دخل)</span><span class="fr">Conjoint(e) à charge (sans revenu)</span></label>
+            <label><input type="checkbox" id="ajm" checked> <span class="ar">منخرط في التعاضدية العامة للتربية الوطنية (MGEN)</span><span class="fr">Adhérent à la MGEN</span></label>
+          </div>
+          <div class="full aj-out" id="ajOut" aria-live="polite"></div>
+        </form>
+        <details class="aj-src"><summary><span class="ar">المصادر الرسمية وطريقة الحساب</span><span class="fr">Sources officielles et mode de calcul</span></summary>
+          <ul>
+            <li><span class="ar"><b>الراتب الأساسي</b>: المرسوم 2.73.723 (الفصل 2): 98.85 درهما سنويا لكل نقطة من 1 إلى 100، و79.62 من 101 إلى 150، و50.92 لما زاد على 150. والأرقام الاستدلالية من المادة 66 من المرسوم 2.24.140.</span><span class="fr"><b>Traitement de base</b> : décret 2.73.723 (art. 2) : 98,85 DH par an et par point de 1 à 100, 79,62 de 101 à 150, 50,92 au-delà. Indices : article 66 du décret 2.24.140.</span></li>
+            <li><span class="ar"><b>التعويض عن الإقامة</b>: المرسوم 2.73.723 (الفصل 4 المكرر والمكرر مرتين): 15% في المنطقة «ب» التي يوجد فيها إقليم تاونات، و25% في «أ»، و10% في «ج».</span><span class="fr"><b>Indemnité de résidence</b> : décret 2.73.723 (art. 4 bis et ter) : 15 % en zone B, où se trouve la province de Taounate, 25 % en zone A, 10 % en zone C.</span></li>
+            <li><span class="ar"><b>التعويض عن التعليم والأعباء والتأطير</b>: المادة 59 من المرسوم 2.24.140 (مبالغ فاتح يناير 2025). <b>التعويض التكميلي عن التعليم</b> لأساتذة الثانوي التأهيلي العاملين بالثانويات التأهيلية: المرسوم 2.24.141.</span><span class="fr"><b>Indemnités d’enseignement, de charges et d’encadrement</b> : article 59 du décret 2.24.140 (montants au 1er janvier 2025). <b>Indemnité complémentaire d’enseignement</b> des enseignants du qualifiant en lycée : décret 2.24.141.</span></li>
+            <li><span class="ar"><b>التعويضات العائلية</b>: المرسوم 2.58.1381 (الفصل 8): 300 درهم عن كل طفل في حدود ثلاثة، و100 درهم عن كل طفل بعدهم، في حدود ستة أطفال. معفاة من الضريبة ومن اقتطاع التقاعد.</span><span class="fr"><b>Allocations familiales</b> : décret 2.58.1381 (art. 8) : 300 DH par enfant pour les trois premiers, 100 DH au-delà, dans la limite de six. Exonérées d’impôt et de retenue retraite.</span></li>
+            <li><span class="ar"><b>التقاعد (CMR)</b>: القانون 011.71 (الفصلان 11 و16): 14% من الراتب الأساسي، وتعويض الإقامة بنسبة المنطقة «ج» (10%)، وتعويضات التعليم والأعباء والتأطير. ولا يدخل فيه التعويض التكميلي عن التعليم، لأنه غير وارد في قائمة التعويضات الخاضعة للاقتطاع الملحقة بالقانون.</span><span class="fr"><b>Retraite (CMR)</b> : loi 011.71 (art. 11 et 16) : 14 % du traitement de base, de l’indemnité de résidence au taux de la zone C (10 %) et des indemnités d’enseignement, de charges et d’encadrement. L’indemnité complémentaire d’enseignement n’y entre pas : elle ne figure pas dans la liste des indemnités soumises à retenue annexée à la loi.</span></li>
+            <li><span class="ar"><b>التأمين الإجباري عن المرض</b>: 2.5% من الأجرة نفسها التي يُحتسب عليها اقتطاع التقاعد، بين 70 و400 درهم في الشهر (القانون 65.00، المادة 106، والمرسوم 2.05.735). <b>التعاضدية (MGEN)</b>: القطاع التكميلي 1.80% من الراتب الأساسي (بين 72 و600 درهم في السنة)، والصندوق المستقل عند التقاعد والوفاة 2% (بين 648 و1500 درهم في السنة)، حسب موقع mgen.ma.</span><span class="fr"><b>AMO</b> : 2,5 % de la même assiette que la retraite, entre 70 et 400 DH par mois (loi 65-00, art. 106, et décret 2-05-735). <b>MGEN</b> : secteur complémentaire 1,80 % du traitement de base (72 à 600 DH par an) et caisse autonome retraite et décès 2 % (648 à 1500 DH par an), selon mgen.ma.</span></li>
+            <li><span class="ar"><b>مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين</b>: اشتراك شهري قدره 40 درهما للدرجة الثانية (السلم 10)، و45 درهما للدرجة الأولى (السلم 11)، و50 درهما للدرجة الممتازة (خارج السلم)، حسب موقع المؤسسة.</span><span class="fr"><b>Fondation Mohammed VI de l’éducation-formation</b> : cotisation mensuelle de 40 DH au 2e grade (échelle 10), 45 DH au 1er grade (échelle 11) et 50 DH hors classe (hors échelle), selon le site de la Fondation.</span></li>
+            <li><span class="ar"><b>الضريبة على الدخل</b>: قانون المالية رقم 60.26 لسنة 2027 (المذكرة التركيبية للمديرية العامة للضرائب): الشطر المعفى حتى 60 000 درهم سنويا، ثم 10% و20% و34% و37%؛ خصم المصاريف المهنية 45% في حدود 35 000 درهم سنويا؛ خصم 700 درهم سنويا عن كل شخص في الكفالة في حدود 4 200 درهم. وتُخصم اقتطاعات التقاعد والتأمين عن المرض واشتراكات التعاضدية قبل حساب الضريبة (المدونة العامة للضرائب، المادة 59).</span><span class="fr"><b>Impôt sur le revenu</b> : loi de finances n° 60-26 pour 2027 (note synthétique de la DGI) : exonération jusqu’à 60 000 DH par an, puis 10 %, 20 %, 34 % et 37 % ; frais professionnels 45 % plafonnés à 35 000 DH par an ; réduction de 700 DH par an par personne à charge, plafonnée à 4 200 DH. Les retenues de retraite et d’assurance maladie et les cotisations à la mutuelle sont déduites avant le calcul de l’impôt (Code général des impôts, article 59).</span></li>
+            <li><span class="ar"><b>الضريبة على الدخل لشهر دجنبر 2026</b>: جدول المادة 73 كما حدده قانون المالية لسنة 2025 (ج.ر 7362): الشطر المعفى حتى 40 000 درهم سنويا، ثم 10% و20% و30% و34% و37%؛ خصم المصاريف المهنية 35% إذا لم يتجاوز الدخل الإجمالي السنوي الخاضع للضريبة 78 000 درهم، و25% فوق ذلك في حدود 35 000 درهم (المادة 59، قانون المالية لسنة 2023)؛ خصم 600 درهم سنويا عن كل شخص في الكفالة في حدود 3 600 درهم (قانون المالية لسنة 2026، المذكرة الدورية 737 للمديرية العامة للضرائب).</span><span class="fr"><b>Impôt sur le revenu de décembre 2026</b> : barème de l’article 73 fixé par la loi de finances 2025 (BO 7362) : exonération jusqu’à 40 000 DH par an, puis 10 %, 20 %, 30 %, 34 % et 37 % ; frais professionnels 35 % si le revenu brut annuel imposable ne dépasse pas 78 000 DH, 25 % au-delà, plafonnés à 35 000 DH (article 59, loi de finances 2023) ; réduction de 600 DH par an par personne à charge, plafonnée à 3 600 DH (loi de finances 2026, note circulaire 737 de la DGI).</span></li>
+          </ul>
+        </details>
+      </div>
       <div id="pLinks" role="tabpanel" aria-labelledby="tabLinks" hidden>
         <p class="g-intro"><span class="ar">روابط المواقع والمنصات الرسمية التي يحتاجها الأستاذ(ة): مسار، الحركة، الأجرة، التقاعد، التعاضدية، مؤسسة محمد السادس… تُفتح في نافذة جديدة.</span><span class="fr">Les sites et plateformes officiels utiles à l’enseignant : Massar, mouvement, paie, retraite, mutuelle, Fondation Mohammed VI… Ils s’ouvrent dans un nouvel onglet.</span></p>
         <div class="g-tools">
@@ -958,7 +1007,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=afca4a8263"></script>
+<script src="assets/site/site-2.js?v=46ada959a7"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
@@ -968,7 +1017,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 </script>
 <script src="assets/site/site-3.js?v=189c3f986e"></script>
-<script src="assets/site/site-4.js?v=33432a99e8"></script>
+<script src="assets/site/site-4.js?v=1eaaf5649a"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();

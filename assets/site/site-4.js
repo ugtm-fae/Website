@@ -48,6 +48,7 @@
     S('svc','شكاية سرية','Réclamation confidentielle','لا يطّلع عليها إلا المكتب','Vue uniquement par le bureau','شكاية شكوى تظلم سرية plainte reclamation',function(){goTab('tabGriev',null,'form')});
     S('svc','استشارة قانونية','Consultation juridique','عرض ملفك الإداري على المكتب','Votre dossier administratif','استشارة قانون قانونية محامي ملف consultation juridique',function(){goTab('tabLegal',null,'form')});
     S('svc','تواصل مع المكتب','Contacter le bureau','واتساب، فيسبوك أو استمارة','WhatsApp, Facebook ou formulaire','تواصل اتصال عنوان مقر هاتف واتساب فيسبوك بريد contact whatsapp facebook email',function(){goTab('tabContact',null,'form')});
+    S('pay','حساب الأجرة الصافية','Calcul du salaire net','الراتب الأساسي، التعويضات، الاقتطاعات، الضريبة 2027','Traitement, indemnités, retenues, impôt 2027','اجرة الاجرة الصافية راتب الراتب صافي اجر الضريبة على الدخل اقتطاعات تعويضات التقاعد salaire net traitement impot ir retenues indemnites',function(){goTab('tabPay')});
     S('leave','ماذا أفعل إذا…؟','Que faire si… ?','مواقف في العمل وما تنص عليه النصوص','Situations au travail et ce que disent les textes','ماذا افعل اذا حالة موقف مشكل حقوق حماية que faire si situation droits',function(){goTab('tabWhat')});
     S('leave','إذا مرضت ولم تستطع الحضور إلى العمل','Si vous êtes malade et ne pouvez pas venir travailler','الشهادة الطبية في يومين','Certificat médical en 2 jours','مرض مريض شهادة طبية غياب maladie certificat absence',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-sick');if(d)d.open=true},'madha-sick')});
     S('leave','إذا تعرضت لحادثة أثناء العمل أو بمناسبته','Si vous avez eu un accident pendant ou à l’occasion du service','الأجرة كاملة حتى الشفاء','Salaire entier jusqu’à la guérison','حادثة شغل عمل اصابة accident travail service blessure',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-acc');if(d)d.open=true},'madha-acc')});
@@ -112,7 +113,7 @@
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
   /* split pages (tools/build-pages.py): a result that lives on another page opens that page (window.faePageOf from the page router) */
-  var TABHASH={tabWhat:'madha',tabCal:'rouznama',tabLeave:'rukhas',tabTen:'tarsim',tabHar:'haraka',tabRet:'taqaud',tabStrike:'idrab',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
+  var TABHASH={tabWhat:'madha',tabCal:'rouznama',tabLeave:'rukhas',tabTen:'tarsim',tabHar:'haraka',tabRet:'taqaud',tabStrike:'idrab',tabPay:'ajr',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
   function away(id){if(!id||document.getElementById(id)||!window.faePageOf)return false;var p=faePageOf(id);if(!p||p===document.body.dataset.page)return false;closeS();location.href=faePageUrl(p,id);return true}
   function jump(el,id){if(!el&&away(id))return;closeS();if(!el)return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:el.offsetHeight>innerHeight*.7?'start':'center'});flash(el)},60)}
   function goTab(id,after,focus){if(!document.getElementById(id)&&away(TABHASH[id]||id))return;closeS();var b=document.getElementById(id);if(!b)return;b.click();if(after)after();
