@@ -1245,7 +1245,7 @@ dialog.cdlg::backdrop{background:rgba(20,4,12,.72);backdrop-filter:blur(3px)}
 .ex-key ul{margin:0;padding-inline-start:1.1rem;display:grid;gap:.45rem;font-size:.9rem;line-height:1.7;color:var(--ink-soft)}
 .ex-sec{margin-bottom:1.6rem}.ex-h{font-size:1.1rem;margin:0 0 .35rem}.ex-src{font-size:.86rem;color:var(--ink-soft);margin:0 0 .9rem;line-height:1.6}
 .exl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.6rem}
-.exi{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;cursor:pointer;font:inherit;color:var(--ink);border-inline-start:3px solid var(--green-zel)}
+.exi{text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;cursor:pointer;font:inherit;color:var(--ink);border-inline-start:3px solid var(--green-zel)}
 .ex-sec .pp-lv{margin-top:-.4rem}.pp-none{grid-column:1/-1;font-size:.88rem;color:var(--ink-soft);margin:.3rem 0}
 .exi b{font-size:.92rem;font-weight:700;line-height:1.5}.exi small{font-size:.75rem;color:var(--ink-soft)}
 .exi:hover,.exi:focus-visible{border-color:var(--green-zel)}
