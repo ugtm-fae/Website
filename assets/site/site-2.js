@@ -1783,7 +1783,7 @@
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:r.height>innerHeight-140?'start':'nearest'})},D);}
     });
   });
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabStrike','pStrike'],['tabCal','pCal'],['tabTen','pTen'],['tabHar','pHar'],['tabProm','pProm'],['tabExam','pExam'],['tabRet','pRet'],['tabPay','pPay'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabStrike','pStrike'],['tabCal','pCal'],['tabTen','pTen'],['tabProm','pProm'],['tabPay','pPay'],['tabHar','pHar'],['tabExam','pExam'],['tabRet','pRet'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
   (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;
