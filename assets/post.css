@@ -23,3 +23,23 @@
 @media(max-width:760px){.pg .crest .wrap{position:relative}.pg .crest .util-r{position:absolute;inset-inline-end:1rem;top:50%;transform:translateY(-50%);width:auto;margin:0;padding:0}}
 @media(max-width:760px){.pg .crest .brand{padding-inline-end:2.6rem}.pg .crest .util-r{inset-inline-end:.6rem}}
 @media(max-width:430px){.pg .crest .abbr{display:none}}
+/* staff-room poster (#poster): always white, one A4 page */
+.pst[hidden]{display:none}
+.pst-on body>*:not(.pst){display:none!important}
+.pst-on body{padding:0!important;margin:0;background:#4a3a42}.pst-on body::before,.pst-on body::after{display:none!important}
+.pst{padding:0 0 2rem}
+.pst-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem;padding:.8rem;background:#540A2F}.pst-bar .btn-line{color:#fff;border-color:#fff}
+.pst-a{--z:20px;width:794px;height:1122px;margin:14px auto 0;background:#fff;color:#2A1520;box-sizing:border-box;border:12px solid #7A1145;padding:26px 34px;display:flex;flex-direction:column;font-family:"IBM Plex Sans Arabic",sans-serif;text-align:start}
+.pst-hd{display:flex;align-items:center;gap:16px;border-bottom:4px solid #E2A72B;padding-bottom:14px}.pst-hd img{height:84px;width:auto}.pst-hd div{flex:1}
+.pst-hd b{display:block;font:800 25px/1.5 "Noto Kufi Arabic";color:#7A1145}.pst-hd span{font:600 16px/1.5 "Noto Kufi Arabic"}.pst-hd small{font:600 15px/1.7 "Noto Kufi Arabic";text-align:center;color:#7A1145}
+.pst-t{font:800 29px/1.55 "Noto Kufi Arabic";color:#540A2F;margin:18px 0 12px;text-wrap:balance}
+.pst-b{flex:1;min-height:0;overflow:hidden;font-size:var(--z);line-height:1.65}
+.pst-b p{margin:0 0 .7em}.pst-b ol{margin:0;padding:0;list-style:none;counter-reset:a}.pst-b li{counter-increment:a;position:relative;padding-inline-start:1.9em;margin:0 0 .6em}
+.pst-b li::before{content:counter(a);position:absolute;inset-inline-start:0;top:.12em;width:1.35em;height:1.35em;border-radius:50%;background:#7A1145;color:#fff;font:700 .8em/1.65em "Noto Kufi Arabic";width:1.65em;height:1.65em;text-align:center}
+.pst-b li b{display:block;font:700 1em/1.7 "Noto Kufi Arabic";color:#7A1145}
+.pst-b.nl p,.pst-b.ti li span{display:none}.pst-b.ti li b{color:#2A1520}
+.pst-ft{display:flex;align-items:center;gap:22px;background:#FAEBF2;border:1.5px solid #E2A72B;border-radius:16px;padding:14px 18px;margin-top:14px}
+.pst-q{width:132px;height:132px;background:#fff;padding:8px;box-sizing:border-box;flex:none}.pst-q svg{display:block;width:100%;height:100%}
+.pst-ft b{display:block;font:700 21px/1.6 "Noto Kufi Arabic";color:#7A1145}.pst-ft span{font:500 16px "IBM Plex Sans Arabic"}
+@page poster{size:A4;margin:0}
+@media print{.pst-a{page:poster}.pst-on .pst-bar{display:none}.pst-on,.pst-on body{background:#fff!important}.pst-on .pst{padding:0}.pst-on .pst-a{zoom:1!important;margin:0;width:210mm;height:296mm;break-after:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}

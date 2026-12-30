@@ -839,9 +839,10 @@
   function mPick(id){var A=mAll(),me=A.filter(function(x){return x.id===id})[0];if(!me)return [];var w=mWords(me.ar),best=null,bs=0;
     A=A.filter(function(x){return x!==me});A.forEach(function(x){var o=mWords(x.ar),n=w.filter(function(t,i){return o.indexOf(t)>=0&&w.indexOf(t)===i}).length+(me.tag&&x.tag===me.tag?2:0)+(x.rel===me.id||me.rel===x.id?5:0);if(n>bs){bs=n;best=x}});
     var L=best?[best]:[];A.forEach(function(x){if(L.length<2&&L.indexOf(x)<0)L.push(x)});return L}
-  window.faeMore=function(id){var L=mPick(id),fr=root.lang==='fr';if(!L.length)return;var d=document.createElement('div');d.className='vmore';d.dir=fr?'ltr':'rtl';
+  window.faeMore=function(id){var L=mPick(id),fr=root.lang==='fr';if(window.faeDoss)faeDoss(id);if(!L.length)return;var d=document.createElement('div');d.className='vmore';d.dir=fr?'ltr':'rtl';
     d.innerHTML='<h3>'+(fr?'À lire aussi':'اقرأ أيضا')+'</h3><div class="vmore-l">'+L.map(function(x){return '<button type="button" class="vmore-i" '+x.at+'>'+(x.im?'<img loading="lazy" src="'+encodeURI(x.im)+'" alt="">':'')+'<span><small>'+x.k[fr?1:0]+' · '+x.d.split('-').reverse().join('.')+'</small>'+esc(fr?x.fr:x.ar)+'</span></button>'}).join('')+'</div>'
-      +'<a class="vmore-wa" data-link="channel" href="'+LINKS.channel+'" target="_blank" rel="noopener"><span>'+(fr?'Recevez chaque nouveauté sur votre téléphone':'ليصلك كل جديد على هاتفك')+'</span><span>'+(fr?'Suivre la chaîne':'تابع قناة واتساب')+'</span></a>';
+      +'<a class="vmore-wa" data-link="channel" href="'+LINKS.channel+'" target="_blank" rel="noopener"><span>'+(fr?'Recevez chaque nouveauté sur votre téléphone':'ليصلك كل جديد على هاتفك')+'</span><span>'+(fr?'Suivre la chaîne':'تابع قناة واتساب')+'</span></a>'
+      +(/^(article|act)-/.test(id)||id==='y1203'?'':'<a class="vmore-pr" href="p/'+id+'.html#poster" target="_blank" rel="noopener"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>'+(fr?'Affiche pour la salle des professeurs (en arabe)':'ملصق لقاعة الأساتذة')+'</span><span>'+(fr?'Imprimer':'اطبع')+'</span></a>');
     vBody.appendChild(d)};
   /* these buttons open the next post in place, on every page */
   vBody.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.vmore-i');if(!b||b.dataset.arcfile)return;e.preventDefault();e.stopPropagation();var sh=document.getElementById('vSh');if(sh)sh.hidden=true;
@@ -1482,6 +1483,56 @@
     document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setTimeout(render,0)})});
     ol.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&window.faeEv)faeEv('الأكثر قراءة/'+(a.dataset.akh||a.getAttribute('href')))});
     render();
+  })();
+  /* ===== «أين وصل الملف؟» (DOSS), 2026-12-30، طلب المستخدم =====
+     كل ملف 4 مراحل: [العربية، الفرنسية، تاريخ أو حالة، بالفرنسية، 'k' تمّت | 'w' ننتظرها الآن | '' لاحقا]. مرحلة 'w' واحدة فقط لكل ملف.
+     now: جملة واحدة عما ننتظره. posts: منشوراتنا التي تسند المراحل (يظهر الملف داخلها أيضا، والأول هو رابط «اقرأ»). tools/build-posts.py يقرأ نفس البيانات.
+     لا تتغير مرحلة إلا بنص رسمي أو منشور لنا، وبموافقة المستخدم. DOSS_UP = آخر يوم رُوجعت فيه كل الملفات: بعد 21 يوما بلا مراجعة يختفي القسم وحده. */
+  var DOSS_UP='2026-12-30';
+  var DOSS=[
+    {id:'takmili',t:['التعويض التكميلي: 500 درهم في الشهر','Indemnité complémentaire : 500 DH par mois'],posts:['akh-n1212b','u1218','k1211'],
+     s:[['إعلان الوزارة','Annonce du ministère','11 دجنبر 2026','11 déc. 2026','k'],['إعداد مشروع المرسوم','Projet de décret préparé','18 دجنبر 2026','18 déc. 2026','k'],['صدور المرسوم','Publication du décret','ننتظره','attendue','w'],['الصرف','Versement','','','']],
+     now:['أعلنت الوزارة أن التعويض يسري ابتداء من فاتح يناير 2027. وننتظر صدور المرسوم بالجريدة الرسمية.','Le ministère a annoncé un effet au 1er janvier 2027. Nous attendons la publication du décret au Bulletin officiel.']},
+    {id:'naiya',t:['المناطق النائية والصعبة: 5000 درهم في السنة','Zones reculées et difficiles : 5000 DH par an'],posts:['k1213','akh-n1212b','u1218'],
+     s:[['إعلان الوزارة','Annonce du ministère','11 دجنبر 2026','11 déc. 2026','k'],['تحديد المعايير','Critères fixés','دجنبر 2026','décembre 2026','k'],['صدور القرار المشترك','Arrêté conjoint','ننتظره','attendu','w'],['الصرف','Versement','','','']],
+     now:['لائحة المؤسسات المعنية تُضبط بقرار مشترك بين وزارتي التربية الوطنية والاقتصاد والمالية. وننتظر صدور هذا القرار.','La liste des établissements sera fixée par un arrêté conjoint des ministères de l’Éducation nationale et des Finances, que nous attendons.']},
+    {id:'taraqi',t:['ترقيات 2025 و2026','Promotions 2025 et 2026'],posts:['akh-n1229e','akh-n1212b'],
+     s:[['التزام الوزارة','Engagement du ministère','11 دجنبر 2026','11 déc. 2026','k'],['تأكيد الوزير بمجلس المستشارين','Confirmation du ministre','29 دجنبر 2026','29 déc. 2026','k'],['نتائج الترقية بالاختيار 2025','Résultats au choix 2025','ننتظرها','attendus','w'],['ترقيات 2026','Promotions 2026','','','']],
+     now:['لم تُنشر بعد نتائج الترقية بالاختيار برسم 2025، ولم يُعلَن أجل محدد لتسوية الملف.','Les résultats de la promotion au choix 2025 ne sont pas encore publiés et aucun délai précis n’est annoncé.']},
+    {id:'mubarrizun',t:['النظام الأساسي للأساتذة المبرزين','Statut des professeurs agrégés'],posts:['u1218','akh-n1229e','u1207','akh-n1230a'],
+     s:[['تحديد الكلفة المالية','Coût financier établi','7 دجنبر 2026','7 déc. 2026','k'],['التزام الوزير بمجلس المستشارين','Engagement du ministre','29 دجنبر 2026','29 déc. 2026','k'],['اجتماع مع الوظيفة العمومية','Réunion avec la Fonction publique','4 يناير 2027','4 janv. 2027','w'],['صدور النظام الأساسي','Publication du statut','','','']],
+     now:['يُرتقب أن تجتمع الوزارة مع الوظيفة العمومية يوم 4 يناير 2027 حول مشروع هذا النظام.','Une réunion du ministère avec la Fonction publique sur ce projet est prévue le 4 janvier 2027.']},
+    {id:'maach',t:['الحد الأدنى للمعاش ومعاش الأرامل','Pension minimale et pension des veuves'],posts:['akh-n1224a'],
+     s:[['مصادقة مجلس المستشارين','Vote des conseillers','15 دجنبر 2026','15 déc. 2026','k'],['مصادقة مجلس النواب','Vote des représentants','23 دجنبر 2026','23 déc. 2026','k'],['النشر بالجريدة الرسمية','Bulletin officiel','ننتظره','attendu','w'],['بدء التطبيق','Entrée en application','فاتح يناير 2027','1er janv. 2027','']],
+     now:['ننتظر نشر القوانين بالجريدة الرسمية، والجدول الرسمي لمراحل رفع الحد الأدنى إلى 3000 درهم.','Nous attendons la publication des lois au Bulletin officiel et le calendrier officiel du relèvement à 3000 DH.']},
+    {id:'cnss',t:['التأمين الصحي: من CNOPS إلى CNSS','Assurance maladie : de la CNOPS à la CNSS'],posts:['akh-n1211a'],
+     s:[['صدور القانون 54.23','Loi 54.23 promulguée','22 يناير 2026','22 janv. 2026','k'],['النشر بالجريدة الرسمية','Bulletin officiel','29 يناير 2026','29 janv. 2026','k'],['مساطر الملفات','Procédures des dossiers','ننتظرها','attendues','w'],['بدء التطبيق','Entrée en vigueur','فاتح فبراير 2027','1er févr. 2027','']],
+     now:['لم تُعلَن بعد مسطرة معالجة ملفات المرض المودعة قبل فاتح فبراير 2027.','La procédure des dossiers déposés avant le 1er février 2027 n’est pas encore annoncée.']}
+  ];
+  window.FAE_DOSS=DOSS;
+  (function(){
+    if(!DOSS.length||Date.now()-new Date(DOSS_UP+'T12:00:00').getTime()>21*864e5)return;
+    var AM=['يناير','فبراير','مارس','أبريل','ماي','يونيو','يوليوز','غشت','شتنبر','أكتوبر','نونبر','دجنبر'],FM=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+    function f(){return root.lang==='fr'?1:0}
+    function up(){var p=DOSS_UP.split('-');return +p[2]+' '+(f()?FM:AM)[p[1]-1]+' '+p[0]}
+    function row(x,open,me){var i=f(),w=x.s.filter(function(s){return s[4]==='w'})[0];
+      return '<details'+(open?' open':'')+'><summary><span><b>'+esc(x.t[i])+'</b><small>'+(i?'En attente : ':'ننتظر: ')+esc(w[i])+'</small></span><span class="dos-n" aria-hidden="true">'+x.s.map(function(s){return '<i class="'+s[4]+'"></i>'}).join('')+'</span></summary>'
+        +'<ol class="dos-s">'+x.s.map(function(s){return '<li class="'+s[4]+'">'+esc(s[i])+(s[2]?'<small>'+esc(s[2+i])+'</small>':'')+'</li>'}).join('')+'</ol><p class="dos-w">'+esc(x.now[i])+'</p>'
+        +(me?'':'<p class="dos-l">'+x.posts.slice(0,2).map(function(id,k){var o=DOCS.filter(function(d){return d.id===id})[0];return '<a href="#'+(o?'doc-':'')+id+'" '+(o?'data-arcfile="'+esc(o.file)+'" data-title="'+esc(o.ar)+'"':'data-akh="'+id.slice(4)+'"')+'>'+(k?(i?'Autre publication liée':'منشور آخر مرتبط'):(i?'Lire la publication':'اقرأ المنشور'))+'</a>'}).join('')+'</p>')+'</details>'}
+    function box(html,head,small){var d=document.createElement('div');d.className='dos';d.dir=f()?'ltr':'rtl';d.innerHTML='<div class="dos-h"><b>'+head+'</b><small>'+small+'</small></div>'+html;vBody.appendChild(d)}
+    window.faeDoss=function(id){var L=DOSS.filter(function(x){return x.posts.indexOf(id)>=0});if(!L.length)return;
+      box(L.map(function(x){return row(x,L.length===1,1)}).join(''),f()?(L.length>1?'Où en sont ces dossiers ?':'Où en est ce dossier ?'):(L.length>1?'أين وصلت هذه الملفات؟':'أين وصل هذا الملف؟'),(f()?'Mis à jour le ':'آخر تحيين: ')+up())};
+    function openAll(){++vToken;vTitle.textContent=f()?'Où en est le dossier ?':'أين وصل الملف؟';vDl.hidden=true;var sh=document.getElementById('vSh');if(sh)sh.hidden=true;vBody.innerHTML='';
+      box(DOSS.map(function(x,i){return row(x,i===0)}).join(''),f()?'Ce qui est fait, ce que nous attendons':'ما تمّ، وما ننتظره',(f()?'Mis à jour le ':'آخر تحيين: ')+up()+(f()?'. Une étape ne change qu’avec un texte officiel ou une annonce vérifiée.':'. لا تتغير أي مرحلة إلا بنص رسمي أو إعلان تحققنا منه.'));
+      if(viewer.showModal&&!viewer.open)viewer.showModal();else viewer.setAttribute('open','');vTop();if(window.faeEv)faeEv('أين وصل الملف')}
+    /* one open at a time; links to posts open in place (data-arcfile / data-akh) */
+    vBody.addEventListener('toggle',function(e){var d=e.target;if(!d.open||!d.closest('.dos'))return;d.parentNode.querySelectorAll('details[open]').forEach(function(o){if(o!==d)o.open=false})},true);
+    var bar=document.getElementById('malaffat');if(!bar)return;
+    function label(){document.getElementById('dosbS').textContent=f()?DOSS.length+' dossiers suivis étape par étape · mis à jour le '+up():DOSS.length+' ملفات نتابعها مرحلة بمرحلة · آخر تحيين: '+up()}
+    label();bar.hidden=false;bar.addEventListener('click',openAll);
+    document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setTimeout(label,0)})});
+    function hash(){if(location.hash==='#malaffat')setTimeout(function(){bar.scrollIntoView({block:'center'});openAll()},80)}
+    setTimeout(hash,40);window.addEventListener('hashchange',hash);
   })();
   /* ===== ألبومات الأنشطة: لإضافة نشاط جديد أضف عنصرا هنا + بطاقة في #newsGrid (data-gal="المعرّف") ===== */
   /* activity report images (designed infographic) */
