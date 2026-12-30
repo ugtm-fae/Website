@@ -500,9 +500,9 @@
         if(s&&s<2)w+=P('gc-w1','المشاركة في الحركة الوطنية تشترط سنتين دراسيتين في المنصب الحالي.','Le mouvement national exige deux années scolaires dans le poste actuel.');
         o.innerHTML='<div class="gc-big"><small>'+B('مجموع نقطك','Votre total')+'</small><b>'+(hi>lo?'<bdi dir="ltr">'+lo+' – '+hi+'</bdi>':lo)+'</b><small>'+B('نقطة','points')+'</small></div><ul class="gc-rows">'+rows.join('')+'</ul>'+w}
       $('harCalc').addEventListener('input',run);$('harCalc').addEventListener('change',run);run()})();
-    /* direct links: #tarsim, #taqaud, #haraka */
+    /* direct links: #tarsim, #taqaud, #haraka, and #tarsim-<key>… opens that card */
     var H={tarsim:'tabTen',taqaud:'tabRet',haraka:'tabHar'};
-    function go(){var b=$(H[location.hash.slice(1)]);if(b){b.click();setTimeout(function(){$('guide').scrollIntoView({block:'start'})},60)}}
+    function go(){var h=location.hash.slice(1),b=$(H[h.split('-')[0]]);if(b){b.click();var d=h.indexOf('-')>0?$(h):null;if(d)d.open=true;setTimeout(function(){(d||$('guide')).scrollIntoView({block:'start'})},60)}}
     setTimeout(go,80);window.addEventListener('hashchange',go);
   })();
   /* direct link to the leave guide: #rukhas, and #rukhsa-<key> opens that leave */
@@ -515,6 +515,20 @@
   function mfHash(){var h=decodeURIComponent(location.hash.slice(1));if(h!=='madha'&&!/^madha-/.test(h))return;var b=document.getElementById('tabWhat');if(!b)return;b.click();
     var d=h==='madha'?null:document.getElementById(h);if(d&&d.tagName==='DETAILS')d.open=true;setTimeout(function(){(d||document.getElementById('guide')).scrollIntoView({block:'start'})},60)}
   setTimeout(mfHash,80);window.addEventListener('hashchange',mfHash);
+  /* «أرسل هذه البطاقة إلى زميل(ة)» (2026-12-30, his pick): every guide card with an id, except the strike law (a single card there loses its neutral context).
+     Link = s/<id>.html, built with its picture by tools/build-cards.py */
+  (function(){var S={rukhsa:['دليل الرخص','Guide des congés'],madha:['ماذا أفعل إذا…؟','Que faire si… ?'],tarsim:['الترسيم','Titularisation'],haraka:['الحركة الانتقالية (مذكرة 2026)','Mouvement (note 2026)'],taqaud:['التقاعد','Retraite']};
+    document.querySelectorAll('#guide details.lv[id],#guide details.mf[id]').forEach(function(d){if(!S[d.id.split('-')[0]])return;
+      var p=document.createElement('p');p.className='cshare';p.innerHTML='<button type="button" data-cshare="'+d.id+'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span class="ar">أرسل هذه البطاقة إلى زميل(ة)</span><span class="fr">Envoyer cette fiche à un(e) collègue</span></button>';d.appendChild(p)});
+    document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-cshare]');if(!b)return;var id=b.dataset.cshare,d=document.getElementById(id),ar=root.lang==='ar',c=ar?'.ar':'.fr',k=id.split('-')[0];
+      var T=function(el){return el?el.textContent.trim().replace(/\s+/g,' '):''},u=base()+'s/'+id+'.html'+(ar?'':'?lang=fr');
+      var t=(k==='madha'?(ar?'إذا ':'Si '):'')+T(d.querySelector('summary b '+c));if(k==='madha'&&!ar)t=t.charAt(0)+t.slice(1,3)+t.charAt(3).toLowerCase()+t.slice(4);
+      var ch=[].map.call(d.querySelectorAll('summary i '+c),T).join(' · ');
+      var tx='📘 '+t+'\n'+S[k][ar?0:1]+(ch?'\n✅ '+ch:'')+'\n\n'+(ar?'البطاقة كاملة مع سندها القانوني:':'La fiche complète et ses références :')+'\n'+u;
+      if(window.faeEv)faeEv('مشاركة/بطاقة/'+id);
+      if(navigator.share&&matchMedia('(hover:none)').matches){navigator.share({text:tx}).catch(function(){});return}
+      var o=document.getElementById('toast'),ok=function(){o.textContent=SL('تم نسخ البطاقة ورابطها، ألصقها في واتساب','Fiche et lien copiés : collez-les dans WhatsApp');o.hidden=false;setTimeout(function(){o.hidden=true},2800)};
+      if(navigator.clipboard)navigator.clipboard.writeText(tx).then(ok,function(){prompt('',u)});else prompt('',u)})})();
 
   /* ===== Teacher guide: schools (real data; source: etenma.com directory of MEN codes, Facebook pages found online) ===== */
   var COMMUNES=[["تاونات", "Taounate"], ["قرية بامحمد", "Karia Ba Mohamed"], ["غفساي", "Ghafsai"], ["طهر السوق", "Tahar Souk"], ["تيسة", "Tissa"], ["بوشابل", "Bouchabel"], ["اجبابرة", "Jbabra"], ["سيدي العابد", "Sidi El Abed"], ["الولجة", "El Oulja"], ["مولاي عبد الكريم", "Moulay Abdelkrim"], ["بني سنوس", "Bni Snous"], ["مولاي بوشتى", "Moulay Bouchta"], ["المكانسة", "Mkansa"], ["الغوازي", "Ghouazi"], ["كلاز", "Galaz"], ["اورتزاغ", "Ourtzagh"], ["سيدي الحاج امحمد", "Sidi El Haj M'hamed"], ["الرتبة", "Rtiba"], ["البيبان", "Bibane"], ["ودكة", "Oudka"], ["سيدي يحيى بني زروال", "Sidi Yahya Bni Zeroual"], ["سيدي يحيى المخفي", "Sidi Mokhfi"], ["تمزكانة", "Timezgana"], ["كيسان", "Kissane"], ["تبودة", "Tabouda"], ["تافرانت", "Tafrant"], ["عين مديونة", "Ain Mediouna"], ["بني وليد", "Bni Oulid"], ["بوعادل", "Bouadel"], ["بوهودة", "Bouhouda"], ["الزريزر", "Zrizer"], ["الخلالفة", "Khlalfa"], ["ارغيوة", "Rghioua"], ["مزراوة", "Mezraoua"], ["تمضيت", "Tamedit"], ["بني ونجل تافراوت", "Bni Ounjel Tafraout"], ["فناسة باب الحيط", "Fennassa Bab El Hit"], ["البسابسا", "Bsabsa"], ["واد جمعة", "Oued Jemaa"], ["راس الواد", "Ras El Oued"], ["سيدي امحمد بن لحسن", "Sidi M'hamed Ben Lahcen"], ["عين معطوف", "Ain Maatouf"], ["عين عائشة", "Ain Aicha"], ["اولاد داود", "Ouled Daoud"], ["بوعروس", "Bouarous"], ["عين لكدح", "Ain Legdah"], ["اولاد عياد", "Ouled Ayad"], ["مساسة", "Messassa"], ["اوطا بوعبان", "Outa Bouabane"]];
@@ -754,6 +768,30 @@
     calList.addEventListener('click',function(e){var b=e.target.closest('.cal-add');if(b){var x=CAL[+b.dataset.cali];cSave([x],'FAE-'+x.d);return}
       if(e.target.closest('#calAll')){cSave(cShown(),'FAE-rouznama-2026-2027');return}
       var t=e.target.closest('[data-caltab]');if(t){var tb=document.getElementById(t.dataset.caltab);if(tb){tb.click();document.getElementById('guide').scrollIntoView({behavior:'smooth',block:'start'})}}})}
+  /* subscribe to the calendar: cal/rouznama….ics, built from CAL by tools/build-cards.py. Google Calendar accepts a calendar address only in a computer browser
+     (support.google.com/calendar/answer/37100), then shows it in the phone app; iPhone, Mac and Outlook open webcal:// */
+  (function(){var o=document.getElementById('calSub'),D=document.getElementById('calDlg'),B=document.getElementById('csBody');if(!o||!D)return;
+    var UA=navigator.userAgent,AND=/Android/i.test(UA),IOS=/iPhone|iPad|iPod/i.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1);
+    function url(){return base()+'cal/rouznama'+(calCy?'-'+calCy:'')+(root.lang==='ar'?'':'-fr')+'.ics'}
+    function paint(msg){var ar=root.lang==='ar',L=function(a,f){return ar?a:f},w=url().replace(/^https?:/,'webcal:');
+      var gg='<a class="btn btn-ink" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/r?cid='+encodeURIComponent(w)+'">'+L('تقويم Google','Google Agenda')+'</a>',
+        ap='<a class="btn '+(IOS?'btn-ink':'btn-line')+'" href="'+w+'">'+(IOS?L('اربطها بتقويم هذا الهاتف','L’ajouter à cet appareil'):L('Outlook أو تقويم Apple','Outlook ou Calendrier Apple'))+'</a>',
+        cp='<button type="button" class="btn btn-line" data-cs="copy">'+L('نسخ رابط الرزنامة','Copier l’adresse du calendrier')+'</button>',
+        once='<button type="button" class="btn btn-line" data-cs="once">'+L('أضف المواعيد الحالية فقط','Ajouter seulement les dates actuelles')+'</button>',h;
+      h='<p class="ml-hi">'+L('سلك التدريس:','Cycle :')+'</p><div class="orgs calcy2">'+CALCY.map(function(c){return '<button type="button" class="chip" data-cs-cy="'+c[0]+'" aria-pressed="'+(c[0]===calCy)+'">'+(ar?c[1]:c[2])+'</button>'}).join('')+'</div>';
+      if(AND)h+='<div class="calstep"><b>'+L('مرة واحدة من حاسوب، ثم تصلك المواعيد على هاتفك','Une seule fois depuis un ordinateur, puis tout arrive sur le téléphone')+'</b><p>'+L('تطبيق «تقويم Google» لا يقبل هذا الربط من الهاتف.','L’application Google Agenda n’accepte pas cet abonnement depuis le téléphone.')+'</p><ol><li>'+L('أرسل صفحة الرزنامة إلى حاسوبك.','Envoyez cette page à votre ordinateur.')+'</li><li>'+L('افتحها هناك بنفس حساب Google الذي في هاتفك.','Ouvrez-la avec le même compte Google que sur le téléphone.')+'</li><li>'+L('اضغط «اربط الرزنامة بهاتفك» ثم «تقويم Google» ثم «إضافة».','Touchez « Abonnez votre téléphone », « Google Agenda », puis « Ajouter ».')+'</li></ol></div><div class="ml-l"><button type="button" class="btn btn-ink" data-cs="send">'+L('أرسل الصفحة إلى حاسوبي','Envoyer la page à mon ordinateur')+'</button>'+once+'</div>';
+      else if(IOS)h+='<div class="ml-l">'+ap+cp+'</div><p class="rq-hint">'+L('يفتح الهاتف نافذة الاشتراك: اضغط «اشتراك».','Une fenêtre d’abonnement s’ouvre : touchez « S’abonner ».')+'</p>';
+      else h+='<div class="ml-l">'+gg+ap+cp+'</div><p class="rq-hint">'+L('مع «تقويم Google»: سجّل الدخول بحساب هاتفك واضغط «إضافة»، فتظهر المواعيد في تطبيق التقويم على هاتفك.','Avec Google Agenda : connectez-vous avec le compte de votre téléphone et cliquez sur « Ajouter » ; les dates apparaîtront dans l’application du téléphone.')+'</p>';
+      h+='<p class="rq-hint">'+L('قد يتأخر وصول موعد جديد يوما أو أكثر، حسب تطبيق التقويم. لإيقاف الربط، احذف الرزنامة من تطبيقك. لا يطلع المكتب على أي شيء في تقويمك.','Une nouvelle date peut mettre un jour ou plus à arriver, selon l’application. Pour arrêter, supprimez le calendrier de votre application. Le bureau ne voit rien de votre agenda.')+'</p><p class="rq-hint calmsg" aria-live="polite">'+(msg||'')+'</p>';
+      B.innerHTML=h}
+    function copy(t,m){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){paint(m)},function(){prompt('',t)})}
+    o.addEventListener('click',function(){paint();if(D.showModal)D.showModal();else D.setAttribute('open','');if(window.faeEv)faeEv('rouznama/ربط')});
+    D.addEventListener('click',function(e){var ar=root.lang==='ar',c;if(e.target===D||e.target.closest('[data-cs-close]')){D.close();return}
+      if(c=e.target.closest('[data-cs-cy]')){calCy=c.dataset.csCy;try{localStorage.setItem('fae-cal-cy',calCy)}catch(_){}renderCal();paint();return}
+      c=e.target.closest('[data-cs]');if(!c)return;c=c.dataset.cs;
+      if(c==='copy')copy(url(),ar?'تم نسخ الرابط. ألصقه في خانة «إضافة تقويم عبر عنوان URL» في تطبيق التقويم.':'Adresse copiée. Collez-la dans « Ajouter un agenda par URL ».');
+      else if(c==='once'){cSave(cLive().filter(function(x){return !calCy||!x.g||x.g.indexOf(calCy)>=0}),'FAE-rouznama-2026-2027')}
+      else{var u=base()+'dalil.html#rouznama';if(navigator.share)navigator.share({title:ar?'رزنامة الأستاذ':'Calendrier de l’enseignant',url:u}).catch(function(){});else copy(u,ar?'تم نسخ رابط الصفحة.':'Lien de la page copié.')}})})();
   (function(){var g=document.getElementById('gdNext');if(g)g.addEventListener('click',function(){var b=document.getElementById('tabCal');if(b){b.click();setTimeout(function(){document.getElementById('pCal').scrollIntoView({behavior:'smooth',block:'start'})},60)}})})();
   /* direct link to the calendar: #rouznama */
   function calHash(){if(location.hash==='#rouznama'){var b=document.getElementById('tabCal');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
@@ -1652,6 +1690,7 @@
     fm.addEventListener('submit',function(e){e.preventDefault();
       var miss=[].slice.call(fm.querySelectorAll('[required]')).filter(function(x){return x.type==='checkbox'?!x.checked:!x.value.trim()});
       if(miss.length){miss[0].focus();m('المرجو ملء الخانات الإجبارية (*) والموافقة على الشروط.','Merci de remplir les champs obligatoires (*) et d\'accepter les conditions.',true);return}
+      if(window.faeBlank&&faeBlank(fm))return;
       var fid=fsId(key);
       var ref=(key==='griev'||key==='legal'||key==='req')?(fm.dataset.ref||mkRef()):'';
       var rq=(window.faeRq&&fm.dataset.rq)?faeRq.snap(fm,ref):null;
@@ -1663,6 +1702,38 @@
         .then(function(){btn.disabled=false})})}
   wire('joinForm','join','طلب انخراط جديد');
   wire('grievForm','griev','شكاية سرية');
+  /* half-written requests (2026-12-30, his pick): a chip writes the subject and details, the member fills the […] blanks. The texts sit inside the sentences of letter() (faeRq),
+     so they must read well after «طلب التدخل بخصوص », «المتعلقة بموضوع: » and «بتفاصيل هذا الملف: ». Arabic in both languages: the letter itself is in Arabic. Never overwrites the member's own words. */
+  (function(){var fm=document.getElementById('reqForm'),box=document.getElementById('rqTp'),hp=document.getElementById('rqTpH');if(!fm||!box)return;
+    var ob=document.getElementById('rqo'),dt=document.getElementById('rqx'),cur='',last=['',''],RE=/\[[^\[\]]+\]/;
+    var T=[
+      {k:'mal',n:'المالية',b:['تأخر صرف مستحقات','Arriérés non versés'],o:'عدم صرف مستحقاتي عن [الترقية أو التعويض المعني] برسم سنة [السنة]',
+        d:'استفدت من [الترقية أو التعويض المعني] ابتداء من [التاريخ]، ولم أتوصل بالمستحقات المترتبة عن ذلك إلى اليوم. [إن سبق أن راسلت الإدارة: اذكر الجهة والتاريخ، وإلا احذف هذه الجملة]. الوثائق المتوفرة لدي: [مثل: قرار الترقية، بيان الأجرة].'},
+      {k:'tar',n:'الإدارية والمالية',b:['خطأ في الترقية','Erreur d’avancement'],o:'مراجعة ترقيتي إلى [الدرجة أو الرتبة] برسم سنة [السنة]',
+        d:'تاريخ توظيفي: [التاريخ]، ووضعيتي الحالية: [الدرجة والرتبة] منذ [التاريخ]. وقد لاحظت الخطأ التالي: [صف الخطأ، مثل: أقدمية غير محتسبة، أو اسم غير وارد في اللائحة]. والصواب في نظري: [ما تطلب تصحيحه]. الوثائق المتوفرة لدي: [مثل: آخر قرار ترقية، بيان الأجرة].'},
+      {k:'ujr',n:'المالية',b:['خطأ في الأجرة','Erreur de salaire'],o:'تصحيح خطأ في أجرتي ابتداء من شهر [الشهر والسنة]',
+        d:'لاحظت في أجرة شهر [الشهر والسنة] [اقتطاعا أو نقصا] قدره [المبلغ] درهم، ولم أتوصل بتوضيح لسببه. الوثائق المتوفرة لدي: [مثل: بيان أجرة الشهر المعني وبيان الشهر الذي قبله].'},
+      {k:'har',n:'الإدارية',b:['الحركة الانتقالية','Mouvement'],o:'نتيجة مشاركتي في الحركة الانتقالية [الوطنية أو الجهوية أو الإقليمية] لسنة [السنة]',
+        d:'أعمل حاليا في [المؤسسة والجماعة] منذ [التاريخ]، وشاركت في الحركة الانتقالية بمجموع [عدد النقط] نقطة، وكان اختياري الأول: [المؤسسة أو المديرية المطلوبة]. وموضوع طلبي: [صف المشكل، مثل: خطأ في احتساب النقط، أو إسناد المنصب إلى من له نقط أقل]. الوثائق المتوفرة لدي: [مثل: نسخة من طلب المشاركة].'},
+      {k:'ruk',n:'الإدارية',b:['رخصة','Congé'],o:'[نوع الرخصة] التي طلبتها بتاريخ [التاريخ]',
+        d:'تقدمت بتاريخ [التاريخ] بطلب [نوع الرخصة] لمدة [المدة] ابتداء من [التاريخ]، غير أن [صف ما وقع، مثل: الإدارة لم تجب، أو رفضت الطلب للسبب التالي]. الوثائق المتوفرة لدي: [مثل: نسخة من الطلب، شهادة طبية].'},
+      {k:'oth',n:'',b:['موضوع آخر','Autre sujet'],o:'',d:''}];
+    function L(a,f){return root.lang==='ar'?a:f}
+    function paint(){box.innerHTML=T.map(function(t){return '<button type="button" class="chip" data-tp="'+t.k+'" aria-pressed="'+(t.k===cur)+'">'+L(t.b[0],t.b[1])+'</button>'}).join('')}
+    function say(t,bad){hp.textContent=t;hp.hidden=!t;hp.classList.toggle('bad',!!bad)}
+    function sel(el){var m=RE.exec(el.value);if(!m)return false;el.focus();el.setSelectionRange(m.index,m.index+m[0].length);return true}
+    function grow(){dt.style.height='';if(dt.scrollHeight>dt.clientHeight)dt.style.height=Math.min(dt.scrollHeight+4,420)+'px'}
+    box.addEventListener('click',function(e){var b=e.target.closest('[data-tp]');if(!b)return;var t=T.filter(function(x){return x.k===b.dataset.tp})[0];
+      if((ob.value.trim()&&ob.value!==last[0])||(dt.value.trim()&&dt.value!==last[1])){if(t.k!==cur)say(L('كتبتَ شيئا في الموضوع أو التفاصيل، فلم نغيّره. امسح الخانتين أولا إن أردت النص الجاهز.','Vous avez déjà écrit dans l’objet ou les détails : nous n’y touchons pas. Videz les deux champs pour utiliser le texte prêt.'),true);return}
+      cur=t.k;ob.value=t.o;dt.value=t.d;last=[t.o,t.d];if(t.n){var r=fm.querySelector('input[name=nature][value="'+t.n+'"]');if(r)r.checked=true}paint();grow();
+      if(t.o){say(L('املأ ما بين المعقوفين […] بمعطياتك، واحذف ما لا يعنيك.','Remplacez chaque […] par vos informations et supprimez ce qui ne vous concerne pas. Le texte est en arabe, comme la lettre.'));sel(ob)}
+      else{say('');ob.focus()}
+      if(window.faeEv)faeEv('طلب/نص جاهز/'+t.k)});
+    dt.addEventListener('input',grow);fm.addEventListener('reset',function(){cur='';last=['',''];setTimeout(function(){paint();say('');dt.style.height=''},0)});
+    document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){paint();say('')})});paint();
+    /* called before the preview and before sending: a blank left empty stops both and is selected */
+    window.faeBlank=function(f){if(f!==fm||!cur||cur==='oth')return false;var x=RE.test(ob.value)?ob:RE.test(dt.value)?dt:null;if(!x)return false;
+      var ok=fm.querySelector('.ok');ok.textContent=L('بقي فراغ لم يُملأ: ','Il reste un blanc à remplir : ')+RE.exec(x.value)[0];ok.classList.add('bad');ok.hidden=false;sel(x);x.scrollIntoView({block:'center'});return true}})();
   wire('reqForm','req','طلب تدخل نقابي');
   /* generic tabs */
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
@@ -1676,7 +1747,7 @@
       tiles.forEach(function(t,i){var f=first[i],l=t.getBoundingClientRect(),dx=f.left-l.left,dy=f.top-l.top;
         if(t===d&&opening){t.style.zIndex=2;setTimeout(function(){t.style.zIndex=''},D+50);
           t.animate([{transform:'translateY('+dy+'px)',clipPath:'inset(0px '+(l.right-f.right)+'px '+(l.height-f.height)+'px '+(f.left-l.left)+'px round 4px)'},{transform:'none',clipPath:'inset(0px 0px 0px 0px round 4px)'}],{duration:D,easing:E});
-          [].forEach.call(t.querySelectorAll(':scope>ul,:scope>.lv-ref,:scope>.mf-b>*'),function(c,k){c.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:320,delay:160+k*60,easing:'ease-out',fill:'backwards'})});
+          [].forEach.call(t.querySelectorAll(':scope>ul,:scope>.lv-ref,:scope>.mf-b>*,:scope>.cshare'),function(c,k){c.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:320,delay:160+k*60,easing:'ease-out',fill:'backwards'})});
         }else if(t===d){t.animate([{opacity:0,transform:'scale(.95)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
         }else if(Math.abs(dx)>2){t.animate([{opacity:0,transform:'translateY(10px) scale(.97)'},{opacity:1,transform:'none'}],{duration:340,delay:140,easing:'ease-out',fill:'backwards'});
         }else if(Math.abs(dy)>2){t.animate([{transform:'translateY('+dy+'px)'},{transform:'none'}],{duration:D,easing:E});}
@@ -1936,7 +2007,7 @@
     function closeD(d){if(d.close)d.close();else d.removeAttribute('open')}
     document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-rq-prev],[data-rq-do],[data-rq-close],[data-ml-close],[data-ml],[data-link="email"]');if(!b)return;
       if(b.hasAttribute('data-link')){e.preventDefault();mail('','');return}
-      if(b.hasAttribute('data-rq-prev')){var fm=b.closest('form');if(!check(fm))return;if(!fm.dataset.ref)fm.dataset.ref=window.faeMkRef?faeMkRef():'';open(snap(fm,fm.dataset.ref).o,fm);return}
+      if(b.hasAttribute('data-rq-prev')){var fm=b.closest('form');if(!check(fm)||(window.faeBlank&&faeBlank(fm)))return;var oo=fm.querySelector('.ok.bad');if(oo)oo.hidden=true;if(!fm.dataset.ref)fm.dataset.ref=window.faeMkRef?faeMkRef():'';open(snap(fm,fm.dataset.ref).o,fm);return}
       if(b.hasAttribute('data-rq-close')){closeD(dlg);return}
       if(b.hasAttribute('data-ml-close')){closeD(mdlg);return}
       var ml=b.dataset.ml;if(ml){if(ml==='copy'){e.preventDefault();(navigator.clipboard?navigator.clipboard.writeText(EM):Promise.reject()).then(function(){mhint.textContent=Lg('تم نسخ العنوان.','Adresse copiée.')},function(){mhint.textContent=EM})}
