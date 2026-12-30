@@ -111,7 +111,7 @@ function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))retu
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
 var h=decodeURIComponent(location.hash.slice(1)),pg=pageOf(h);if(pg&&pg!==ME&&!document.getElementById(h)){location.replace(url(pg,h));return}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.closest('.dos-l'))return; /* links inside «أين وصل الملف؟» open the post in place */
  var h=decodeURIComponent(a.getAttribute('href').slice(1));if(a.dataset.tab&&!document.getElementById(a.dataset.tab)){e.preventDefault();e.stopImmediatePropagation();location.href=url('khadamat',a.dataset.slug||'');return}
  if(!h||document.getElementById(h))return;var p=pageOf(h);if(p&&p!==ME){e.preventDefault();e.stopImmediatePropagation();location.href=url(p,h)}},true);
 /* #tabXxx opens that tab (search results and tab links from other pages) */

@@ -275,7 +275,8 @@
     list.addEventListener('click',function(e){var b=e.target.closest('[data-read]');if(b)openArt(b.dataset.read)});
     new MutationObserver(draw).observe(root,{attributes:true,attributeFilter:['lang']});
     draw();
-    if(/^#article-/.test(location.hash)){var id=location.hash.slice(9),el=document.getElementById('article-'+id);if(el){setTimeout(function(){el.scrollIntoView({block:'center'});openArt(id)},300)}}
+    function artHash(){if(!/^#article-/.test(location.hash))return;var id=location.hash.slice(9),el=document.getElementById('article-'+id);if(el)setTimeout(function(){el.scrollIntoView({block:'center'});openArt(id)},300)}
+    artHash();window.addEventListener('hashchange',artHash); /* also when the page is already open and only the hash changes */
     /* submission */
     var fm=document.getElementById('artForm'),ok=fm.querySelector('.ok'),btn=fm.querySelector('button[type=submit]');
     function m(a,f,bad){ok.textContent=L(a,f);ok.classList.toggle('bad',!!bad);ok.hidden=false}

@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 962c088fb688: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 0b54b10d6ce0: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -19,7 +19,7 @@ function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))retu
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
 var h=decodeURIComponent(location.hash.slice(1)),pg=pageOf(h);if(pg&&pg!==ME&&!document.getElementById(h)){location.replace(url(pg,h));return}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.closest('.dos-l'))return; /* links inside «أين وصل الملف؟» open the post in place */
  var h=decodeURIComponent(a.getAttribute('href').slice(1));if(a.dataset.tab&&!document.getElementById(a.dataset.tab)){e.preventDefault();e.stopImmediatePropagation();location.href=url('khadamat',a.dataset.slug||'');return}
  if(!h||document.getElementById(h))return;var p=pageOf(h);if(p&&p!==ME){e.preventDefault();e.stopImmediatePropagation();location.href=url(p,h)}},true);
 /* #tabXxx opens that tab (search results and tab links from other pages) */
@@ -975,8 +975,8 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#top"]');if(a){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});try{history.replaceState(null,'',location.pathname+location.search)}catch(x){}}});
 })();
 </script>
-<script src="assets/site/site-3.js?v=189c3f986e"></script>
-<script src="assets/site/site-4.js?v=6d97ae9eae"></script>
+<script src="assets/site/site-3.js?v=d50c31860a"></script>
+<script src="assets/site/site-4.js?v=f2ab416858"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();
