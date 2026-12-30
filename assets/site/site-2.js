@@ -430,6 +430,9 @@
   /* direct link to the leave guide: #rukhas */
   function lvHash(){if(location.hash==='#rukhas'){var b=document.getElementById('tabLeave');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
   setTimeout(lvHash,80);window.addEventListener('hashchange',lvHash);
+  /* direct link to the strike-law guide: #idrab */
+  function skHash(){if(location.hash==='#idrab'){var b=document.getElementById('tabStrike');if(b){b.click();setTimeout(function(){document.getElementById('guide').scrollIntoView({block:'start'})},60)}}}
+  setTimeout(skHash,80);window.addEventListener('hashchange',skHash);
   /* «ماذا أفعل إذا…؟» (tabWhat): #madha opens the tab, #madha-<key> also opens that situation */
   function mfHash(){var h=decodeURIComponent(location.hash.slice(1));if(h!=='madha'&&!/^madha-/.test(h))return;var b=document.getElementById('tabWhat');if(!b)return;b.click();
     var d=h==='madha'?null:document.getElementById(h);if(d&&d.tagName==='DETAILS')d.open=true;setTimeout(function(){(d||document.getElementById('guide')).scrollIntoView({block:'start'})},60)}
@@ -1452,7 +1455,7 @@
   function tabset(pairs){pairs.forEach(function(p){var b=document.getElementById(p[0]);if(!b)return;b.addEventListener('click',function(){pairs.forEach(function(x){var on=x===p;var bx=document.getElementById(x[0]);if(!bx)return;bx.setAttribute('aria-selected',String(on));document.getElementById(x[1]).hidden=!on})})})}
   tabset([['tabJoin','pJoin'],['tabGriev','pGriev'],['tabReq','pReq'],['tabLegal','pLegal'],['tabContact','pContact']]);
   /* leave guide tiles (and «ماذا أفعل إذا…؟» cards, his request 2026-12-26): an opening tile grows to full width, the others step aside (FLIP) */
-  [['pLeave','.lv-grp details.lv'],['pWhat','.mf-list details.mf']].forEach(function(Q){var P=document.getElementById(Q[0]);if(!P||!P.animate)return;
+  [['pLeave','.lv-grp details.lv'],['pStrike','.lv-grp details.lv'],['pWhat','.mf-list details.mf']].forEach(function(Q){var P=document.getElementById(Q[0]);if(!P||!P.animate)return;
     P.addEventListener('click',function(e){var sm=e.target.closest(Q[1]+'>summary');if(!sm||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       e.preventDefault();var d=sm.parentElement,tiles=[].slice.call(d.parentElement.querySelectorAll(':scope>details'));
       var first=tiles.map(function(t){return t.getBoundingClientRect()});var opening=!d.open;d.open=opening;
@@ -1468,7 +1471,7 @@
       if(opening){var r=d.getBoundingClientRect();if(r.bottom>innerHeight-70)setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:r.height>innerHeight-140?'start':'nearest'})},D);}
     });
   });
-  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabCal','pCal'],['tabExam','pExam'],['tabLinks','pLinks']]);
+  tabset([['tabDocs','pDocs'],['tabCur','pCur'],['tabSch','pSch'],['tabWhat','pWhat'],['tabLeave','pLeave'],['tabStrike','pStrike'],['tabCal','pCal'],['tabExam','pExam'],['tabLinks','pLinks']]);
   tabset([['tabStm','pStm'],['tabRep','pRep']]);
   /* teacher guide: four big group buttons (.gdb) above the tabs; a tab joins a group by its data-g. Empty curricula = tab hidden */
   (function(){var G=document.getElementById('gdGroups'),tl=document.querySelector('.gd-tabs');if(!G||!tl)return;
