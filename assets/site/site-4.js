@@ -10,7 +10,7 @@
   /* contexts: [key, ar label, fr label] */
   var CTX={docs:['الوثائق الإدارية','Documents administratifs'],cal:['رزنامة الأستاذ','Calendrier de l\'enseignant'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],career:['المسار المهني','Carrière'],links:['روابط مفيدة','Liens utiles'],
     stm:['البلاغات والبيانات','Communiqués'],act:['الأنشطة','Activités'],svc:['الانخراط والخدمات','Adhésion et services'],art:['المقالات','Articles'],site:['أقسام الموقع','Rubriques du site']};
-  var TABCTX={tabWhat:'leave',tabCal:'cal',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabExam:'exam',tabTen:'career',tabHar:'career',tabRet:'career',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
+  var TABCTX={tabWhat:'leave',tabCal:'cal',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabStrike:'leave',tabExam:'exam',tabTen:'career',tabHar:'career',tabRet:'career',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
   var SECCTX={news:'act',statements:'stm',archive:'stm',services:'svc',articles:'art'};
   /* where the visitor is now: the section under the upper part of the screen, and its open tab */
   function here(){var secs=[].slice.call(document.querySelectorAll('main>section[id]')),cur=null,lim=innerHeight*.45;
@@ -56,6 +56,7 @@
     S('leave','إذا أُوقفت مؤقتا عن العمل','Si vous êtes suspendu(e) de vos fonctions','تُسوّى وضعيتك في 4 أشهر','Situation réglée en 4 mois','توقيف موقوف اقتطاع اجرة suspension retenue salaire',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-suspend');if(d)d.open=true},'madha-suspend')});
     S('leave','إذا توصلت بإنذار لاستئناف عملك','Si vous recevez une mise en demeure de reprendre le travail','7 أيام فقط','7 jours seulement','انذار ترك الوظيفة انقطاع غياب عزل abandon poste mise en demeure revocation',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-absence');if(d)d.open=true},'madha-absence')});
     S('leave','إذا صدرت في حقك عقوبة تأديبية وتريد محوها','Si vous voulez effacer une sanction disciplinaire','بعد 5 أو 10 سنوات','Après 5 ou 10 ans','محو عقوبة ملف تشجيع تنويه effacement sanction dossier',function(){goTab('tabWhat',function(){var d=document.getElementById('madha-erase');if(d)d.open=true},'madha-erase')});
+    S('leave','قانون الإضراب','Loi sur la grève','ما ينص عليه القانون التنظيمي 97.15','Ce que prévoit la loi organique 97.15','اضراب قانون 97.15 تبليغ اجل ملف مطلبي اقتطاع اجرة مضربين نقابة greve loi organique preavis retenue service minimum',function(){goTab('tabStrike')});
     S('leave','دليل الرخص','Guide des congés','السنوية، المرضية، الولادة، الأبوة، الحج…','Annuel, maladie, maternité, paternité, pèlerinage…','رخصة رخص الرخص عطلة اجازة مرض مرضية شهادة طبية ولادة امومة ابوة كفالة رضاعة حج استثنائية بدون اجر حادثة شغل conge conges maladie maternite paternite allaitement pelerinage',function(){goTab('tabLeave')});
     /* every leave on its own (opens its card in the guide) */
     [['sanawiya','الرخصة السنوية (عطلة الصيف)','Congé annuel (vacances d’été)','عطلة نهاية السنة الدراسية','Vacances de fin d’année','اجازة سنوية conge annuel'],
@@ -111,7 +112,7 @@
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
   /* split pages (tools/build-pages.py): a result that lives on another page opens that page (window.faePageOf from the page router) */
-  var TABHASH={tabWhat:'madha',tabCal:'rouznama',tabLeave:'rukhas',tabTen:'tarsim',tabHar:'haraka',tabRet:'taqaud',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
+  var TABHASH={tabWhat:'madha',tabCal:'rouznama',tabLeave:'rukhas',tabTen:'tarsim',tabHar:'haraka',tabRet:'taqaud',tabStrike:'idrab',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
   function away(id){if(!id||document.getElementById(id)||!window.faePageOf)return false;var p=faePageOf(id);if(!p||p===document.body.dataset.page)return false;closeS();location.href=faePageUrl(p,id);return true}
   function jump(el,id){if(!el&&away(id))return;closeS();if(!el)return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:el.offsetHeight>innerHeight*.7?'start':'center'});flash(el)},60)}
   function goTab(id,after,focus){if(!document.getElementById(id)&&away(TABHASH[id]||id))return;closeS();var b=document.getElementById(id);if(!b)return;b.click();if(after)after();
