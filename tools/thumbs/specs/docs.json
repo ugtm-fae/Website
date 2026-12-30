@@ -1,6 +1,17 @@
 {
  "_note": "Thumbnails for the statements (DOCS). photo = file in tools/thumbs/photos (Pexels licence, free use, no attribution needed; source = pexels.com/photo/<number>) or a site photo path. hook = [big line, small line], taken only from the statement's own text.",
  "items": [
+  {"id": "u1227", "kind": "إخبار", "photo": "pexels-34476625.jpg", "pos": "50% 40%", "hook": ["2 يناير 2027", "دورة المجلس الوطني للجامعة الحرة للتعليم"]},
+{
+   "id": "b1222",
+   "kind": "بلاغ",
+   "photo": "pexels-6814526.jpg",
+   "pos": "50% 50%",
+   "hook": [
+    "قبل 31 دجنبر",
+    "حيّنوا معطياتكم لدى مؤسسة محمد السادس"
+   ]
+  },
   {
    "id": "y1221",
    "kind": "بيان",

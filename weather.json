@@ -2,9 +2,9 @@
  "province": "Taounate",
  "level": "yellow",
  "color": "#FEFE00",
- "ar": "أمطار غزيرة",
- "fr": "Fortes pluies",
+ "ar": "موجة برد",
+ "fr": "Vague de Froid",
  "source": "https://www.marocmeteo.ma/ar/vigilance/generale",
- "checked": "2026-12-22",
- "since": "2026-12-22"
+ "checked": "2026-12-26",
+ "since": "2026-12-26"
 }
