@@ -2276,7 +2276,7 @@
      fr:'À l\'occasion du 83e anniversaire de la présentation du Manifeste de l\'Indépendance, le bureau provincial de la FAE à Taounate adresse ses félicitations aux enseignantes et aux enseignants de la province. Bonne fête au Maroc.'},
   ];
   /* shown from midnight of its day (Morocco time); holiday cards (occ) hide by themselves after 7 days */
-  NOTES=NOTES.filter(function(n){var a=(Date.now()+3600e3-Date.parse(n.d+'T00:00:00Z'))/864e5;return a>=0&&(n.t!=='occ'||a<7)});
+  NOTES=NOTES.filter(function(n){var a=(Date.now()-Date.parse(n.d+'T00:00:00Z'))/864e5;return a>=0&&(n.t!=='occ'||a<7)});
   var NK={tahni:['🎉 تهنئة','🎉 Félicitations'],promo:['🎓 تهنئة بالنجاح','🎓 Réussite'],ret:['🌿 تقاعد','🌿 Retraite'],occ:['📚 مناسبة','📚 Journée mondiale'],taazi:['تعزية','Condoléances']};
   function notes(){var l=root.lang;if(!document.getElementById('ntRow'))return;var box=document.getElementById('ntRow').closest('.notes');if(box)box.hidden=!NOTES.length;document.getElementById('ntRow').innerHTML=NOTES.map(function(n){var k=n.k||NK[n.t]||NK.tahni;
     var dt=new Date(n.d+'T12:00:00').toLocaleDateString(l==='ar'?'ar-MA-u-nu-latn':'fr-FR',{day:'numeric',month:'long',year:'numeric'});

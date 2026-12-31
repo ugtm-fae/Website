@@ -3361,7 +3361,7 @@ var GREET=[
 var el=document.getElementById('greet');
 if(el){
  var pv=(location.search.match(/[?&]greet=([a-z0-9]+)/)||[])[1],g=null;
- var now=new Date(Date.now()+3600e3),Y=now.getUTCFullYear();/* Morocco time, UTC+1 */
+ var now=new Date(),Y=now.getUTCFullYear();/* Morocco time = UTC since 20 Sep 2026 */
  function day(s){var a=s.split('-');return Date.UTC(+a[0],+a[1]-1,+a[2])}
  var today=Date.UTC(Y,now.getUTCMonth(),now.getUTCDate());
  GREET.forEach(function(x){if(pv?x.k===pv:x.d&&(function(){var s=x.d.length===5?Y+'-'+x.d:x.d,t=day(s);return today>=t&&today<t+x.n*864e5})())g=x});
@@ -5660,7 +5660,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
      fr:'À l\'occasion du 83e anniversaire de la présentation du Manifeste de l\'Indépendance, le bureau provincial de la FAE à Taounate adresse ses félicitations aux enseignantes et aux enseignants de la province. Bonne fête au Maroc.'},
   ];
   /* shown from midnight of its day (Morocco time); holiday cards (occ) hide by themselves after 7 days */
-  NOTES=NOTES.filter(function(n){var a=(Date.now()+3600e3-Date.parse(n.d+'T00:00:00Z'))/864e5;return a>=0&&(n.t!=='occ'||a<7)});
+  NOTES=NOTES.filter(function(n){var a=(Date.now()-Date.parse(n.d+'T00:00:00Z'))/864e5;return a>=0&&(n.t!=='occ'||a<7)});
   var NK={tahni:['🎉 تهنئة','🎉 Félicitations'],promo:['🎓 تهنئة بالنجاح','🎓 Réussite'],ret:['🌿 تقاعد','🌿 Retraite'],occ:['📚 مناسبة','📚 Journée mondiale'],taazi:['تعزية','Condoléances']};
   function notes(){var l=root.lang;if(!document.getElementById('ntRow'))return;var box=document.getElementById('ntRow').closest('.notes');if(box)box.hidden=!NOTES.length;document.getElementById('ntRow').innerHTML=NOTES.map(function(n){var k=n.k||NK[n.t]||NK.tahni;
     var dt=new Date(n.d+'T12:00:00').toLocaleDateString(l==='ar'?'ar-MA-u-nu-latn':'fr-FR',{day:'numeric',month:'long',year:'numeric'});

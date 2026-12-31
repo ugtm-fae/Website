@@ -26,7 +26,7 @@ var GREET=[
 var el=document.getElementById('greet');
 if(el){
  var pv=(location.search.match(/[?&]greet=([a-z0-9]+)/)||[])[1],g=null;
- var now=new Date(Date.now()+3600e3),Y=now.getUTCFullYear();/* Morocco time, UTC+1 */
+ var now=new Date(),Y=now.getUTCFullYear();/* Morocco time = UTC since 20 Sep 2026 */
  function day(s){var a=s.split('-');return Date.UTC(+a[0],+a[1]-1,+a[2])}
  var today=Date.UTC(Y,now.getUTCMonth(),now.getUTCDate());
  GREET.forEach(function(x){if(pv?x.k===pv:x.d&&(function(){var s=x.d.length===5?Y+'-'+x.d:x.d,t=day(s);return today>=t&&today<t+x.n*864e5})())g=x});
