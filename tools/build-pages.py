@@ -106,12 +106,12 @@ ROUTER = r'''<script>/* page router (tools/build-pages.py): an old or cross-page
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa)-/.test(h))return 'dalil';
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa|tarsim|haraka|taqaud|mawadi)-/.test(h))return 'dalil';
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
 var h=decodeURIComponent(location.hash.slice(1)),pg=pageOf(h);if(pg&&pg!==ME&&!document.getElementById(h)){location.replace(url(pg,h));return}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.closest('.dos-l'))return; /* links inside «أين وصل الملف؟» open the post in place */
  var h=decodeURIComponent(a.getAttribute('href').slice(1));if(a.dataset.tab&&!document.getElementById(a.dataset.tab)){e.preventDefault();e.stopImmediatePropagation();location.href=url('khadamat',a.dataset.slug||'');return}
  if(!h||document.getElementById(h))return;var p=pageOf(h);if(p&&p!==ME){e.preventDefault();e.stopImmediatePropagation();location.href=url(p,h)}},true);
 /* #tabXxx opens that tab (search results and tab links from other pages) */
@@ -198,3 +198,5 @@ print('shared files in assets/site/:', ', '.join(sorted(os.listdir(outdir))))
 # one readable page per post in p/ (for Google), and their lines in sitemap.xml
 import subprocess
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build-posts.py')], check=True)
+# share page + picture of every guide card
+subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build-cards.py')], check=True)

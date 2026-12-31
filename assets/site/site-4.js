@@ -24,7 +24,7 @@
   function build(){var I=[],on={};X.ORGS.forEach(function(o){on[o[0]]=o});
     X.DOCSG.forEach(function(d){var o=on[d.o]||['','',''];I.push({c:'docs',ar:d.ar,fr:d.fr,sar:o[1]+(d.dar?' · '+d.dar:''),sfr:o[2]+(d.dfr?' · '+d.dfr:''),k:[d.ar,d.fr,d.dar,d.dfr,o[1],o[2]].join(' '),
       file:d.file,go:d.file?null:function(){goTab('tabDocs',function(){var q=document.getElementById('dq');q.value=d.ar;q.dispatchEvent(new Event('input'))},'dq')}})});
-    (X.PAST||[]).forEach(function(d){I.push({c:'docs',ar:'موضوع امتحان الكفاءة المهنية '+d.y+': '+d.ar,fr:'Sujet de l’examen professionnel '+d.y+' : '+d.fr,sar:'الامتحان المهني · نسخة متداولة',sfr:'Examen professionnel · copie de candidat',k:['موضوع مواضيع امتحان الكفاءة المهنية الامتحان المهني',d.y,d.ar,d.fr,'sujet examen professionnel'].join(' '),file:d.file,url:d.u})});
+    (X.PAST||[]).forEach(function(d){I.push({c:'docs',ar:'موضوع امتحان الكفاءة المهنية '+d.y+': '+d.ar,fr:'Sujet de l’examen professionnel '+d.y+' : '+d.fr,sar:'الامتحان المهني · نسخة متداولة'+(d.u?' · في موقع Wadifa Info (قد تظهر إعلانات)':''),sfr:'Examen professionnel · copie de candidat'+(d.u?' · sur Wadifa Info (publicités possibles)':''),k:['موضوع مواضيع امتحان الكفاءة المهنية الامتحان المهني',d.y,d.ar,d.fr,'sujet examen professionnel'].join(' '),file:d.file,url:d.u})});
     (X.EXAM||[]).forEach(function(d){I.push({c:'docs',ar:'توصيف امتحان الكفاءة المهنية 2026: '+d.ar,fr:'Examen d’aptitude professionnelle 2026 : '+d.fr,sar:'الامتحان المهني · وثيقة رسمية',sfr:'Examen professionnel · document officiel',k:['توصيف امتحان الكفاءة المهنية الامتحان المهني',d.ar,d.fr,'examen aptitude professionnelle'].join(' '),file:d.file})});
     var uc={};(X.ULCAT||[]).forEach(function(c){uc[c[0]]=c});
     (X.ULINKS||[]).forEach(function(x){var c=uc[x.c]||['','',''];I.push({c:'links',ar:x.ar,fr:x.fr,sar:c[1]+' · '+x.dar,sfr:c[2]+' · '+x.dfr,k:[x.ar,x.fr,x.dar,x.dfr,x.u,c[1],c[2]].join(' '),url:x.u})});
@@ -73,6 +73,7 @@
      ['obowa','رخصة الأبوة','Congé de paternité','15 يوما متصلة','15 jours continus','اب مولود paternite'],
      ['kafala','رخصة الكفالة','Congé de kafala','14 أسبوعا أو 15 يوما','14 semaines ou 15 jours','كفيل طفل مكفول kafala']
     ].forEach(function(v){var id='rukhsa-'+v[0];S('leave',v[1],v[2],v[3],v[4],v[5],function(){if(!document.getElementById('tabLeave')&&away(id))return;goTab('tabLeave',function(){var d=document.getElementById(id);if(d)d.open=true},id)})});
+    S('stm','أين وصل الملف؟','Où en est le dossier ?','ما تمّ وما ننتظره في الملفات التي أُعلن عنها، مرحلة بمرحلة','Dossiers annoncés : ce qui est fait, ce qui est attendu',(window.FAE_DOSS||[]).map(function(x){return x.t.join(' ')+' '+x.now.join(' ')}).join(' ')+' ملفات متابعة تتبع مرسوم صرف متى suivi dossiers',function(){var b=document.getElementById('malaffat');if(b)b.click();else location.hash='malaffat'});
     S('cal','رزنامة الأستاذ','Calendrier de l\'enseignant','العطل والامتحانات والآجال \u20662026-2027\u2069','Vacances, examens et échéances 2026-2027','رزنامة مواعيد العطل المدرسية عطلة البينية منتصف السنة امتحان موحد جهوي وطني بكالوريا باكالوريا باك مجالس الاقسام محاضر الخروج نهاية الدراسة تقويم calendrier vacances examens bac dates',function(){goTab('tabCal')});
     S('career','دليل الترسيم','Guide de la titularisation','مدة التمرين، لجنة الترسيم، حساب المعدل','Stage, commission, calcul de la moyenne','ترسيم الترسيم متمرن متمرنة تمرين لجنة الترسيم الملف التربوي الملف الاداري استدراك titularisation stagiaire stage commission',function(){goTab('tabTen')});
     S('career','حاسبة نقط الحركة الانتقالية','Calcul des points de mutation','حسب المذكرة \u2066030X26\u2069 لسنة 2026','Selon la note 030X26 de 2026','حركة انتقالية الانتقال نقط حاسبة الالتحاق بالزوج استقرار امتياز اولوية mutation mouvement points haraka conjoint',function(){goTab('tabHar')});
@@ -120,7 +121,8 @@
     setTimeout(function(){(t||b.closest('section')).scrollIntoView({behavior:'smooth',block:t&&t.tagName==='INPUT'?'center':'start'});flash(t&&t.tagName!=='INPUT'?t:p)},60)}
   /* ---- search ---- */
   var scope=null,last=[];
-  function hl(s,toks){s=esc(s);toks.forEach(function(t){if(t.length<2)return;try{s=s.replace(new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}catch(e){}});return s}
+  function hl(s,toks){var t=toks.filter(function(x){return x.length>1}).sort(function(a,b){return b.length-a.length}).map(function(x){return x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    if(!t.length)return esc(s);return String(s||'').split(new RegExp('('+t.join('|')+')','ig')).map(function(x,i){return i%2?'<mark>'+esc(x)+'</mark>':esc(x)}).join('')} /* one pass, on the raw text: a word like «ma» or «amp» must never match inside our own tags */
   function row(x,i,toks){var a=L(x.ar,x.fr),s=L(x.sar,x.sfr),ic=x.file||x.arc?'📄':x.sec?'↪':x.c==='sch'?'🏫':x.c==='act'?'📷':'•';
     var attrs=x.file?' data-preview="'+esc(x.file)+'" data-title="'+esc(x.ar)+'" data-fname="'+esc(x.file.split('/').pop())+'"':x.arc?' data-arcfile="'+esc(x.arc)+'" data-title="'+esc(x.title)+'"':'';
     if(x.url)return '<li><a class="srch-r" href="'+esc(x.url)+'" target="_blank" rel="noopener" data-i="'+i+'"><span class="srch-ic" aria-hidden="true">↗</span><span class="srch-t"><b>'+hl(a,toks)+'</b>'+(s?'<small>'+hl(s,toks)+'</small>':'')+'</span></a></li>';
