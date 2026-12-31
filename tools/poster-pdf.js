@@ -10,6 +10,8 @@ srv.listen(0,'127.0.0.1',async()=>{const base='http://127.0.0.1:'+srv.address().
   const work=async()=>{const c=await b.newContext({viewport:{width:900,height:1250}});await c.route(/goatcounter|gc\.zgo/,r=>r.abort());
     for(let id;id=ids.shift();)for(let n=1;n<4;n++){const p=await c.newPage();try{
       await p.goto(base+'/p/'+id+'.html#poster');await p.waitForFunction(()=>document.getElementById('pst').dataset.ok,null,{timeout:20000});
+      /* the fonts can arrive a moment after the page is ready */
+      await p.waitForFunction(()=>[...document.fonts].some(f=>/Noto Kufi/.test(f.family)&&f.status==='loaded')&&document.querySelector('.pst-q svg'),null,{timeout:15000}).catch(()=>{});
       const good=await p.evaluate(()=>{const g=document.querySelector('.pst-t');document.title='ملصق - '+g.textContent;
         return document.fonts.check('700 20px "Noto Kufi Arabic"','ملصق')&&[...document.fonts].some(f=>/Noto Kufi/.test(f.family)&&f.status==='loaded')&&!!document.querySelector('.pst-q svg')});
       if(!good)throw new Error('fonts or QR missing');
