@@ -11,6 +11,7 @@
   <url><loc>https://ugtm-fae-taounate.org/maqalat.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <!-- posts: written by tools/build-posts.py -->
   <url><loc>https://ugtm-fae-taounate.org/p/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ugtm-fae-taounate.org/p/akh-n1231b.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://ugtm-fae-taounate.org/p/akh-n1231a.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://ugtm-fae-taounate.org/p/akh-n1230c.html</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://ugtm-fae-taounate.org/p/akh-n1230a.html</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
