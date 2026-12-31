@@ -479,7 +479,7 @@
         o.innerHTML=h}
       $('retCalc').addEventListener('input',run);$('retCalc').addEventListener('change',run);
       $('rcAca').addEventListener('click',function(){$('rcS').value='2021-08-02';run()})})();
-    /* --- transfer points (note 030X26). The note does not say whether two bonus cases add up: both totals are shown --- */
+    /* --- transfer points (note 030X26). Two or more bonus cases: total shown without bonus points (the note sets no rule on adding them) --- */
     if($('harCalc'))(function(){
       function n(id){var v=Math.floor(+$(id).value||0);return v<0?0:v>45?45:v}
       function run(){var s=n('hcS'),d=n('hcD'),a=n('hcA'),g=n('hcG'),k=n('hcK'),dis=n('hcH'),j=$('hcJ').checked,o=$('hcOut');
@@ -487,18 +487,18 @@
         $('hcK').disabled=!j;if(!j)k=0;
         if(!(s||d||a||g||k||dis||j||ps.length)){o.innerHTML='';return}
         var rows=[],w='';function row(p,A,F){if(p)rows.push('<li><span>'+B(A,F)+'</span><b>'+p+'</b></li>')}
-        var gp=Math.min(g,5)+Math.max(0,g-5)*2,st=s*2+d*2+a*2+gp,ch=k+dis*4,mx=ps.length?Math.max.apply(null,ps):0,sum=ps.reduce(function(x,y){return x+y},0);
+        var gp=Math.min(g,5)+Math.max(0,g-5)*2,st=s*2+d*2+a*2+gp,ch=k+dis*4,mx=ps.length?Math.max.apply(null,ps):0;
         row(s*2,'المؤسسة','Établissement');row(d*2,'المديرية الإقليمية','Direction provinciale');row(a*2,'الأكاديمية','Académie');row(gp,'المجموعة المدرسية','Groupe scolaire');row(k,'الأبناء (الالتحاق بالزوج)','Enfants (rapprochement)');row(dis*4,'أبناء في وضعية إعاقة','Enfants en situation de handicap');
-        if(ps.length)rows.push('<li><span>'+B('نقط الامتياز','Bonification')+'</span><b>'+(ps.length>1?'<bdi dir="ltr">'+mx+' / '+sum+'</bdi>':mx)+'</b></li>');
-        var lo=st+ch+mx,hi=st+ch+sum;
-        if(ps.length>1)w+=P('gc-w1','اخترت أكثر من حالة امتياز. المذكرة لا توضح هل تُجمع: '+lo+' نقطة باحتساب أعلى امتياز فقط، و'+hi+' نقطة إذا جُمعت.','Vous avez coché plusieurs bonifications. La note ne précise pas si elles se cumulent : '+lo+' points avec la plus élevée seulement, '+hi+' si elles s’additionnent.');
+        var many=ps.length>1,tot=st+ch+(many?0:mx);
+        if(ps.length===1)row(mx,'نقط الامتياز','Bonification');
+        if(many)w+=P('gc-w1','هذا المجموع دون نقط الامتياز. اختر حالة امتياز واحدة لإضافة نقطها.','Ce total ne comprend pas les bonifications. Cochez un seul cas pour ajouter ses points.');
         if(j)w+=P('gc-ok','طلب الالتحاق بالزوج(ة) تُمنح له الأولوية، زيادة على النقط.','La demande de rapprochement de conjoint est prioritaire, en plus des points.');
         if(s>=12)w+=P('gc-ok','12 سنة أو أكثر في المنصب الحالي: تُمنح الأولوية.','12 ans ou plus dans le poste actuel : priorité accordée.');
         if(j&&ps.length&&document.querySelector('#hcP input[value=m15]:checked'))w+=P('gc-w1','امتياز 15 نقطة للمتزوج(ة) يخص من لا يستوفي شروط طلب الالتحاق بالزوج(ة)، فلا يجتمع مع هذا الطلب.','La bonification de 15 points des enseignants mariés vise ceux qui ne remplissent pas les conditions du rapprochement : elle ne va pas avec cette demande.');
         if(s>d)w+=P('gc-w1','تحقق: سنوات المؤسسة أكثر من سنوات المديرية.','À vérifier : plus d’années dans l’établissement que dans la direction.');
         if(d>a&&a<24)w+=P('gc-w1','تحقق: سنوات المديرية أكثر من سنوات الأكاديمية.','À vérifier : plus d’années dans la direction que dans l’académie.');
         if(s&&s<2)w+=P('gc-w1','المشاركة في الحركة الوطنية تشترط سنتين دراسيتين في المنصب الحالي.','Le mouvement national exige deux années scolaires dans le poste actuel.');
-        o.innerHTML='<div class="gc-big"><small>'+B('مجموع نقطك','Votre total')+'</small><b>'+(hi>lo?'<bdi dir="ltr">'+lo+' – '+hi+'</bdi>':lo)+'</b><small>'+B('نقطة','points')+'</small></div><ul class="gc-rows">'+rows.join('')+'</ul>'+w}
+        o.innerHTML='<div class="gc-big"><small>'+(many?B('مجموع نقطك دون نقط الامتياز','Votre total hors bonifications'):B('مجموع نقطك','Votre total'))+'</small><b>'+tot+'</b><small>'+B('نقطة','points')+'</small></div><ul class="gc-rows">'+rows.join('')+'</ul>'+w}
       $('harCalc').addEventListener('input',run);$('harCalc').addEventListener('change',run);run()})();
     /* direct links: #tarsim, #taqaud, #haraka, and #tarsim-<key>… opens that card */
     var H={tarsim:'tabTen',taqaud:'tabRet',haraka:'tabHar'};
