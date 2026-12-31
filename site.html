@@ -1649,6 +1649,7 @@ form.f.art-f .or::before,form.f.art-f .or::after{content:"";flex:1;height:1px;ba
 .pio-w ul{list-style:none;margin:0;padding:0 1rem .4rem}
 .pio-w li{display:grid;grid-template-columns:5.2rem minmax(0,1fr) auto;gap:.3rem .9rem;align-items:center;padding:.6rem 0;border-top:1px solid var(--line)}
 .pio-w li>b{line-height:1.6;color:var(--ink);text-align:start}[dir=rtl] .pio-w li>b[dir=ltr]{text-align:right}[dir=ltr] .pio-w li>b[dir=rtl]{text-align:left}
+.rb-go{display:flex;align-items:center;gap:.9rem;max-width:620px;margin:0 auto 1.1rem;padding:.7rem 1.1rem;background:#7A1145;color:#fff;border:2px solid var(--gold);border-radius:14px;text-decoration:none}.rb-go svg{flex:none;color:#F6CF6A}.rb-go b{display:block;font-size:1.05rem}.rb-go small{display:block;line-height:1.6}
 [data-theme="dark"] #pCur .subj .chip[aria-pressed="true"]{background:#7A1145;color:#fff;border-color:var(--gold)}
 .pio-n{font-size:.8rem;color:var(--ink-soft);white-space:nowrap}
 .pio-a{display:flex;flex-wrap:wrap;gap:.4rem}.pio-a a{font-size:.8rem;font-weight:700;border-radius:99px;padding:.45rem .85rem;border:1.5px solid #7A1145;text-decoration:none;white-space:nowrap;color:var(--ink)}
@@ -2138,6 +2139,7 @@ D.addEventListener('click',function(ev){
 
       <div id="pCur" role="tabpanel" aria-labelledby="tabCur" hidden>
         <p class="g-intro"><span class="ar">دروس مدارس الريادة بالابتدائي: لكل درس عرضه (PowerPoint) وخطاطة ذهنية من صفحة واحدة (PDF وWord). اختر المادة ثم المستوى.</span><span class="fr">Leçons des écoles pionnières (primaire) : pour chaque leçon, sa présentation PowerPoint et une carte mentale d’une page. Choisissez la matière, puis le niveau.</span></p>
+        <a class="rb-go" href="mudhakkira.html"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M3 8h4M3 12h4M3 16h4M11 8h5M11 12h5"/></svg><span><b><span class="ar">المذكرة اليومية</span><span class="fr">Cahier journal</span></b><small><span class="ar">دروس مستواك مكتوبة فيها: عدّلها هنا، ثم اطبعها أو حمّلها PDF أو Word.</span><span class="fr">Les leçons de votre niveau y sont déjà : modifiez-les ici, puis imprimez ou téléchargez (PDF, Word).</span></small></span></a>
         <div class="orgs" id="curCy" role="group" aria-label="cycle"></div>
         <div class="subj" id="curSub" role="group" aria-label="المادة"></div>
         <div class="subj" id="curMd" role="group" aria-label="نوع الدروس" hidden></div>
@@ -5701,6 +5703,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
     if(X.CUR.length||X.PIO)S('cur','دروس مدارس الريادة','Leçons des écoles pionnières','عرض PowerPoint وخطاطة ذهنية لكل درس','PowerPoint et carte mentale par leçon','مقررات الريادة خطاطات خطاطة بطاقات ذهنية عروض دعم ابتدائي النشاط العلمي écoles pionnières cartes mentales soutien دروس منهاج رياضيات فرنسية عربية programmes cours',function(){goTab('tabCur')});
+    if(X.PIO)S('cur','المذكرة اليومية','Cahier journal','مذكرة لأساتذة مدارس الريادة، تُعدَّل على الموقع وتُطبع أو تُحمَّل','À modifier sur le site, puis à imprimer ou télécharger','مذكرة يومية دفتر نصوص تحضير جذاذات الريادة cahier journal préparation',function(){location.href='mudhakkira.html'});
     S('sch','المؤسسات التعليمية بالإقليم','Établissements de la province','بحث باسم المؤسسة أو الجماعة','Par nom ou commune','مؤسسات مدارس اعداديات ثانويات جماعة ecoles etablissements',function(){goTab('tabSch',null,'sq')});
     S('stm','أرشيف البلاغات والبيانات','Archive des communiqués','بحث بالرقم أو النوع أو السنة','Par numéro, type, année','ارشيف بلاغ بيان archive communique',function(){jump(document.getElementById('archive'),'archive')});
     S('site','من نحن','Qui sommes-nous','المكتب الإقليمي بتاونات','Bureau provincial','من نحن تعريف المكتب about',function(){jump(document.getElementById('about'),'about')});

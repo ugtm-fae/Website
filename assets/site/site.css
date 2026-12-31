@@ -1606,6 +1606,7 @@ form.f.art-f .or::before,form.f.art-f .or::after{content:"";flex:1;height:1px;ba
 .pio-w ul{list-style:none;margin:0;padding:0 1rem .4rem}
 .pio-w li{display:grid;grid-template-columns:5.2rem minmax(0,1fr) auto;gap:.3rem .9rem;align-items:center;padding:.6rem 0;border-top:1px solid var(--line)}
 .pio-w li>b{line-height:1.6;color:var(--ink);text-align:start}[dir=rtl] .pio-w li>b[dir=ltr]{text-align:right}[dir=ltr] .pio-w li>b[dir=rtl]{text-align:left}
+.rb-go{display:flex;align-items:center;gap:.9rem;max-width:620px;margin:0 auto 1.1rem;padding:.7rem 1.1rem;background:#7A1145;color:#fff;border:2px solid var(--gold);border-radius:14px;text-decoration:none}.rb-go svg{flex:none;color:#F6CF6A}.rb-go b{display:block;font-size:1.05rem}.rb-go small{display:block;line-height:1.6}
 [data-theme="dark"] #pCur .subj .chip[aria-pressed="true"]{background:#7A1145;color:#fff;border-color:var(--gold)}
 .pio-n{font-size:.8rem;color:var(--ink-soft);white-space:nowrap}
 .pio-a{display:flex;flex-wrap:wrap;gap:.4rem}.pio-a a{font-size:.8rem;font-weight:700;border-radius:99px;padding:.45rem .85rem;border:1.5px solid #7A1145;text-decoration:none;white-space:nowrap;color:var(--ink)}

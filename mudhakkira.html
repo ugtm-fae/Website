@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem('fae-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<title>المذكرة اليومية · مدارس الريادة</title>
+<meta name="description" content="مذكرة يومية لأساتذة مدارس الريادة بالابتدائي: دروس المستوى مكتوبة فيها، تعدّلها على الموقع وتطبعها أو تحمّلها PDF أو Word.">
+<link rel="canonical" href="https://ugtm-fae-taounate.org/mudhakkira.html">
+<link rel="icon" href="favicon-48.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/mudhakkira/rb.css?v=1">
+<!-- The record book teachers fill in on the site. Standalone page (not built from site.html). Code: assets/mudhakkira/. Rules: CLAUDE.md «المذكرة اليومية». -->
+</head>
+<body>
+<header id="top">
+<div class="r1"><a class="em" href="./" aria-label="الصفحة الرئيسية"><img src="assets/emblem.png" alt="" width="34" height="37"></a><a id="bk" class="b" href="dalil.html#tabCur"></a><button type="button" id="bh" class="b bo" data-a="home"></button><span id="sv" class="bo" role="status"></span><button type="button" id="bi" class="b bo" data-a="info"></button><button type="button" id="bd" class="b p bo" data-a="down"></button></div>
+<div class="r2 bo"><span id="lkT"></span><div id="looks"></div></div>
+<nav id="nav" class="bo" aria-label="أقسام المذكرة"></nav>
+</header>
+<main id="main"></main>
+<dialog id="sheet" aria-labelledby="shT"><h2 id="shT"></h2><textarea id="shX"></textarea><input id="shD" type="date"><div id="shS" class="bt"></div><div class="bt"><button type="button" id="shO" class="p"></button><button type="button" id="shN"></button><button type="button" id="shC"></button></div></dialog>
+<dialog id="ask"></dialog>
+<div id="toast" role="status"></div><div id="busy" role="status" hidden></div>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<div id="print" aria-hidden="true"></div>
+<script src="assets/pio/card.js"></script>
+<script src="assets/mudhakkira/rb-word.js?v=1"></script>
+<script src="assets/mudhakkira/rb.js?v=1"></script>
+</body>
+</html>

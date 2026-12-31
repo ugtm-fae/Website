@@ -39,4 +39,5 @@ for sp in sorted(glob.glob(H + '/specs/*.json')):
 p = R + '/site.html'; h = open(p, encoding='utf-8').read()
 h, n = re.subn(r'var PIO_SETS=\{.*?\};', lambda _: 'var PIO_SETS=' + json.dumps(sets, separators=(',', ':')) + ';', h); assert n == 1, 'PIO_SETS line not found in site.html'
 open(p, 'w', encoding='utf-8').write(h)
+json.dump({k: v[0] for k, v in sets.items()}, open(f'{OUT}/sets.json', 'w'), separators=(',', ':'))  # for the record book (mudhakkira.html)
 print(len(sets), 'sets', sum(v[0] for v in sets.values()), 'lessons; no PowerPoint id:', miss)
