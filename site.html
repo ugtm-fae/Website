@@ -455,6 +455,9 @@ html[lang="fr"] .quote{font-family:var(--ff-fr-display)}
 .card h3{font-size:1.02rem}
 .card.feat h3{font-size:1.3rem}
 .card p{font-size:.9rem;color:var(--ink-soft);line-height:1.65}
+@media (max-width:960px){.card.feat .thumb{flex:none;aspect-ratio:3/2;min-height:0}}
+/* computer: the newest activity takes the whole first row, photo beside the text (a tall slot cut half of the people out of a landscape photo) */
+@media (min-width:961px){.news-grid:has(> .card:nth-child(3)){grid-template-columns:repeat(3,1fr)}.news-grid:has(> .card:nth-child(3)) .card.feat{grid-column:1/-1;grid-row:auto;flex-direction:row}.news-grid:has(> .card:nth-child(3)) .card.feat .thumb{flex:0 0 56%;aspect-ratio:3/2;min-height:0}.news-grid:has(> .card:nth-child(3)) .card.feat .bd{flex:1;min-width:0;justify-content:center;padding:1.6rem 2rem}}
 
 /* gallery strip */
 .gal{margin-top:2.5rem}

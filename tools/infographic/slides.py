@@ -1,4 +1,4 @@
-"""One picture per item for a multi-item bulletin (phone screen 9:16, 1080x1920), same house look as html.py.
+"""One picture per item for a multi-item bulletin (phone screen 9:16, 1620x2880), same house look as html.py.
 
 Picture 1 on the site is the full one-page infographic (html.py, best for WhatsApp); then one big picture per item,
 read with arrows in the viewer; «تحميل الكل PDF» = the full page + every item picture in one PDF.

@@ -34,7 +34,7 @@ TYPES = {'b': 'بلاغ', 'k': 'إخبار', 'y': 'بيان', 'm': 'مراسلة
 posts = []
 for d in js_array('DOCS'):
     if d.get('demo') or not d.get('file'): continue
-    posts.append(dict(id=d['id'], hash='doc-' + d['id'], title=d['ar'], desc=d.get('sar', ''), img=d.get('img'),
+    posts.append(dict(id=d['id'], hash='doc-' + d['id'], title=d['ar'], desc=d.get('sar', ''), img=d.get('th') or d.get('img'),
                       kind=TYPES.get(d.get('t'), 'بلاغ'), date=d.get('d', ''), group='doc'))
 for m in re.finditer(r'<article class="card[^"]*" data-c="[^"]*" id="act-([\w-]+)">([\s\S]*?)</article>', src):
     aid, body = m.groups()
@@ -59,8 +59,13 @@ os.makedirs(os.path.join(ROOT, 's', 'img'), exist_ok=True)
 def thumb(path, pid):
     """1200x630 JPEG under ~200 KB with an ASCII name (WhatsApp is picky)."""
     if not path or not os.path.exists(os.path.join(ROOT, path)): return 'og-image.png'
-    im = Image.open(os.path.join(ROOT, path)).convert('RGB')
-    W, H = 1200, 630; r = max(W / im.width, H / im.height)
+    og = os.path.join(ROOT, 'assets/thumbs/og', re.sub(r'^akh-', '', pid) + '.jpg')   # thumbnail laid out at 1200x630 (tools/thumbs/mk.py ... og): nothing cropped
+    im = Image.open(og if os.path.exists(og) else os.path.join(ROOT, path)).convert('RGB')
+    W, H = 1200, 630
+    if path.startswith(('assets/news/', 'assets/thumbs/')) and im.size != (W, H):   # designed 16:9 pictures: keep them whole, sides extended from their own edge (a crop cut the frame, the emblem and the source line)
+        w = round(im.width * H / im.height); im = im.resize((w, H), Image.LANCZOS); x = (W - w) // 2
+        cv = Image.new('RGB', (W, H)); cv.paste(im.crop((0, 0, 1, H)).resize((x + 1, H)), (0, 0)); cv.paste(im.crop((w - 1, 0, w, H)).resize((W - x - w + 1, H)), (x + w - 1, 0)); cv.paste(im, (x, 0)); im = cv
+    r = max(W / im.width, H / im.height)
     im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
     top = 0 if im.height / im.width > 0.8 else (im.height - H) // 2   # tall bulletins: keep the header
     im = im.crop(((im.width - W) // 2, top, (im.width - W) // 2 + W, top + H))

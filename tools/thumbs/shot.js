@@ -8,7 +8,7 @@ const [, , inp, out] = process.argv;
   const b = await chromium.launch();
   for (const f of fs.readdirSync(inp).filter(f => f.endsWith('.html')).sort()) {
     const h = +(fs.readFileSync(path.resolve(inp, f), 'utf8').match(/html,body\{width:400px;height:(\d+)px/) || [0, 250])[1];
-    const sc = +process.env.FAE_THUMB_SCALE || (h === 225 ? 6 : 4);
+    const sc = +process.env.FAE_THUMB_SCALE || (h === 225 ? 6 : h === 210 ? 3 : 4);
     const p = await b.newPage({viewport: {width: 400, height: h}, deviceScaleFactor: sc});
     await p.goto('file://' + path.resolve(inp, f), {waitUntil: 'networkidle'});
     await p.evaluate(() => document.fonts.ready);
