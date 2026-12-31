@@ -7,7 +7,7 @@ TR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c1.8 2.2 3.2 3.
 var GREET_ON=true;/* special-day ribbon waits for his yes: true = shown on the day; ?greet=<k> previews one anyway */
 var GREET=[
  {k:'manifesto',d:'01-11',n:1,card:2027,ic:ST,ar:'<b>ذكرى تقديم وثيقة المطالبة بالاستقلال</b> · كل عام والوطن بخير',fr:'<b>Anniversaire de la présentation du Manifeste de l\'Indépendance</b> · Bonne fête au Maroc'},
- {k:'yennayer',d:'01-14',n:1,card:2027,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو أمباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas amaynou ambarki à toutes et à tous'},
+ {k:'yennayer',d:'01-14',n:1,card:2027,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو امباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas amaynou ambarki à toutes et à tous'},
  {k:'ugtm',d:'03-20',n:1,ic:TR,ar:'<b>ذكرى تأسيس الاتحاد العام للشغالين بالمغرب</b> (20 مارس 1960) · وحدة، نضال، كرامة',fr:'<b>Anniversaire de la fondation de l\'UGTM</b> (20 mars 1960) · Unité, lutte, dignité'},
  {k:'may1',d:'05-01',n:1,ic:TR,ar:'<b>عيد الشغل</b> · تحية نضالية لنساء ورجال التعليم ولكل الشغيلة المغربية',fr:'<b>Fête du Travail</b> · Salut militant aux enseignantes, aux enseignants et à tous les travailleurs'},
  {k:'throne',d:'07-30',n:1,ic:ST,ar:'<b>عيد العرش المجيد</b> · كل عام والوطن بخير',fr:'<b>Fête du Trône</b> · Bonne fête au Maroc'},
