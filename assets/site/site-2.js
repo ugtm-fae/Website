@@ -447,12 +447,12 @@
       if(g==='2')return[hi?5928:5741,1000,hi?700:0];
       if(g==='1'){if(!hi)return[7475,1000,950];if(c==='p'&&n>=11)return[9475,1000,3600];return[9060,1000,3600]}
       return[n>=3?12677:10758,1000,5500]}
-    /* decree 2.24.141: complementary teaching allowance, qualifying teachers working in a lycée */
+    /* decree 2.02.860 as amended by 2.24.141: complementary allowance, qualifying teachers working in a lycée */
     function compl(c,g){if(c!=='l'||!f.querySelector('[name=ajw]:checked')||f.querySelector('[name=ajw]:checked').value!=='1')return 0;return{'2':646,'1':758,'x':807}[g]||0}
     var ZONE={A:.25,B:.15,C:.10};
     /* fm6education.ma, contributions page (law 79.19) */
     var FM6={'2':40,'1':45,'x':50};
-    /* finance law 60-26 (2027), DGI note: annual brackets [upper, rate, deduction] */
+    /* finance law 60-26 (2027, BO 7568 bis, art. 247-XXXXVII): annual brackets [upper, rate, deduction] */
     var IR27=[[60000,0,0],[80000,.10,6000],[100000,.20,14000],[180000,.34,28000],[Infinity,.37,33400]];
     /* 2026: art. 73-I as set by finance law 2025 (BO 7362) */
     var IR26=[[40000,0,0],[60000,.10,4000],[80000,.20,10000],[100000,.30,18000],[180000,.34,22000],[Infinity,.37,27400]];
@@ -489,14 +489,14 @@
       var st=steps(c,g),cur=st.filter(function(s){return String(s.n)===eSel.value})[0]||st[0],n=cur.n==='e'?'e':+cur.n;
       var o=opts(),r=calc(c,g,n,cur.i,o);
       var li=function(a,fr,v,cls){return '<li'+(cls?' class="'+cls+'"':'')+'><span>'+B2(a,fr)+'</span><b>'+v+'</b></li>'};
-      var h='<div class="aj-net"><small>'+(o.y==='26'?B2('أجرتك الشهرية الصافية لشهر دجنبر 2026','Votre salaire mensuel net de décembre 2026'):B2('أجرتك الشهرية الصافية ابتداء من يناير 2027','Votre salaire mensuel net à partir de janvier 2027'))+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
+      var h='<div class="aj-net"><small>'+(o.y==='26'?B2('أجرتك الشهرية الصافية التقديرية لشهر دجنبر 2026','Votre salaire mensuel net estimé pour décembre 2026'):B2('أجرتك الشهرية الصافية التقديرية لسنة 2027','Votre salaire mensuel net estimé pour 2027'))+'</small><strong>'+nf(r.net)+' <span>'+B2('درهم','DH')+'</span></strong><em>'+B2('الرقم الاستدلالي '+cur.i+' · ','Indice '+cur.i+' · ')+stepName(n)+'</em></div>';
       h+='<div class="aj-cols"><div class="aj-card"><h4>'+B2('المستحقات الشهرية','Éléments bruts mensuels')+'</h4><ul class="aj-tl">'+
         li('الراتب الأساسي','Traitement de base',nf(r.B))+
         li('التعويض عن الإقامة '+pc(Math.round(ZONE[o.z]*100)+'%'),'Indemnité de résidence '+pc(Math.round(ZONE[o.z]*100)+' %'),nf(r.R))+
         li('التعويض عن التعليم','Indemnité d’enseignement',nf(r.A[0]))+
         li('التعويض عن الأعباء','Indemnité de charges',nf(r.A[1]))+
         (r.A[2]?li('التعويض عن التأطير','Indemnité d’encadrement',nf(r.A[2])):'')+
-        (r.C?li('التعويض التكميلي عن التعليم','Indemnité complémentaire d’enseignement',nf(r.C)):'')+
+        (r.C?li('التعويض التكميلي','Indemnité complémentaire',nf(r.C)):'')+
         (r.F?li('التعويضات العائلية','Allocations familiales',nf(r.F)):'')+
         li('المجموع الخام','Total brut',nf(r.gross),'tot')+'</ul></div>';
       h+='<div class="aj-card"><h4>'+B2('الاقتطاعات الشهرية','Retenues mensuelles')+'</h4><ul class="aj-tl">'+
@@ -510,7 +510,7 @@
       var k=st.indexOf(cur),nx=st[k+1];
       if(nx){var n2=nx.n==='e'?'e':+nx.n,r2=calc(c,g,n2,nx.i,o),d=r2.net-r.net;
         h+='<div class="aj-card aj-next"><h4>'+B2('ماذا لو انتقلت إلى الرتبة الموالية؟','Et si vous passiez à l’échelon suivant ?')+'</h4><p>'+stepName(n2)+B2(' (الرقم الاستدلالي '+nx.i+'): ',' (indice '+nx.i+') : ')+'<b>'+nf(r2.net)+' '+B2('درهم','DH')+'</b> <span class="aj-up">'+pc((d>=0?'+':'−')+Math.round(Math.abs(d)).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '))+' '+B2('درهم شهريا','DH par mois')+'</span></p></div>'}
-      h+='<p class="aj-warn">'+B2('تقدير مبني على النصوص الرسمية المذكورة أسفله. لا يشمل التعويض التكميلي الجديد (500 درهم ابتداء من يناير 2027) لأن مرسومه لم يصدر بعد، ولا التعويض عن المناطق النائية والصعبة، ولا الساعات الإضافية، ولا أي اقتطاع خاص (قروض، أيام إضراب...). ورقة الأداء الصادرة عن الخزينة العامة للمملكة هي المرجع النهائي.','Estimation fondée sur les textes officiels cités ci-dessous. Elle n’inclut pas la nouvelle indemnité complémentaire (500 DH à partir de janvier 2027), dont le décret n’est pas encore paru, ni l’indemnité des zones éloignées et difficiles, ni les heures supplémentaires, ni les retenues particulières (prêts, jours de grève…). Le bulletin de paie de la Trésorerie Générale du Royaume fait foi.')+'</p>';
+      h+='<p class="aj-warn">'+B2('هذا تقدير وليس وثيقة رسمية، ولا يشمل إلا البنود الظاهرة أعلاه: لا تدخل فيه الساعات الإضافية ولا الاقتطاعات الخاصة بكل موظف، كالقروض. ورقة الأداء هي المرجع النهائي.','Ceci est une estimation, pas un document officiel. Elle ne couvre que les lignes affichées ci-dessus, sans les heures supplémentaires ni les retenues propres à chacun, comme les prêts. Seul le bulletin de paie fait foi.')+'</p>';
       $('ajOut').innerHTML=h}
     gSel.addEventListener('change',function(){fillE();run()});
     f.querySelectorAll('[name=ajc]').forEach(function(x){x.addEventListener('change',function(){fillE();run()})});
