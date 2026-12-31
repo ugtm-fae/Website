@@ -11,7 +11,9 @@ spec (real text from the office only, never sample content on the site):
   relation    optional line under the name (school, post...)
   text        list of paragraphs, **x** = highlight
   place_date  e.g. "تاونات، 09 دجنبر 2026"
-  big, wish, sign   optional; defaults depend on kind
+  big, wish, sign   optional; defaults depend on kind ("\n" in big = new line)
+  main, soft  optional colours instead of the kind's
+  motif       optional, holidays: "star" (Moroccan green star, no confetti) | "amazigh" (gold and green diamond band)
 """
 import base64, json, sys, html, os, math, random
 sp = sys.argv[1]; spec = json.load(open(sp, encoding='utf-8')); out = sys.argv[2]
@@ -31,6 +33,7 @@ K = {
                 wish=''),
 }
 kind = spec.get('kind', 'tahni'); k = K[kind]; style = spec.get('style', 'a')
+k = {**k, **{x: spec[x] for x in ('main', 'soft') if x in spec}}; motif = spec.get('motif', '')
 main, acc = k['main'], k['acc']
 big = spec.get('big') or k['big']; wish = spec.get('wish') or k['wish']
 sign = spec.get('sign') or 'المكتب الإقليمي للجامعة الحرة للتعليم بتاونات'
@@ -90,20 +93,33 @@ elif kind == 'promo':
 else:
   orn_l, orn_r, deco = branch('#6B7F3A', False, 150, 110), branch('#6B7F3A', True, 150, 110), ''
 
+fig = ''
+if motif == 'star':
+  orn_l = orn_r = deco = ''
+  pts = ' '.join(f'{100+88*math.sin(math.radians(144*i)):.1f},{100-88*math.cos(math.radians(144*i)):.1f}' for i in range(5))
+  fig = f'<svg viewBox="0 0 200 190" width="126" height="120" style="margin-top:12px"><polygon points="{pts}" fill="none" stroke="#2E7D3A" stroke-width="13" stroke-linejoin="round"/></svg>'
+elif motif == 'amazigh':
+  orn_l = orn_r = deco = ''
+  dm = lambda x: (f'<g transform="translate({x} 0)"><path d="M50 5L95 50L50 95L5 50Z" fill="none" stroke="{acc}" stroke-width="5"/><path d="M50 27L73 50L50 73L27 50Z" fill="{acc}"/>'
+                  f'<path d="M50 40L60 50L50 60L40 50Z" fill="{k["soft"]}"/></g>')
+  ch = lambda x: f'<path d="M{x-20} 8L{x} 28L{x+20} 8M{x-20} 92L{x} 72L{x+20} 92" fill="none" stroke="{main}" stroke-width="5"/>'
+  fig = '<svg viewBox="0 0 900 100" width="860" height="96" style="margin-top:26px">' + ''.join(dm(100*i) for i in range(9)) + ''.join(ch(100*i) for i in range(1, 9)) + '</svg>'
+
 corner = (f'<svg viewBox="0 0 90 90"><path d="M2 88V2h86" fill="none" stroke="{main}" stroke-width="9"/>'
           f'<rect x="26" y="26" width="16" height="16" transform="rotate(45 34 34)" fill="{acc}"/></svg>')
 star = ("url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 6l6 20h20l-16 12 6 20-16-12-16 12 6-20L6 26h20z' fill='none' stroke='%23E2A72B' stroke-opacity='.25' stroke-width='1.4'/%3E%3C/svg%3E\")")
 
 label = spec.get('label') or k['label']
 body = f'''<div class="rule">{e(label)}</div>
+{f'<div class="fg">{fig}</div>' if fig else ''}
 <div class="sp" style="min-height:20px"></div>
-<div class="bigrow">{orn_r}<div class="big">{e(big)}</div>{orn_l}</div>
+<div class="bigrow">{orn_r}<div class="big">{e(big).replace(chr(10), "<br>")}</div>{orn_l}</div>
 <div class="name">{e(spec["name"])}</div>{rel}
 <div class="tx">{text}</div>
 {f'<div class="pr">{e(wish)}</div>' if wish else ''}
 <div class="sg">{e(sign)}</div>
 <div class="pd">{e(spec.get("place_date",""))}</div>
-<div class="sp"></div>'''
+<div class="sp"></div>{f'<div style="margin-bottom:34px">{fig}</div>' if motif == 'amazigh' else ''}'''
 common = f'''*{{box-sizing:border-box}}html,body{{margin:0;overflow:hidden}}
 body{{width:1080px;height:1350px;font-family:Amiri,serif;color:#33262b}}
 .cf{{position:absolute;inset:0;width:1080px;height:1350px;pointer-events:none}}
@@ -120,6 +136,9 @@ b{{color:{main};font-weight:700}}
 .sg{{font-size:27px;font-weight:700;margin-top:12px}}.pd{{font-size:24px;color:#86707a}}
 .sp{{flex:1}}
 .ft{{font-family:'El Messiri';font-weight:600;font-size:27px;line-height:1.4}}'''
+
+if motif:  # short holiday texts: larger type, title close to the motif
+  common += '.bigrow{margin-top:26px}.sp:first-of-type,.fg+.sp{flex:0 0 14px!important;min-height:0!important}.big{font-size:74px;line-height:1.3}.name{font-size:54px;margin-top:6px}.tx{margin-top:20px}.tx p{font-size:33px;text-wrap:balance}.pr{font-size:36px}.sg{font-size:30px;margin-top:20px}.pd{font-size:26px}'
 
 if style == 'a':
   css = common + f'''

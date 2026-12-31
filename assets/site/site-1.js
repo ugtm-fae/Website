@@ -1,4 +1,4 @@
-/* special-day greetings + golden reading line (CLAUDE.md §8). GREET: d = 'MM-DD' every year or 'YYYY-MM-DD' (religious days: set once the ministry of Habous announces the date), n = days shown. ?greet=<k> previews one. */
+/* special-day greetings + golden reading line (CLAUDE.md §8). GREET: d = 'MM-DD' every year or 'YYYY-MM-DD' (religious days: set once the ministry of Habous announces the date), n = days shown, card = the year whose greeting card is in NOTES (the ribbon then links to it). ?greet=<k> previews one. */
 (function(){
 var CR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 3.2A8.8 8.8 0 1 0 20.8 15 7 7 0 1 1 14.5 3.2z"/></svg>',
 ST='<svg viewBox="-1.5 -1 27 27" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 2.8l2.7 8.2H23l-6.7 4.9 2.6 8.2L12 19l-6.9 5.1 2.6-8.2L1 11h8.3z"/></svg>',
@@ -6,8 +6,8 @@ BK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" 
 TR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c1.8 2.2 3.2 3.9 3.2 6a3.2 3.2 0 0 1-6.4 0c0-1.2.5-2.2 1.3-3.2.2 1.2.9 1.9 1.6 2 .3-1.6.1-3.1.3-4.8zM8.5 11.5h7l-1.4 2.2h-4.2zM10.4 14.5h3.2L13 22.5h-2z"/></svg>';
 var GREET_ON=true;/* special-day ribbon waits for his yes: true = shown on the day; ?greet=<k> previews one anyway */
 var GREET=[
- {k:'manifesto',d:'01-11',n:1,ic:ST,ar:'<b>ذكرى تقديم وثيقة المطالبة بالاستقلال</b> · كل عام والوطن بخير',fr:'<b>Anniversaire du Manifeste de l\'Indépendance</b> · Bonne fête au Maroc'},
- {k:'yennayer',d:'01-14',n:1,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو أمباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas ameggaz à toutes et à tous'},
+ {k:'manifesto',d:'01-11',n:1,card:2027,ic:ST,ar:'<b>ذكرى تقديم وثيقة المطالبة بالاستقلال</b> · كل عام والوطن بخير',fr:'<b>Anniversaire de la présentation du Manifeste de l\'Indépendance</b> · Bonne fête au Maroc'},
+ {k:'yennayer',d:'01-14',n:1,card:2027,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو امباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas amaynou ambarki à toutes et à tous'},
  {k:'ugtm',d:'03-20',n:1,ic:TR,ar:'<b>ذكرى تأسيس الاتحاد العام للشغالين بالمغرب</b> (20 مارس 1960) · وحدة، نضال، كرامة',fr:'<b>Anniversaire de la fondation de l\'UGTM</b> (20 mars 1960) · Unité, lutte, dignité'},
  {k:'may1',d:'05-01',n:1,ic:TR,ar:'<b>عيد الشغل</b> · تحية نضالية لنساء ورجال التعليم ولكل الشغيلة المغربية',fr:'<b>Fête du Travail</b> · Salut militant aux enseignantes, aux enseignants et à tous les travailleurs'},
  {k:'throne',d:'07-30',n:1,ic:ST,ar:'<b>عيد العرش المجيد</b> · كل عام والوطن بخير',fr:'<b>Fête du Trône</b> · Bonne fête au Maroc'},
@@ -26,7 +26,7 @@ var GREET=[
 var el=document.getElementById('greet');
 if(el){
  var pv=(location.search.match(/[?&]greet=([a-z0-9]+)/)||[])[1],g=null;
- var now=new Date(Date.now()+3600e3),Y=now.getUTCFullYear();/* Morocco time, UTC+1 */
+ var now=new Date(),Y=now.getUTCFullYear();/* Morocco time = UTC since 20 Sep 2026 */
  function day(s){var a=s.split('-');return Date.UTC(+a[0],+a[1]-1,+a[2])}
  var today=Date.UTC(Y,now.getUTCMonth(),now.getUTCDate());
  GREET.forEach(function(x){if(pv?x.k===pv:x.d&&(function(){var s=x.d.length===5?Y+'-'+x.d:x.d,t=day(s);return today>=t&&today<t+x.n*864e5})())g=x});
@@ -34,6 +34,7 @@ if(el){
  if(g&&(pv||(GREET_ON&&shut!==g.k))){
   var sp=function(t){return t.replace('</b> · ','</b><i class="gr-s"> · </i>')};
   el.innerHTML='<div class="wrap"><span class="gr-ic" aria-hidden="true">'+g.ic+'</span><p class="gr-t"><span class="ar">'+sp(g.ar)+'</span><span class="fr">'+sp(g.fr)+'</span></p><button type="button" class="gr-x" aria-label="إغلاق">×</button></div>';
+  if(g.card===Y){var gp=el.querySelector('.gr-t'),ga=document.createElement('a');ga.href='anshita.html#ntRow';ga.style.cssText='color:inherit;text-decoration:none';while(gp.firstChild)ga.appendChild(gp.firstChild);gp.appendChild(ga)}
   el.hidden=false;
   el.querySelector('.gr-x').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem('fae-greet',g.k)}catch(e){}});
  }

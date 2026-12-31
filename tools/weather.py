@@ -68,7 +68,7 @@ def main():
     new = {'province': PROVINCE, 'level': lv, 'color': ar.get('color'),
            'ar': '، '.join(phen(ar.get('title'))), 'fr': ', '.join(phen(fr.get('title') if fr else '')),
            'source': PAGE}
-    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1))).strftime('%Y-%m-%d')
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=0))).strftime('%Y-%m-%d')
     try:
         old = json.load(open(out, encoding='utf-8'))
     except Exception:

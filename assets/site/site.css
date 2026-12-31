@@ -1265,7 +1265,7 @@ dialog.cdlg::backdrop{background:rgba(20,4,12,.72);backdrop-filter:blur(3px)}
 .pl-tot{font-size:.78rem;color:var(--ink-soft);margin:.2rem 0 0}
 .pl-bar span.t i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--green-zel));border-radius:99px}
 .notes{margin-top:2.2rem}
-.nt-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.nt-row{scroll-margin-top:8rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
 .nt{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:.9rem 1rem;border-top:4px solid var(--gold);font-size:.9rem;line-height:1.65}
 .nt .nt-k{display:inline-flex;align-items:center;gap:.35rem;font-size:.74rem;font-weight:700;color:var(--green-zel);margin-bottom:.35rem}
 .nt time{display:block;font-size:.72rem;color:var(--ink-soft);margin-top:.4rem}
@@ -1672,7 +1672,9 @@ form.f.art-f .or::before,form.f.art-f .or::after{content:"";flex:1;height:1px;ba
 /* ===== bug sweep 2026-12-09 ===== */
 html,body{overflow-x:clip}
 body{margin:0}
-.nt-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nt-row{display:flex;flex-wrap:wrap;justify-content:center}.nt-row .nt{flex:0 0 calc((100% - 2.7rem)/4);min-width:0}
+@media (max-width:960px){.nt-row .nt{flex-basis:calc((100% - .9rem)/2)}}
+@media (max-width:640px){.nt-row .nt{flex-basis:calc((100% - .6rem)/2)}}
 @media (max-width:960px){.nt-row,.off-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.nt-row .nt{min-width:0;overflow-wrap:anywhere;height:auto;min-height:0}}
 /* squares, but let a long greeting grow instead of spilling out */

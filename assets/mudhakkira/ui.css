@@ -120,3 +120,5 @@ dialog input:not([type=radio]),dialog textarea,dialog select{width:100%;min-widt
 @media (max-width:430px){.phone .ttl{column-gap:.35rem}.phone .ttl #oN{flex:0 1 auto;min-width:0;white-space:nowrap;padding-inline:.8rem;font-size:.95rem}.phone .ba_ small{display:none}.phone .ba_ .op{margin:0}.phone .ba_ .op:first-of-type{margin-inline-start:auto}}
 @media (max-width:360px){.vw button{padding-inline:.6rem;font-size:.78rem}.phone .ba_ .op{padding-inline:.6rem;font-size:.78rem}.phone .ttl #oN{font-size:.88rem}}
 @media (max-width:374px){.sbs .chip{padding:.5rem .5rem;gap:.45rem;font-size:.78rem}.sbs i{width:32px;height:32px}}
+@media (max-width:360px){.phone .ttl #oN{max-width:calc(100% - 100px);padding-inline:.55rem;gap:.35rem;font-size:.84rem}.fd button{padding:0 .75rem;font-size:.86rem}.fd input{padding-inline:.5rem;font-size:16px}}
+@media (max-width:360px){.phone .ttl #oN{font-size:.8rem}.phone .ttl #oN svg{display:none}}
