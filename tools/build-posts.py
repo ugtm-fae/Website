@@ -32,9 +32,9 @@ u = lambda p: '../' + quote(p)
 def day(d):
     y, m, dd = d.split('-'); return f'{int(dd)} {MONTHS[int(m) - 1]} {y}'
 
-def grab(var):
+def grab(var):   # through stdin: NEWS passed the 128 KB limit of one command-line argument (2026-12-31)
     m = re.search(r'var ' + var + r'=\[([\s\S]*?)\n\s*\];', src)
-    return json.loads(subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify([' + m.group(1) + ']))'],
+    return json.loads(subprocess.run(['node', '-'], input='process.stdout.write(JSON.stringify([' + m.group(1) + ']))',
                                      capture_output=True, text=True, check=True).stdout) if m else []
 PAGES = json.loads(re.search(r'var PDF_PAGES=(\{.*?\})', src, re.S).group(1))
 CATS = {k: v for k, v in re.findall(r"(\w+):\['([^']+)',", re.search(r'\bCATS=\{(.*?)\};', src, re.S).group(1))}
@@ -156,7 +156,7 @@ for a in grab('ARTICLES'):
                       ld='Article', nav='maqalat.html', author=a['author'], body=b))
 
 _g = re.search(r'var GALLERIES=(\{.*?\n  \});', src, re.S).group(1)
-GAL = json.loads(subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify(' + _g + '))'], capture_output=True, text=True, check=True).stdout)
+GAL = json.loads(subprocess.run(['node', '-'], input='process.stdout.write(JSON.stringify(' + _g + '))', capture_output=True, text=True, check=True).stdout)
 for m in re.finditer(r'<article class="card[^"]*" data-c="[^"]*" id="act-([\w-]+)">([\s\S]*?)</article>', src):
     aid, c = m.groups(); ar = lambda tag: re.search(rf'<{tag}><span class="ar">(.*?)</span>(?=<span class="fr">)', c, re.S).group(1)
     ti, tx = html.unescape(ar('h3')), html.unescape(re.sub(r'<[^>]+>', ' ', ar('p')))
