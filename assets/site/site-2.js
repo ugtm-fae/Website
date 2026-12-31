@@ -2265,10 +2265,10 @@
     /* a note dated in the future stays hidden until its day (Morocco time). Optional: k [عربي, français] = its own badge, pos = part of the picture shown on the card (CSS object-position) */
     /* {t:'tahni'|'promo'|'ret'|'occ'|'taazi', d:'YYYY-MM-DD', ar:'…', fr:'…', img:'docs/<العنوان>.jpg' (optional)} — the section stays hidden while this list is empty.
        Condolences (taazi): make the image with tools/condolence/ (manuscript frame), put it in docs/ and set img; the card shows it and opens it full size. */
-    {t:'occ', d:'2027-01-14', k:['تهنئة','Vœux'], pos:'50% 36%', img:'docs/السنة الأمازيغية الجديدة 2977 - 14 يناير 2027.jpg',
+    {t:'occ', d:'2027-01-14', k:['تهنئة','Vœux'], img:'docs/السنة الأمازيغية الجديدة 2977 - 14 يناير 2027.jpg',
      ar:'أسكاس أماينو امباركي 2977. بمناسبة حلول السنة الأمازيغية الجديدة، يهنئ المكتب الإقليمي للجامعة الحرة للتعليم بتاونات نساء ورجال التعليم بالإقليم، ويتمنى لهم سنة خير وعطاء.',
      fr:'Assegas amaynou ambarki 2977. À l\'occasion du Nouvel An amazigh, le bureau provincial de la FAE à Taounate présente ses vœux aux enseignantes et aux enseignants de la province et leur souhaite une année heureuse et fructueuse.'},
-    {t:'occ', d:'2027-01-11', k:['ذكرى وطنية','Fête nationale'], pos:'50% 31%', img:'docs/ذكرى تقديم وثيقة المطالبة بالاستقلال - 11 يناير 2027.jpg',
+    {t:'occ', d:'2027-01-11', k:['ذكرى وطنية','Fête nationale'], img:'docs/ذكرى تقديم وثيقة المطالبة بالاستقلال - 11 يناير 2027.jpg',
      ar:'في الذكرى الثالثة والثمانين لتقديم وثيقة المطالبة بالاستقلال، يهنئ المكتب الإقليمي للجامعة الحرة للتعليم بتاونات نساء ورجال التعليم بالإقليم. كل عام والوطن بخير.',
      fr:'À l\'occasion du 83e anniversaire de la présentation du Manifeste de l\'Indépendance, le bureau provincial de la FAE à Taounate adresse ses félicitations aux enseignantes et aux enseignants de la province. Bonne fête au Maroc.'},
     {t:'occ', d:'2026-12-18', img:'docs/اليوم العالمي للغة العربية - 18 دجنبر 2026.jpg',
