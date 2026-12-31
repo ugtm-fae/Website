@@ -480,7 +480,7 @@
         if(!s){o.innerHTML=h;return}
         var a18=add(b,18);if(s<a18)s=a18;
         var end=lim;
-        if(early){if(!d||!($('rcG1').checked||$('rcG2').checked)){o.innerHTML=h+P('gc-i','أدخل الصفة وتاريخ المغادرة لحساب النسبة.','Indiquez votre situation et la date de départ pour obtenir le taux.');return}
+        if(early){if(!d){o.innerHTML=h+P('gc-i','أدخل تاريخ المغادرة لحساب النسبة.','Indiquez la date de départ pour obtenir le taux.');return}
           if(d>=lim){o.innerHTML=h+P('gc-w1','تاريخ المغادرة يوافق حد السن أو يتجاوزه: اختر «عند بلوغ حد السن».','La date de départ atteint ou dépasse la limite d’âge : choisissez « À la limite d’âge ».');return}end=d}
         var tot=mon(s,end);if(tot<=0){o.innerHTML=h+P('gc-w1','تاريخ بداية الخدمة يجب أن يسبق تاريخ المغادرة.','Le début des services doit précéder le départ.');return}
         /* art. 9: a part of six months counts as six months from three months up, otherwise not at all */
@@ -490,10 +490,8 @@
         h+=P('gc-i','مدة الخدمة المحتسبة: '+yrs(Y,0)+' ('+N(Math.round(pre*10)/10)+' قبل 2017، و'+N(Math.round(post*10)/10)+' ابتداء من 2017).','Services pris en compte : '+yrs(Y,1)+' ('+N(Math.round(pre*10)/10)+' avant 2017 et '+N(Math.round(post*10)/10)+' à partir de 2017).');
         if(pct>=90)h+=P('gc-i','المعاش بعد خصم الضريبة على الدخل لا يمكن أن يتجاوز آخر أجرة نظامية صافية من هذه الضريبة.','La pension, impôt déduit, ne peut dépasser la dernière rémunération statutaire nette de cet impôt.');
         if(aca)h+=P('gc-i','هذه نسبة معاش CMR وحده. يضاف إليه معاش RCAR عن المدة السابقة، وتُجمع المدتان لاستيفاء شروط الاستحقاق.','Ce taux ne concerne que la pension CMR. S’y ajoute celle du RCAR pour la période antérieure ; les deux périodes s’additionnent pour l’ouverture du droit.');
-        if(early){var min=$('rcG1').checked?18:24,eff=tot/12;
-          if(eff>=30)h+=P('gc-ok','30 سنة أو أكثر من الخدمة الفعلية: لا يُطلب الإذن ولا تُطبَّق نسبة 15%.','30 ans ou plus de services effectifs : ni autorisation ni limite de 15 %.');
-          else if(eff>=min)h+=P('gc-ok','شرط '+min+' سنة من الخدمة الفعلية مستوفى، ويبقى الإذن ونسبة 15% مطلوبين.','La condition de '+min+' ans de services effectifs est remplie ; l’autorisation et la limite de 15 % s’appliquent.');
-          else h+=P('gc-w1','شرط '+min+' سنة من الخدمة الفعلية غير مستوفى في هذا التاريخ'+(aca?' باحتساب مدة CMR وحدها.':'.'),'La condition de '+min+' ans de services effectifs n’est pas remplie à cette date'+(aca?', en comptant la seule période CMR.':'.'))}
+        if(early){if(tot>=360)h+=P('gc-ok','شرط 30 سنة من الخدمة الفعلية مستوفى في هذا التاريخ. ويُشترط أيضا أن تكون مرسما(ة).','La condition de 30 ans de services effectifs est remplie à cette date. Il faut aussi être titulaire.');
+          else h+=P('gc-w1','شرط 30 سنة من الخدمة الفعلية للاستفادة من التقاعد النسبي غير مستوفى في هذا التاريخ'+(aca?' باحتساب مدة CMR وحدها.':'.'),'La condition de 30 ans de services effectifs pour la retraite proportionnelle n’est pas remplie à cette date'+(aca?', en comptant la seule période CMR.':'.'))}
         o.innerHTML=h}
       $('retCalc').addEventListener('input',run);$('retCalc').addEventListener('change',run);
       $('rcAca').addEventListener('click',function(){$('rcS').value='2021-08-02';run()})})();
@@ -795,6 +793,7 @@
     m121:['المذكرة الوزارية 121X26 (17 دجنبر 2026)','Note ministérielle 121X26 (17 décembre 2026)','','المذكرة 121X26','Note 121X26'],
     m115:['المذكرة الوزارية 115X26 (27 نونبر 2026)','Note ministérielle 115X26 (27 novembre 2026)','','المذكرة 115X26','Note 115X26'],
     fm6:['مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين','Fondation Mohammed VI de promotion des œuvres sociales de l’éducation-formation','','مؤسسة محمد السادس','Fondation Mohammed VI'],
+    m084:['المذكرة الوزارية 084X26 (30 شتنبر 2026)','Note ministérielle 084X26 (30 septembre 2026)','','المذكرة 084X26','Note 084X26'],
     law:['القانون 54.23 (الجريدة الرسمية عدد 7478)','Loi 54.23 (Bulletin officiel n° 7478)','','القانون 54.23','Loi 54.23']};
   var CAL=[
     {d:'2026-12-31',k:'a',pre:1,src:'fm6',go:'#doc-b1222',ar:'تحيين المعطيات في «فضاء المنخرط» لمؤسسة محمد السادس',fr:'Mise à jour des données dans l’« Espace adhérent » de la Fondation Mohammed VI',nar:'يُفضَّل إنجازه قبل هذا التاريخ',nfr:'De préférence avant cette date'},
@@ -814,6 +813,7 @@
     {d:'2027-01-23',k:'x',g:'pcl',src:'arr',ar:'توزيع بيانات النقط (الأسدوس الأول)',fr:'Remise des bulletins de notes (1er semestre)'},
     {d:'2027-01-24',e:'2027-01-31',k:'h',src:'arr',ar:'عطلة منتصف السنة الدراسية',fr:'Vacances de mi-année'},
     {d:'2027-02-01',k:'a',src:'law',go:'#akh-n1211a',ar:'انتقال تدبير التأمين الإجباري الأساسي عن المرض من CNOPS إلى CNSS',fr:'La gestion de l’assurance maladie obligatoire de base passe de la CNOPS à la CNSS'},
+    {d:'2027-02-19',k:'a',src:'m084',go:'tabRet',ar:'التقاعد النسبي برسم 2027: آخر أجل لطلب التراجع',fr:'Retraite proportionnelle 2027 : date limite de désistement'},
     {d:'2027-03-21',e:'2027-03-28',k:'h',src:'arr',ar:'الفترة البينية الثالثة',fr:'Troisième période de vacances intermédiaires'},
     {d:'2027-04-01',e:'2027-04-30',k:'s',g:'p',src:'arr',ar:'التسجيل الرقمي للتلاميذ الجدد بالابتدائي عبر خدمة «مسار»',fr:'Inscription numérique des nouveaux élèves du primaire via « Massar »'},
     {d:'2027-05-01',k:'h',src:'arr',ar:'عيد الشغل',fr:'Fête du Travail'},

@@ -61,7 +61,7 @@
     /* every leave on its own (opens its card in the guide) */
     [['sanawiya','الرخصة السنوية (عطلة الصيف)','Congé annuel (vacances d’été)','عطلة نهاية السنة الدراسية','Vacances de fin d’année','اجازة سنوية conge annuel'],
      ['istithnaiya','رخصة استثنائية لأسباب عائلية أو خطيرة','Permission d’absence (raisons familiales ou graves)','حتى 10 أيام، بكامل الأجرة','Jusqu’à 10 jours, plein traitement','وفاة زواج غياب absence exceptionnelle'],
-     ['hajj','رخصة أداء فريضة الحج','Congé pour le pèlerinage','مرة واحدة، بكامل الأجرة','Une seule fois, plein traitement','حج hajj pelerinage'],
+     ['hajj','رخصة أداء فريضة الحج','Congé pour le pèlerinage','شهران، مرة واحدة، بكامل الأجرة','Deux mois, une seule fois, plein traitement','حج hajj pelerinage'],
      ['mutamarat','رخصة المؤتمرات النقابية والمجالس المنتخبة','Congrès syndicaux et mandats électifs','','','نقابة مؤتمر منتخب جماعة syndicat elu'],
      ['bidun-ajr','رخصة بدون أجر','Congé sans solde','شهر واحد كل سنتين','1 mois tous les 2 ans','بدون اجرة sans solde'],
      ['marad-qasir','رخصة المرض قصيرة الأمد','Congé de maladie de courte durée','حتى 6 أشهر في 12 شهرا','Jusqu’à 6 mois sur 12','مرضية شهادة طبية maladie certificat'],
@@ -78,7 +78,7 @@
     S('career','دليل الترسيم','Guide de la titularisation','مدة التمرين، لجنة الترسيم، حساب المعدل','Stage, commission, calcul de la moyenne','ترسيم الترسيم متمرن متمرنة تمرين لجنة الترسيم الملف التربوي الملف الاداري استدراك titularisation stagiaire stage commission',function(){goTab('tabTen')});
     S('career','حاسبة نقط الحركة الانتقالية','Calcul des points de mutation','حسب المذكرة \u2066030X26\u2069 لسنة 2026','Selon la note 030X26 de 2026','حركة انتقالية الانتقال نقط حاسبة الالتحاق بالزوج استقرار امتياز اولوية mutation mouvement points haraka conjoint',function(){goTab('tabHar')});
     S('career','حاسبة الأجرة الصافية','Calcul du salaire net','الراتب الأساسي، التعويضات، الاقتطاعات، الضريبة 2027','Traitement, indemnités, retenues, impôt 2027','اجرة الاجرة الصافية راتب الراتب صافي اجر الضريبة على الدخل اقتطاعات تعويضات التقاعد salaire net traitement impot ir retenues indemnites',function(){goTab('tabPay')});
-    S('career','دليل التقاعد','Guide de la retraite','السن، حساب المعاش، حقوق الأسرة','Âge, calcul de la pension, droits de la famille','تقاعد التقاعد معاش المعاش التقاعد النسبي حد السن 63 ارملة ايتام الصندوق المغربي للتقاعد retraite pension cmr age anticipee veuve',function(){goTab('tabRet')});
+    S('career','دليل التقاعد','Guide de la retraite','السن، حساب المعاش، حقوق الأسرة','Âge, calcul de la pension, droits de la famille','تقاعد التقاعد معاش المعاش التقاعد النسبي 30 سنة عجز بدني retraite proportionnelle حد السن 63 ارملة ايتام الصندوق المغربي للتقاعد retraite pension cmr age anticipee veuve',function(){goTab('tabRet')});
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
     if(X.CUR.length)S('cur','المقررات الدراسية','Programmes scolaires','حسب السلك والمادة','Par cycle et matière','مقررات دروس منهاج رياضيات فرنسية عربية programmes cours',function(){goTab('tabCur')});
