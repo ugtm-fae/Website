@@ -82,7 +82,7 @@ li small{{display:block;font-weight:600;font-size:23px;line-height:1.5;color:#6E
 <div class="kick">{e(sp.get("kicker", ""))}</div>
 <h1>{title}</h1><div class="sub">{bd(sp.get("sub", ""))}</div>
 <ul>{rows}</ul>
-<div class="go"><span>الدليل كاملا</span><b>{e(sp["url"])}</b></div>
+<div class="go"><span>{e(sp.get("go","الدليل كاملا"))}</span><b>{e(sp["url"])}</b></div>
 </div>
 <div class="ft">{bd(sp.get("foot", ""))}</div>
 <div class="tri"><i></i><i></i><i></i></div>
