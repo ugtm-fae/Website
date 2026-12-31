@@ -6,6 +6,8 @@ gold type badge, big hook line (numbers in gold) and a small line under it.
 Usage:
   python3 -I tools/thumbs/mk.py tools/thumbs/specs/docs.json /tmp/thumbs      (one HTML per item)
   node tools/thumbs/shot.js /tmp/thumbs assets/thumbs                         (one JPG per item: <id>.jpg)
+  Link previews (s/img, WhatsApp): add "og" → python3 -I tools/thumbs/mk.py <spec> /tmp/og og && node tools/thumbs/shot.js /tmp/og assets/thumbs/og
+  = the same design laid out at 1200x630, so the gold frame and text are never cropped (make-share-pages.py takes assets/thumbs/og/<id>.jpg)
   French: the same with specs/fr.json, and shot.js straight into assets/thumbs/fr (site.html finds them by id, list FAE_THF)
 Spec: see tools/thumbs/specs/docs.json. Hooks come only from the post's own text.
 """
@@ -27,7 +29,9 @@ if FR:
     sp['items'] = [{**{k: v for k, v in base.get(i['id'], {}).items() if k != 'fs'}, **i} for i in sp['items']]
 gold = lambda s: re.sub(r'([0-9][0-9 .%]*(?:er\b)?)', r'<b>\1</b>', e(s))
 
+OG = 'og' in sys.argv[3:]
 for it in sp['items']:
+    if OG: it['h'] = 210
     ph = it['photo']
     ph = os.path.join(HERE, 'photos', ph) if '/' not in ph else os.path.join(ROOT, ph)
     big, small = map(nb, it['hook'])

@@ -39,7 +39,7 @@ html{{overflow:hidden}}body{{margin:0;width:1440px;overflow:hidden;font-family:C
 .rib .tail.r{{right:-14px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}}
 .rib .tail.l{{left:-14px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}}
 .rib .bar{{position:absolute;inset:0 18px 12px;border-radius:14px;background:linear-gradient(180deg,#9C1E5C,#6B0F3C);box-shadow:0 10px 18px rgb(107 15 60/.35);display:grid;place-items:center}}
-.rib h1{{margin:0;font-family:'Noto Kufi Arabic';font-weight:900;font-size:76px;line-height:1;color:#fff}}
+.rib h1{{margin:0;font-family:'Noto Kufi Arabic';font-weight:900;font-size:64px;line-height:1;color:#fff;transform:translateY(-5px)}}
 .rib h1 span{{color:#F2C14E;background:linear-gradient(180deg,#FFE08A,#E2A72B);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}}
 .date{{font-weight:800;font-size:27px;margin:30px 22px 10px 0}}
 .sub{{text-align:center;font-weight:800;font-size:33px;color:#8E1752;margin:4px 0 14px}}
