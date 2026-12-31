@@ -497,7 +497,7 @@
         if(j&&ps.length&&document.querySelector('#hcP input[value=m15]:checked'))w+=P('gc-w1','امتياز 15 نقطة للمتزوج(ة) يخص من لا يستوفي شروط طلب الالتحاق بالزوج(ة)، فلا يجتمع مع هذا الطلب.','La bonification de 15 points des enseignants mariés vise ceux qui ne remplissent pas les conditions du rapprochement : elle ne va pas avec cette demande.');
         if(s>d)w+=P('gc-w1','تحقق: سنوات المؤسسة أكثر من سنوات المديرية.','À vérifier : plus d’années dans l’établissement que dans la direction.');
         if(d>a&&a<24)w+=P('gc-w1','تحقق: سنوات المديرية أكثر من سنوات الأكاديمية.','À vérifier : plus d’années dans la direction que dans l’académie.');
-        if(s&&s<2)w+=P('gc-w1','المشاركة في الحركة الوطنية تشترط سنتين دراسيتين في المنصب الحالي.','Le mouvement national exige deux années scolaires dans le poste actuel.');
+        if(s&&s<2)w+=P('gc-w1','الحركة الوطنية تشترط سنتين دراسيتين في المنصب الحالي. أما الحركتان الجهوية والإقليمية فتشترطان سنة واحدة على الأقل.','Le mouvement national exige deux années scolaires dans le poste actuel ; les mouvements régional et provincial, au moins un an.');
         o.innerHTML='<div class="gc-big"><small>'+(many?B('مجموع نقطك دون نقط الامتياز','Votre total hors bonifications'):B('مجموع نقطك','Votre total'))+'</small><b>'+tot+'</b><small>'+B('نقطة','points')+'</small></div><ul class="gc-rows">'+rows.join('')+'</ul>'+w}
       $('harCalc').addEventListener('input',run);$('harCalc').addEventListener('change',run);run()})();
     /* direct links: #tarsim, #taqaud, #haraka, and #tarsim-<key>… opens that card */
