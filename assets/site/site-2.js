@@ -493,8 +493,8 @@
       h+='<div class="aj-cols"><div class="aj-card"><h4>'+B2('المستحقات الشهرية','Éléments bruts mensuels')+'</h4><ul class="aj-tl">'+
         li('الراتب الأساسي','Traitement de base',nf(r.B))+
         li('التعويض عن الإقامة '+pc(Math.round(ZONE[o.z]*100)+'%'),'Indemnité de résidence '+pc(Math.round(ZONE[o.z]*100)+' %'),nf(r.R))+
-        li('التعويض عن التعليم','Indemnité d’enseignement',nf(r.A[0]))+
-        li('التعويض عن الأعباء','Indemnité de charges',nf(r.A[1]))+
+        li('التعويض عن التعليم','Allocation d’enseignement',nf(r.A[0]))+
+        li('التعويض عن الأعباء','Indemnité de sujétion',nf(r.A[1]))+
         (r.A[2]?li('التعويض عن التأطير','Indemnité d’encadrement',nf(r.A[2])):'')+
         (r.C?li('التعويض التكميلي','Indemnité complémentaire',nf(r.C)):'')+
         (r.F?li('التعويضات العائلية','Allocations familiales',nf(r.F)):'')+
