@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
-"""Two things the teacher's guide needs outside the page (user 2026-12-30). Called by tools/build-pages.py; no hand work.
+"""What the teacher's guide needs outside the page (user 2026-12-30). Called by tools/build-pages.py; no hand work.
 
-1. «أرسل هذه البطاقة إلى زميل(ة)»: every guide card with an id (rukhsa-*, madha-*, tarsim-*, haraka-*, taqaud-*) gets
+«أرسل هذه البطاقة إلى زميل(ة)»: every guide card with an id (rukhsa-*, madha-*, tarsim-*, haraka-*, taqaud-*) gets
    s/<id>.html (preview for WhatsApp, then dalil.html#<id>) and its picture s/img/<id>.jpg (tools/card-shot.js, Chromium,
    only when the card changed; s/cards.json keeps the fingerprints). A new card only needs an id in site.html.
-2. «اربط الرزنامة بهاتفك»: cal/rouznama[-p|-c|-l][-fr].ics, the calendar (CAL) as files that phones re-read by themselves.
-   Published addresses: never rename them, people's calendars are subscribed to them.
 """
-import datetime, hashlib, html, json, os, re, subprocess, tempfile
+import hashlib, html, json, os, re, subprocess, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 rd = lambda f: open(P(f), encoding='utf-8').read()
@@ -83,31 +81,4 @@ for c in cards:
 </head><body style="font-family:sans-serif;text-align:center;padding:3rem"><a href="{go}">{e(t)}</a></body></html>
 ''')
 
-# ---------- 2. calendar files ----------
-var = lambda n, a, b: re.search(r'var ' + n + r'=\%s([\s\S]*?)\%s;' % (a, b), src).group(1)
-CAL, CS = json.loads(subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify([[' + var('CAL', '[', ']') + '],{' + var('CALSRC', '{', '}') + '}]))'], capture_output=True, text=True, check=True).stdout)
-uid = {}
-for x in CAL: uid[x['ar']] = hashlib.sha1(x['ar'].encode()).hexdigest()[:12]   # same words = same event: a changed date moves it instead of doubling it
-assert len(uid) == len(CAL), 'two calendar lines with the same Arabic title'
-CY = {'': ('', ''), 'p': (' · الابتدائي', ' · Primaire'), 'c': (' · الإعدادي', ' · Collège'), 'l': (' · التأهيلي', ' · Lycée')}
-q = lambda s: re.sub(r'([\\;,])', r'\\\1', re.sub('[\u2066-\u2069]', '', s)).replace('\n', '\\n')
-def fold(l):   # RFC 5545: lines of at most 75 bytes
-    out, cur, n = [], '', 0
-    for ch in l:
-        b = len(ch.encode())
-        if n + b > 74: out.append(cur); cur, n = ' ', 1
-        cur += ch; n += b
-    return '\r\n'.join(out + [cur])
-for cy, nm in CY.items():
-    for k, lang in enumerate(('ar', 'fr')):
-        L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//FAE Taounate//Rouznama//' + lang.upper(), 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-             'X-WR-CALNAME:' + q(('رزنامة الأستاذ' if not k else 'Calendrier de l’enseignant') + nm[k]), 'X-WR-TIMEZONE:Africa/Casablanca', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H']
-        for x in CAL:
-            if cy and x.get('g') and cy not in x['g']: continue
-            n = x.get('n' + lang) or (('قبل هذا التاريخ' if not k else 'Avant cette date') if x.get('pre') else '')
-            end = (datetime.date.fromisoformat(x.get('e') or x['d']) + datetime.timedelta(1)).strftime('%Y%m%d')
-            L += ['BEGIN:VEVENT', f'UID:{uid[x["ar"]]}@ugtm-fae-taounate.org', 'DTSTAMP:20261230T000000Z', 'DTSTART;VALUE=DATE:' + x['d'].replace('-', ''), 'DTEND;VALUE=DATE:' + end,
-                  'SUMMARY:' + q((('قبل: ' if not k else 'Avant : ') if x.get('pre') else '') + x[lang]),
-                  'DESCRIPTION:' + q((n + '\n' if n else '') + ('المصدر: ' if not k else 'Source : ') + CS[x['src']][k] + f'\n{SITE}dalil.html#rouznama'), 'TRANSP:TRANSPARENT', 'END:VEVENT']
-        wr('cal/rouznama' + (f'-{cy}' if cy else '') + ('-fr' if k else '') + '.ics', '\r\n'.join(map(fold, L + ['END:VCALENDAR'])) + '\r\n')
-print(f'guide: {len(cards)} share pages · calendar: {len(CAL)} dates in cal/')
+print(f'guide: {len(cards)} share pages')

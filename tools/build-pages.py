@@ -198,5 +198,5 @@ print('shared files in assets/site/:', ', '.join(sorted(os.listdir(outdir))))
 # one readable page per post in p/ (for Google), and their lines in sitemap.xml
 import subprocess
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build-posts.py')], check=True)
-# share page + picture of every guide card, and the calendar files phones subscribe to
+# share page + picture of every guide card
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build-cards.py')], check=True)
