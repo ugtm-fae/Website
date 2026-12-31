@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 18eaad1614db: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 766c8352cbfc: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -14,7 +14,7 @@
 function pageOf(h){if(!h)return null;if(/^(card|v)=|^cartes$|^top$/.test(h))return ME;if(/^talab=/.test(h))return 'khadamat';
  var m=h.match(/^(doc|akh|article|act)-(.+)/);if(m){if(m[1]==='doc')return ME==='home'&&m[2]===HD?'home':P.indexOf('archive')>=0?ME:'balaghat';
   if(m[1]==='akh')return P.indexOf('akhbar')>=0?ME:'akhbar';if(m[1]==='article')return 'maqalat';return 'anshita'}
- var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa|tarsim|haraka|taqaud)-/.test(h))return 'dalil';
+ var s={adhesion:'khadamat',chikaya:'khadamat',talab:'khadamat',istichara:'khadamat',contact:'khadamat',liens:'dalil',rukhas:'dalil',idrab:'dalil',madha:'dalil',rouznama:'dalil',tarsim:'dalil',taqaud:'dalil',haraka:'dalil'}[h];if(s)return s;if(/^(madha|rukhsa|tarsim|haraka|taqaud|mawadi)-/.test(h))return 'dalil';
  return I[h]||null}
 function url(pg,h){return F[pg]+location.search+(h?'#'+h:'')}
 window.faePageOf=pageOf;window.faePageUrl=url;
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=3e748cc55e">
+<link rel="stylesheet" href="assets/site/site.css?v=bcfb583da2">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -453,7 +453,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=c83ee57255"></script>
 
-<script src="assets/site/site-2.js?v=da95c7323b"></script>
+<script src="assets/site/site-2.js?v=eccc7f3328"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
@@ -463,7 +463,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 })();
 </script>
 <script src="assets/site/site-3.js?v=d50c31860a"></script>
-<script src="assets/site/site-4.js?v=f2ab416858"></script>
+<script src="assets/site/site-4.js?v=c6dce3bc8a"></script>
 <script src="assets/site/site-5.js?v=f0dfb92072"></script>
 <script>/* pinch-zoom flag for the CSS rule html.pz (viewer pages can be dragged sideways once zoomed) */
 (function(){var v=window.visualViewport;if(!v)return;function f(){document.documentElement.classList.toggle('pz',v.scale>1.02)}v.addEventListener('resize',f);f()})();
