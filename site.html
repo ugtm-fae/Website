@@ -1308,7 +1308,7 @@ dialog.cdlg::backdrop{background:rgba(20,4,12,.72);backdrop-filter:blur(3px)}
 .pl-tot{font-size:.78rem;color:var(--ink-soft);margin:.2rem 0 0}
 .pl-bar span.t i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--green-zel));border-radius:99px}
 .notes{margin-top:2.2rem}
-.nt-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.nt-row{scroll-margin-top:8rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
 .nt{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:.9rem 1rem;border-top:4px solid var(--gold);font-size:.9rem;line-height:1.65}
 .nt .nt-k{display:inline-flex;align-items:center;gap:.35rem;font-size:.74rem;font-weight:700;color:var(--green-zel);margin-bottom:.35rem}
 .nt time{display:block;font-size:.72rem;color:var(--ink-soft);margin-top:.4rem}
@@ -1701,7 +1701,9 @@ form.f.art-f .or::before,form.f.art-f .or::after{content:"";flex:1;height:1px;ba
 /* ===== bug sweep 2026-12-09 ===== */
 html,body{overflow-x:clip}
 body{margin:0}
-.nt-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nt-row{display:flex;flex-wrap:wrap;justify-content:center}.nt-row .nt{flex:0 0 calc((100% - 2.7rem)/4);min-width:0}
+@media (max-width:960px){.nt-row .nt{flex-basis:calc((100% - .9rem)/2)}}
+@media (max-width:640px){.nt-row .nt{flex-basis:calc((100% - .6rem)/2)}}
 @media (max-width:960px){.nt-row,.off-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.nt-row .nt{min-width:0;overflow-wrap:anywhere;height:auto;min-height:0}}
 /* squares, but let a long greeting grow instead of spilling out */
@@ -3307,7 +3309,7 @@ D.addEventListener('click',function(ev){
   <div class="v-zoom" id="vZoom" hidden><button type="button" data-vz="-1" aria-label="تصغير"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/></svg></button><button type="button" class="vz-pct" data-vz="0" aria-label="الحجم الأصلي">100%</button><button type="button" data-vz="1" aria-label="تكبير"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></button></div>
 </dialog>
 <div class="toast" id="toast" hidden></div>
-<script>/* special-day greetings + golden reading line (CLAUDE.md §8). GREET: d = 'MM-DD' every year or 'YYYY-MM-DD' (religious days: set once the ministry of Habous announces the date), n = days shown. ?greet=<k> previews one. */
+<script>/* special-day greetings + golden reading line (CLAUDE.md §8). GREET: d = 'MM-DD' every year or 'YYYY-MM-DD' (religious days: set once the ministry of Habous announces the date), n = days shown, card = the year whose greeting card is in NOTES (the ribbon then links to it). ?greet=<k> previews one. */
 (function(){
 var CR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 3.2A8.8 8.8 0 1 0 20.8 15 7 7 0 1 1 14.5 3.2z"/></svg>',
 ST='<svg viewBox="-1.5 -1 27 27" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 2.8l2.7 8.2H23l-6.7 4.9 2.6 8.2L12 19l-6.9 5.1 2.6-8.2L1 11h8.3z"/></svg>',
@@ -3315,8 +3317,8 @@ BK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" 
 TR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c1.8 2.2 3.2 3.9 3.2 6a3.2 3.2 0 0 1-6.4 0c0-1.2.5-2.2 1.3-3.2.2 1.2.9 1.9 1.6 2 .3-1.6.1-3.1.3-4.8zM8.5 11.5h7l-1.4 2.2h-4.2zM10.4 14.5h3.2L13 22.5h-2z"/></svg>';
 var GREET_ON=true;/* special-day ribbon waits for his yes: true = shown on the day; ?greet=<k> previews one anyway */
 var GREET=[
- {k:'manifesto',d:'01-11',n:1,ic:ST,ar:'<b>ذكرى تقديم وثيقة المطالبة بالاستقلال</b> · كل عام والوطن بخير',fr:'<b>Anniversaire du Manifeste de l\'Indépendance</b> · Bonne fête au Maroc'},
- {k:'yennayer',d:'01-14',n:1,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو أمباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas ameggaz à toutes et à tous'},
+ {k:'manifesto',d:'01-11',n:1,card:2027,ic:ST,ar:'<b>ذكرى تقديم وثيقة المطالبة بالاستقلال</b> · كل عام والوطن بخير',fr:'<b>Anniversaire de la présentation du Manifeste de l\'Indépendance</b> · Bonne fête au Maroc'},
+ {k:'yennayer',d:'01-14',n:1,card:2027,ic:ST,ar:'<b>السنة الأمازيغية الجديدة</b> · أسكاس أماينو أمباركي، كل عام ونساء ورجال التعليم بخير',fr:'<b>Nouvel An amazigh</b> · Assegas amaynou ambarki à toutes et à tous'},
  {k:'ugtm',d:'03-20',n:1,ic:TR,ar:'<b>ذكرى تأسيس الاتحاد العام للشغالين بالمغرب</b> (20 مارس 1960) · وحدة، نضال، كرامة',fr:'<b>Anniversaire de la fondation de l\'UGTM</b> (20 mars 1960) · Unité, lutte, dignité'},
  {k:'may1',d:'05-01',n:1,ic:TR,ar:'<b>عيد الشغل</b> · تحية نضالية لنساء ورجال التعليم ولكل الشغيلة المغربية',fr:'<b>Fête du Travail</b> · Salut militant aux enseignantes, aux enseignants et à tous les travailleurs'},
  {k:'throne',d:'07-30',n:1,ic:ST,ar:'<b>عيد العرش المجيد</b> · كل عام والوطن بخير',fr:'<b>Fête du Trône</b> · Bonne fête au Maroc'},
@@ -3343,6 +3345,7 @@ if(el){
  if(g&&(pv||(GREET_ON&&shut!==g.k))){
   var sp=function(t){return t.replace('</b> · ','</b><i class="gr-s"> · </i>')};
   el.innerHTML='<div class="wrap"><span class="gr-ic" aria-hidden="true">'+g.ic+'</span><p class="gr-t"><span class="ar">'+sp(g.ar)+'</span><span class="fr">'+sp(g.fr)+'</span></p><button type="button" class="gr-x" aria-label="إغلاق">×</button></div>';
+  if(g.card===Y){var gp=el.querySelector('.gr-t'),ga=document.createElement('a');ga.href='anshita.html#ntRow';ga.style.cssText='color:inherit;text-decoration:none';while(gp.firstChild)ga.appendChild(gp.firstChild);gp.appendChild(ga)}
   el.hidden=false;
   el.querySelector('.gr-x').addEventListener('click',function(){el.hidden=true;try{sessionStorage.setItem('fae-greet',g.k)}catch(e){}});
  }
@@ -5619,8 +5622,15 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
 
   /* ----- 8. Congratulations & condolences ----- */
   var NOTES=[
+    /* a note dated in the future stays hidden until its day (Morocco time). Optional: k [عربي, français] = its own badge, pos = part of the picture shown on the card (CSS object-position) */
     /* {t:'tahni'|'promo'|'ret'|'occ'|'taazi', d:'YYYY-MM-DD', ar:'…', fr:'…', img:'docs/<العنوان>.jpg' (optional)} — the section stays hidden while this list is empty.
        Condolences (taazi): make the image with tools/condolence/ (manuscript frame), put it in docs/ and set img; the card shows it and opens it full size. */
+    {t:'occ', d:'2027-01-14', k:['تهنئة','Vœux'], pos:'50% 36%', img:'docs/السنة الأمازيغية الجديدة 2977 - 14 يناير 2027.jpg',
+     ar:'أسكاس أماينو أمباركي 2977. بمناسبة حلول السنة الأمازيغية الجديدة، يهنئ المكتب الإقليمي للجامعة الحرة للتعليم بتاونات نساء ورجال التعليم بالإقليم، ويتمنى لهم سنة خير وعطاء.',
+     fr:'Assegas amaynou ambarki 2977. À l\'occasion du Nouvel An amazigh, le bureau provincial de la FAE à Taounate présente ses vœux aux enseignantes et aux enseignants de la province et leur souhaite une année heureuse et fructueuse.'},
+    {t:'occ', d:'2027-01-11', k:['ذكرى وطنية','Fête nationale'], pos:'50% 31%', img:'docs/ذكرى تقديم وثيقة المطالبة بالاستقلال - 11 يناير 2027.jpg',
+     ar:'في الذكرى الثالثة والثمانين لتقديم وثيقة المطالبة بالاستقلال، يهنئ المكتب الإقليمي للجامعة الحرة للتعليم بتاونات نساء ورجال التعليم بالإقليم. كل عام والوطن بخير.',
+     fr:'À l\'occasion du 83e anniversaire de la présentation du Manifeste de l\'Indépendance, le bureau provincial de la FAE à Taounate adresse ses félicitations aux enseignantes et aux enseignants de la province. Bonne fête au Maroc.'},
     {t:'occ', d:'2026-12-18', img:'docs/اليوم العالمي للغة العربية - 18 دجنبر 2026.jpg',
      ar:'بمناسبة اليوم العالمي للغة العربية (18 دجنبر)، يحيي المكتب الإقليمي للجامعة الحرة للتعليم بتاونات كل الأستاذات والأساتذة الذين يخدمون لغة الضاد في أقسامهم. «ما ارتفعت أمة إلا بارتفاع لغتها»، مصطفى صادق الرافعي.',
      fr:'À l\'occasion de la Journée mondiale de la langue arabe (18 décembre), le bureau provincial de la FAE à Taounate salue toutes les enseignantes et tous les enseignants qui font vivre la langue arabe dans leurs classes.'},
@@ -5631,10 +5641,11 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
      ar:'تهنئ الجامعة الحرة للتعليم بتاونات الناجحات والناجحين في الاختبارات الكتابية لمباريات ولوج سلك تأهيل أطر التدريس (دورة نونبر 2026)، وتتمنى لهم التوفيق في الاختبارات الشفوية، وحظا أوفر لكل من لم يحالفهم الحظ هذه المرة.',
      fr:'La FAE Taounate félicite les admis à l\'écrit des concours d\'accès au cycle de qualification des enseignants (session novembre 2026), leur souhaite plein succès à l\'oral, et bonne chance pour la prochaine fois à ceux qui n\'ont pas été retenus.'},
   ];
+  NOTES=NOTES.filter(function(n){return n.d<=new Date(Date.now()+3600e3).toISOString().slice(0,10)});
   var NK={tahni:['🎉 تهنئة','🎉 Félicitations'],promo:['🎓 تهنئة بالنجاح','🎓 Réussite'],ret:['🌿 تقاعد','🌿 Retraite'],occ:['📚 مناسبة','📚 Journée mondiale'],taazi:['تعزية','Condoléances']};
-  function notes(){var l=root.lang;if(!document.getElementById('ntRow'))return;var box=document.getElementById('ntRow').closest('.notes');if(box)box.hidden=!NOTES.length;document.getElementById('ntRow').innerHTML=NOTES.map(function(n){var k=NK[n.t]||NK.tahni;
+  function notes(){var l=root.lang;if(!document.getElementById('ntRow'))return;var box=document.getElementById('ntRow').closest('.notes');if(box)box.hidden=!NOTES.length;document.getElementById('ntRow').innerHTML=NOTES.map(function(n){var k=n.k||NK[n.t]||NK.tahni;
     var dt=new Date(n.d+'T12:00:00').toLocaleDateString(l==='ar'?'ar-MA-u-nu-latn':'fr-FR',{day:'numeric',month:'long',year:'numeric'});
-    var im=n.img?'<button type="button" class="nt-img" data-repimg="'+esc(n.img)+'" data-reptitle="'+esc(n.ar)+'" aria-label="'+(l==='ar'?'عرض الصورة':'Voir l\'image')+'"><img src="'+esc(n.img)+'" alt="" loading="lazy"></button>':'';
+    var im=n.img?'<button type="button" class="nt-img" data-repimg="'+esc(n.img)+'" data-reptitle="'+esc(n.ar)+'" aria-label="'+(l==='ar'?'عرض الصورة':'Voir l\'image')+'"><img src="'+esc(n.img)+'" alt="" loading="lazy"'+(n.pos?' style="object-position:'+n.pos+'"':'')+'></button>':'';
     return '<article class="nt '+n.t+(n.img?' has-img':'')+'">'+im+'<span class="nt-k">'+(l==='ar'?k[0]:k[1])+'</span><p style="margin:0">'+esc(n[l])+'</p><time datetime="'+n.d+'">'+dt+'</time></article>'}).join('')}
   notes();onLang(notes);
 

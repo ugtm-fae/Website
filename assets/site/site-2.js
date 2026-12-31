@@ -2262,8 +2262,15 @@
 
   /* ----- 8. Congratulations & condolences ----- */
   var NOTES=[
+    /* a note dated in the future stays hidden until its day (Morocco time). Optional: k [عربي, français] = its own badge, pos = part of the picture shown on the card (CSS object-position) */
     /* {t:'tahni'|'promo'|'ret'|'occ'|'taazi', d:'YYYY-MM-DD', ar:'…', fr:'…', img:'docs/<العنوان>.jpg' (optional)} — the section stays hidden while this list is empty.
        Condolences (taazi): make the image with tools/condolence/ (manuscript frame), put it in docs/ and set img; the card shows it and opens it full size. */
+    {t:'occ', d:'2027-01-14', k:['تهنئة','Vœux'], pos:'50% 36%', img:'docs/السنة الأمازيغية الجديدة 2977 - 14 يناير 2027.jpg',
+     ar:'أسكاس أماينو أمباركي 2977. بمناسبة حلول السنة الأمازيغية الجديدة، يهنئ المكتب الإقليمي للجامعة الحرة للتعليم بتاونات نساء ورجال التعليم بالإقليم، ويتمنى لهم سنة خير وعطاء.',
+     fr:'Assegas amaynou ambarki 2977. À l\'occasion du Nouvel An amazigh, le bureau provincial de la FAE à Taounate présente ses vœux aux enseignantes et aux enseignants de la province et leur souhaite une année heureuse et fructueuse.'},
+    {t:'occ', d:'2027-01-11', k:['ذكرى وطنية','Fête nationale'], pos:'50% 31%', img:'docs/ذكرى تقديم وثيقة المطالبة بالاستقلال - 11 يناير 2027.jpg',
+     ar:'في الذكرى الثالثة والثمانين لتقديم وثيقة المطالبة بالاستقلال، يهنئ المكتب الإقليمي للجامعة الحرة للتعليم بتاونات نساء ورجال التعليم بالإقليم. كل عام والوطن بخير.',
+     fr:'À l\'occasion du 83e anniversaire de la présentation du Manifeste de l\'Indépendance, le bureau provincial de la FAE à Taounate adresse ses félicitations aux enseignantes et aux enseignants de la province. Bonne fête au Maroc.'},
     {t:'occ', d:'2026-12-18', img:'docs/اليوم العالمي للغة العربية - 18 دجنبر 2026.jpg',
      ar:'بمناسبة اليوم العالمي للغة العربية (18 دجنبر)، يحيي المكتب الإقليمي للجامعة الحرة للتعليم بتاونات كل الأستاذات والأساتذة الذين يخدمون لغة الضاد في أقسامهم. «ما ارتفعت أمة إلا بارتفاع لغتها»، مصطفى صادق الرافعي.',
      fr:'À l\'occasion de la Journée mondiale de la langue arabe (18 décembre), le bureau provincial de la FAE à Taounate salue toutes les enseignantes et tous les enseignants qui font vivre la langue arabe dans leurs classes.'},
@@ -2274,10 +2281,11 @@
      ar:'تهنئ الجامعة الحرة للتعليم بتاونات الناجحات والناجحين في الاختبارات الكتابية لمباريات ولوج سلك تأهيل أطر التدريس (دورة نونبر 2026)، وتتمنى لهم التوفيق في الاختبارات الشفوية، وحظا أوفر لكل من لم يحالفهم الحظ هذه المرة.',
      fr:'La FAE Taounate félicite les admis à l\'écrit des concours d\'accès au cycle de qualification des enseignants (session novembre 2026), leur souhaite plein succès à l\'oral, et bonne chance pour la prochaine fois à ceux qui n\'ont pas été retenus.'},
   ];
+  NOTES=NOTES.filter(function(n){return n.d<=new Date(Date.now()+3600e3).toISOString().slice(0,10)});
   var NK={tahni:['🎉 تهنئة','🎉 Félicitations'],promo:['🎓 تهنئة بالنجاح','🎓 Réussite'],ret:['🌿 تقاعد','🌿 Retraite'],occ:['📚 مناسبة','📚 Journée mondiale'],taazi:['تعزية','Condoléances']};
-  function notes(){var l=root.lang;if(!document.getElementById('ntRow'))return;var box=document.getElementById('ntRow').closest('.notes');if(box)box.hidden=!NOTES.length;document.getElementById('ntRow').innerHTML=NOTES.map(function(n){var k=NK[n.t]||NK.tahni;
+  function notes(){var l=root.lang;if(!document.getElementById('ntRow'))return;var box=document.getElementById('ntRow').closest('.notes');if(box)box.hidden=!NOTES.length;document.getElementById('ntRow').innerHTML=NOTES.map(function(n){var k=n.k||NK[n.t]||NK.tahni;
     var dt=new Date(n.d+'T12:00:00').toLocaleDateString(l==='ar'?'ar-MA-u-nu-latn':'fr-FR',{day:'numeric',month:'long',year:'numeric'});
-    var im=n.img?'<button type="button" class="nt-img" data-repimg="'+esc(n.img)+'" data-reptitle="'+esc(n.ar)+'" aria-label="'+(l==='ar'?'عرض الصورة':'Voir l\'image')+'"><img src="'+esc(n.img)+'" alt="" loading="lazy"></button>':'';
+    var im=n.img?'<button type="button" class="nt-img" data-repimg="'+esc(n.img)+'" data-reptitle="'+esc(n.ar)+'" aria-label="'+(l==='ar'?'عرض الصورة':'Voir l\'image')+'"><img src="'+esc(n.img)+'" alt="" loading="lazy"'+(n.pos?' style="object-position:'+n.pos+'"':'')+'></button>':'';
     return '<article class="nt '+n.t+(n.img?' has-img':'')+'">'+im+'<span class="nt-k">'+(l==='ar'?k[0]:k[1])+'</span><p style="margin:0">'+esc(n[l])+'</p><time datetime="'+n.d+'">'+dt+'</time></article>'}).join('')}
   notes();onLang(notes);
 
