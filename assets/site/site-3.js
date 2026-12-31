@@ -128,7 +128,7 @@
     var ARTICLES=[
       {id:'ousfouri-hadf-sabt',title:'حذف يوم السبت وساعاته: أسبوع دراسي من 24 ساعة و10 دقائق بنظام الفترة الواحدة',
        sub:'4 ساعات و50 دقيقة يوميا، صباحا أو مساء، بالتعليم الابتدائي: المبررات والشروط والمسار الإجرائي',
-       cat:'pedago',label:'مقال تربوي',author:'يوسف عصفوري',role:'أستاذ التعليم الابتدائي',date:'2026-12-13',lang:'ar',
+       cat:'pedago',label:'مقال تربوي',labelFr:'Pédagogie',author:'يوسف عصفوري',authorFr:'Youssef Ousfouri',role:'أستاذ التعليم الابتدائي',roleFr:'Enseignant du primaire',date:'2026-12-13',lang:'ar',
        excerpt:'ليس المطلوب اليوم أن نُرحّل حصص السبت إلى باقي أيام الأسبوع، فنثقل يوم المتعلم ونطيل يوم الأستاذ. المطلوب هو حذف يوم السبت بساعاته، واعتماد فترة عمل واحدة يوميا مدتها 4 ساعات و50 دقيقة، صباحية أو مسائية.',
        pull:'ليس السؤال: كم ساعة يقضي المتعلم في القسم؟ بل: ماذا يتعلم فعلا خلال تلك الساعات؟',
        sig:['الأستاذ يوسف عصفوري','فاس، في 13 دجنبر 2026'],orig:1,
@@ -187,7 +187,7 @@
         'حذف يوم السبت بساعاته، واعتماد فترة واحدة من 4 ساعات و50 دقيقة يوميا، أي **24 ساعة و10 دقائق أسبوعيا**، ليس تراجعا عن الواجب، بل **دعوة إلى زمن مدرسي أقصر وأجود**. ونجاحه مرهون بمنهاج مخفف، وقرار رسمي مبني على دراسة الأثر، وحوار يشارك فيه الأستاذ والأسرة والإدارة.',
         'ليس السؤال: كم ساعة يقضي المتعلم في القسم؟ بل: ماذا يتعلم فعلا خلال تلك الساعات؟'],
        foot:'ملاحظة: يعبر هذا المقال عن رأي تربوي ومقترح للنقاش. الغلاف الزمني المعمول به حاليا يبقى ساري المفعول إلى حين صدور نص رسمي يعدله.'},
-      {id:'ousfouri-lajna-oulya',title:'هل يكون لقاء "اللجنة العليا" غدا الجمعة محطة الحسم الفعلي وتسوية الملفات العالقة لرجال ونساء التعليم؟',cat:'opinion',author:'يوسف عصفوري',role:'أستاذ التعليم الابتدائي',date:'2026-12-10',lang:'ar',
+      {id:'ousfouri-lajna-oulya',title:'هل يكون لقاء "اللجنة العليا" غدا الجمعة محطة الحسم الفعلي وتسوية الملفات العالقة لرجال ونساء التعليم؟',cat:'opinion',author:'يوسف عصفوري',authorFr:'Youssef Ousfouri',role:'أستاذ التعليم الابتدائي',roleFr:'Enseignant du primaire',date:'2026-12-10',lang:'ar',
        excerpt:'تتجه أنظار نساء ورجال التعليم نحو مقر وزارة التربية الوطنية بالرباط، حيث يرتقب أن تنعقد غدا الجمعة 11 دجنبر 2026 أشغال اللجنة العليا للحوار الاجتماعي القطاعي.',
        pull:'وسط آمال بأن يفضي اجتماع الغد إلى قرارات عملية وجدولة زمنية واضحة تعيد الثقة إلى مسار الحوار القطاعي.',
        cover:'assets/articles/رأي - هل يكون لقاء اللجنة العليا محطة الحسم الفعلي - يوسف عصفوري.jpg',og:'assets/articles/رأي - هل يكون لقاء اللجنة العليا محطة الحسم الفعلي - يوسف عصفوري - معاينة.jpg',pdf:'docs/رأي - هل يكون لقاء اللجنة العليا محطة الحسم الفعلي - يوسف عصفوري.pdf',
@@ -195,7 +195,7 @@
         'وتأتي هذه المحطة التفاوضية المفصلية، وهي الأولى من نوعها منذ تولي بنعبد الله حقيبة القطاع، تتويجا لأشغال اللجنة التقنية المشتركة التي انعقدت يوم الاثنين 7 دجنبر الجاري، والتي خصصت لتدقيق المعطيات التقنية والمالية المرتبطة بمختلف الملفات المطلبية تمهيدا لرفعها إلى طاولة الحسم السياسي والتدبيري.',
         'وتتصدر جدول أعمال هذا اللقاء حزمة من القضايا الجوهرية التي تشغل بال الشغيلة التعليمية، وفي مقدمتها استكمال أجرأة مضامين اتفاقي 10 و26 دجنبر 2023 ومعالجة الاختلالات المرتبطة بالنظام الأساسي، إلى جانب الحسم في صيغة تعميم التعويض التكميلي بعد إنهاء الوزارة لعملية احتساب كلفته المالية، فضلا عن تسوية ملفات الأقدمية الاعتبارية والترقيات العالقة والنظام الأساسي لهيئة الأساتذة المبرزين.',
         'كما ينتظر الفاعلون التربويون والنقابيون ما ستسفر عنه الجلسة بخصوص التفاعل مع مطالب تحسين الوضعية المادية والزيادة في الأجور، وإحداث درجة جديدة للترقي، ومراجعة ساعات العمل وإقرار عطلة يوم السبت، وسط آمال بأن يفضي اجتماع الغد إلى قرارات عملية وجدولة زمنية واضحة تعيد الثقة إلى مسار الحوار القطاعي.']},
-      {id:'ousfouri-taounate',title:'الجامعة الحرة بتاونات',cat:'opinion',author:'يوسف عصفوري',role:'أستاذ التعليم الابتدائي',date:'2026-12-10',lang:'ar',
+      {id:'ousfouri-taounate',title:'الجامعة الحرة بتاونات',cat:'opinion',author:'يوسف عصفوري',authorFr:'Youssef Ousfouri',role:'أستاذ التعليم الابتدائي',roleFr:'Enseignant du primaire',date:'2026-12-10',lang:'ar',
        excerpt:'عملت مع السيد الكاتب الإقليمي لأكثر من عشر سنوات و بعد أن خرج هذا الموقع للوجود أود أن أكون أول من يبدي رأيه في العمل و في الشخص بكل تجرد و موضوعية.',
        pull:'تغير المدير و الوفاء واحد، تغير الزمن و المبدأ راسخ، مرت السنون و الهم واحد، تغير الأب و خلفه باق.',
        cover:'assets/articles/رأي - الجامعة الحرة بتاونات - يوسف عصفوري.jpg',og:'assets/articles/رأي - الجامعة الحرة بتاونات - يوسف عصفوري - معاينة.jpg',pdf:'docs/رأي - الجامعة الحرة بتاونات - يوسف عصفوري.pdf',
@@ -229,7 +229,7 @@
       return ''}
     function flat(b){return typeof b==='string'?b.replace(/\*\*|==/g,''):b&&typeof b==='object'?Object.keys(b).map(function(k){return flat(b[k])}).join(' '):''}
     window.faeArtText=function(a){return (a.body||[]).map(flat).join(' ')};
-    function fmtDate(d){try{return new Date(d+'T12:00:00').toLocaleDateString(root.lang==='ar'?'ar-MA':'fr-FR',{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}}
+    function fmtDate(d,ar){try{return new Date(d+'T12:00:00').toLocaleDateString(ar||root.lang==='ar'?'ar-MA':'fr-FR',{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}}
     var list=document.getElementById('artList'),chips=document.getElementById('artChips'),q=document.getElementById('artQ'),cur='all';
     function phs(){[].forEach.call(document.querySelectorAll('#arC option'),function(o){o.textContent=root.lang==='ar'?o.dataset.ar:o.dataset.fr});[].forEach.call(document.querySelectorAll('#articles [data-ph-fr]'),function(el){if(!el.dataset.phAr)el.dataset.phAr=el.placeholder;el.placeholder=root.lang==='ar'?el.dataset.phAr:el.dataset.phFr})}
     function drawChips(){
@@ -244,24 +244,24 @@
       var s=(q.value||'').trim().toLowerCase();
       var rows=ARTICLES.filter(function(a){return (cur==='all'||a.cat===cur)&&(!s||(a.title+' '+a.author+' '+(a.role||'')+' '+(a.excerpt||'')).toLowerCase().indexOf(s)>-1)});
       if(!rows.length){list.innerHTML='<p style="color:var(--ink-soft)">'+L('لا توجد نتائج.','Aucun résultat.')+'</p>';return}
-      list.innerHTML=rows.map(function(a){var c=a.label?[a.label,a.label]:CATS[a.cat]||CATS.other,dir=a.lang==='ar'?'rtl':'ltr';
+      list.innerHTML=rows.map(function(a){var c=a.label?[a.label,a.labelFr||CATS[a.cat][1]]:CATS[a.cat]||CATS.other,dir=a.lang==='ar'?'rtl':'ltr',fA=L('',1)&&a.authorFr?a.authorFr:a.author,fR=L('',1)&&a.roleFr?a.roleFr:a.role;
         var acts='<span class="ac-b">'+window.SHARE_HTML('').replace(/data-doc=""/g,'data-share="article-'+esc(a.id)+'" data-title="'+esc(a.title)+'"')+'<button type="button" class="btn btn-gold btn-sm" data-read="'+esc(a.id)+'">'+L('اقرأ المقال','Lire')+'</button></span>';
-        if(!a.plain)return '<article class="art-c op" id="article-'+esc(a.id)+'"><div class="op-hd"><span class="op-k">'+esc(L(c[0],c[1]))+'</span><h3 dir="'+dir+'">'+esc(a.title)+'</h3></div>'+
+        if(!a.plain)return '<article class="art-c op" id="article-'+esc(a.id)+'"><div class="op-hd"><span class="op-k">'+esc(L(c[0],c[1]+(a.lang==='ar'?' · article en arabe':'')))+'</span><h3 dir="'+dir+'">'+esc(a.title)+'</h3></div>'+
           (a.pull?'<blockquote class="op-q" dir="'+dir+'">'+esc(a.pull)+'</blockquote>':'')+(a.excerpt?'<p class="op-x" dir="'+dir+'">'+esc(a.excerpt)+'</p>':'')+
-          '<div class="op-f"><span class="op-by"><span class="op-av" aria-hidden="true">'+esc((a.author||'?').trim().charAt(0))+'</span><span><b>'+esc(a.author)+'</b><small>'+(a.role?esc(a.role)+' · ':'')+esc(fmtDate(a.date))+'</small></span></span>'+acts+'</div></article>';
+          '<div class="op-f"><span class="op-by"><span class="op-av" aria-hidden="true">'+esc((fA||'?').trim().charAt(0))+'</span><span><b>'+esc(fA)+'</b><small>'+(fR?esc(fR)+' · ':'')+esc(fmtDate(a.date))+'</small></span></span>'+acts+'</div></article>';
         return '<article class="art-c" id="article-'+esc(a.id)+'"><span class="ac-k">'+esc(L(c[0],c[1]))+'</span><h3 dir="'+dir+'">'+esc(a.title)+'</h3>'+(a.excerpt?'<p dir="'+dir+'">'+esc(a.excerpt)+'</p>':'')+
           '<div class="ac-f"><span><b>'+esc(a.author)+'</b>'+(a.role?' · '+esc(a.role):'')+' · '+esc(fmtDate(a.date))+'</span><span class="ac-b">'+window.SHARE_HTML('').replace(/data-doc=""/g,'data-share="article-'+esc(a.id)+'" data-title="'+esc(a.title)+'"')+'<button type="button" class="btn btn-gold btn-sm" data-read="'+esc(a.id)+'">'+L('اقرأ المقال','Lire')+'</button></span></div></article>'}).join('')}
     function openArt(id){
       var a=ARTICLES.filter(function(x){return x.id===id})[0];if(!a)return;
       if(a.link&&!(a.body&&a.body.length)){(window.faeOpenOut||function(u){window.open(u,'_blank','noopener')})(a.link);return}
-      var v=document.getElementById('viewer'),vb=document.getElementById('vBody'),c=a.label?[a.label,a.label]:CATS[a.cat]||CATS.other,dir=a.lang==='ar'?'rtl':'ltr';
+      var v=document.getElementById('viewer'),vb=document.getElementById('vBody'),c=a.label?[a.label,a.labelFr||CATS[a.cat][1]]:CATS[a.cat]||CATS.other,dir=a.lang==='ar'?'rtl':'ltr';
       document.getElementById('vTitle').textContent=a.title;document.getElementById('vDl').hidden=true;
       if(!a.plain){var av='<span class="op-av" aria-hidden="true">'+esc((a.author||'?').trim().charAt(0))+'</span>';
         var pq=false,bod=(a.body||[]).map(function(p){if(a.pull&&!pq&&typeof p==='string'&&p.trim()===a.pull.trim()){pq=true;return '<blockquote class="op-q">'+esc(p)+'</blockquote>'}return blk(p)}).join('');
         if(a.pull&&!pq)bod='<blockquote class="op-q">'+esc(a.pull)+'</blockquote>'+bod;
         var dl=(a.pdf?'<a href="'+encodeURI(a.pdf)+'" download>'+L('⬇️ تحميل المقال PDF','⬇️ Télécharger l\'article (PDF)')+'</a>':'')+(a.cover?'<a href="'+encodeURI(a.cover)+'" download>'+L('⬇️ صورة المقال للمشاركة','⬇️ Image à partager')+'</a>':'');
         vb.innerHTML='<div class="rd op" dir="'+dir+'"><div class="rdo-hd"><span class="rdo-ring"><img src="assets/emblem.png" alt=""></span><span class="rdo-org"><b>'+L('الجامعة الحرة للتعليم','Fédération Autonome de l\'Enseignement')+'</b><small>'+L('المكتب الإقليمي بتاونات · الاتحاد العام للشغالين بالمغرب','Bureau provincial de Taounate · UGTM')+'</small></span><span class="op-k">'+esc(L(c[0],c[1]))+'</span></div>'+
-          '<div class="rdo-in"><h2>'+esc(a.title)+'</h2>'+(a.sub?'<p class="rdo-sub">'+esc(a.sub)+'</p>':'')+'<div class="rdo-au">'+av+'<span><b>'+esc(a.author)+'</b><small>'+(a.role?esc(a.role)+' · ':'')+esc(fmtDate(a.date))+'</small></span></div><div class="rdo-rule"></div>'+
+          '<div class="rdo-in"><h2>'+esc(a.title)+'</h2>'+(a.sub?'<p class="rdo-sub">'+esc(a.sub)+'</p>':'')+'<div class="rdo-au">'+av+'<span><b>'+esc(a.author)+'</b><small>'+(a.role?esc(a.role)+' · ':'')+esc(fmtDate(a.date,a.lang!=='fr'&&dir==='rtl'))+'</small></span></div><div class="rdo-rule"></div>'+
           (a.orig&&a.pdf?(a.cover?'<img class="rdo-cov" src="'+esc(a.cover)+'" alt="">':'')+'<h5 class="nw-doch">'+L('المقال كما كتبه صاحبه','L\'article tel que rédigé par son auteur')+'</h5><div class="nw-doc">'+(function(){var h='',n=(window.FAE_PDF_PAGES||{})[a.pdf]||1,b=a.pdf.replace(/^docs\//,'docs/pages/').replace(/\.pdf$/,'');for(var i=1;i<=n;i++)h+='<img loading="lazy" src="'+esc(b+' - صفحة '+i+'.jpg')+'" alt="'+L('صفحة ','Page ')+i+'">';return h})()+'</div>':'<div class="rd-body">'+bod+'</div>')+(a.orig?'':'<div class="rdo-sig"><b>'+esc(a.sig?a.sig[0]:a.author)+'</b>'+(a.sig?'<small>'+esc(a.sig[1])+'</small>':a.role?'<small>'+esc(a.role)+'</small>':'')+'</div>')+
           (dl?'<p class="rdo-img">'+dl+'</p>':'')+(a.foot&&!a.orig?'<p class="rdo-dis">'+esc(a.foot)+'</p>':'')+(a.cat==='opinion'?'<p class="rdo-dis">'+L('مقال رأي يعبّر عن وجهة نظر كاتبه ولا يلزم المكتب.','Tribune : elle n\'engage que son auteur.')+'</p>':'')+'</div>'+
           '<div class="rdo-ft">'+L('معا من أجل مدرسة عمومية ذات جودة، ومن أجل كرامة نساء ورجال التعليم','Ensemble pour une école publique de qualité et pour la dignité des enseignantes et enseignants')+'</div></div>';

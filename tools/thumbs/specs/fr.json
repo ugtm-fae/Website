@@ -1,0 +1,342 @@
+{
+ "_note": "French versions of the post thumbnails (user 2026-12-31: the French site showed Arabic pictures). photo, pos and h come from docs.json / news.json unless given here. Output: assets/thumbs/fr/<id>.jpg, and add the id to FAE_THF in site.html.",
+ "lang": "fr",
+ "items": [
+  {
+   "id": "u1227",
+   "kind": "Information",
+   "hook": [
+    "2 janvier 2027",
+    "Session du Conseil national de la FAE"
+   ]
+  },
+  {
+   "id": "b1222",
+   "kind": "Communiqué",
+   "hook": [
+    "Avant le 31 décembre",
+    "Mettez à jour vos données · Fondation Mohammed VI"
+   ]
+  },
+  {
+   "id": "y1221",
+   "kind": "Déclaration",
+   "hook": [
+    "10 revendications",
+    "des enseignants du secondaire qualifiant"
+   ]
+  },
+  {
+   "id": "u1218",
+   "kind": "Communiqué",
+   "hook": [
+    "18 décembre",
+    "Résultats de la commission technique mixte"
+   ]
+  },
+  {
+   "id": "k1213",
+   "kind": "Information",
+   "hook": [
+    "5 000 DH par an",
+    "Zones éloignées et difficiles"
+   ]
+  },
+  {
+   "id": "k1211",
+   "kind": "Information",
+   "hook": [
+    "500 DH par mois",
+    "Indemnité complémentaire · nouvelles catégories"
+   ]
+  },
+  {
+   "id": "b1209",
+   "kind": "Communiqué",
+   "hook": [
+    "Avant fin janvier",
+    "Création des bureaux provinciaux catégoriels"
+   ]
+  },
+  {
+   "id": "u1207",
+   "kind": "Communiqué",
+   "hook": [
+    "17 dossiers",
+    "Commission technique · 7 décembre"
+   ]
+  },
+  {
+   "id": "y1204",
+   "kind": "Déclaration",
+   "hook": [
+    "Écoles pionnières",
+    "Les conditions de travail du personnel"
+   ]
+  },
+  {
+   "id": "y1203",
+   "kind": "Déclaration",
+   "hook": [
+    "Non à l’agression",
+    "Solidarité avec M. Lazrak, surveillant général"
+   ]
+  },
+  {
+   "id": "u1124",
+   "kind": "Communiqué",
+   "hook": [
+    "24 novembre",
+    "L’UGTM rencontre la Cheffe du gouvernement"
+   ]
+  },
+  {
+   "id": "k1120",
+   "kind": "Information",
+   "hook": [
+    "Des rencontres",
+    "d’encadrement et de formation pour les enseignants"
+   ]
+  },
+  {
+   "id": "y1119",
+   "kind": "Déclaration",
+   "hook": [
+    "Solidarité",
+    "avec les enseignants titulaires de diplômes"
+   ]
+  },
+  {
+   "id": "k1115",
+   "kind": "Information",
+   "hook": [
+    "Timezgana",
+    "Un nouveau bureau local de la FAE"
+   ]
+  },
+  {
+   "id": "u1021",
+   "kind": "Information",
+   "hook": [
+    "Préscolaire",
+    "Réunion au ministère · 21 octobre"
+   ]
+  },
+  {
+   "id": "n1231b",
+   "kind": "Actualité",
+   "hook": [
+    "En juillet chaque année",
+    "Concours de l’enseignement · à partir de 2027"
+   ]
+  },
+  {
+   "id": "n1231a",
+   "kind": "Actualité",
+   "hook": [
+    "Nouveaux établissements",
+    "et leur lien avec les mutations"
+   ]
+  },
+  {
+   "id": "n1230c",
+   "kind": "Actualité",
+   "hook": [
+    "2 janvier à Rabat",
+    "Quatre nouvelles instances nationales"
+   ]
+  },
+  {
+   "id": "n1230a",
+   "kind": "Actualité",
+   "hook": [
+    "Projet de décret",
+    "Établissements scolaires · réunion du 30 décembre"
+   ]
+  },
+  {
+   "id": "n1230b",
+   "kind": "Actualité",
+   "hook": [
+    "Un seul certificat",
+    "pour toute la scolarité · handicap permanent"
+   ]
+  },
+  {
+   "id": "n1229e",
+   "kind": "Actualité",
+   "hook": [
+    "Promotions 2025 et 2026",
+    "Qu’a répondu le ministre aux conseillers ?"
+   ]
+  },
+  {
+   "id": "n1229b",
+   "kind": "Actualité",
+   "hook": [
+    "SMS authentiques",
+    "Mise à jour des données · Fondation Mohammed VI"
+   ]
+  },
+  {
+   "id": "n1229c",
+   "kind": "Actualité",
+   "hook": [
+    "Enseignant(e) de l’année",
+    "Candidatures jusqu’au 10 janvier 2027"
+   ]
+  },
+  {
+   "id": "n1228a",
+   "kind": "Actualité",
+   "hook": [
+    "60 000 DH exonérés",
+    "par an · impôt sur le revenu 2027"
+   ]
+  },
+  {
+   "id": "n1227a",
+   "kind": "Actualité",
+   "hook": [
+    "Années RCAR conservées",
+    "Personnel des académies · passage à la CMR"
+   ]
+  },
+  {
+   "id": "n1226b",
+   "kind": "Actualité",
+   "hook": [
+    "62 textes d’application",
+    "Statut : où en est-on ?"
+   ]
+  },
+  {
+   "id": "n1226a",
+   "kind": "Actualité",
+   "hook": [
+    "Prime des pionniers",
+    "Région Fès-Meknès · versement attendu"
+   ]
+  },
+  {
+   "id": "n1224c",
+   "kind": "Actualité",
+   "hook": [
+    "Engagements datés",
+    "Circulaire sur le dialogue social sectoriel"
+   ]
+  },
+  {
+   "id": "n1224b",
+   "kind": "Actualité",
+   "hook": [
+    "Situation plus favorable",
+    "Article 85 · date d’effet non annoncée"
+   ]
+  },
+  {
+   "id": "n1224a",
+   "kind": "Actualité",
+   "hook": [
+    "1 700 DH",
+    "Pension minimale · 100 % pour les veuves"
+   ]
+  },
+  {
+   "id": "n1223a",
+   "kind": "Actualité",
+   "hook": [
+    "15 janvier 2027",
+    "Certificat d’inscription · bourse « Istihqaq »"
+   ]
+  },
+  {
+   "id": "n1219a",
+   "kind": "Actualité",
+   "hook": [
+    "5 spécialités",
+    "Professeurs assistants : épreuves refaites"
+   ],
+   "photo": "chatgpt-n1231b-exam-hall.jpg",
+   "pos": "50% 50%",
+   "h": 225
+  },
+  {
+   "id": "n1218a",
+   "kind": "Actualité",
+   "hook": [
+    "20 janvier 2027",
+    "Mutation pour raisons de santé · dernier délai"
+   ],
+   "photo": "pexels-6326287.jpg",
+   "pos": "50% 50%",
+   "h": 225
+  },
+  {
+   "id": "n1215a",
+   "kind": "Actualité",
+   "hook": [
+    "Filmer en classe",
+    "Ce qui est interdit, ce qui reste permis"
+   ],
+   "photo": "pexels-5212648.jpg",
+   "pos": "50% 45%",
+   "h": 225
+  },
+  {
+   "id": "n1212c",
+   "kind": "Actualité",
+   "hook": [
+    "Samedi chômé ?",
+    "Le ministère se dit prêt à l’étudier"
+   ],
+   "photo": "pexels-36650154.jpg",
+   "pos": "50% 50%",
+   "h": 225
+  },
+  {
+   "id": "n1212b",
+   "kind": "Actualité",
+   "hook": [
+    "Dès janvier 2027",
+    "500 DH, 500 DH et 5 000 DH : ce qu’annonce le ministère"
+   ],
+   "photo": "pexels-8463151.jpg",
+   "pos": "60% 40%",
+   "h": 225
+  },
+  {
+   "id": "n1212a",
+   "kind": "Actualité",
+   "hook": [
+    "Tenir les engagements",
+    "Youssef Allakouch · réunion du 11 décembre"
+   ],
+   "photo": "chatgpt-n1230a-meeting.jpg",
+   "pos": "50% 0%",
+   "h": 225
+  },
+  {
+   "id": "n1211a",
+   "kind": "Actualité",
+   "hook": [
+    "1er février 2027",
+    "L’assurance maladie passe à la CNSS"
+   ],
+   "photo": "pexels-6975091.jpg",
+   "pos": "50% 40%",
+   "h": 225
+  },
+  {
+   "id": "n1211b",
+   "kind": "Actualité",
+   "hook": [
+    "1er janvier 2027",
+    "AMC+ : Wafa Assurance succède à Sanlam"
+   ],
+   "photo": "pexels-6814526.jpg",
+   "pos": "50% 50%",
+   "h": 225
+  }
+ ]
+}

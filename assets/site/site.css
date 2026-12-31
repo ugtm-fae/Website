@@ -329,6 +329,20 @@ html[lang="fr"] .hero h1{font-weight:400}
 @media (max-width:350px){.happ-tx b{font-size:.84rem}.happ-btn{padding:.5rem .75rem;font-size:.86rem}}
 .doc{background:var(--card);color:var(--ink);border-radius:6px;padding:1.6rem 1.6rem 1.3rem;position:relative;box-shadow:0 24px 50px -20px rgb(0 0 0 / .55);transform:rotate(-1.2deg)}
 html[lang="fr"] .doc{transform:rotate(1.2deg)}
+/* French menu (2026-12-31): the names are longer than in Arabic, so the menu gets all the width until the header scrolls away (its own search and mode buttons are still in view) */
+@media (min-width:761px){
+  html[lang="fr"]:not(.scl) nav.main :is(.nav-thm,.nav-srch){display:none}
+  html[lang="fr"] nav.main ul{justify-content:space-between}
+  html[lang="fr"] nav.main ul a{padding-inline:clamp(.3rem,.95vw,.8rem);font-size:clamp(.78rem,1.25vw,.93rem)}
+  html[lang="fr"].scl nav.main ul a{padding-inline:clamp(.22rem,.55vw,.45rem);font-size:clamp(.72rem,1.1vw,.86rem)}
+  html[lang="fr"].scl .nav-srch span{display:none}html[lang="fr"].scl .nav-srch{padding:.5rem}
+  html[lang="fr"].scl nav.main .mini-id small{display:none}
+}
+@media (min-width:761px){html[lang="fr"] .arc-tools{grid-template-columns:1fr 200px 190px}}
+@media (min-width:761px) and (max-width:960px){html[lang="fr"].scl nav.main .mini-id{display:none}html[lang="fr"] nav.main ul a,html[lang="fr"].scl nav.main ul a{font-size:.72rem;padding-inline:.2rem;letter-spacing:-.01em}}
+html[lang="fr"] .art-tools input{min-width:0}html[lang="fr"] .op-x{margin-inline:1.3rem}
+.fr-sum{max-width:900px;margin:0 auto 1rem;padding:.9rem 1.2rem;background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:12px;text-align:start}
+.fr-sum b{color:var(--gold-tx)}.fr-sum p{margin:.3rem 0 .45rem;line-height:1.7}.fr-sum small{color:var(--ink-soft)}
 .doc::before{content:"";position:absolute;inset:7px;border:1px solid var(--gold-soft);border-radius:3px;pointer-events:none}
 .doc .tag{display:inline-block;background:var(--red);color:#fff;font-size:.75rem;font-weight:600;padding:.15rem .7rem;border-radius:999px}
 .doc .ref{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--ink-soft);margin-block:.9rem .5rem;font-variant-numeric:tabular-nums;border-bottom:1px dashed var(--line);padding-bottom:.5rem}
