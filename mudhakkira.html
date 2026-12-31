@@ -10,15 +10,16 @@
 <link rel="canonical" href="https://ugtm-fae-taounate.org/mudhakkira.html">
 <link rel="icon" href="favicon-48.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Nunito:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="assets/mudhakkira/rb.css?v=4">
+<link rel="stylesheet" href="assets/mudhakkira/ui.css?v=1">
+<link rel="stylesheet" href="assets/mudhakkira/rb.css?v=5">
 <!-- The record book teachers fill in on the site. Standalone page (not built from site.html). Code: assets/mudhakkira/. Rules: CLAUDE.md «المذكرة اليومية». -->
 </head>
 <body>
 <header id="top">
-<div class="r1"><a class="em" href="./" aria-label="الصفحة الرئيسية"><img src="assets/emblem.png" alt="" width="34" height="37"></a><a id="bk" class="b" href="dalil.html#tabCur"></a><button type="button" id="bh" class="b bo" data-a="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg><span id="bhT"></span></button><span id="sv" class="bo" role="status"></span><div id="tb" class="bo" role="toolbar" aria-label="أدوات المذكرة"><button type="button" id="lk" class="b" data-a="looks"><i id="lki"></i><span><span id="lkT"></span><span id="lkc">: </span><span id="lkn"></span></span></button><button type="button" id="bi" class="b" data-a="info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.500 8 7"/></svg><span id="biT"></span></button><button type="button" id="bc" class="b" data-a="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.500" y="9" width="7" height="6" rx="1.500"/><path d="M8.500 11 5 7M8.500 13 5 17M15.500 11 19 7M15.500 13 19 17"/><circle cx="4" cy="5.500" r="1.800"/><circle cx="4" cy="18.500" r="1.800"/><circle cx="20" cy="5.500" r="1.800"/><circle cx="20" cy="18.500" r="1.800"/></svg><span id="bcT"></span></button><button type="button" id="bd" class="b p" data-a="down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg><span id="bdT"></span></button></div></div>
-<nav id="nav" class="bo" aria-label="أقسام المذكرة"></nav>
+<div class="r1"><a class="em" href="./" aria-label="الصفحة الرئيسية"><img src="assets/emblem.png" alt="" width="34" height="37"></a><a id="bk" class="b" href="dalil.html#tabCur"></a><button type="button" id="bh" class="b bo" data-a="home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg><span id="bhT"></span></button><div id="nm"><b id="nmT"></b><small id="sv" class="bo" role="status"></small></div><div id="tb" class="bo" role="toolbar" aria-label="أدوات المذكرة"><button type="button" id="lk" class="b" data-a="looks"><i id="lki"></i><span><span id="lkT"></span><span id="lkc">: </span><span id="lkn"></span></span></button><button type="button" id="bi" class="b" data-a="info"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.500 8 7"/></svg><span id="biT"></span></button><button type="button" id="bc" class="b" data-a="cards"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.500" y="9" width="7" height="6" rx="1.500"/><path d="M8.500 11 5 7M8.500 13 5 17M15.500 11 19 7M15.500 13 19 17"/><circle cx="4" cy="5.500" r="1.800"/><circle cx="4" cy="18.500" r="1.800"/><circle cx="20" cy="5.500" r="1.800"/><circle cx="20" cy="18.500" r="1.800"/></svg><span id="bcT"></span></button><button type="button" id="bd" class="b p" data-a="down"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg><span id="bdT"></span></button></div></div>
 </header>
-<main id="main"></main>
+<div id="ws"><aside id="pgs"><div id="pgH"><span id="pgT"></span><button type="button" id="pgX" data-a="nvx" aria-label="إغلاق">✕</button></div><nav id="nav" aria-label="صفحات المذكرة"></nav></aside><main id="main"></main><aside id="pan"><div class="tb2" role="group"><button type="button" id="tP" data-a="tP"></button><button type="button" id="tS" data-a="tS"></button></div><div id="pt"></div><div id="ps"><div class="g9" id="g9"></div></div></aside></div>
+<div id="zm" role="group" aria-label="حجم الصفحة"><button type="button" data-a="zout" aria-label="تصغير">−</button><button type="button" id="zv" data-a="zfit" title="الصفحة كاملة"></button><button type="button" data-a="zin" aria-label="تكبير">+</button></div>
 <dialog id="sheet" aria-labelledby="shT"><h2 id="shT"></h2><textarea id="shX"></textarea><input id="shD" type="date"><button type="button" id="shB" class="op"></button><div id="shS" class="bt"></div><div class="bt"><button type="button" id="shO" class="p"></button><button type="button" id="shN"></button><button type="button" id="shC"></button></div></dialog>
 <dialog id="ask"></dialog>
 <div id="toast" role="status"></div><div id="busy" role="status" hidden></div>
@@ -29,6 +30,6 @@
 <script src="assets/mudhakkira/rb-add.js?v=3"></script>
 <script src="assets/mudhakkira/rb-card.js?v=3"></script>
 <script src="assets/mudhakkira/rb-word.js?v=3"></script>
-<script src="assets/mudhakkira/rb.js?v=93"></script>
+<script src="assets/mudhakkira/rb.js?v=94"></script>
 </body>
 </html>
