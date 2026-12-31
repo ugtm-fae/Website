@@ -26,7 +26,7 @@ def js_array(var):
     if re.search(r'var ' + var + r'=\[\s*\];', src): return []
     m = re.search(r'var ' + var + r'=\[([\s\S]*?)\n\s*\];', src)
     if not m: return []
-    out = subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify([' + m.group(1) + ']))'],
+    out = subprocess.run(['node', '-'], input='process.stdout.write(JSON.stringify([' + m.group(1) + ']))',
                          capture_output=True, text=True, check=True).stdout
     return json.loads(out)
 
