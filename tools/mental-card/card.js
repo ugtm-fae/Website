@@ -96,4 +96,4 @@ function docx(S,x){var fr=S.fr,w=W(fr),k=split(x.s),fn=fr?'Calibri':'Arial';
     ['docProps/core.xml',X+'<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>'+esc(name(S,x))+'</dc:title></cp:coreProperties>'],
     ['word/document.xml',X+'<w:document '+N+'><w:body>'+body+'<w:sectPr><w:pgSz w:w="16838" w:h="11906" w:orient="landscape"/><w:pgMar w:top="450" w:right="800" w:bottom="350" w:left="800" w:header="0" w:footer="0" w:gutter="0"/>'+(fr?'':'<w:bidi/>')+'</w:sectPr></w:body></w:document>']])}
 function name(S,x){return(W(S.fr).k+' - '+x.p.slice(0,2).join(' - ')+' - '+x.p.slice(2).join('، ')+' - '+x.t.replace(/ · /g,'، ')).replace(/[\\\/:*?"<>|\n«»؟]/g,' ').replace(/\s+/g,' ').trim().slice(0,140)}
-return{html:html,fit:fit,pdf:pdf,docx:docx,name:name,zip:zip}})();
+return{html:html,fit:fit,paint:paint,pdf:pdf,docx:docx,name:name,zip:zip}})();

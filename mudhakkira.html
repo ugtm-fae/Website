@@ -9,24 +9,26 @@
 <meta name="description" content="مذكرة يومية لأساتذة مدارس الريادة بالابتدائي: دروس المستوى مكتوبة فيها، تعدّلها على الموقع وتطبعها أو تحمّلها PDF أو Word.">
 <link rel="canonical" href="https://ugtm-fae-taounate.org/mudhakkira.html">
 <link rel="icon" href="favicon-48.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="assets/mudhakkira/rb.css?v=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Nunito:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/mudhakkira/rb.css?v=2">
 <!-- The record book teachers fill in on the site. Standalone page (not built from site.html). Code: assets/mudhakkira/. Rules: CLAUDE.md «المذكرة اليومية». -->
 </head>
 <body>
 <header id="top">
 <div class="r1"><a class="em" href="./" aria-label="الصفحة الرئيسية"><img src="assets/emblem.png" alt="" width="34" height="37"></a><a id="bk" class="b" href="dalil.html#tabCur"></a><button type="button" id="bh" class="b bo" data-a="home"></button><span id="sv" class="bo" role="status"></span><button type="button" id="bi" class="b bo" data-a="info"></button><button type="button" id="bd" class="b p bo" data-a="down"></button></div>
-<div class="r2 bo"><span id="lkT"></span><div id="looks"></div></div>
+<div class="r2 bo"><button type="button" id="lk" class="b" data-a="looks"><i id="lki"></i><span><span id="lkT"></span><span id="lkc">: </span><span id="lkn"></span></span></button><button type="button" id="bc" class="b" data-a="cards"></button></div>
 <nav id="nav" class="bo" aria-label="أقسام المذكرة"></nav>
 </header>
 <main id="main"></main>
-<dialog id="sheet" aria-labelledby="shT"><h2 id="shT"></h2><textarea id="shX"></textarea><input id="shD" type="date"><div id="shS" class="bt"></div><div class="bt"><button type="button" id="shO" class="p"></button><button type="button" id="shN"></button><button type="button" id="shC"></button></div></dialog>
+<dialog id="sheet" aria-labelledby="shT"><h2 id="shT"></h2><textarea id="shX"></textarea><input id="shD" type="date"><button type="button" id="shB" class="op"></button><div id="shS" class="bt"></div><div class="bt"><button type="button" id="shO" class="p"></button><button type="button" id="shN"></button><button type="button" id="shC"></button></div></dialog>
 <dialog id="ask"></dialog>
 <div id="toast" role="status"></div><div id="busy" role="status" hidden></div>
 <input id="file" type="file" accept=".json,application/json" hidden>
-<div id="print" aria-hidden="true"></div>
-<script src="assets/pio/card.js"></script>
-<script src="assets/mudhakkira/rb-word.js?v=1"></script>
-<script src="assets/mudhakkira/rb.js?v=1"></script>
+<input id="pic" type="file" hidden>
+<div id="print" aria-hidden="true"></div><div id="meas" aria-hidden="true"></div>
+<script src="assets/pio/card.js?v=2"></script>
+<script src="assets/mudhakkira/rb-add.js?v=2"></script>
+<script src="assets/mudhakkira/rb-word.js?v=2"></script>
+<script src="assets/mudhakkira/rb.js?v=2"></script>
 </body>
 </html>
