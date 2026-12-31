@@ -1,11 +1,11 @@
 // node tools/infographic/slides.js <dir with 1.html..N.html> "<out prefix>" ["<full infographic .jpg>" "<all-in-one .pdf>"]
-// Each slide → "<prefix> N.jpg" at 1080x1920. With the last two arguments, also one PDF: the full infographic page first, then every slide.
+// Each slide → "<prefix> N.jpg" at 1620x2880 (sharper on big screens and when zoomed, 2026-12-31). With the last two arguments, also one PDF: the full infographic page first, then every slide.
 const {chromium} = require('playwright');
 const fs = require('fs'), path = require('path');
 const [, , dir, prefix, full, pdf] = process.argv;
 (async () => {
   const b = await chromium.launch();
-  const p = await b.newPage({viewport: {width: 720, height: 1280}, deviceScaleFactor: 1.5});
+  const p = await b.newPage({viewport: {width: 720, height: 1280}, deviceScaleFactor: 2.25});
   const files = fs.readdirSync(dir).filter(f => /^\d+\.html$/.test(f)).sort((a, c) => parseInt(a) - parseInt(c));
   const outs = [];
   for (const f of files) {
