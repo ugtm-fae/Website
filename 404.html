@@ -21,6 +21,12 @@ a{display:inline-block;margin-top:1.2rem;background:#7A1145;color:#fff;text-deco
   <p lang="fr" dir="ltr">Page introuvable. Retour à l'accueil dans quelques secondes.</p>
   <a href="https://ugtm-fae-taounate.org/">الصفحة الرئيسية · Accueil</a>
 </div>
-<script>setTimeout(function(){location.replace('https://ugtm-fae-taounate.org/')},6000)</script>
+<script>
+/* past exam papers taken down on 2026-12-31 (now links to the site that publishes them): old addresses open their list in the teacher's guide */
+var p='';try{p=decodeURIComponent(location.pathname).normalize('NFC')}catch(e){}
+var m=/\/docs\/(?:pages\/)?موضوع امتحان الكفاءة المهنية (2025|2026) - .* - (التعليم الابتدائي|الثانوي الإعدادي|الثانوي التأهيلي)/.exec(p);
+if(m)location.replace('https://ugtm-fae-taounate.org/dalil.html#mawadi-'+m[1]+'-'+{'التعليم الابتدائي':'p','الثانوي الإعدادي':'c','الثانوي التأهيلي':'l'}[m[2]]);
+else setTimeout(function(){location.replace('https://ugtm-fae-taounate.org/')},6000);
+</script>
 </body>
 </html>

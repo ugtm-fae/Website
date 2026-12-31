@@ -259,12 +259,12 @@ def page(fn, title, desc, main, nav, image='og-image.png', ld=None, post='', kin
     lit = lambda h: h.replace(f'<a href="../{nav}"', f'<a class="on" href="../{nav}"', 1)
     return f'''<!doctype html>
 <!-- built by tools/build-posts.py: edit site.html, not this file -->
-<html lang="ar" dir="rtl" data-theme="dark"><head><meta charset="utf-8">
+<html lang="ar" dir="rtl" data-theme="light"><head><meta charset="utf-8">
 {CSP}
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} · {ORG} بتاونات</title>
 <meta name="description" content="{e(desc)}"><meta name="theme-color" content="#7A1145">
-<script>try{{document.documentElement.setAttribute('data-theme',localStorage.getItem('fae-theme')||'dark')}}catch(e){{}}</script>
+<script>try{{document.documentElement.setAttribute('data-theme',localStorage.getItem('fae-theme')||'light')}}catch(e){{}}</script>
 <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../manifest.webmanifest">
 <link rel="canonical" href="{url}">{'<meta name="robots" content="noindex">' if post in NOINDEX else ''}
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="{BRAND}"><meta property="og:locale" content="ar_MA"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">

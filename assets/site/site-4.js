@@ -10,7 +10,7 @@
   /* contexts: [key, ar label, fr label] */
   var CTX={docs:['الوثائق الإدارية','Documents administratifs'],cal:['رزنامة الأستاذ','Calendrier de l\'enseignant'],cur:['المقررات الدراسية','Programmes scolaires'],sch:['المؤسسات التعليمية','Établissements'],exam:['الامتحان المهني','Examen professionnel'],leave:['الرخص','Congés'],career:['المسار المهني','Carrière'],links:['روابط مفيدة','Liens utiles'],
     stm:['البلاغات والبيانات','Communiqués'],act:['الأنشطة','Activités'],svc:['الانخراط والخدمات','Adhésion et services'],art:['المقالات','Articles'],site:['أقسام الموقع','Rubriques du site']};
-  var TABCTX={tabWhat:'leave',tabCal:'cal',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabStrike:'leave',tabExam:'exam',tabTen:'career',tabHar:'career',tabRet:'career',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
+  var TABCTX={tabWhat:'leave',tabCal:'cal',tabDocs:'docs',tabCur:'cur',tabSch:'sch',tabLeave:'leave',tabStrike:'leave',tabExam:'exam',tabTen:'career',tabHar:'career',tabPay:'career',tabRet:'career',tabLinks:'links',tabStm:'stm',tabRep:'stm',tabJoin:'svc',tabGriev:'svc',tabLegal:'svc',tabContact:'svc'};
   var SECCTX={news:'act',statements:'stm',archive:'stm',services:'svc',articles:'art'};
   /* where the visitor is now: the section under the upper part of the screen, and its open tab */
   function here(){var secs=[].slice.call(document.querySelectorAll('main>section[id]')),cur=null,lim=innerHeight*.45;
@@ -24,7 +24,7 @@
   function build(){var I=[],on={};X.ORGS.forEach(function(o){on[o[0]]=o});
     X.DOCSG.forEach(function(d){var o=on[d.o]||['','',''];I.push({c:'docs',ar:d.ar,fr:d.fr,sar:o[1]+(d.dar?' · '+d.dar:''),sfr:o[2]+(d.dfr?' · '+d.dfr:''),k:[d.ar,d.fr,d.dar,d.dfr,o[1],o[2]].join(' '),
       file:d.file,go:d.file?null:function(){goTab('tabDocs',function(){var q=document.getElementById('dq');q.value=d.ar;q.dispatchEvent(new Event('input'))},'dq')}})});
-    (X.PAST||[]).forEach(function(d){I.push({c:'docs',ar:'موضوع امتحان الكفاءة المهنية '+d.y+': '+d.ar,fr:'Sujet de l’examen professionnel '+d.y+' : '+d.fr,sar:'الامتحان المهني · نسخة متداولة',sfr:'Examen professionnel · copie de candidat',k:['موضوع مواضيع امتحان الكفاءة المهنية الامتحان المهني',d.y,d.ar,d.fr,'sujet examen professionnel'].join(' '),file:d.file,url:d.u})});
+    (X.PAST||[]).forEach(function(d){I.push({c:'docs',ar:'موضوع امتحان الكفاءة المهنية '+d.y+': '+d.ar,fr:'Sujet de l’examen professionnel '+d.y+' : '+d.fr,sar:'الامتحان المهني · نسخة متداولة'+(d.u?' · في موقع Wadifa Info (قد تظهر إعلانات)':''),sfr:'Examen professionnel · copie de candidat'+(d.u?' · sur Wadifa Info (publicités possibles)':''),k:['موضوع مواضيع امتحان الكفاءة المهنية الامتحان المهني',d.y,d.ar,d.fr,'sujet examen professionnel'].join(' '),file:d.file,url:d.u})});
     (X.EXAM||[]).forEach(function(d){I.push({c:'docs',ar:'توصيف امتحان الكفاءة المهنية 2026: '+d.ar,fr:'Examen d’aptitude professionnelle 2026 : '+d.fr,sar:'الامتحان المهني · وثيقة رسمية',sfr:'Examen professionnel · document officiel',k:['توصيف امتحان الكفاءة المهنية الامتحان المهني',d.ar,d.fr,'examen aptitude professionnelle'].join(' '),file:d.file})});
     var uc={};(X.ULCAT||[]).forEach(function(c){uc[c[0]]=c});
     (X.ULINKS||[]).forEach(function(x){var c=uc[x.c]||['','',''];I.push({c:'links',ar:x.ar,fr:x.fr,sar:c[1]+' · '+x.dar,sfr:c[2]+' · '+x.dfr,k:[x.ar,x.fr,x.dar,x.dfr,x.u,c[1],c[2]].join(' '),url:x.u})});
@@ -77,6 +77,7 @@
     S('cal','رزنامة الأستاذ','Calendrier de l\'enseignant','العطل والامتحانات والآجال \u20662026-2027\u2069','Vacances, examens et échéances 2026-2027','رزنامة مواعيد العطل المدرسية عطلة البينية منتصف السنة امتحان موحد جهوي وطني بكالوريا باكالوريا باك مجالس الاقسام محاضر الخروج نهاية الدراسة تقويم calendrier vacances examens bac dates',function(){goTab('tabCal')});
     S('career','دليل الترسيم','Guide de la titularisation','مدة التمرين، لجنة الترسيم، حساب المعدل','Stage, commission, calcul de la moyenne','ترسيم الترسيم متمرن متمرنة تمرين لجنة الترسيم الملف التربوي الملف الاداري استدراك titularisation stagiaire stage commission',function(){goTab('tabTen')});
     S('career','حاسبة نقط الحركة الانتقالية','Calcul des points de mutation','حسب المذكرة \u2066030X26\u2069 لسنة 2026','Selon la note 030X26 de 2026','حركة انتقالية الانتقال نقط حاسبة الالتحاق بالزوج استقرار امتياز اولوية mutation mouvement points haraka conjoint',function(){goTab('tabHar')});
+    S('career','حاسبة الأجرة الصافية','Calcul du salaire net','الراتب الأساسي، التعويضات، الاقتطاعات، الضريبة 2027','Traitement, indemnités, retenues, impôt 2027','اجرة الاجرة الصافية راتب الراتب صافي اجر الضريبة على الدخل اقتطاعات تعويضات التقاعد salaire net traitement impot ir retenues indemnites',function(){goTab('tabPay')});
     S('career','دليل التقاعد','Guide de la retraite','السن، حساب المعاش، حقوق الأسرة','Âge, calcul de la pension, droits de la famille','تقاعد التقاعد معاش المعاش التقاعد النسبي حد السن 63 ارملة ايتام الصندوق المغربي للتقاعد retraite pension cmr age anticipee veuve',function(){goTab('tabRet')});
     S('exam','الامتحان المهني','Examen professionnel','التحضير والتسجيل','Préparation et inscription','امتحان الكفاءة المهنية ترقية examen professionnel promotion',function(){goTab('tabExam')});
     S('links','روابط مفيدة','Liens utiles','مواقع رسمية: مسار، الحركة، الأجرة، التقاعد…','Sites officiels : Massar, mouvement, paie, retraite…','روابط مواقع منصات رسمية مسار الحركة الاجرة التقاعد liens sites officiels massar',function(){goTab('tabLinks',null,'lq')});
@@ -114,7 +115,7 @@
   function closeS(){if(dlg.open){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}}
   function flash(el){if(!el)return;el.classList.add('srch-hit');setTimeout(function(){el.classList.remove('srch-hit')},2200)}
   /* split pages (tools/build-pages.py): a result that lives on another page opens that page (window.faePageOf from the page router) */
-  var TABHASH={tabWhat:'madha',tabCal:'rouznama',tabLeave:'rukhas',tabStrike:'idrab',tabTen:'tarsim',tabHar:'haraka',tabRet:'taqaud',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
+  var TABHASH={tabWhat:'madha',tabCal:'rouznama',tabLeave:'rukhas',tabStrike:'idrab',tabTen:'tarsim',tabHar:'haraka',tabPay:'ajr',tabRet:'taqaud',tabLinks:'liens',tabJoin:'adhesion',tabGriev:'chikaya',tabLegal:'istichara',tabContact:'contact'};
   function away(id){if(!id||document.getElementById(id)||!window.faePageOf)return false;var p=faePageOf(id);if(!p||p===document.body.dataset.page)return false;closeS();location.href=faePageUrl(p,id);return true}
   function jump(el,id){if(!el&&away(id))return;closeS();if(!el)return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:el.offsetHeight>innerHeight*.7?'start':'center'});flash(el)},60)}
   function goTab(id,after,focus){if(!document.getElementById(id)&&away(TABHASH[id]||id))return;closeS();var b=document.getElementById(id);if(!b)return;b.click();if(after)after();
