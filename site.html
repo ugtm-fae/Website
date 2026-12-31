@@ -3336,7 +3336,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
     document.getElementById('dAr').textContent=now.toLocaleDateString('ar-MA-u-nu-latn',o);
     var f=now.toLocaleDateString('fr-MA',o);document.getElementById('dFr').textContent=f.charAt(0).toUpperCase()+f.slice(1);}catch(e){}
   /* French version (2026-12-31): posts with a French picture assets/thumbs/fr/<id>.jpg (tools/thumbs/specs/fr.json); a post missing here shows its Arabic picture */
-  window.FAE_THF='u1227 b1222 y1221 u1218 k1213 k1211 b1209 u1207 y1204 y1203 u1124 k1120 y1119 k1115 u1021 n1231b n1231a n1230c n1230a n1230b n1229e n1229b n1229c n1228a n1227a n1226b n1226a n1224c n1224b n1224a n1223a n1219a n1218a n1215a n1212c n1212b n1212a n1211a n1211b'.split(' ');
+  window.FAE_THF='u1227 b1222 y1221 u1218 k1213 k1211 b1209 u1207 y1204 y1203 u1124 k1120 y1119 k1115 u1021 n1231c n1231b n1231a n1230c n1230a n1230b n1229e n1229b n1229c n1228a n1227a n1226b n1226a n1224c n1224b n1224a n1223a n1219a n1218a n1215a n1212c n1212b n1212a n1211a n1211b'.split(' ');
   window.faeTh=function(x,im){return root.lang==='fr'&&FAE_THF.indexOf(x.id)>=0?'assets/thumbs/fr/'+x.id+'.jpg':im};
   var TFR={home:'Accueil',anshita:'Activités',balaghat:'Communiqués et déclarations',akhbar:'Actualités de l’éducation',dalil:'Guide de l’enseignant',sawt:'Témoignages et consultation',khadamat:'Adhésion et services',maqalat:'Articles'},tAr=document.title;
   /* labels read by screen readers and shown as tooltips: "عربي / Français", or one of these */
@@ -4122,6 +4122,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
      k: h holiday · x assessment/exam · a staff deadline · s school-year milestone. g: cycles concerned ('' = everyone). pre:1 = "before" this date.
      Items whose end date has passed hide by themselves. Religious holidays stay in CALHJ (Hijri only) until Morocco announces the dates. ===== */
   var CALSRC={
+    mob:['إعلان الوزارة عن المباراة المهنية (31 دجنبر 2026)','Avis de concours professionnel du ministère (31 décembre 2026)','docs/إعلان عن إجراء مباراة مهنية للتعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي - 31 دجنبر 2026.pdf','إعلان المباراة المهنية','Avis de concours'],
     arr:['المقرر الوزاري 047.26 بشأن تنظيم السنة الدراسية \u20662026-2027\u2069','Arrêté ministériel 047.26 relatif à l’organisation de l’année scolaire 2026-2027','docs/المقرر الوزاري 047.26 بشأن تنظيم السنة الدراسية 2026-2027.pdf','المقرر الوزاري 047.26','Arrêté 047.26'],
     m121:['المذكرة الوزارية 121X26 (17 دجنبر 2026)','Note ministérielle 121X26 (17 décembre 2026)','','المذكرة 121X26','Note 121X26'],
     m115:['المذكرة الوزارية 115X26 (27 نونبر 2026)','Note ministérielle 115X26 (27 novembre 2026)','','المذكرة 115X26','Note 115X26'],
@@ -4134,6 +4135,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
     {d:'2027-01-04',e:'2027-01-09',k:'x',g:'pcl',src:'arr',ar:'آخر فروض المراقبة المستمرة (الأسدوس الأول)',fr:'Derniers contrôles continus (1er semestre)'},
     {d:'2027-01-11',k:'h',src:'arr',ar:'ذكرى تقديم وثيقة الاستقلال',fr:'Anniversaire du Manifeste de l’Indépendance'},
     {d:'2027-01-14',k:'h',src:'arr',ar:'فاتح السنة الأمازيغية',fr:'Nouvel An amazigh'},
+    {d:'2027-01-14',k:'a',src:'mob',go:'#akh-n1231c',ar:'المباراة المهنية للتعيين في الدرجة الأولى (الثانوي التأهيلي): آخر أجل للترشيح الإلكتروني',fr:'Concours professionnel d’accès au 1er grade (secondaire qualifiant) : date limite de candidature en ligne'},
     {d:'2027-01-15',k:'a',src:'fm6',go:'#akh-n1223a',ar:'آخر أجل لإيداع شهادة التسجيل لتجديد منحة «استحقاق»',fr:'Date limite du certificat d’inscription pour renouveler la bourse « Istihqaq »'},
     {d:'2027-01-15',k:'a',src:'m115',go:'tabExam',ar:'آخر أجل لتقييم الأداء المهني لمترشحي امتحان الكفاءة المهنية (دورة 2026)',fr:'Date limite de l’évaluation professionnelle des candidats à l’examen d’aptitude professionnelle (session 2026)'},
     {d:'2027-01-16',k:'x',g:'pcl',src:'arr',ar:'انتهاء مسك نقط آخر فروض المراقبة المستمرة (الأسدوس الأول)',fr:'Fin de la saisie des notes des derniers contrôles (1er semestre)'},
@@ -4143,6 +4145,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
     {d:'2027-01-20',k:'a',src:'m121',go:'#akh-n1218a',ar:'الانتقال لأسباب مرضية: آخر أجل لوصول الطلبات إلى المديرية الإقليمية',fr:'Mutation pour raisons de santé : date limite d’arrivée des demandes à la direction provinciale'},
     {d:'2027-01-21',e:'2027-01-22',k:'x',g:'pcl',src:'arr',ar:'مجالس الأقسام (الأسدوس الأول)',fr:'Conseils de classe (1er semestre)'},
     {d:'2027-01-23',k:'x',g:'pcl',src:'arr',ar:'توزيع بيانات النقط (الأسدوس الأول)',fr:'Remise des bulletins de notes (1er semestre)'},
+    {d:'2027-01-23',k:'x',src:'mob',go:'#akh-n1231c',ar:'المباراة المهنية للتعيين في الدرجة الأولى (الثانوي التأهيلي): الاختباران الكتابيان',fr:'Concours professionnel d’accès au 1er grade (secondaire qualifiant) : épreuves écrites'},
     {d:'2027-01-24',e:'2027-01-31',k:'h',src:'arr',ar:'عطلة منتصف السنة الدراسية',fr:'Vacances de mi-année'},
     {d:'2027-02-01',k:'a',src:'law',go:'#akh-n1211a',ar:'انتقال تدبير التأمين الإجباري الأساسي عن المرض من CNOPS إلى CNSS',fr:'La gestion de l’assurance maladie obligatoire de base passe de la CNOPS à la CNSS'},
     {d:'2027-03-21',e:'2027-03-28',k:'h',src:'arr',ar:'الفترة البينية الثالثة',fr:'Troisième période de vacances intermédiaires'},
@@ -4394,6 +4397,34 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
       img:'assets/news/<اسم عربي>.jpg' (اختياري، مع cap:['تعليق','Légende'])}
      Link: #akh-<id> · share page s/akh-<id>.html (tools/make-share-pages.py). */
   var NEWS=[
+    {id:'n1231c',d:'2026-12-31',tag:['مباراة مهنية','Concours professionnel'],
+     ar:'مباراة مهنية بـ6000 منصب للتعيين في الدرجة الأولى: هل تستوفي الشروط؟',
+     fr:'Concours professionnel, 6000 postes au 1er grade : remplissez-vous les conditions ?',
+     sar:'أعلنت وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل، يوم 31 دجنبر 2026، عن مباراة مهنية للتعيين في الدرجة الأولى (السلم 11) من إطار أستاذ التعليم الثانوي التأهيلي، في حدود 6000 منصب موزعة على 13 تخصصا. والمباراة مخصصة للموظفين المرسمين بالقطاع، وآخر أجل للترشيح هو 14 يناير 2027.',
+     sfr:'Le ministère de l’Éducation nationale, du Préscolaire, de la Formation professionnelle et de la Qualification a annoncé, le 31 décembre 2026, un concours professionnel pour la nomination au 1er grade (échelle 11) du cadre de professeur de l’enseignement secondaire qualifiant, dans la limite de 6000 postes répartis sur 13 spécialités. Il est réservé aux fonctionnaires titulaires du secteur ; les candidatures sont ouvertes jusqu’au 14 janvier 2027.',
+     pts:[
+      ['من يحق له الترشح؟','الموظف(ة) المرسم(ة) بقطاع التربية الوطنية والتعليم الأولي، بشرط مزاولة المهام بالقطاع منذ 4 سنوات على الأقل عند تاريخ إجراء المباراة. وهي مفتوحة لأطر التدريس ولغيرهم من موظفي القطاع.'],
+      ['الشهادة المطلوبة','إحدى الشهادات الآتية: الماستر، أو الماستر المتخصص، أو دبلوم الدراسات العليا (أو المعمقة أو المتخصصة) أو ما يعادلها؛ أو مهندس الدولة أو ما يعادله؛ أو شهادة واردة في القائمة المحددة طبقا للمرسوم رقم 2.12.90.'],
+      ['كيف ومتى تترشح؟','عبر البوابة الإلكترونية concours.men.gov.ma، من 31 دجنبر 2026 إلى الساعة الثانية عشرة ليلا من يوم الخميس 14 يناير 2027، وفي تخصص واحد فقط.'],
+      ['وثائق الملف','وصل الترشيح الإلكتروني موقعا، ونسخ من الشهادة، وقرار المعادلة المنشور بالجريدة الرسمية (بالنسبة للشهادة المعترف بمعادلتها)، وآخر وضعية إدارية، والبطاقة الوطنية للتعريف، ثم رسالة تحفيز بخط اليد. وتُحمَّل الوثائق عبر البوابة نفسها ممسوحة ضوئيا بصيغة PDF.'],
+      ['توزيع المناصب','الرياضيات 1150، اللغة الفرنسية 920، اللغة الإنجليزية 625، اللغة العربية 500، الفلسفة 500، التربية البدنية والرياضية 500، الفيزياء والكيمياء 450، علوم الحياة والأرض 445، التربية الإسلامية 400، التاريخ والجغرافيا 400، المعلوميات 60، علوم الاقتصاد والتدبير 30، علوم المهندس 20.'],
+      ['الاختباران الكتابيان: السبت 23 يناير 2027','بالأكاديمية الجهوية التي ينتمي إليها المترشح(ة): اختبار في مادة التخصص من 9:00 إلى 12:00 (المعامل 2)، واختبار في علوم التربية وديداكتيك المادة من 14:30 إلى 17:30 (المعامل 1). ونشر لائحة المقبولين لاجتياز الاختبارات بمثابة استدعاء رسمي. أما بطاقات توصيف الاختبارات فتوجد على بوابة المباراة.'],
+      ['الاختبار الشفوي','للناجحين في الكتابي: دراسة وضعية مهنية مرتبطة بالتخصص، لمدة 30 دقيقة (المعامل 2). ويجتاز مترشحو التربية البدنية والرياضية اختبارات عملية أيضا، تُحتسب بنسبة 50% من نقطة الشفوي. وكل نقطة تقل عن 5 من 20 موجبة للرسوب.'],
+      ['ماذا بعد النجاح؟','يُعيَّن الناجحون في الدرجة الأولى مع إعادة ترتيبهم. ويواصل أطر التدريس عملهم بمؤسساتهم الحالية إلى حين استفادتهم من الحركة الانتقالية للتدريس بالثانوي التأهيلي. أما غيرهم من الموظفين فيخضعون أولا لتكوين خاص لا تقل مدته عن 18 أسبوعا.']],
+     ptsFr:[
+      ['Qui peut se présenter ?','Les fonctionnaires titulaires du secteur de l’Éducation nationale et du Préscolaire qui y exercent depuis au moins 4 ans à la date du concours. Il est ouvert aux enseignants comme aux autres fonctionnaires du secteur.'],
+      ['Le diplôme exigé','L’un des diplômes suivants : master, master spécialisé, diplôme d’études supérieures (DES, DESA, DESS) ou équivalent ; ingénieur d’État ou équivalent ; ou un diplôme de la liste fixée conformément au décret n° 2.12.90.'],
+      ['Comment et quand postuler ?','Sur le portail concours.men.gov.ma, du 31 décembre 2026 au jeudi 14 janvier 2027 à minuit, dans une seule spécialité.'],
+      ['Pièces du dossier','Le reçu de candidature électronique signé ; une copie du diplôme, de l’arrêté d’équivalence publié au Bulletin officiel (pour un diplôme reconnu équivalent), de la dernière situation administrative et de la carte nationale ; une lettre de motivation manuscrite. Les pièces sont numérisées et déposées en PDF sur le même portail.'],
+      ['Répartition des postes','Mathématiques 1150, français 920, anglais 625, arabe 500, philosophie 500, éducation physique et sportive 500, physique-chimie 450, sciences de la vie et de la Terre 445, éducation islamique 400, histoire-géographie 400, informatique 60, sciences économiques et gestion 30, sciences de l’ingénieur 20.'],
+      ['Les deux écrits : samedi 23 janvier 2027','À l’académie régionale du candidat : épreuve dans la spécialité de 9 h à 12 h (coefficient 2), puis épreuve de sciences de l’éducation et de didactique de la matière de 14 h 30 à 17 h 30 (coefficient 1). La publication de la liste des candidats admis à passer les épreuves vaut convocation officielle. Les fiches descriptives des épreuves sont sur le portail du concours.'],
+      ['L’oral','Pour les admis à l’écrit : étude d’une situation professionnelle liée à la spécialité, 30 minutes (coefficient 2). Les candidats en éducation physique et sportive passent aussi des épreuves pratiques, qui comptent pour 50 % de la note d’oral. Toute note inférieure à 5 sur 20 est éliminatoire.'],
+      ['Et après la réussite ?','Les admis sont nommés au 1er grade, avec reclassement. Les enseignants restent dans leur établissement actuel jusqu’à ce qu’ils obtiennent une mutation vers le secondaire qualifiant. Les autres fonctionnaires suivent d’abord une formation spéciale d’au moins 18 semaines.']],
+     doc:'docs/إعلان عن إجراء مباراة مهنية للتعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي - 31 دجنبر 2026.pdf',
+     docT:['الإعلان الرسمي كما نشرته الوزارة','L’avis officiel du ministère'],
+     src:['إعلان وزارة التربية الوطنية (31 دجنبر 2026) على بوابة التشغيل العمومي','Avis du ministère de l’Éducation nationale (31 décembre 2026), portail de l’emploi public'],
+     th:'assets/thumbs/مباراة مهنية بـ6000 منصب للتعيين في الدرجة الأولى - مصغرة.jpg',img:'assets/news/مباراة مهنية بـ6000 منصب للتعيين في الدرجة الأولى.jpg',
+     cap:['مباراة مهنية بـ6000 منصب، والترشيح إلى غاية 14 يناير 2027','Concours professionnel : 6000 postes, candidatures jusqu’au 14 janvier 2027']},
     {id:'n1231b',d:'2026-12-31',tag:['مباراة التعليم','Concours'],
      ar:'مباريات التعليم في يوليوز من كل سنة ابتداء من 2027: ما الذي نعرفه؟',
      fr:'Concours de l’enseignement en juillet dès 2027 : que sait-on ?',
@@ -4975,6 +5006,7 @@ if(vb&&vp){var raf=0;function upd(){raf=0;var m=vb.scrollHeight-vb.clientHeight;
      until:'YYYY-MM-DD' اختياري. كل عنصر يختفي وحده بعد 10 أيام من d (أو بعد until)، والشريط يختفي إن لم يبق شيء. 5 عناصر كحد أقصى، الأهم أولا.
      لا يُضاف عنصر إلا بموافقة المستخدم (يقترحه رصد الأخبار مرتين يوميا). */
   var TREND=[
+    {d:'2026-12-31',until:'2027-01-14',akh:'n1231c',t:['مباراة مهنية بـ6000 منصب: الترشيح إلى غاية 14 يناير 2027','Concours professionnel, 6000 postes : candidatures jusqu’au 14 janvier 2027'],src:['إعلان الوزارة','Avis du ministère']},
     {d:'2026-12-29',akh:'n1229e',t:['ترقيات 2025 و2026 والتعليم الأولي: أجوبة الوزير يوم 29 دجنبر','Promotions 2025 et 2026, préscolaire : les réponses du ministre'],src:['مجلس المستشارين','Chambre des conseillers']},
     {d:'2026-12-29',until:'2026-12-31',akh:'n1229b',t:['رسائل مؤسسة محمد السادس لتحيين المعطيات: هل هي رسمية؟','SMS de la Fondation Mohammed VI : sont-ils authentiques ?'],src:['مؤسسة محمد السادس','Fondation Mohammed VI']},
     {d:'2026-12-29',until:'2027-01-10',akh:'n1229c',t:['جائزة أستاذ(ة) السنة: الترشيح إلى غاية 10 يناير 2027','Prix de l’Enseignant(e) de l’année : candidatures jusqu’au 10 janvier 2027'],src:['نظام الجائزة','Règlement du prix']},
