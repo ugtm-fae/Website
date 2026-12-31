@@ -21,6 +21,7 @@ os.makedirs(out, exist_ok=True)
 e = html.escape
 b64 = lambda p, t: f'data:{t};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
 emb = b64(os.path.join(ROOT, 'tools/pink-statement/emblem.png'), 'image/png')
+# "low":1 = darker band only at the bottom (group photos whose faces sit in the middle); the French text then goes to the right
 # "lang":"fr" at the top of the spec = the French versions (tools/thumbs/specs/fr.json): photo, pos and h come from docs.json / news.json
 FR = sp.get('lang') == 'fr'
 nb = lambda t: re.sub(r' (?=[·:?!»])', '\u00a0', t).replace('« ', '«\u00a0') if FR else t  # no line starts with · : ? !
@@ -46,18 +47,18 @@ html,body{{width:400px;height:{it.get('h',250)}px;overflow:hidden}}
 body{{position:relative;font-family:'{'Noto Sans' if FR else 'Noto Kufi Arabic'}',sans-serif;color:#fff;background:#540A2F}}
 .ph{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{it.get('pos','50% 50%')};filter:saturate(.9) contrast(1.04)}}
 .sh{{position:absolute;inset:0;background:
-  linear-gradient(0deg,rgba(60,6,32,.96) 0%,rgba(84,10,47,.80) 38%,rgba(84,10,47,.18) 72%,rgba(84,10,47,.05) 100%),
-  linear-gradient(270deg,rgba(84,10,47,.35),transparent 60%)}}
+  {'linear-gradient(0deg,rgba(60,6,32,.96) 0%,rgba(84,10,47,.84) 26%,rgba(84,10,47,.12) 52%,transparent 70%)' if it.get('low') else '''linear-gradient(0deg,rgba(60,6,32,.96) 0%,rgba(84,10,47,.80) 38%,rgba(84,10,47,.18) 72%,rgba(84,10,47,.05) 100%),
+  linear-gradient(270deg,rgba(84,10,47,.35),transparent 60%)'''}}}
 .fr{{position:absolute;inset:7px;border:1.5px solid rgba(226,167,43,.75);border-radius:10px}}
 .em{{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;background:#fff;
   border:2.5px solid #E2A72B;box-shadow:0 2px 8px rgba(0,0,0,.35);display:grid;place-items:center}}
 .em img{{width:36px;height:36px;object-fit:contain}}
-.tg{{position:absolute;top:20px;left:16px;font-weight:800;font-size:15px;color:#3b0620;
-  background:linear-gradient(160deg,#F4C55C,#E2A72B);border-radius:99px;padding:3px 14px 5px;box-shadow:0 2px 6px rgba(0,0,0,.3)}}
-.tx{{position:absolute;right:20px;left:20px;bottom:20px}}
+.tg{{position:absolute;top:20px;left:16px;font-weight:800;font-size:{12 if FR and it.get('low') else 15}px;color:#3b0620;
+  background:linear-gradient(160deg,#F4C55C,#E2A72B);border-radius:99px;padding:3px {11 if FR and it.get('low') else 14}px 5px;box-shadow:0 2px 6px rgba(0,0,0,.3)}}
+.tx{{position:absolute;right:20px;left:20px;bottom:20px{';text-align:right' if FR and it.get('low') else ''}}}
 .bg{{font-weight:900;font-size:{fs}px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.45);white-space:nowrap}}
 .bg b{{color:#F4C55C;font-weight:900}}
-.ln{{width:54px;height:3px;background:#E2A72B;border-radius:2px;margin:7px 0 6px}}
+.ln{{width:54px;height:3px;background:#E2A72B;border-radius:2px;margin:7px 0 6px{' auto' if FR and it.get('low') else ''}}}
 .sm{{font-weight:700;font-size:16.5px;line-height:1.35;color:#FBEFF5;text-shadow:0 1px 6px rgba(0,0,0,.5){';text-wrap:balance' if FR else ''}}}
 </style></head><body>
 <img class="ph" src="{b64(ph,'image/jpeg')}"><div class="sh"></div><div class="fr"></div>
