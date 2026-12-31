@@ -354,7 +354,7 @@ function keysOf(b){var o=[];for(var p in b.pic||{})o.push(b.pic[p].k);for(p in b
 /* ---- choosing a style: the nine covers, drawn small ---- */
 function looks(first){var was=B.look;looks.f=first?1:0;$('ask').classList.add('wd');
   ask(first?L('اختر شكل مذكرتك','Choisissez le style de votre cahier'):L('شكل المذكرة','Style du cahier'),(first?'<p class="hint">'+L('اضغط على الشكل الذي يعجبك. يمكنك تغييره في أي وقت، ويبقى كل ما كتبته.','Touchez le style qui vous plaît. Vous pourrez le changer à tout moment sans rien perdre.')+'</p>':'')+'<div class="gal">'+LKS.map(function(k){return'<button type="button" data-look="'+k+'" aria-pressed="'+(k===was)+'"><span class="mc" data-m="'+k+'"></span><b>'+LOOK[k].n[UA?0:1]+'</b>'+(LOOK[k].pic?'<small>'+L('بأماكن للصور','avec photos')+'</small>':'')+'</button>'}).join('')+'</div>',[NO]);
-  $('ask').addEventListener('close',function(){this.classList.remove('wd')},{once:true});
+  $('ask').addEventListener('close',function(){this.classList.remove('wd');setTimeout(function(){looks.f=0})},{once:true});
   minis($('ask'))}
 /* ---- my information ---- */
 function mine(first){var f=function(k,l,o){return'<label>'+esc(l)+'<input data-f="'+k+'" value="'+esc(info(k))+'"'+(o||'')+'></label>'},H=W(!UA).i;
