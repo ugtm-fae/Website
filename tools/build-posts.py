@@ -113,6 +113,7 @@ for x in NEWS:
         media = (img(x['img'], 'rd-cover', x['ar'], lazy=False) + cap) if x.get('img') else ''
     b = f'<span class="rd-pl">أخبار التعليم · {e(x["tag"][0])} · {day(x["d"])}</span><h1>{e(x["ar"])}</h1>{media}<p>{e(x["sar"])}</p>'
     if x.get('pts'): b += numbered(x['pts'])
+    if x.get('links'): b += '<p class="nw-lk">' + ''.join(f'<a class="btn {"btn-line" if i else "btn-ink"} btn-sm" href="{e(l[2])}" target="_blank" rel="noopener">{e(l[0])}</a>' for i, l in enumerate(x['links'])) + '</p>'
     if x.get('end'): b += f'<p class="nw-end">{e(x["end"])}</p>'
     if x.get('src'): b += f'<p class="rd-note nw-src">المصدر: {e(x["src"][0])} (بتصرف من المكتب الإقليمي)</p>'
     if x.get('rel') in DOCIDS: b += f'<p class="nw-rel"><a class="btn btn-ink btn-sm" href="{x["rel"]}.html">اقرأ بلاغ المكتب الإقليمي</a></p>'

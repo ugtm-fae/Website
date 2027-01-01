@@ -9,6 +9,7 @@
 .pg-m .rd h2.nw-doch{font-size:1rem}
 .pg-m .rd img{height:auto}
 .pg-m .rd.op h1{font-family:"El Messiri",var(--ff-ar-display);color:#7A1145;text-align:center;font-size:clamp(1.45rem,5vw,2.1rem);line-height:1.45;margin:0 0 .7rem}
+.pg-m .nw-lk{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 .4rem}
 .pg-m .nw-dl{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
 .pg-full{display:block;width:100%;max-width:620px;margin:0 auto;border-radius:8px;border:1px solid #e7cfda}
 .pg-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem;margin:1rem 0}
