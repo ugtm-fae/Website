@@ -863,8 +863,10 @@
   function cN(d,ar){return !ar&&d.getDate()===1?'1er':d.getDate()}
   var CMON=[['يناير','janvier'],['فبراير','février'],['مارس','mars'],['أبريل','avril'],['ماي','mai'],['يونيو','juin'],['يوليوز','juillet'],['غشت','août'],['شتنبر','septembre'],['أكتوبر','octobre'],['نونبر','novembre'],['دجنبر','décembre']];
   var CDAY=[['الأحد','dim.'],['الاثنين','lun.'],['الثلاثاء','mar.'],['الأربعاء','mer.'],['الخميس','jeu.'],['الجمعة','ven.'],['السبت','sam.']];
-  var calK='all',calCy='';try{calCy=localStorage.getItem('fae-cal-cy')||''}catch(e){}
-  var calKEl=document.getElementById('calK'),calCyEl=document.getElementById('calCy'),calList=document.getElementById('calList');
+  var calK='all',calCy='',calMo='';try{calCy=localStorage.getItem('fae-cal-cy')||''}catch(e){}
+  var calKEl=document.getElementById('calK'),calCyEl=document.getElementById('calCy'),calList=document.getElementById('calList'),calMEl=document.getElementById('calM'),calEnd=document.getElementById('calEnd');
+  function cMk(x){return x.d.slice(0,7)}
+  function cNum(n,ar){return ar?(n===0?'لا مواعيد':n===1?'موعد واحد':n===2?'موعدان':n+(n<=10?' مواعيد':' موعدا')):(n===0?'aucune':n+(n>1?' dates':' date'))}
   function cD(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2])}
   function cToday(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())}
   function cDays(a,b){return Math.round((b-a)/864e5)}
@@ -872,7 +874,7 @@
   function cWhen(x,ar){var a=cD(x.d),b=x.e?cD(x.e):null,i=ar?0:1,M=function(d){return CMON[d.getMonth()][i]},W=function(d){return CDAY[d.getDay()][i]};
     var s=b?(W(a)+' '+cN(a,ar)+(a.getMonth()!==b.getMonth()?' '+M(a):'')+' – '+W(b)+' '+cN(b,ar)+' '+M(b)):(W(a)+' '+cN(a,ar)+' '+M(a));
     if(x.pre)s=(ar?'قبل ':'Avant le ')+s;
-    if(b)s+=' · '+(cDays(a,b)+1)+(ar?' أيام':' jours');return s}
+    if(b){var n=cDays(a,b)+1;s+=' · '+(ar?(n===2?'يومان':n+(n<=10?' أيام':' يوما')):n+' jours')}return s}
   function cCount(x,ar){var t=cToday(),a=cD(x.d),b=cD(x.e||x.d);if(a<=t&&b>=t)return x.e?(ar?'جارية الآن':'En cours'):(ar?'اليوم':'Aujourd’hui');
     var n=cDays(t,a);if(n===1)return ar?'غدا':'Demain';if(n===2)return ar?'بعد يومين':'Dans 2 jours';return ar?('بعد '+n+(n<=10?' أيام':' يوما')):('Dans '+n+' jours')}
   function cCyTxt(g,ar){if(!g||g==='pcl')return '';return g.split('').map(function(c){return CALCY.filter(function(y){return y[0]===c})[0][ar?1:2]}).join(ar?' و':' et ')}
@@ -895,18 +897,25 @@
     calKEl.innerHTML=CALK.map(function(c){var n=c[0]==='all'?all.length:all.filter(function(x){return x.k===c[0]}).length;return n||c[0]==='all'?'<button type="button" class="chip" data-ck="'+c[0]+'" aria-pressed="'+(c[0]===calK)+'">'+(ar?c[1]:c[2])+'</button>':''}).join('');
     calCyEl.hidden=calK==='h'||calK==='a';
     calCyEl.innerHTML=CALCY.map(function(c){return '<button type="button" class="chip" data-cc="'+c[0]+'" aria-pressed="'+(c[0]===calCy)+'">'+(ar?c[1]:c[2])+'</button>'}).join('');
-    var list=cShown(),h='',m='';
-    list.forEach(function(x){var a=cD(x.d),k=a.getFullYear()+'-'+a.getMonth();if(k!==m){if(m)h+='</ol>';m=k;h+='<h4 class="cal-mh">'+CMON[a.getMonth()][ar?0:1]+' '+a.getFullYear()+'</h4><ol class="cal-l">'}h+=cRow(x,ar)});
+    /* months: '' = automatic (this month, or the next one that has dates), '*' = all months */
+    var list=cShown(),h='',m='',cnt={},ms=[];all.forEach(function(x){var k=cMk(x);if(cnt[k]==null){cnt[k]=0;ms.push(k)}});list.forEach(function(x){cnt[cMk(x)]++});
+    var sel=calMo==='*'||cnt[calMo]?calMo:(list.length?cMk(list[0]):''),yr={};ms.forEach(function(k){yr[k.slice(0,4)]=1});
+    calMEl.hidden=!list.length;calMEl.setAttribute('aria-label',ar?'اختر الشهر':'Choisir le mois');
+    calMEl.innerHTML=ms.map(function(k){return '<button type="button" class="cal-mb" data-cm="'+k+'" aria-pressed="'+(k===sel)+'"'+(cnt[k]?'':' disabled')+'><b>'+CMON[+k.slice(5)-1][ar?0:1]+(Object.keys(yr).length>1?' '+k.slice(0,4):'')+'</b><small>'+cNum(cnt[k],ar)+'</small></button>'}).join('')+(ms.length>1?'<button type="button" class="cal-mb" data-cm="*" aria-pressed="'+(sel==='*')+'"><b>'+(ar?'الكل':'Tous')+'</b><small>'+cNum(list.length,ar)+'</small></button>':'');
+    list.forEach(function(x){var a=cD(x.d),k=cMk(x);if(sel!=='*'&&k!==sel)return;if(k!==m){if(m)h+='</ol>';m=k;h+='<h4 class="cal-mh">'+CMON[a.getMonth()][ar?0:1]+' '+a.getFullYear()+'</h4><ol class="cal-l">'}h+=cRow(x,ar)});
     if(m)h+='</ol>';
     if(!list.length)h='<p class="arc-count">'+(all.length?(ar?'لا مواعيد في هذا الاختيار.':'Aucune date pour ce choix.'):(ar?'انتهت مواعيد الموسم \u20662026-2027\u2069. تُضاف مواعيد الموسم المقبل حين تصدر رسميا.':'Les dates de 2026-2027 sont passées. Celles de l’année prochaine seront ajoutées dès leur publication officielle.'))+'</p>';
+    calList.innerHTML=h;h='';
     if(calK==='all'||calK==='h')h+='<div class="cal-hj"><h4>'+(ar?'الأعياد الدينية':'Fêtes religieuses')+'</h4><p>'+(ar?'تواريخها بالتقويم الهجري كما في المقرر الوزاري، وتُحدَّد أيامها بعد رؤية الهلال.':'Dates de l’hégire telles que fixées par l’arrêté ; les jours exacts dépendent de l’observation du croissant.')+'</p><ul>'+CALHJ.map(function(r){return '<li><b>'+esc(ar?r[0]:r[1])+'</b><span>'+esc(ar?r[2]:r[3])+'</span></li>'}).join('')+'</ul></div>';
-    if(list.length)h+='<div class="cal-all"><button type="button" class="btn btn-ink btn-sm" id="calAll">'+(ar?'أضف المواعيد المعروضة ('+list.length+') إلى تقويم هاتفك':'Ajouter ces '+list.length+' dates à votre agenda')+'</button><small>'+(ar?'ملف .ics يفتحه تطبيق التقويم في الهاتف أو الحاسوب. العطل البينية من الأحد إلى الأحد، باحتساب اليومين الأول والأخير.':'Fichier .ics pour l’agenda du téléphone ou de l’ordinateur. Les vacances vont du dimanche au dimanche, premier et dernier jours compris.')+'</small></div>';
+    if(list.length)h+='<div class="cal-all"><button type="button" class="btn btn-ink btn-sm" id="calAll">'+(ar?'أضف مواعيد كل الأشهر ('+list.length+') إلى تقويم هاتفك':'Ajouter les dates de tous les mois ('+list.length+') à votre agenda')+'</button><small>'+(ar?'ملف .ics يفتحه تطبيق التقويم في الهاتف أو الحاسوب. العطل البينية من الأحد إلى الأحد، باحتساب اليومين الأول والأخير.':'Fichier .ics pour l’agenda du téléphone ou de l’ordinateur. Les vacances vont du dimanche au dimanche, premier et dernier jours compris.')+'</small></div>';
     h+='<div class="cal-srcs"><h4>'+(ar?'المصادر الرسمية':'Sources officielles')+'</h4><ul>'+Object.keys(CALSRC).map(function(k){var s=CALSRC[k];return '<li>'+(s[2]?'<button type="button" class="cal-src" data-arcfile="'+esc(s[2])+'" data-title="'+esc(s[2].split('/').pop().replace(/\.pdf$/,''))+'">'+esc(s[ar?0:1])+'</button> <small>('+(ar?'اضغط للاطلاع':'à consulter')+')</small>':esc(s[ar?0:1]))+'</li>'}).join('')+'</ul></div>';
-    calList.innerHTML=h}
+    calEnd.innerHTML=h}
   if(calList){calKEl.addEventListener('click',function(e){var b=e.target.closest('[data-ck]');if(b&&b.dataset.ck!==calK){calK=b.dataset.ck;swapAnim(calList,0,renderCal)}});
     calCyEl.addEventListener('click',function(e){var b=e.target.closest('[data-cc]');if(b&&b.dataset.cc!==calCy){calCy=b.dataset.cc;try{localStorage.setItem('fae-cal-cy',calCy)}catch(_){}swapAnim(calList,0,renderCal)}});
+    calMEl.addEventListener('click',function(e){var b=e.target.closest('[data-cm]');if(!b||b.getAttribute('aria-pressed')==='true')return;calMo=b.dataset.cm;
+      calMEl.querySelectorAll('[data-cm]').forEach(function(q){q.setAttribute('aria-pressed',q===b)});swapAnim(calList,0,function(){renderCal();var f=calMEl.querySelector('[aria-pressed="true"]');if(f)f.focus({preventScroll:true})})});
+    calEnd.addEventListener('click',function(e){if(e.target.closest('#calAll'))cSave(cShown(),'FAE-rouznama-2026-2027')});
     calList.addEventListener('click',function(e){var b=e.target.closest('.cal-add');if(b){var x=CAL[+b.dataset.cali];cSave([x],'FAE-'+x.d);return}
-      if(e.target.closest('#calAll')){cSave(cShown(),'FAE-rouznama-2026-2027');return}
       var t=e.target.closest('[data-caltab]');if(t){var tb=document.getElementById(t.dataset.caltab);if(tb){tb.click();document.getElementById('guide').scrollIntoView({behavior:'smooth',block:'start'})}}})}
   (function(){var g=document.getElementById('gdNext');if(g)g.addEventListener('click',function(){var b=document.getElementById('tabCal');if(b){b.click();setTimeout(function(){document.getElementById('pCal').scrollIntoView({behavior:'smooth',block:'start'})},60)}})})();
   /* direct link to the calendar: #rouznama */

@@ -816,6 +816,15 @@ html[dir="rtl"] .swr-btn svg{transform:scaleX(-1)}
 .gdn b{font-weight:600;flex:1 1 12rem;min-width:0}
 .gdn .gdn-c{background:var(--gold);color:#3B0721;border-radius:999px;padding:.1rem .65rem;font-weight:700;font-size:.8rem;white-space:nowrap}
 .gdn .gdn-go{color:var(--ink-soft);font-size:.82rem;white-space:nowrap}
+.cal-doc{display:flex;align-items:center;gap:.75rem;width:100%;margin:0 0 1rem;padding:.6rem .9rem;border:1px solid var(--gold);border-radius:12px;background:var(--card);color:var(--ink);font-family:var(--ff-body);text-align:start;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cal-doc svg{flex:none;color:var(--green-zel)}.cal-doc>span{flex:1;min-width:0}.cal-doc b{display:block;font:700 1rem var(--ff-ar-display);line-height:1.5}.cal-doc small{display:block;font-size:.8rem;line-height:1.5;color:var(--ink-soft)}
+.cal-doc i{flex:none;font-style:normal;font-weight:700;font-size:.8rem;background:var(--gold);color:#3B0721;border-radius:999px;padding:.2rem .75rem}.cal-doc:hover{box-shadow:0 6px 18px rgb(84 10 47 / .14)}
+/* one button per month: only the chosen month's dates are listed */
+.cal-m{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.4rem,1fr));gap:.5rem;margin-bottom:.4rem}
+.cal-mb{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;padding:.4rem .2rem;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-family:var(--ff-body);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cal-mb b{font:700 1rem var(--ff-ar-display);line-height:1.5}.cal-mb small{font-size:.74rem;line-height:1.4;color:var(--ink-soft)}
+.cal-mb:hover:not(:disabled){border-color:var(--gold)}.cal-mb:disabled{opacity:.45;cursor:default}
+.cal-mb[aria-pressed="true"]{background:linear-gradient(160deg,var(--green),var(--green-deep));color:var(--on-green);border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}.cal-mb[aria-pressed="true"] small{color:var(--on-green-soft)}
 .cal-bar{display:flex;flex-direction:column;gap:.55rem;margin-bottom:1rem}
 .cal-bar .orgs{margin:0}
 .cal-mh{font:700 1rem var(--ff-ar-display);color:var(--green-zel);margin:1.2rem 0 .55rem;padding-bottom:.3rem;border-bottom:2px solid var(--gold)}
@@ -851,7 +860,7 @@ html[dir="rtl"] .swr-btn svg{transform:scaleX(-1)}
 .cal-srcs{margin-top:1.2rem;font-size:.82rem;color:var(--ink-soft)}.cal-srcs h4{margin:0 0 .3rem;font:700 .92rem var(--ff-ar-display);color:var(--ink)}.cal-srcs ul{margin:0;padding-inline-start:1.1rem;display:flex;flex-direction:column;gap:.2rem}
 .cal-all{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem;margin-top:1.2rem}
 .cal-all small{font-size:.78rem;color:var(--ink-soft)}
-@media (max-width:560px){#calK,#calCy{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}#calK::-webkit-scrollbar,#calCy::-webkit-scrollbar{display:none}#calK .chip,#calCy .chip{flex:none}
+@media (max-width:560px){.cal-m{grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}.cal-mb b{font-size:.92rem}.cal-mb small{font-size:.68rem}.cal-doc{gap:.55rem;padding:.55rem .7rem}#calK,#calCy{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}#calK::-webkit-scrollbar,#calCy::-webkit-scrollbar{display:none}#calK .chip,#calCy .chip{flex:none}
   .cal-i{grid-template-columns:52px 1fr;gap:.6rem;padding:.6rem .65rem}.cal-a{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap}.cal-cd{margin-inline-end:auto}.cal-d b{font-size:1.1rem}.cal-d[data-l] b{font-size:.88rem}.cal-hj ul{grid-template-columns:1fr}.gdn{border-radius:16px}}
 .g-tools{display:grid;grid-template-columns:1fr 200px 160px;gap:.7rem;margin-bottom:1rem}
 #pDocs .g-tools{grid-template-columns:1fr}

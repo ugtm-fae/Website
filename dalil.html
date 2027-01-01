@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- built by tools/build-pages.py from site.html 32b25e28e69f: edit site.html, not this file -->
+<!-- built by tools/build-pages.py from site.html 1d68c31876ca: edit site.html, not this file -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -59,7 +59,7 @@ window.addEventListener('hashchange',function(){var h=decodeURIComponent(locatio
 <!-- fonts load without blocking the page: if Google Fonts is slow or blocked, the site still shows (system font first) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&family=Marcellus&family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site/site.css?v=0da7b25637">
+<link rel="stylesheet" href="assets/site/site.css?v=b402105a4d">
 <!-- GoatCounter is added only after the page has finished loading (2026-12-11): an async script still holds Chrome's reload spinner until it arrives
      (Brave blocks it, which is why Brave felt faster). Visits are still counted: count.js counts as soon as it runs. -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://ugtmfae.goatcounter.com/count');document.head.appendChild(s)},300)})</script>
@@ -561,8 +561,11 @@ D.addEventListener('click',function(ev){
 
       <div id="pCal" role="tabpanel" aria-labelledby="tabCal" hidden>
         <p class="g-intro"><span class="ar">مواعيد الموسم الدراسي &#x2066;2026-2027&#x2069; التي تهمك في مكان واحد: العطل، والتقويم والامتحانات، والآجال الإدارية. كل تاريخ مأخوذ من نص رسمي مذكور تحته، وما مضى يختفي تلقائيا.</span><span class="fr">Les dates de l’année scolaire 2026-2027 qui vous concernent, au même endroit : vacances, évaluations et examens, échéances administratives. Chaque date vient d’un texte officiel cité dessous ; les dates passées disparaissent d’elles-mêmes.</span></p>
+        <button type="button" class="cal-doc" data-arcfile="docs/المقرر الوزاري 047.26 بشأن تنظيم السنة الدراسية 2026-2027.pdf" data-title="المقرر الوزاري 047.26 بشأن تنظيم السنة الدراسية 2026-2027"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span><b><span class="ar">المقرر الوزاري 047.26</span><span class="fr">Arrêté ministériel 047.26</span></b><small><span class="ar">النص الرسمي لتنظيم السنة الدراسية &#x2066;2026-2027&#x2069;</span><span class="fr">Texte officiel de l’organisation de l’année scolaire 2026-2027</span></small></span><i><span class="ar">اطّلع عليه</span><span class="fr">Consulter</span></i></button>
         <div class="cal-bar"><div class="orgs" id="calK" role="group"></div><div class="orgs" id="calCy" role="group"></div></div>
+        <div class="cal-m" id="calM" role="group"></div>
         <div id="calList"></div>
+        <div id="calEnd"></div>
       </div>
       <div id="pTen" role="tabpanel" aria-labelledby="tabTen" hidden>
         <p class="g-intro"><span class="ar">من التمرين إلى الترسيم: المدة، ولجنة الترسيم، ومكونات التقييم، وتاريخ احتساب الترسيم، كما ينص عليها النظام الأساسي والقرار الوزاري 1074.24. السند القانوني مذكور في كل بطاقة.</span><span class="fr">Du stage à la titularisation : durée, commission, composantes de l’évaluation et date d’effet, selon le statut et l’arrêté ministériel 1074.24. Le texte de référence figure sur chaque fiche.</span></p>
@@ -1068,7 +1071,7 @@ D.addEventListener('click',function(ev){
 <div class="toast" id="toast" hidden></div>
 <script src="assets/site/site-1.js?v=f79195c1e2"></script>
 
-<script src="assets/site/site-2.js?v=4818784992"></script>
+<script src="assets/site/site-2.js?v=4a83867ab3"></script>
 <script>
 /* open at the very top (logo visible); "Home" links go to the top of the page */
 try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
