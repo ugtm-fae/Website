@@ -2,6 +2,17 @@
  "_note": "News thumbs (photo + hook), 16:9: \"h\":225 -> 2400x1350 at 6x (user 2026-12-24: sharp on the big PC card).",
  "items": [
   {
+   "id": "n0101a",
+   "kind": "خبر",
+   "photo": "pexels-18877546.jpg",
+   "pos": "50% 60%",
+   "hook": [
+    "Educa 2027",
+    "معرض التعليم بفنلندا · تابعوه عن بُعد"
+   ],
+   "h": 225
+  },
+  {
    "id": "n1231c",
    "kind": "خبر",
    "hook": [
