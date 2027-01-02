@@ -94,7 +94,7 @@
     S('site','شهادات بالفيديو','Témoignages vidéo','أرسل شهادتك','Envoyez votre témoignage','فيديو شهادة شهادات video temoignage',function(){jump(document.getElementById('videos'),'videos')});
     S('site','استطلاع رأي المنخرطين','Sondage des adhérents','صوّت وشاهد النتائج','Votez et voyez les résultats','استطلاع تصويت راي sondage vote',function(){jump(document.getElementById('poll-sec'),'poll-sec')});
     S('art','المقالات','Articles','اكتب مقالك وأرسله للمراجعة','Proposez un article','مقالات مقال كتابة نشر article',function(){jump(document.getElementById('articles'),'articles')});
-    S('act','ألبوم الصور','Album photos','صور اللقاءات والوقفات','Photos des rencontres','صور البوم album photos',function(){jump(document.querySelector('#news .strip')||document.getElementById('news'),'news')});
+    S('act','ألبوم الصور','Album photos','صور اللقاءات والمحطات التنظيمية','Photos des rencontres','صور البوم album photos',function(){jump(document.querySelector('#news .strip')||document.getElementById('news'),'news')});
     I.forEach(function(x){x.n=words(x.k);x.nt=words(x.ar+' '+x.fr)});return I}
   /* ---- matching: whole-word starts, without «ال», «(ة)» or endings, plus words teachers use for the same thing ---- */
   function fold(t){return norm(t).replace(/\((?:ه|ات|ين|e|es|ne|trice)\)/g,'').replace(/[^0-9a-z\u0621-\u064a]+/g,' ').trim()}

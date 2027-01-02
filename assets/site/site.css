@@ -1331,7 +1331,6 @@ html.big{font-size:18px}html.big body{font-size:18px}
 .lbl-s{font-size:.85rem;font-weight:600}
 /* net salary calculator (#pPay) */
 .aj-f{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.75rem}
-.aj-f select{appearance:auto}
 .aj-f .seg{position:relative}
 .aj-f .seg input{width:1px;height:1px;inset-inline-start:0;top:0}
 .aj-chk{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
@@ -1716,3 +1715,16 @@ dialog.srch::backdrop{background:rgb(20 5 12 / .5);backdrop-filter:blur(3px)}
 .srch-more{font-size:.78rem;padding:.1rem .9rem}
 .srch-hit{outline:3px solid var(--gold);outline-offset:4px;border-radius:12px;transition:outline-color 1.5s}
 @media (max-width:640px){dialog.srch{width:100vw;height:100%;max-height:100%;margin:0;border-radius:0}.srch-top{padding-top:calc(.8rem + env(safe-area-inset-top,0px))}}
+/* Full-site sweep fixes (2027-01-02) */
+:root :is(.fld,.arc-tools,.g-tools) select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23C48A1E' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;padding-inline-end:2.3rem}
+:root[dir="rtl"] :is(.fld,.arc-tools,.g-tools) select{background-position:left .9rem center}
+.art-c.op .op-x{margin-inline:1.3rem}
+:root[data-theme="light"] .pillar .n{color:var(--gold-tx)}
+:where(:root[data-theme="light"]) .eyebrow{color:#25682F}
+:root[data-theme="dark"] .doc .tag{background:#2E7D3A}
+.rd,.fr-sum{overflow-wrap:anywhere}
+@media (max-width:340px){html[lang="fr"] details.lv>summary{overflow-wrap:anywhere;hyphens:auto}}
+.sch .im.has-ph .cyc{inset:auto;inset-inline-start:10px;bottom:7px;display:block;font-size:.85rem;line-height:1.5}
+@media (max-width:1240px){footer .fsoc::before,footer .fsoc::after{left:-12px;right:-12px}}
+@media (min-width:641px) and (max-width:1599px){.wa-float>span{display:none}.wa-float{padding:.85rem}}
+@media (max-width:640px){.hero{padding-bottom:3.4rem}}
